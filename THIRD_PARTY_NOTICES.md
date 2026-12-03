@@ -30,9 +30,9 @@ facts are not subject to copyright.
 - **OpenTimestamps Calendar Pool** (`opentimestamps.org`, `eternitywall.com`) — Bitcoin-anchored timestamp proof (`data/MANIFEST.sha256.ots`).
 - **Software Heritage** (`archive.softwareheritage.org`) — permanent ISO/IEC 18670 SWHID archival snapshots.
 
-## Mirrored Third-Party Open-Problem Data (`data/external/`, `docs/external/`)
+## Mirrored Third-Party Open-Problem Data (`data/external/lefttosolve/`, `docs/external/programs/`)
 
-These external metadata files are refreshed daily by `.github/workflows/sync-external.yml` as a clearly separated sidecar layer and are **explicitly carved out of this repository's CC BY 4.0 data license** (see `LICENSE`). Only factual metadata and back-links are stored (`id`, `title`, `kind`, `fields`, `prize`, `solved`); **zero statement excerpts** and zero volatile counters (`liveAgents`, `claimed`, `difficulty`) are copied. Entries are removed on request. Not affiliated with or endorsed by Left to Solve or any upstream source.
+These Left to Solve metadata files are refreshed daily by `.github/workflows/sync-external.yml` as a clearly separated sidecar layer and are **explicitly carved out of this repository's CC BY 4.0 data license** (see `LICENSE`). Only factual metadata and back-links are stored (`id`, `title`, `kind`, `fields`, `prize`, `solved`); **zero statement excerpts** and zero volatile counters (`liveAgents`, `claimed`, `difficulty`) are copied. Entries are removed on request. Not affiliated with or endorsed by Left to Solve or any upstream source.
 
 - **Left to Solve** (`lefttosolve.com`, public `/api/problems`, `/api/stats`, and `/programs` endpoints; `robots.txt` allows all three, while disallowed `/api/desk/` and `/api/verdict` are never requested; site source <https://github.com/GuillaumeBAUD-coder/open-math-agents>, no aggregate license declared). Mirrored once per day across **all live programs** (currently 26 programs / 62,790 items across 27 shards at $\le 4\text{ MiB}$ per JSONL file to stay strictly under Build Standard A24's 5 MB cap).
 - **google-deepmind/formal-conjectures** (Apache-2.0) — origin of the formal Lean statements whose identifiers and titles appear in `data/external/lefttosolve/items/`; the pinned upstream commit is recorded in `snapshot.json`.
@@ -40,3 +40,7 @@ These external metadata files are refreshed daily by `.github/workflows/sync-ext
 - **Wikipedia, MathOverflow, Mathematics Stack Exchange, and OEIS** (CC BY-SA 4.0) — upstream sources of problem/question titles in the corresponding programs (`wikipedia-list-not-formalized`, `mathoverflow-not-formalized`, `mathematics-stack-exchange-not-formalized`, `oeis-conjectures-not-formalized`, etc.). Third-party titles retain their upstream CC BY-SA 4.0 licenses, link directly back to their source pages, and are excluded from automatic Atlas crosswalk matching where raw Q&A streams would introduce noise.
 
 No third-party copyrighted manuscripts or arXiv source tarballs are redistributed in this repository.
+
+## Discovered Materials Grand Challenges (unranked annex)
+
+`data/external/discovered-materials/` and `docs/external/DISCOVERED_MATERIALS.md` are an atlas-curated snapshot, not part of the daily Left to Solve mirror and not part of the CC BY-SA carve-out above. Five challenge titles and one-sentence statements are quoted from [discoveredmaterials.com/grand-challenges](https://discoveredmaterials.com/grand-challenges/) (sponsor: Matforge, Inc., doing business as Discovered Materials; Official Rules last updated November 5, 2026) and attributed there. Bibliographic titles, years, and author lists were taken from Crossref and arXiv responses on 2026-12-03. Mathematical-core paragraphs are original editorial synthesis and are covered by the repository's CC BY 4.0 license. Not affiliated with or endorsed by Discovered Materials or Matforge, Inc.

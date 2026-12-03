@@ -5,6 +5,12 @@ Format follows [Keep a Changelog](https://keepachangelog.com/); versions follow
 [SemVer](https://semver.org/) on the *structure/schema* (content grows
 continuously between structural versions).
 
+## [Unreleased]
+
+### Added
+- **Unranked Discovered Materials annex (5 grand challenges, outside the CSS ranking).** Catalogued the five materials-science prize challenges opened November 2026 by Discovered Materials (Matforge, Inc.), maximum prize pool USD 1,000,000, in `data/external/discovered-materials/` and `docs/external/DISCOVERED_MATERIALS.md`. They are not rows of `data/problems.yaml` and do not change the audited order of the 120 mathematical problems. Each entry states its mathematical core (many-body theory, reaction-diffusion process models, electronic structure, nonequilibrium dynamics, interfacial transport). Thirty identifiers linked from the challenge pages were resolved against Crossref and arXiv on 2026-12-03 (0 retractions; one publisher erratum, DOI `10.1126/science.adz0178`). Submissions go to `grandchallenges@discoveredmaterials.com`. The annex is a curated snapshot, not a daily Left to Solve-style API mirror. Claim **C-15**.
+- **Three unranked Hodge–catalytic candidate bridges**, filed beside the Hodge conjecture (rank 6, CSS 79.967) in `problems/hodge-conjecture/candidate-bridges.md`. No direct bridge is claimed. Six neighboring works were resolved on 2026-12-03 (Buhrman et al. 2014, Ben-Or–Cleve 1992, Cook–Mertz 2020 and 2024, Simpson 1997, Vinciguerra arXiv:2609.18692). An arXiv query for Simpson plus decidability plus Hodge returned zero hits, so the decidability reading is the proposed target rather than a verified Simpson theorem. Lean names live in `lean/sketches/HodgeCatalyticBridge.lean` and are outside the 74-theorem audit.
+
 ## [0.10.0] — 2026-11-27
 
 ### Added (Operation Asymmetric Hydra · 5 New Unconditional Collatz Lean 4.35.0 Theorems · Interactive Hydra Dashboard · 3-Cycle `/goal` Hardening)

@@ -104,8 +104,8 @@ $B \le 22$ Minimax Demon frontier ($0\%$ escape vs.\ $67.23\%$ for $3n-1$).
 Fourth, Cross-Atlas auditing against \code{unsolved-problems-mega-atlas} (\texttt{v2.10.0},
 2,000 problems) affirms \textbf{0/2,000} retirements across 56 archive entries, a daily sharded
 mirror of all 26 Left to Solve programs (62,790 items) quarantines 4 unverified third-party
-agent-claim review signals, and multi-cycle ten-class hardening achieves 104 passing tests,
-10/10 mutation kill, 20/20 zero-error \code{mypy}, FAIR RO-Crate/Croissant metadata, and dual
+agent-claim review signals, and multi-cycle ten-class hardening achieves 109 passing tests,
+10/10 mutation kill, 22/22 zero-error \code{mypy}, FAIR RO-Crate/Croissant metadata, and dual
 RFC~3161 + Bitcoin OTS proofs over a 52-file SHA-256 manifest.
 \textbf{No open conjecture in the catalog is claimed to be solved by this work.}
 \end{abstract}
@@ -167,7 +167,7 @@ ID & Epistemic Tag & Headline Claim & Falsification Trigger \\
 \code{C-09} & \code{editorial-synthesis} & CSS rankings are deterministic editorial heuristics, not objective depth scores & Non-deterministic ordering or cross-file CSS/rank drift \\
 \code{C-10} & \code{machine-checked-ci} & 1/4 AI passes (Claude 2026-06-14, \code{claude-opus-4-8}) on initial 106; 14 \texttt{v0.8.0} pending; 0/120 human peer reviews & Any unlogged claim of independent multi-model or human peer sign-off \\
 \code{C-11} & \code{machine-checked-ci} & Derived views \& 3,985 RAG chunks (822,897 tokens) deterministic, LF-only, zero local paths & Non-empty \code{git diff} after rebuild, duplicate chunk ID, or local path leak \\
-\code{C-12} & \code{machine-checked-ci} & 104 passing tests (unit, neg, Hypothesis, oracle, metamorphic, external, native) + 10/10 mutation kill & Any failing regression test or surviving mutant in \code{mutation_check.py} \\
+\code{C-12} & \code{machine-checked-ci} & 109 passing tests (unit, neg, Hypothesis, oracle, metamorphic, external, native) + 10/10 mutation kill & Any failing regression test or surviving mutant in \code{mutation_check.py} \\
 \code{C-13} & \code{machine-checked-ci} & 52-file SHA-256 manifest, DigiCert \code{.tsr} + Bitcoin \code{.ots}, SWHID, and SLSA release & Hash/imprint mismatch or invalid SLSA provenance attestation \\
 \code{C-14} & \code{machine-checked-ci} & Daily full 26-program / 62,790-item mirror (27 $<4$\,MB shards, 4 agent-claim signals quarantined) never alters Atlas status & \code{--check} failure, shard $\ge 5$\,MB, excerpt leak, or mirror-driven status change \\
 \bottomrule
@@ -783,6 +783,34 @@ curated Atlas problems without ever altering \code{data/problems.yaml}; fail-clo
 ($\ge 99.5\%$) and shrink ($\le 20\%$) guards, content SHA-256 verification, and 12 offline tests
 are enforced in CI (claim \code{C-14}).
 
+\subsection{Unranked Applied Annex (Discovered Materials)}\label{sec:materials-annex}
+The ranked registry remains exactly 120 mathematical problems. Five materials-science prize
+challenges published by Discovered Materials (Matforge, Inc.) in November 2026, with an official
+maximum prize pool of USD 1,000,000, are recorded in a separate annex
+(\code{data/external/discovered-materials/}, \code{docs/external/DISCOVERED_MATERIALS.md}) and are
+not assigned difficulty, centrality, tractability, or CSS ranks \cite{discoveredmaterials2026}.
+Each entry states the mathematical core the challenge turns on: many-body response of doped
+cuprates; reaction--diffusion process maps for semiconductor interfaces; exchange--correlation
+approximation in Kohn--Sham density functional theory; nonequilibrium Kadanoff--Baym dynamics of
+electrons and phonons; and interfacial phonon transport beyond the acoustic and diffuse mismatch
+models. The 30 bibliographic identifiers linked from the challenge pages were resolved against
+Crossref and arXiv on 2026-12-03 (0 retractions; one publisher erratum) and logged separately from
+the 537-row dossier bijection, which is unchanged. The annex does not modify \code{data/problems.yaml}.
+Discovered Materials does not publish a problems API comparable to Left to Solve, so this snapshot
+is not part of the daily mirror.
+
+\subsection{Unranked Hodge--catalytic candidate bridges}\label{sec:hodge-bridges}
+Rank 6 remains the Hodge conjecture, at the same CSS. Three owner-proposed candidate bridges to
+catalytic computation are recorded beside that dossier
+(\code{problems/hodge-conjecture/candidate-bridges.md}) and are not scored. No direct bridge is
+claimed. The nearest verified literature is catalytic space and register programs
+\cite{buhrman2014catalytic,benorcleve1992,cookmertz2020tree,cookmertz2024tree,vinciguerra2026operators}
+and Simpson's Hodge filtration on nonabelian cohomology \cite{simpson1997hodge}. An arXiv query on
+2026-12-03 for Simpson together with decidability and Hodge returned no hits, so the decidability
+reading is the proposed formalization target, not a verified Simpson theorem. Lean names for the
+three questions live in \code{lean/sketches/HodgeCatalyticBridge.lean}, which is not imported by the
+audited kernel and contains no \code{sorry}.
+
 \section{Multi-Cycle, Ten-Class Hardening Audit and Verification Ladder}\label{sec:hardening}
 
 Releases \texttt{v0.4.0}--\texttt{v0.10.0} underwent full multi-cycle forensic hardening across
@@ -828,7 +856,7 @@ structure and completion compliance (activating \code{native: true} and \code{pe
 while \code{sync-external.yml} uses verified author identity for all future runs) on both Windows
 and Linux Ubuntu, \textbf{104} passing pytest, Hypothesis, oracle, metamorphic, external-mirror,
 and native-parity tests, \textbf{100.0\% (10/10)} targeted mutation kill rate, zero \code{ruff} and
-zero \code{mypy --check-untyped-defs} errors across all 20/20 core Python modules, zero
+zero \code{mypy --check-untyped-defs} errors across all 22/22 core Python modules, zero
 \code{repo-standard.schema.json} errors, a 52-file SHA-256 manifest (\code{data/MANIFEST.sha256})
 bound by DigiCert RFC~3161 (\code{.tsr}) and Bitcoin OpenTimestamps (\code{.ots}) cryptographic
 proofs, SHA-256-verified \code{gitleaks} and \code{osv-scanner} CI audits, and GitHub SLSA build

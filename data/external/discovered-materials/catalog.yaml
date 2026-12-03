@@ -1,0 +1,317 @@
+meta:
+  layer: applied-cross-domain-annex
+  ranked: false
+  css_eligible: false
+  curated_mathematics_count_unchanged: 120
+  reason: These five items are materials-science prize challenges opened in November 2026. They are not
+    conjectures in the curated mathematical ranking. Scoring them on difficulty, centrality, age, and
+    tractability would insert them into the Composite Severity Score order and change the audited ranking
+    of the 120 mathematical problems. The annex states the mathematical core of each challenge and leaves
+    that ranking unchanged.
+  source_name: Discovered Materials Grand Challenges
+  source_index: https://discoveredmaterials.com/grand-challenges/
+  rules_url: https://discoveredmaterials.com/grand-challenges/official-rules.html
+  sponsor: Matforge, Inc., doing business as Discovered Materials
+  sponsor_address: 319 N Bernardo Ave, Mountain View, CA 94043, United States
+  submission_email: grandchallenges@discoveredmaterials.com
+  feedback_email: gcfeedback@discoveredmaterials.com
+  opened: November 2026
+  rules_last_updated: '2026-11-05'
+  prize_pool_usd: 1000000
+  prize_pool_note: 'Official Rules, section 6: the total prize pool is up to 1,000,000 US dollars, allocated
+    across the five challenges. Each amount is a maximum, not a guarantee. A prize is payable only if
+    the sponsor determines that the challenge was solved under the rules.'
+  fetched_date: '2026-12-03'
+  citation_check_date: '2026-12-03'
+  affiliation: Not affiliated with Discovered Materials or Matforge, Inc.
+  ingest: Curated snapshot of the five public challenge pages and the Official Rules. Discovered Materials
+    does not publish a problems API comparable to lefttosolve.com, so this annex is not wired into scripts/sync_external_programs.py
+    or the daily mirror workflow. Refresh is a deliberate re-fetch, not an automatic crawl.
+  license_note: One-sentence challenge statements are quoted from the public pages for identification
+    and attributed. Bibliographic records were resolved against Crossref and the arXiv API on 2026-12-03.
+    Mathematical-core paragraphs are atlas editorial synthesis under CC BY 4.0. This annex is separate
+    from the CC BY-SA carve-out that covers data/external/lefttosolve/.
+challenges:
+- number: 1
+  slug: cuprate-superconductivity
+  title: A Predictive Theory of Cuprate Superconductivity
+  url: https://discoveredmaterials.com/grand-challenges/cuprate-superconductivity/
+  status: open
+  prize_usd: 400000
+  rules_label: Cuprate superconductivity
+  tags:
+  - Superconductivity
+  - Condensed matter physics
+  - Many-body theory
+  mathematical_core: many-body theory
+  mathematical_core_detail: 'Equilibrium many-body theory of doped copper-oxide planes. A microscopic
+    Hamiltonian, either a three-band charge-transfer model or a controlled reduction to a one-band Hubbard
+    or t-J model, whose response functions predict the doping-temperature phase diagram: Tc as a function
+    of doping, the superconducting gap including its sign structure, the single-particle spectral function,
+    electronic specific heat, superfluid density, and the spin and charge structure factors.'
+  core_topics:
+  - many-body theory
+  - electronic structure
+  - strongly correlated lattice fermions
+  statement_plain: Explain how superconductivity emerges from the cuprates' unusual normal state, and
+    predict their phase diagram from a microscopic theory.
+  task_plain: Develop a predictive theory of cuprate superconductivity that explains existing experimental
+    observations and provides a foundation for discovering new high-temperature superconductors. The challenge
+    page requires one microscopic framework to address, together, the superconducting dome, d-wave gap
+    symmetry, pseudogap spectra, strange-metal transport, specific heat, superfluid density, antiferromagnetism,
+    magnetic excitations, charge-density-wave correlations, and local pairing.
+  page_acknowledges:
+  - Andrew Millis
+  - Inna Vishik
+  page_acknowledges_note: Named on the challenge page as commentators on the text, not as originators
+    of cuprate physics.
+  references:
+  - identifier: 10.1146/annurev-conmatphys-031218-013210
+    title: The Remarkable Underlying Ground States of Cuprate Superconductors
+    year: 2019
+    container: Annual Review of Condensed Matter Physics
+  - identifier: 10.1038/ncomms11413
+    title: Perspective on the phase diagram of cuprate high-temperature superconductors
+    year: 2016
+    container: Nature Communications
+  - identifier: 10.1103/RevModPhys.75.473
+    title: Angle-resolved photoemission studies of the cuprate superconductors
+    year: 2003
+    container: Reviews of Modern Physics
+  - identifier: 10.1126/science.aaw8850
+    title: Incoherent strange metal sharply bounded by a critical doping in Bi2212
+    year: 2019
+    container: Science
+  - identifier: 10.1038/s41567-018-0334-2
+    title: Universal T-linear resistivity and Planckian dissipation in overdoped cuprates
+    year: 2019
+    container: Nature Physics
+  - identifier: 10.1016/S0921-4534(00)01524-0
+    title: The doping dependence of T* – what is the real high-Tc phase diagram?
+    year: 2001
+    container: 'Physica C: Superconductivity'
+  - identifier: 10.1016/S0022-3697(00)00101-3
+    title: Evidence on the pseudogap and condensate from the electronic specific heat
+    year: 2001
+    container: Journal of Physics and Chemistry of Solids
+  - identifier: 10.1103/PhysRevB.89.201104
+    title: 'Pseudogap in YBa2Cu3O6+δ is not bounded by a line of phase transitions: Thermodynamic evidence'
+    year: 2014
+    container: Physical Review B
+  - identifier: 10.1038/nphys2041
+    title: Intense paramagnon excitations in a large family of high-temperature superconductors
+    year: 2011
+    container: Nature Physics
+  - identifier: 10.1038/nphys1180
+    title: Strength of the spin-fluctuation-mediated pairing interaction in a high-temperature superconductor
+    year: 2009
+    container: Nature Physics
+  - identifier: 10.1038/nature12165
+    title: Bounding the pseudogap with a line of phase transitions in YBa2Cu3O6+δ
+    year: 2013
+    container: Nature
+  - identifier: 10.1073/pnas.2207449119
+    title: On the electron pairing mechanism of copper-oxide high temperature superconductivity
+    year: 2022
+    container: Proceedings of the National Academy of Sciences
+  - identifier: 10.1038/nmat3723
+    title: Persistence of magnetic excitations in La2−xSrxCuO4 from the undoped insulator to the heavily
+      overdoped non-superconducting metal
+    year: 2013
+    container: Nature Materials
+- number: 2
+  slug: interfacial-electrical-properties
+  title: Interfacial Electrical Properties from Processing History
+  url: https://discoveredmaterials.com/grand-challenges/interfacial-electrical-properties/
+  status: open
+  prize_usd: 200000
+  rules_label: Si/oxide interfaces
+  tags:
+  - Semiconductors
+  - Interfaces
+  - Process modeling
+  mathematical_core: reaction-diffusion process models
+  mathematical_core_detail: Moving-boundary reaction-diffusion and kinetic process models. Given materials,
+    geometry, orientation, composition, doping, surface preparation, and the temperature and ambient history,
+    predict oxide and interlayer thicknesses, the composition profile, and the electrical defect densities
+    (interface-trap density and fixed oxide charge). The same model form must transfer across planar Si/SiO2,
+    silicon nanowires and nanosheets, SiC/SiO2, an HfO2/SiO2/Si gate stack, and Ge/GeO2 together with
+    SiGe/oxide.
+  core_topics:
+  - reaction-diffusion
+  - process modeling
+  - defect electrostatics
+  statement_plain: 'Predict how industrially relevant semiconductor interfaces form, evolve and acquire
+    their electrical properties from the fabrication history: growth, cooling and annealing.'
+  task_plain: Build a computationally tractable framework that predicts how semiconductor interfaces form,
+    evolve, and acquire their electrical properties from fabrication history.
+  page_acknowledges:
+  - Tibor Grasser
+  - Theresia Knobloch
+  - Peter Schindler
+  page_acknowledges_note: Named on the challenge page as sources of written input, with the affiliations
+    stated there (TU Wien; TU Wien; Northeastern University).
+  references:
+  - identifier: 10.1063/1.347042
+    title: An investigation of Si-SiO2 interface charges in thermally oxidized (100), (110), (111), and
+      (511) silicon
+    year: 1990
+    container: Journal of Applied Physics
+  - identifier: 10.1109/16.2412
+    title: Two-dimensional thermal oxidation of silicon. II. Modeling stress effects in wet oxides
+    year: 1988
+    container: IEEE Transactions on Electron Devices
+  - identifier: 10.1063/1.1690097
+    title: Modified Deal Grove model for the thermal oxidation of silicon carbide
+    year: 2004
+    container: Journal of Applied Physics
+  - identifier: 10.1103/PhysRevB.83.115329
+    title: Diffusion and interface growth in hafnium oxide and silicate ultrathin films on Si(001)
+    year: 2011
+    container: Physical Review B
+  - identifier: 10.1063/1.4997298
+    title: Thermal oxidation kinetics of germanium
+    year: 2017
+    container: Applied Physics Letters
+  - identifier: 10.1063/1.2060927
+    title: A kinetic model for the oxidation of silicon germanium alloys
+    year: 2005
+    container: Journal of Applied Physics
+- number: 3
+  slug: speed-accuracy-barrier
+  title: Breaking the Speed–Accuracy Barrier in Quantum Chemistry
+  url: https://discoveredmaterials.com/grand-challenges/speed-accuracy-barrier/
+  status: open
+  prize_usd: 200000
+  rules_label: Exchange-correlation (XC) functional
+  tags:
+  - Quantum chemistry
+  - Density functional theory
+  - Computational chemistry
+  mathematical_core: electronic structure
+  mathematical_core_detail: Electronic-structure approximation theory for Kohn-Sham density functional
+    theory. The required object is an exchange-correlation functional that lowers error on reaction energies,
+    transition states, binding energies, and bond-dissociation energies, measured on the public GMTKN55
+    benchmark by WTMAD-2 and on a hidden atomic-layer and chemical-vapor deposition suite referenced to
+    CCSD(T) extrapolated to the complete basis set limit, at a cost reported relative to PBE.
+  core_topics:
+  - electronic structure
+  - density functional theory
+  - quantum chemistry
+  statement_plain: Compute reaction energies, transition states and electron-transfer kinetics with unprecedented
+    accuracy at a fraction of today's computational cost, enabling reliable simulations at scale.
+  task_plain: Develop a more accurate exchange-correlation functional that improves DFT predictions without
+    sacrificing computational efficiency. The challenge page points to a beta Docker image, discoveredmaterials/grandchallenge-03:0.1,
+    as the public harness.
+  page_acknowledges:
+  - Stefan Grimme
+  page_acknowledges_note: Named on the challenge page as a source of written input (University of Bonn).
+  references:
+  - identifier: 10.1039/C7CP04913G
+    title: A look at the density functional theory zoo with the advanced GMTKN55 database for general
+      main group thermochemistry, kinetics and noncovalent interactions
+    year: 2017
+    container: Physical Chemistry Chemical Physics
+- number: 4
+  slug: tuning-materials-with-light
+  title: Tuning Materials with Light
+  url: https://discoveredmaterials.com/grand-challenges/tuning-materials-with-light/
+  status: open
+  prize_usd: 100000
+  rules_label: Driven systems
+  tags:
+  - Many-body theory
+  - Condensed matter physics
+  - Ultrafast dynamics
+  mathematical_core: nonequilibrium dynamics
+  mathematical_core_detail: Nonequilibrium many-body dynamics. The exact setting named on the challenge
+    page is the Kadanoff-Baym equations of nonequilibrium Green's function theory, which evolve electron-electron,
+    electron-phonon, and phonon-phonon scattering together under a laser drive. The challenge asks for
+    a method orders of magnitude faster than a direct solution, valid for real materials rather than only
+    a model Hamiltonian, and able to return total energy, quasiparticle excitations, and superconducting
+    pair correlations through the drive and the relaxation that follows.
+  core_topics:
+  - nonequilibrium dynamics
+  - many-body theory
+  - electron-phonon coupling
+  statement_plain: Compute what a laser pulse does to a real material, with electrons and lattice vibrations
+    treated together, in a computationally tractable way over long time scales.
+  task_plain: Reproduce a Hubbard chain and ladder benchmark against density-matrix renormalization group,
+    exact diagonalization, and Bethe-ansatz references, then transfer to time-resolved data for WSe2,
+    graphite, and MgB2.
+  page_acknowledges:
+  - Felipe H. da Jornada
+  page_acknowledges_note: Named on the challenge page as a source of written input (Stanford University).
+  references:
+  - identifier: arXiv:2606.10773
+    title: Nonequilibrium Green Functions Simulations for Large Correlated Systems
+    year: 2026
+    container: arXiv
+  - identifier: 10.1126/science.aba1029
+    title: Directly visualizing the momentum-forbidden dark excitons and their dynamics in atomically
+      thin semiconductors
+    year: 2020
+    container: Science
+    erratum_doi: 10.1126/science.adz0178
+  - identifier: 10.1103/PhysRevB.100.214115
+    title: Time- and momentum-resolved phonon population dynamics with ultrafast electron diffuse scattering
+    year: 2019
+    container: Physical Review B
+  - identifier: 10.1103/g5rp-6vb1
+    title: Amplitude Mode in a Multigap Superconductor MgB2
+    year: 2025
+    container: Physical Review Letters
+- number: 5
+  slug: interfacial-heat-transport
+  title: Predicting Heat Transport across Solid Interfaces
+  url: https://discoveredmaterials.com/grand-challenges/interfacial-heat-transport/
+  status: open
+  prize_usd: 100000
+  rules_label: Interfacial heat transport
+  tags:
+  - Thermal transport
+  - Interfaces
+  - Semiconductors
+  mathematical_core: transport
+  mathematical_core_detail: Interfacial transport theory for the thermal boundary conductance G(T), equivalently
+    the boundary resistance 1/G(T). The acoustic mismatch model and the diffuse mismatch model fix the
+    answer from bulk phonon properties and, on the challenge page's account, do not reproduce measured
+    resistances. The required framework must improve on both without fitting a conductance to each specimen,
+    including phonon transmission and electron-phonon coupling on the metal side.
+  core_topics:
+  - transport
+  - phonon transmission
+  - thermal boundary conductance
+  statement_plain: Enable energy-efficient compute by understanding heat transport across interfaces in
+    devices.
+  task_plain: Predict G(T) for specified solid-solid interfaces, reproduce published metal/semiconductor,
+    Cu/diamond-with-TiC, and metal/polymer measurements, and transfer to hidden interfaces.
+  page_acknowledges:
+  - Andrew Kummel
+  page_acknowledges_note: Named on the challenge page as a source of written input (UC San Diego).
+  references:
+  - identifier: 10.1139/p59-037
+    title: THE TRANSPORT OF HEAT BETWEEN DISSIMILAR SOLIDS AT LOW TEMPERATURES
+    year: 1959
+    container: Canadian Journal of Physics
+  - identifier: 10.1103/RevModPhys.61.605
+    title: Thermal boundary resistance
+    year: 1989
+    container: Reviews of Modern Physics
+  - identifier: 10.1038/s41467-022-32600-w
+    title: Inelastic phonon transport across atomically sharp metal/semiconductor interfaces
+    year: 2022
+    container: Nature Communications
+  - identifier: 10.1021/acsami.9b08106
+    title: Regulated Interfacial Thermal Conductance between Cu and Diamond by a TiC Interlayer for Thermal
+      Management Applications
+    year: 2019
+    container: ACS Applied Materials & Interfaces
+  - identifier: 10.3390/nano10040670
+    title: Enhancement of Thermal Boundary Conductance of Metal–Polymer System
+    year: 2020
+    container: Nanomaterials
+  - identifier: 10.1063/1.3458802
+    title: Interfacial thermal conductance in spun-cast polymer films and polymer brushes
+    year: 2010
+    container: Applied Physics Letters

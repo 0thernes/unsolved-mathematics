@@ -13,7 +13,7 @@
       "name": "The Unsolved Mathematics Atlas",
       "version": "0.10.0",
       "datePublished": "2026-11-27",
-      "description": "An audited, ranked, research-grade atlas of 120 open mathematical problems across 38 fields (plus a daily full sidecar metadata mirror of all 26 Left to Solve research programs / 62,790 targets), paired with a standalone zero-Mathlib Lean 4.35.0 6-kernel formal core with autoImplicit=false (74 headline theorems + 20 non-vacuity witnesses + 24 adversarial refutations = 118 audited declarations across 8 open-problem domains), a catalytic C17/BMI2 + safe Rust Collatz accelerator & 5-Vector Asymmetric Hydra suite (500k ASan/UBSan fuzz cases, 4 KiB DFS stack), live negative kernel rejection, dual RFC 3161 + Bitcoin OpenTimestamps manifest proofs, live primary-source citation and Crossref/DataCite retraction audits, an offline deterministic BM25 RAG corpus, an interactive Proof Blueprint & Hydra Dashboard, and a publication-grade AMS-LaTeX white paper.",
+      "description": "An audited, ranked, research-grade atlas of 120 open mathematical problems across 38 fields (plus a daily full sidecar metadata mirror of all 26 Left to Solve research programs / 62,790 targets, and an unranked annex of 5 Discovered Materials grand challenges outside the CSS ranking), paired with a standalone zero-Mathlib Lean 4.35.0 6-kernel formal core with autoImplicit=false (74 headline theorems + 20 non-vacuity witnesses + 24 adversarial refutations = 118 audited declarations across 8 open-problem domains), a catalytic C17/BMI2 + safe Rust Collatz accelerator & 5-Vector Asymmetric Hydra suite (500k ASan/UBSan fuzz cases, 4 KiB DFS stack), live negative kernel rejection, dual RFC 3161 + Bitcoin OpenTimestamps manifest proofs, live primary-source citation and Crossref/DataCite retraction audits, an offline deterministic BM25 RAG corpus, an interactive Proof Blueprint & Hydra Dashboard, and a publication-grade AMS-LaTeX white paper.",
       "license": { "@id": "https://creativecommons.org/licenses/by/4.0/" },
       "author": { "@id": "https://orcid.org/0009-0006-8168-9648" },
       "url": "https://github.com/0thernes/unsolved-mathematics",
@@ -45,7 +45,8 @@
         { "@id": "lean/VerifyAxioms.lean" },
         { "@id": "lean/six_kernel_audit.txt" },
         { "@id": "paper/Donahue_2026_unsolved_mathematics_atlas.pdf" },
-        { "@id": "paper/arxiv_submission.tar.gz" }
+        { "@id": "paper/arxiv_submission.tar.gz" },
+        { "@id": "data/external/discovered-materials/catalog.yaml" }
       ]
     },
     {
@@ -75,6 +76,7 @@
     { "@id": "lean/VerifyAxioms.lean", "@type": "File", "encodingFormat": "text/plain", "name": "118-Declaration #print axioms Audit" },
     { "@id": "lean/six_kernel_audit.txt", "@type": "File", "encodingFormat": "text/plain", "name": "6-Kernel Independent Lean 4.35.0 Replay Log" },
     { "@id": "paper/Donahue_2026_unsolved_mathematics_atlas.pdf", "@type": "File", "encodingFormat": "application/pdf", "name": "Compiled AMS-LaTeX Technical White Paper" },
-    { "@id": "paper/arxiv_submission.tar.gz", "@type": "File", "encodingFormat": "application/gzip", "name": "Clean-Room Verified arXiv LaTeX Source Bundle" }
+    { "@id": "paper/arxiv_submission.tar.gz", "@type": "File", "encodingFormat": "application/gzip", "name": "Clean-Room Verified arXiv LaTeX Source Bundle" },
+    { "@id": "data/external/discovered-materials/catalog.yaml", "@type": "File", "encodingFormat": "application/yaml", "name": "Unranked Discovered Materials annex (5 challenges, outside the CSS ranking)" }
   ]
 }

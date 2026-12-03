@@ -12,8 +12,12 @@ License.
 
 Third-Party External Mirror Carve-Out:
   The daily sidecar metadata mirror under data/external/lefttosolve/ and the
-  generated views under docs/external/ are NOT covered by the CC BY 4.0 license
-  above. Those files mirror factual metadata and back-links only (no problem
+  generated Left to Solve views under docs/external/programs/ (plus
+  docs/external/PROGRAMS.md and docs/external/CROSSWALK.md) are NOT covered by
+  the CC BY 4.0 license above. The unranked Discovered Materials annex
+  (data/external/discovered-materials/ and docs/external/DISCOVERED_MATERIALS.md)
+  is atlas curation: short challenge statements are attributed quotations, and
+  the mathematical-core text is covered by the CC BY 4.0 license above. Those files mirror factual metadata and back-links only (no problem
   statements or excerpts) from lefttosolve.com and its upstream sources
   (google-deepmind/formal-conjectures [Apache-2.0], teorth/erdosproblems
   [Apache-2.0], Wikipedia / MathOverflow / Mathematics Stack Exchange / OEIS

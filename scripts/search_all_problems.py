@@ -1,12 +1,13 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: MIT
-"""search_all_problems.py — fast offline unified search across the curated Atlas + all 59k+ mirrored Left to Solve items.
+"""search_all_problems.py — offline search across the curated Atlas, the Left to Solve mirror, and the unranked materials annex.
 
-Searches both:
+Searches:
   1. Curated Atlas dossiers (data/problems.json — full 7-section dossiers + CSS ranks)
-  2. All 25 daily-mirrored Left to Solve programs (data/external/lefttosolve/items/*.jsonl)
+  2. All daily-mirrored Left to Solve programs (data/external/lefttosolve/items/*.jsonl)
+  3. The five unranked Discovered Materials grand challenges (data/external/discovered-materials/catalog.yaml)
 
-Zero third-party dependencies beyond Python stdlib.
+The materials annex is not part of the Composite Severity Score ranking. PyYAML is used only to read that catalog.
 
 Examples:
     python scripts/search_all_problems.py --query "prime gap"
@@ -23,11 +24,15 @@ import urllib.parse
 from pathlib import Path
 from typing import Any
 
+import yaml
+
 ROOT = Path(__file__).resolve().parent.parent
 PROBLEMS_JSON = ROOT / "data" / "problems.json"
 EXT_DIR = ROOT / "data" / "external" / "lefttosolve"
 SNAPSHOT = EXT_DIR / "snapshot.json"
 ITEMS_DIR = EXT_DIR / "items"
+MATERIALS_CATALOG = ROOT / "data" / "external" / "discovered-materials" / "catalog.yaml"
+HODGE_BRIDGES = ROOT / "problems" / "hodge-conjecture" / "candidate-bridges.yaml"
 
 
 def search_atlas(
@@ -140,6 +145,84 @@ def search_external(
     return hits
 
 
+def search_materials(
+    query: str = "",
+    field: str = "",
+    limit: int = 25,
+) -> list[dict[str, Any]]:
+    """Search the unranked Discovered Materials annex. These hits have no CSS rank."""
+    if limit <= 0 or not MATERIALS_CATALOG.exists():
+        return []
+    catalog = yaml.safe_load(MATERIALS_CATALOG.read_text(encoding="utf-8")) or {}
+    q = query.strip().lower()
+    fld = field.strip().lower()
+    hits: list[dict[str, Any]] = []
+    for ch in catalog.get("challenges") or []:
+        topics = list(ch.get("core_topics") or []) + list(ch.get("tags") or [])
+        blob = " ".join(
+            [
+                str(ch.get("slug", "")),
+                str(ch.get("title", "")),
+                str(ch.get("statement_plain", "")),
+                str(ch.get("mathematical_core", "")),
+                str(ch.get("mathematical_core_detail", "")),
+                " ".join(topics),
+            ]
+        ).lower()
+        if q and q not in blob:
+            continue
+        if fld and fld not in blob:
+            continue
+        hits.append(
+            {
+                "layer": "applied-discovered-materials",
+                "rank": None,
+                "id": ch["slug"],
+                "title": ch["title"],
+                "field": ch.get("mathematical_core", ""),
+                "status": ch.get("status", ""),
+                "prize_usd": ch.get("prize_usd"),
+                "url": ch.get("url", ""),
+            }
+        )
+        if len(hits) >= limit:
+            break
+    return hits
+
+
+def search_hodge_bridges(query: str = "", limit: int = 25) -> list[dict[str, Any]]:
+    """Search the unranked Hodge-catalytic candidate bridges. They have no CSS rank."""
+    if limit <= 0 or not HODGE_BRIDGES.exists():
+        return []
+    catalog = yaml.safe_load(HODGE_BRIDGES.read_text(encoding="utf-8")) or {}
+    q = query.strip().lower()
+    hits: list[dict[str, Any]] = []
+    for bridge in catalog.get("bridges") or []:
+        blob = " ".join(
+            [
+                str(bridge.get("slug", "")),
+                str(bridge.get("title", "")),
+                str(bridge.get("statement", "")),
+                str(bridge.get("mathematical_core", "")),
+            ]
+        ).lower()
+        if q and q not in blob:
+            continue
+        hits.append(
+            {
+                "layer": "hodge-catalytic-bridge",
+                "rank": None,
+                "host": "hodge-conjecture",
+                "id": bridge["slug"],
+                "title": bridge["title"],
+                "role": bridge.get("role", ""),
+            }
+        )
+        if len(hits) >= limit:
+            break
+    return hits
+
+
 def main() -> int:
     try:
         sys.stdout.reconfigure(encoding="utf-8", errors="replace")  # type: ignore[union-attr]
@@ -152,25 +235,43 @@ def main() -> int:
     ap.add_argument("--kind", "-k", default="", help="Filter external kind: open, known, warmup, unformalized")
     ap.add_argument("--prize-only", action="store_true", help="Only return external items carrying a prize label")
     ap.add_argument("--solved-only", action="store_true", help="Only return external items with site solved flag")
-    ap.add_argument("--layer", choices=("all", "atlas", "external"), default="all", help="Search scope")
+    ap.add_argument(
+        "--layer",
+        choices=("all", "atlas", "external", "materials"),
+        default="all",
+        help="Search scope. materials is the unranked Discovered Materials annex.",
+    )
     ap.add_argument("--limit", "-n", type=int, default=20, help="Max results per layer (default 20)")
     ap.add_argument("--json", action="store_true", dest="as_json", help="Emit JSON output")
     args = ap.parse_args()
 
-    atlas_hits = [] if args.layer == "external" or args.program or args.kind or args.prize_only or args.solved_only else search_atlas(
-        query=args.query, field=args.field, limit=args.limit
-    )
-    ext_hits = [] if args.layer == "atlas" else search_external(
-        query=args.query,
-        program=args.program,
-        field=args.field,
-        kind=args.kind,
-        prize_only=args.prize_only,
-        solved_only=args.solved_only,
-        limit=args.limit,
-    )
+    skip_atlas = args.layer in {"external", "materials"} or bool(args.program or args.kind or args.prize_only or args.solved_only)
+    atlas_hits = [] if skip_atlas else search_atlas(query=args.query, field=args.field, limit=args.limit)
+    ext_hits: list[dict[str, Any]] = []
+    if args.layer not in {"atlas", "materials"}:
+        ext_hits = search_external(
+            query=args.query,
+            program=args.program,
+            field=args.field,
+            kind=args.kind,
+            prize_only=args.prize_only,
+            solved_only=args.solved_only,
+            limit=args.limit,
+        )
+    skip_materials = args.layer in {"atlas", "external"} or bool(args.program or args.kind or args.solved_only)
+    materials_hits = [] if skip_materials else search_materials(query=args.query, field=args.field, limit=args.limit)
+    if args.prize_only:
+        materials_hits = [h for h in materials_hits if h.get("prize_usd")]
+    skip_bridges = args.layer != "all" or bool(args.program or args.kind or args.prize_only or args.solved_only)
+    bridge_hits = [] if skip_bridges else search_hodge_bridges(query=args.query, limit=args.limit)
     if args.as_json:
-        print(json.dumps({"atlas": atlas_hits, "external": ext_hits}, ensure_ascii=False, indent=2))
+        print(
+            json.dumps(
+                {"atlas": atlas_hits, "external": ext_hits, "materials": materials_hits, "bridges": bridge_hits},
+                ensure_ascii=False,
+                indent=2,
+            )
+        )
         return 0
 
     print(f"=== Curated Atlas Core ({len(atlas_hits)} match(es)) ===")
@@ -181,6 +282,12 @@ def main() -> int:
         pr = f" [{h['prize']}]" if h.get("prize") else ""
         sl = " [site-solved]" if h.get("solved") else ""
         print(f"  [{h['program']} | {h['kind']}{pr}{sl}] {h['id']} — {h['title']}")
+    print(f"\n=== Discovered Materials annex, unranked ({len(materials_hits)} match(es)) ===")
+    for h in materials_hits:
+        print(f"  [open | USD {h['prize_usd']:,} | {h['field']}] {h['id']} — {h['title']}")
+    print(f"\n=== Hodge-catalytic bridges, unranked ({len(bridge_hits)} match(es)) ===")
+    for h in bridge_hits:
+        print(f"  [{h['role']} | host {h['host']}] {h['id']} — {h['title']}")
     return 0
 
 

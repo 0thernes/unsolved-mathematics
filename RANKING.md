@@ -128,3 +128,5 @@ See [docs/methodology/RANKING.md](docs/methodology/RANKING.md) for the formula.
 | 120 | [Crouzeix's Conjecture](problems/crouzeix-conjecture/README.md) | Matrix Analysis | 2004 | 43.967 | 71 | `active-progress` |  |
 
 > CSS = 0.40·difficulty + 0.30·centrality + 0.20·age + 0.10·(100−tractability).
+
+Rank 6 is [the Hodge conjecture](problems/hodge-conjecture/README.md). Three owner-proposed candidate bridges to catalytic computation sit beside that entry and are **not** ranked: [problems/hodge-conjecture/candidate-bridges.md](problems/hodge-conjecture/candidate-bridges.md).

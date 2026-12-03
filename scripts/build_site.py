@@ -746,11 +746,12 @@ def build_site(out_dir: Path = OUT_DIR) -> Path:
 <body>
   <main>
     <h1>The Unsolved Mathematics Atlas <small style="color:var(--muted)">v{html.escape(version)}</small></h1>
-    <p class="sub">Audited, ranked corpus of {len(problems)} open mathematical problems · 8-domain zero-Mathlib Lean 4.35.0 6-kernel formal core · primary-source verified citations &amp; retraction audit · FAIR RO-Crate / Croissant · updated {html.escape(str(meta.get("updated", "")))}.</p>
+    <p class="sub">Audited, ranked corpus of {len(problems)} open mathematical problems · 8-domain zero-Mathlib Lean 4.35.0 6-kernel formal core · primary-source verified citations &amp; retraction audit · FAIR RO-Crate / Croissant · updated {html.escape(str(meta.get("updated", "")))}. Five Discovered Materials grand challenges sit in a separate unranked annex and are not scored by CSS.</p>
     <nav>
       <a href="blueprint.html"><strong>→ Interactive Lean 4.35.0 Proof Blueprint ({n_theorems} Theorems / {n_decls} Decls)</strong></a>
       <a href="collatz-hydra.html"><strong>→ Asymmetric Collatz Hydra (5 Vectors)</strong></a>
       <a href="programs.html">External Programs (Left to Solve, daily)</a>
+      <a href="https://github.com/0thernes/unsolved-mathematics/blob/main/docs/external/DISCOVERED_MATERIALS.md">Discovered Materials annex (5, unranked)</a>
       <a href="https://github.com/0thernes/unsolved-mathematics/blob/main/paper/Donahue_2026_unsolved_mathematics_atlas.pdf">White Paper PDF</a>
       <a href="https://github.com/0thernes/unsolved-mathematics/blob/main/docs/CROSS_ATLAS_AUDIT_2026-11-25.md">Cross-Atlas Audit (2,000 Mega-Atlas Problems)</a>
       <a href="https://github.com/0thernes/unsolved-mathematics/blob/main/CLAIMS.md">Claims Ledger</a>

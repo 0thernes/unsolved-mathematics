@@ -1,6 +1,6 @@
 # The Unsolved Mathematics Atlas
 
-> Reproducible, ranked, research-grade dossier of 120 open mathematical problems across 38 fields (plus a daily sharded mirror of all 26 Left to Solve research programs / 62,790 targets), paired with a standalone zero-Mathlib multi-kernel Lean 4.35.0 formal core (`lean/`), automated primary-source citation & Crossref/DataCite retraction auditing (`537` API-verified / `287` DOIs, `0` retracted), unified offline search (`scripts/search_all_problems.py`), an interactive Proof Blueprint, a compiled AMS-LaTeX white paper (`paper/`), and a deterministic RAG corpus.
+> Reproducible, ranked, research-grade dossier of 120 open mathematical problems across 38 fields (plus a daily sharded mirror of all 26 Left to Solve research programs / 62,790 targets, and an unranked annex of 5 Discovered Materials grand challenges), paired with a standalone zero-Mathlib multi-kernel Lean 4.35.0 formal core (`lean/`), automated primary-source citation & Crossref/DataCite retraction auditing (`537` API-verified / `287` DOIs, `0` retracted), unified offline search (`scripts/search_all_problems.py`), an interactive Proof Blueprint, a compiled AMS-LaTeX white paper (`paper/`), and a deterministic RAG corpus.
 
 ## Entry Points
 
@@ -19,4 +19,5 @@
 - [docs/LITERATURE_AND_EXPORT_CONTROL.md](docs/LITERATURE_AND_EXPORT_CONTROL.md): Primary literature search audit log & 15 CFR §734.8 export-control self-screen
 - [docs/CROSS_ATLAS_AUDIT_2026-11-25.md](docs/CROSS_ATLAS_AUDIT_2026-11-25.md): Cross-Atlas non-retirement audit against `unsolved-problems-mega-atlas` (`v2.7.0` frozen snapshot + `v2.10.0` live 2,000-problem / 290-crosswalk parity; `0` grand problems retired)
 - [docs/external/PROGRAMS.md](docs/external/PROGRAMS.md) & [docs/external/CROSSWALK.md](docs/external/CROSSWALK.md): Daily guarded third-party mirror of all 26 Left to Solve research programs (62,790 targets across 27 `<4 MB` shards; `solved_by_kind` disaggregation quarantining 4 unverified third-party agent-claim review signals with 0 Atlas statuses changed; 114/120 Atlas crosswalk; CC BY-SA carved out)
+- [docs/external/DISCOVERED_MATERIALS.md](docs/external/DISCOVERED_MATERIALS.md): Unranked annex of 5 Discovered Materials grand challenges (opened November 2026; maximum prize pool USD 1,000,000; 30 Crossref/arXiv-verified citations; mathematical cores in many-body theory, electronic structure, nonequilibrium dynamics, and transport). Not part of the 120-problem CSS ranking.
 - [HARDENING_INDEX.md](HARDENING_INDEX.md) & [docs/reviews/2026-11-25-three-cycle-hardening-audit.md](docs/reviews/2026-11-25-three-cycle-hardening-audit.md): Complete multi-cycle, 10-class forensic & red-team hardening ledger

@@ -1,0 +1,82 @@
+{
+  "checked_date": "2026-12-03",
+  "method": "Crossref REST /works/{doi} and arXiv Atom API. Verified when the returned title matches the cited title and the author family names match.",
+  "scope": "Literature nearest to the three owner-proposed Hodge-catalytic bridges. Separate from data/citation-verification-log.json.",
+  "arxiv_simpson_decidability_query": {
+    "query": "all:Hodge AND all:decidab AND au:Simpson",
+    "date": "2026-12-03",
+    "total_results": 0
+  },
+  "summary": {"records": 6, "verified": 6, "retracted": 0},
+  "records": [
+    {
+      "identifier": "10.1145/2591796.2591874",
+      "source": "crossref",
+      "verdict": "verified",
+      "published_title": "Computing with a full memory",
+      "remote_year": "2014",
+      "authors": ["Harry Buhrman", "Richard Cleve", "Michal Koucký", "Bruno Loff", "Florian Speelman"],
+      "container": "Proceedings of the forty-sixth annual ACM symposium on Theory of computing",
+      "pages": "857-866",
+      "retraction_flags": [],
+      "note": "Catalytic space. Crossref title omits the subtitle used in the existing atlas bib entry."
+    },
+    {
+      "identifier": "10.1145/3357713.3384316",
+      "source": "crossref",
+      "verdict": "verified",
+      "published_title": "Catalytic approaches to the tree evaluation problem",
+      "remote_year": "2020",
+      "authors": ["James Cook", "Ian Mertz"],
+      "container": "Proceedings of the 52nd Annual ACM SIGACT Symposium on Theory of Computing",
+      "pages": "752-760",
+      "retraction_flags": []
+    },
+    {
+      "identifier": "10.1145/3618260.3649664",
+      "source": "crossref",
+      "verdict": "verified",
+      "published_title": "Tree Evaluation Is in Space O(log n · log log n)",
+      "remote_year": "2024",
+      "authors": ["James Cook", "Ian Mertz"],
+      "container": "Proceedings of the 56th Annual ACM Symposium on Theory of Computing",
+      "pages": "1268-1278",
+      "retraction_flags": [],
+      "note": "Crossref title uses a mathematical italic O; the words are Tree Evaluation Is in Space O(log n · log log n)."
+    },
+    {
+      "identifier": "10.1137/0221006",
+      "source": "crossref",
+      "verdict": "verified",
+      "published_title": "Computing Algebraic Formulas Using a Constant Number of Registers",
+      "remote_year": "1992",
+      "authors": ["Michael Ben-Or", "Richard Cleve"],
+      "container": "SIAM Journal on Computing",
+      "pages": "54-58",
+      "retraction_flags": []
+    },
+    {
+      "identifier": "10.1090/pspum/062.2/1492538",
+      "source": "crossref",
+      "verdict": "verified",
+      "published_title": "The Hodge filtration on nonabelian cohomology",
+      "remote_year": "1997",
+      "authors": ["Carlos Simpson"],
+      "container": "Proceedings of Symposia in Pure Mathematics",
+      "pages": "217-281",
+      "retraction_flags": [],
+      "note": "Verified Simpson source nearest to Hodge-locus algebraicity. Not a decidability theorem."
+    },
+    {
+      "identifier": "arXiv:2609.18692",
+      "source": "arxiv",
+      "verdict": "verified",
+      "published_title": "An Operator Approach to Register Programs for Catalytic Computing",
+      "remote_year": "2026",
+      "authors": ["Antoine Vinciguerra"],
+      "container": "arXiv",
+      "retraction_flags": [],
+      "note": "Proves a t-register program for x^(2t-1) with four input accesses, and a two-register degree-call tradeoff. The atlas bib key vinciguerra2026catalytic attaches a different title to this same identifier; that older title is not used here."
+    }
+  ]
+}

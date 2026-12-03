@@ -1,0 +1,56 @@
+# Owner-proposed candidate bridges. Not part of data/problems.yaml and not CSS-ranked.
+meta:
+  layer: owner-proposed-candidate-bridges
+  ranked: false
+  css_eligible: false
+  host_slug: hodge-conjecture
+  host_rank: 6
+  host_css: 79.967
+  direct_bridge_claimed: false
+  note: >
+    No direct bridge between the Hodge conjecture and catalytic computation is claimed.
+    The nearest shared practice in this repository is formal-methods work: kernel audits,
+    multi-kernel non-vacuity checks, and the formal-polynomial model. These three items are
+    candidate problems proposed by the repository owner. They do not change the audited ranking.
+bridges:
+  - number: 1
+    slug: catalytic-cycle-search
+    role: lead
+    title: "Space-efficient catalytic search for algebraic cycles"
+    statement: >
+      Find space-efficient catalytic algorithms that search for algebraic cycles, or test
+      coniveau, on explicit varieties, using catalytic register programs for matrix powering
+      and polynomial evaluation over period rings.
+    mathematical_core: "catalytic register programs; matrix powering; polynomial evaluation"
+    nearest_verified_literature:
+      - 10.1145/2591796.2591874
+      - arXiv:2609.18692
+  - number: 2
+    slug: hodge-decidability-catalytic-bounds
+    role: candidate
+    title: "Decidability implications of the Hodge conjecture, with catalytic space bounds"
+    statement: >
+      Formalize what the Hodge conjecture would imply for decidability of Hodge loci and
+      algebraicity, and attach catalytic space bounds to that formalization.
+    mathematical_core: "decidability; Hodge loci; catalytic space"
+    literature_note: >
+      An arXiv API query on 2026-12-03 for Simpson, decidability, and Hodge returned zero
+      results. The verified Simpson source used here is the 1997 nonabelian Hodge-filtration
+      paper, not a decidability theorem.
+    nearest_verified_literature:
+      - 10.1090/pspum/062.2/1492538
+      - 10.1145/2591796.2591874
+      - 10.1145/3618260.3649664
+  - number: 3
+    slug: three-register-powering-exponents
+    role: candidate
+    title: "Optimality of 3-register powering exponents on geometric invariants"
+    statement: >
+      Determine the optimal powering exponents achievable by 3-register catalytic programs,
+      and ask what that bound would mean for geometric invariants attached to Hodge classes.
+    mathematical_core: "register programs; powering exponents; geometric invariants"
+    nearest_verified_literature:
+      - 10.1137/0221006
+      - 10.1145/2591796.2591874
+      - arXiv:2609.18692
+      - 10.1145/3357713.3384316

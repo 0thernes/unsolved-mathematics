@@ -17,7 +17,8 @@ identifiers:
 abstract: >
   A reproducible, ranked, FAIR-indexed research dossier collection of 120 open
   mathematical problems across 38 fields (plus a daily full sidecar mirror of
-  all 26 Left to Solve research programs / 62,790 targets), paired with a
+  all 26 Left to Solve research programs / 62,790 targets, and an unranked annex
+  of 5 Discovered Materials grand challenges outside the CSS ranking), paired with a
   standalone eight-domain, six-kernel Lean 4.35.0 formal verification core with
   autoImplicit = false
   (74 headline theorems, 20 non-vacuity witnesses, and 24 adversarial

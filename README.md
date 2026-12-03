@@ -18,7 +18,7 @@ key papers with primary-source verification & retraction flags, key mathematicia
 FAIR RO-Crate 1.1 & Croissant 1.0 metadata, dual RFC 3161 + Bitcoin OpenTimestamps manifest proofs, a daily full mirror of all 26 Left to Solve programs (62,790 targets), a catalytic native C17/BMI2 + safe Rust Collatz accelerator (up to 7,137× faster, 4 KiB DFS stack), a compiled AMS-LaTeX white paper, and a standalone
 eight-domain, six-kernel Lean 4.35.0 formal verification core (`autoImplicit = false`).**
 
-`v0.10.0` · branch `main` · **120 curated problems** (+ **62,790** daily-mirrored Left to Solve items across all 26 programs) · **74 Lean 4 theorems + 44 witnesses/refutations across 8 domains (118 decls; 0 `sorry` in proof modules, while `lean/Challenge.lean` holds the 74 `sorry`-stated comparator specifications by design; 6 kernels + live negative rejection)** · author **Alexander S. Donahue** ([ORCID 0009-0006-8168-9648](https://orcid.org/0009-0006-8168-9648)) · Status: `active`
+`v0.10.0` · branch `main` · **120 curated problems** (+ **5** unranked Discovered Materials grand challenges, outside the CSS ranking; + **62,790** daily-mirrored Left to Solve items across all 26 programs) · **74 Lean 4 theorems + 44 witnesses/refutations across 8 domains (118 decls; 0 `sorry` in proof modules, while `lean/Challenge.lean` holds the 74 `sorry`-stated comparator specifications by design; 6 kernels + live negative rejection)** · author **Alexander S. Donahue** ([ORCID 0009-0006-8168-9648](https://orcid.org/0009-0006-8168-9648)) · Status: `active`
 
 [Live Web Atlas, Blueprint & Collatz Hydra](https://0thernes.github.io/unsolved-mathematics/) · [Master Ranking](RANKING.md) · [White Paper PDF](paper/Donahue_2026_unsolved_mathematics_atlas.pdf) · [Formal Core (`lean/`)](lean/STATEMENT_FIDELITY.md) · [Asymmetric Collatz Hydra](problems/collatz-conjecture/experiments/COLLATZ-ASYMMETRIC-HYDRA-2026-11-27.md) · [Benchmarks](docs/benchmarks.md) · [Collatz Toolstack Audit](docs/COLLATZ-TOOLSTACK-AND-CATALYTIC-AUDIT.md) · [Cross-Atlas Audit (2,000)](docs/CROSS_ATLAS_AUDIT_2026-11-25.md) · [Claims Ledger](CLAIMS.md) · [Limitations](LIMITATIONS.md) · [Errata](ERRATA.md) · [Hardening Index](HARDENING_INDEX.md) · [Replication](REPLICATION.md) · [Indexes](docs/indexes/)
 
@@ -237,6 +237,14 @@ the top; most tractable at the bottom.
 
 <!-- END:RANKING -->
 
+## Applied annex (not ranked)
+
+Five materials-science prize challenges from [Discovered Materials](https://discoveredmaterials.com/grand-challenges/) (opened November 2026; prize pool up to USD 1,000,000; submissions to `grandchallenges@discoveredmaterials.com`) are catalogued beside the ranking above. They are not given difficulty, centrality, tractability, or Composite Severity Scores, and they do not change the order of the 120 mathematical problems. Each entry states the mathematical core the challenge turns on: many-body theory of cuprate superconductivity, reaction-diffusion models of semiconductor interfaces, exchange-correlation approximation in electronic structure, nonequilibrium dynamics of electrons and phonons, and interfacial heat transport. Citations linked from the challenge pages were resolved against Crossref and arXiv on 2026-12-03 (30 verified, 0 retractions, 1 publisher erratum).
+
+[Annex, with the five challenge pages and the verification log](docs/external/DISCOVERED_MATERIALS.md).
+
+Rank 6 in the table above is the Hodge conjecture. Three owner-proposed candidate bridges to catalytic computation (cycle search, decidability bounds, and 3-register powering exponents) are filed next to that dossier and are not scored: [problems/hodge-conjecture/candidate-bridges.md](problems/hodge-conjecture/candidate-bridges.md). No direct bridge is claimed. The citations there were resolved on 2026-12-03.
+
 ## Explore the atlas
 
 Beyond the per-problem dossiers, the atlas ships cross-cutting views (generated
@@ -247,6 +255,7 @@ by `scripts/build_indexes.py`):
 - ✅ [Verification dashboard](docs/indexes/verification.md) — provenance of all 2,782 citations (537 API-verified in exact 1-to-1 log bijection)
 - 📖 [Glossary](docs/glossary.md) — the recurring concepts that thread the dossiers
 - 🌐 [External research programs](docs/external/PROGRAMS.md) — daily full mirror of all 26 [Left to Solve](https://lefttosolve.com/programs) programs (62,790 targets across Erdős, OEIS, MathOverflow, arXiv Abstracts, Wikipedia, Millennium, Green's 100, Kourovka, …; metadata only, 27 `< 4 MB` shards, carved out of CC BY 4.0) with a `114/120` [Atlas crosswalk](docs/external/CROSSWALK.md) and unified offline search (`scripts/search_all_problems.py`); third-party data, review signals only, never auto-changes an Atlas status
+- 🧪 [Discovered Materials grand challenges](docs/external/DISCOVERED_MATERIALS.md) — 5 unranked applied challenges (many-body theory, electronic structure, nonequilibrium dynamics, transport; USD 1,000,000 maximum prize pool; 30 API-verified citations). Not part of the CSS table above.
 
 ## Repository map
 
@@ -259,7 +268,7 @@ unsolved-mathematics/
 ├── data/
 │   ├── problems.yaml         ← THE single source of truth
 │   ├── problems.json         ← generated machine registry (computed ranks/CSS)
-│   └── external/             ← daily Left to Solve program mirror + crosswalk (third-party)
+│   └── external/             ← Left to Solve mirror + unranked Discovered Materials annex
 ├── schema/                   ← JSON Schemas for problems, papers, people
 ├── scripts/                  ← generate.py (build engine), validate, helpers
 ├── problems/

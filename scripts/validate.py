@@ -14,6 +14,7 @@ Checks, in order:
   7. problems/ root contains only slug directories (zero stray files)
   8. rag/corpus.jsonl has globally unique chunk IDs (regression gate for Bug #1)
   9. Zero broken relative markdown links across top-level docs, docs/, and problems/<slug>/*.md
+  10. The unranked Discovered Materials annex stays outside the CSS ranking, with a citation bijection
 
 Exit code 0 = clean, 1 = violations. Warnings do not fail the build.
 """
@@ -245,6 +246,11 @@ def main() -> int:
     all_issues += check_problems_root_clean()
     all_issues += check_corpus_ids()
     all_issues += check_relative_links()
+    from check_discovered_materials import collect_issues as discovered_materials_issues
+    from check_hodge_bridges import collect_issues as hodge_bridge_issues
+
+    all_issues += discovered_materials_issues()
+    all_issues += hodge_bridge_issues()
 
     check_pseudoproof_leak()  # warnings only
 

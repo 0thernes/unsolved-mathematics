@@ -223,7 +223,10 @@ def render_ranking_md(ranked: list[tuple[int, float, dict]], meta: dict) -> str:
         "ranked hardest+oldest → most tractable by Composite Severity Score (CSS), tie-broken alphabetically by slug._\n\n"
         "See [docs/methodology/RANKING.md](docs/methodology/RANKING.md) for the formula.\n\n"
         + ranking_table(ranked)
-        + "\n\n> CSS = 0.40·difficulty + 0.30·centrality + 0.20·age + 0.10·(100−tractability).\n"
+        + "\n\n> CSS = 0.40·difficulty + 0.30·centrality + 0.20·age + 0.10·(100−tractability).\n\n"
+        + "Rank 6 is [the Hodge conjecture](problems/hodge-conjecture/README.md). "
+        + "Three owner-proposed candidate bridges to catalytic computation sit beside that entry and are **not** ranked: "
+        + "[problems/hodge-conjecture/candidate-bridges.md](problems/hodge-conjecture/candidate-bridges.md).\n"
     )
 
 
