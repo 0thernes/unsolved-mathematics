@@ -12,7 +12,7 @@
 > never misread as solved open conjectures. This Atlas has **not** verified external claims, and nothing in this mirror
 > modifies `data/problems.yaml`. Not affiliated with Left to Solve.
 
-Snapshot `7cb07abf0cea37cb` (last content change `2026-11-27T17:43:57Z`). 114/120 Atlas problems matched (104 with a primary statement, 189 item links); 4 carry review signals.
+Snapshot `7cb07abf0cea37cb` (last content change `2026-11-27T17:43:57Z`). 113/120 Atlas problems matched (104 with a primary statement, 188 item links); 4 carry review signals.
 
 **Matching rule.** Across the 22 formal/curated programs (excluding raw Q&A/comment streams), an external item matches an Atlas problem when the NFKD-folded, lower-cased, punctuation-free item base title (text before ' — ') equals the Atlas title, optionally after stripping trailing generic words (conjecture/problem/hypothesis/theorem/question); data/external/crosswalk-overrides.yaml adds reviewed ids (optionally fixing their relation) or removes false positives. Default relation=primary iff the id has no '.variants.' segment and the title has no ' — ' suffix; 'related' links never raise status signals.
 
@@ -139,7 +139,7 @@ Snapshot `7cb07abf0cea37cb` (last content change `2026-11-27T17:43:57Z`). 114/12
 | [The Zilber–Pink Conjecture](../../problems/zilber-pink-conjecture/README.md) | `open` | `wp-zilber-pink-conjecture` · primary · unformalized · [Wikipedia list (not formalized)](programs/wikipedia-list-not-formalized.md) |
 | [Grothendieck's Section Conjecture](../../problems/section-conjecture/README.md) | `open` | `wp-section-conjecture` · primary · unformalized · [Wikipedia list (not formalized)](programs/wikipedia-list-not-formalized.md) |
 | [The Fontaine–Mazur Conjecture](../../problems/fontaine-mazur-conjecture/README.md) | `active-progress` | `wp-fontaine-mazur-conjecture` · primary · unformalized · [Wikipedia list (not formalized)](programs/wikipedia-list-not-formalized.md) |
-| [Greenberg's Conjecture](../../problems/greenberg-conjecture/README.md) | `open` | `wp-greenberg-s-conjectures` · related · unformalized · [Wikipedia list (not formalized)](programs/wikipedia-list-not-formalized.md) |
+| [Greenberg's Conjecture](../../problems/greenberg-conjecture/README.md) | `open` | — (no mirrored formal statement matched) |
 | [The Telescope Conjecture (Disproved 2023)](../../problems/telescope-conjecture/README.md) | `recently-resolved` | `wp-telescope-conjecture` · primary · unformalized · [Wikipedia list (not formalized)](programs/wikipedia-list-not-formalized.md) |
 | [Erdős Problem 142 (Asymptotic Density of k-AP-Free Sets)](../../problems/erdos-szemeredi-asymptotic-bounds/README.md) | `active-progress` | `Erdos142.erdos_142` · primary · open · [Erdős Problems](programs/erdos-problems.md)<br>`Erdos142.erdos_142.variants.isTheta` · variant · open · [Erdős Problems](programs/erdos-problems.md)<br>`Erdos142.erdos_142.variants.lower` · variant · open · [Erdős Problems](programs/erdos-problems.md)<br>`Erdos142.erdos_142.variants.three` · variant · open · [Erdős Problems](programs/erdos-problems.md) |
 | [The Erdős–Turán Conjecture on Additive Bases](../../problems/erdos-turan-additive-bases/README.md) | `open` | `Erdos28.erdos_28` · primary · open · [Erdős Problems](programs/erdos-problems.md) |

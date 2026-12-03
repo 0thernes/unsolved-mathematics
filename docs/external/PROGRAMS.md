@@ -18,7 +18,7 @@
 - **Full item coverage:** **62,790 / 62,790 items mirrored** across all **26 programs** (card targets 62,790 · API total 62,790 · consistent: `True`)
 - **Catalogue kinds:** `open` 2,549 · `known` 1,818 · `warmup` 168 · `unformalized` 58,255 · `other` 0
 - **Site `solved` flags disaggregated by kind (`1,809` total):** `open: 326, known: 1322, warmup: 161` — **0 `open` conjectures** are flagged solved; nearly all flags are `known` literature theorems or `warmup` exercises.
-- **Crosswalk:** 114 of 120 curated Atlas problems matched to external formal items (4 with review signals) — see [CROSSWALK.md](CROSSWALK.md).
+- **Crosswalk:** 113 of 120 curated Atlas problems matched to external formal items (4 with review signals) — see [CROSSWALK.md](CROSSWALK.md).
 - **Unified local search (curated Atlas + all 59k+ items):** `python scripts/search_all_problems.py --query "prime"`
 
 ## Programs (All 25 Mirrored Daily)
