@@ -456,6 +456,8 @@ def build_crosswalk(
     items: dict[str, list[dict[str, Any]]],
     problems: list[dict[str, Any]],
     overrides: dict[str, Any],
+    *,
+    strict_overrides: bool = True,
 ) -> dict[str, Any]:
     """Deterministic Atlas -> external-item crosswalk (normalized-title rule + curated overrides)."""
     prog_name = {p["slug"]: p["name"] for p in snap["programs"]}
@@ -489,6 +491,8 @@ def build_crosswalk(
         for entry in overrides["include"].get(slug) or []:
             iid = entry if isinstance(entry, str) else str(entry["id"])
             if iid not in by_id:
+                if strict_overrides:
+                    raise ValueError(f"crosswalk-overrides.yaml include[{slug}]: unknown external id {iid!r}")
                 print(f"[WARN] crosswalk-overrides.yaml include[{slug}]: skipping retired upstream id {iid!r}", file=sys.stderr)
                 continue
             relation = None if isinstance(entry, str) else entry.get("relation")
@@ -856,8 +860,15 @@ def cmd_sync(allow_shrink: bool) -> int:
     return 0
 
 
-def render_views(snap: dict[str, Any], items: dict[str, list[dict[str, Any]]]) -> dict[Path, str]:
-    crosswalk = build_crosswalk(snap, items, load_problems(), load_overrides())
+def render_views(
+    snap: dict[str, Any],
+    items: dict[str, list[dict[str, Any]]],
+    *,
+    strict_overrides: bool = False,
+) -> dict[Path, str]:
+    crosswalk = build_crosswalk(
+        snap, items, load_problems(), load_overrides(), strict_overrides=strict_overrides
+    )
     crosswalk["snapshot_content_sha256"] = snap["content_sha256"]
     rendered = render_all(snap, items, crosswalk)
     if DOC_PROGRAM_DIR.exists():
@@ -914,7 +925,7 @@ def cmd_check() -> int:
     stray = sorted(f.name for f in ITEMS_DIR.glob("*.jsonl") if f.name not in expected_shards)
     if stray:
         errors.append(f"stray item shard files: {stray}")
-    crosswalk = build_crosswalk(snap, items, load_problems(), load_overrides())
+    crosswalk = build_crosswalk(snap, items, load_problems(), load_overrides(), strict_overrides=False)
     crosswalk["snapshot_content_sha256"] = snap["content_sha256"]
     for path, text in render_all(snap, items, crosswalk).items():
         if not path.exists() or path.read_text(encoding="utf-8").replace("\r\n", "\n") != text:
