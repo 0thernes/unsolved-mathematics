@@ -14,25 +14,25 @@
 
 [Program page](https://lefttosolve.com/programs/MathOverflow) · Questions from MathOverflow that are still open.
 
-Targets 21 · open 9 · solved by kind (site claim): `known: 7, warmup: 4` · kinds open/known/warmup/unformalized/other = 9/8/4/0/0 · snapshot `7cb07abf0cea37cb` (`2026-11-27T17:43:57Z`).
+Targets 21 · open 8 · solved by kind (site claim): `known: 13` · kinds open/known/warmup/unformalized/other = 8/13/0/0/0 · snapshot `cbdc486bb598c36e` (`2026-12-03T09:27:51Z`).
 
 Back to [all programs](../PROGRAMS.md).
 
 | # | Item id | Title | Kind | Fields | Prize | Site-solved flag |
 |---:|---|---|---|---|---|---|
-| 1 | [`MathOverflow434111.restricted_prime_number_theorem`](https://lefttosolve.com/p/MathOverflow434111.restricted_prime_number_theorem) | Are prime numbers among sums of prime numbers distributed as $\\frac n{2\\ln(n)}$? | open | Number Theory |  |  |
-| 2 | [`MathOverflow434111.restricted_prime_number_theorem.variants.even_subsequence`](https://lefttosolve.com/p/MathOverflow434111.restricted_prime_number_theorem.variants.even_subsequence) | Are prime numbers among sums of prime numbers distributed as $\\frac n{2\\ln(n)}$? — even subsequence | open | Number Theory |  |  |
-| 3 | [`Mathoverflow10799.discrete_isoperimetric_inequality`](https://lefttosolve.com/p/Mathoverflow10799.discrete_isoperimetric_inequality) | Optimal monotone families for the discrete isoperimetric inequality | warmup | Combinatorics, Probability |  | yes |
+| 1 | [`MathOverflow434111.restricted_prime_number_theorem`](https://lefttosolve.com/p/MathOverflow434111.restricted_prime_number_theorem) | Are prime numbers among sums of prime numbers distributed as frac n2ln(n)? | open | Number Theory |  |  |
+| 2 | [`MathOverflow434111.restricted_prime_number_theorem.variants.even_subsequence`](https://lefttosolve.com/p/MathOverflow434111.restricted_prime_number_theorem.variants.even_subsequence) | Are prime numbers among sums of prime numbers distributed as frac n2ln(n)? — even subsequence | open | Number Theory |  |  |
+| 3 | [`Mathoverflow10799.discrete_isoperimetric_inequality`](https://lefttosolve.com/p/Mathoverflow10799.discrete_isoperimetric_inequality) | Optimal monotone families for the discrete isoperimetric inequality | known | Combinatorics, Probability |  | yes |
 | 4 | [`Mathoverflow10799.mathoverflow_10799.variants.weak_kahn_kalai`](https://lefttosolve.com/p/Mathoverflow10799.mathoverflow_10799.variants.weak_kahn_kalai) | Optimal monotone families for the discrete isoperimetric inequality — weak kahn kalai | known | Combinatorics, Probability |  | yes |
 | 5 | [`Mathoverflow17560.mathoverflow_17560`](https://lefttosolve.com/p/Mathoverflow17560.mathoverflow_17560) | Mathoverflow17560 | open | Commutative Algebra, Number Theory |  |  |
-| 6 | [`Mathoverflow17560.mathoverflow_17560.variants.all_nats`](https://lefttosolve.com/p/Mathoverflow17560.mathoverflow_17560.variants.all_nats) | Mathoverflow17560 — all nats | warmup | Commutative Algebra, Number Theory |  | yes |
-| 7 | [`Mathoverflow17560.mathoverflow_17560.variants.with_5`](https://lefttosolve.com/p/Mathoverflow17560.mathoverflow_17560.variants.with_5) | Mathoverflow17560 — with 5 | warmup | Commutative Algebra, Number Theory |  | yes |
+| 6 | [`Mathoverflow17560.mathoverflow_17560.variants.all_nats`](https://lefttosolve.com/p/Mathoverflow17560.mathoverflow_17560.variants.all_nats) | Mathoverflow17560 — all nats | known | Commutative Algebra, Number Theory |  | yes |
+| 7 | [`Mathoverflow17560.mathoverflow_17560.variants.with_5`](https://lefttosolve.com/p/Mathoverflow17560.mathoverflow_17560.variants.with_5) | Mathoverflow17560 — with 5 | known | Commutative Algebra, Number Theory |  | yes |
 | 8 | [`Mathoverflow21003.mathoverflow_21003`](https://lefttosolve.com/p/Mathoverflow21003.mathoverflow_21003) | Mathoverflow 21003 | open | Field Theory |  |  |
-| 9 | [`Mathoverflow235893.mathoverflow_235893`](https://lefttosolve.com/p/Mathoverflow235893.mathoverflow_235893) | Mathoverflow 235893 | open | General Topology, Real Functions |  |  |
+| 9 | [`Mathoverflow235893.mathoverflow_235893`](https://lefttosolve.com/p/Mathoverflow235893.mathoverflow_235893) | Mathoverflow 235893 | known | General Topology, Real Functions |  | yes |
 | 10 | [`Mathoverflow235893.mathoverflow_260589`](https://lefttosolve.com/p/Mathoverflow235893.mathoverflow_260589) | Mathoverflow 235893 — mathoverflow 260589 | known | General Topology, Real Functions |  | yes |
-| 11 | [`Mathoverflow31809.mathoverflow_31809`](https://lefttosolve.com/p/Mathoverflow31809.mathoverflow_31809) | Mathoverflow 31809 | known | Category Theory |  |  |
+| 11 | [`Mathoverflow31809.mathoverflow_31809`](https://lefttosolve.com/p/Mathoverflow31809.mathoverflow_31809) | Mathoverflow 31809 | known | Category Theory |  | yes |
 | 12 | [`Mathoverflow339137.mathoverflow_339137`](https://lefttosolve.com/p/Mathoverflow339137.mathoverflow_339137) | Mathoverflow 339137 | open | Field Theory |  |  |
-| 13 | [`Mathoverflow339137.mathoverflow_339137_probabilistic`](https://lefttosolve.com/p/Mathoverflow339137.mathoverflow_339137_probabilistic) | Mathoverflow 339137 — mathoverflow 339137 probabilistic | warmup | Probability |  | yes |
+| 13 | [`Mathoverflow339137.mathoverflow_339137_probabilistic`](https://lefttosolve.com/p/Mathoverflow339137.mathoverflow_339137_probabilistic) | Mathoverflow 339137 — mathoverflow 339137 probabilistic | known | Probability |  | yes |
 | 14 | [`Mathoverflow34145.rectangles_cover_unit_square`](https://lefttosolve.com/p/Mathoverflow34145.rectangles_cover_unit_square) | Mathoverflow 34145 — rectangles cover unit square | open | Geometry |  |  |
 | 15 | [`Mathoverflow34145.rectangles_pack_square_133_div_132`](https://lefttosolve.com/p/Mathoverflow34145.rectangles_pack_square_133_div_132) | Mathoverflow 34145 — rectangles pack square 133 div 132 | known | Geometry |  | yes |
 | 16 | [`Mathoverflow34145.rectangles_pack_square_501_div_500`](https://lefttosolve.com/p/Mathoverflow34145.rectangles_pack_square_501_div_500) | Mathoverflow 34145 — rectangles pack square 501 div 500 | known | Geometry |  | yes |

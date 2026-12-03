@@ -14,11 +14,11 @@
 
 [Program page](https://lefttosolve.com/programs/arXiv%20abstracts%20%28not%20formalized%29) · Open problems stated in research papers and books.
 
-Targets 3,368 · open 3,368 · solved by kind (site claim): `open: 5` · kinds open/known/warmup/unformalized/other = 10/0/0/3358/0 · snapshot `7cb07abf0cea37cb` (`2026-11-27T17:43:57Z`).
+Targets 3,362 · open 2,662 · solved by kind (site claim): `open: 26, known: 384` · kinds open/known/warmup/unformalized/other = 1634/399/0/1329/0 · snapshot `cbdc486bb598c36e` (`2026-12-03T09:27:51Z`).
 
 Back to [all programs](../PROGRAMS.md).
 
-This program contains **3,368** mirrored items stored across **1** JSONL shard(s) under `data/external/lefttosolve/items/` (each strictly < 5 MB). Search all items locally with `python scripts/search_all_problems.py --program "arXiv abstracts (not formalized)" --query "<term>"`.
+This program contains **3,362** mirrored items stored across **1** JSONL shard(s) under `data/external/lefttosolve/items/` (each strictly < 5 MB). Search all items locally with `python scripts/search_all_problems.py --program "arXiv abstracts (not formalized)" --query "<term>"`.
 
 ## JSONL Shards
 
@@ -29,11 +29,11 @@ This program contains **3,368** mirrored items stored across **1** JSONL shard(s
 | Field | Items |
 |---|---:|
 | Combinatorics | 820 |
-| Number Theory | 383 |
-| Probability | 312 |
-| Algebraic Geometry | 310 |
+| Number Theory | 382 |
+| Probability | 311 |
+| Algebraic Geometry | 308 |
 | Approximation | 232 |
-| Group Theory | 221 |
+| Group Theory | 219 |
 | PDEs | 199 |
 | General Topology | 186 |
 | Manifolds | 117 |
@@ -56,51 +56,51 @@ This program contains **3,368** mirrored items stored across **1** JSONL shard(s
 |---:|---|---|---|---|
 | 1 | [`arxiv-1801.01878`](https://lefttosolve.com/p/arxiv-1801.01878) | A rank 2 Dijkgraaf-Moore-Verlinde-Verlinde formula | unformalized | Algebraic Geometry |
 | 2 | [`arxiv-1801.01942`](https://lefttosolve.com/p/arxiv-1801.01942) | Vanishing theorems for representation homology and the derived cotangent complex | unformalized | General Topology |
-| 3 | [`arxiv-1801.02164`](https://lefttosolve.com/p/arxiv-1801.02164) | Spectrality of product domains and Fuglede's conjecture for convex polytopes | unformalized | Real Functions |
-| 4 | [`arxiv-1801.02369`](https://lefttosolve.com/p/arxiv-1801.02369) | Elementary matrix factorizations over Bézout domains | unformalized | Commutative Algebra |
-| 5 | [`arxiv-1801.02370`](https://lefttosolve.com/p/arxiv-1801.02370) | Approximately locating an invisible agent in a graph with relative distance queries | unformalized | Combinatorics |
+| 3 | [`arxiv-1801.02164`](https://lefttosolve.com/p/arxiv-1801.02164) | Spectrality of product domains and Fuglede's conjecture for convex polytopes | open | Real Functions |
+| 4 | [`arxiv-1801.02369`](https://lefttosolve.com/p/arxiv-1801.02369) | Elementary matrix factorizations over Bézout domains | known | Commutative Algebra |
+| 5 | [`arxiv-1801.02370`](https://lefttosolve.com/p/arxiv-1801.02370) | Approximately locating an invisible agent in a graph with relative distance queries | open | Combinatorics |
 | 6 | [`arxiv-1801.02513`](https://lefttosolve.com/p/arxiv-1801.02513) | Genus zero Gopakumar-Vafa type invariants for Calabi-Yau 4-folds | unformalized | Algebraic Geometry |
-| 7 | [`arxiv-1801.03351`](https://lefttosolve.com/p/arxiv-1801.03351) | A triple comparison between anticipating stochastic integrals in financial modeling | unformalized | Probability |
+| 7 | [`arxiv-1801.03351`](https://lefttosolve.com/p/arxiv-1801.03351) | A triple comparison between anticipating stochastic integrals in financial modeling | open | Probability |
 | 8 | [`arxiv-1801.03467`](https://lefttosolve.com/p/arxiv-1801.03467) | Infinity-operads and Day convolution in Goodwillie calculus | unformalized | General Topology |
-| 9 | [`arxiv-1801.04214`](https://lefttosolve.com/p/arxiv-1801.04214) | Heuristics in direction of a p-adic Brauer--Siegel theorem | unformalized | Number Theory |
+| 9 | [`arxiv-1801.04214`](https://lefttosolve.com/p/arxiv-1801.04214) | Heuristics in direction of a p-adic Brauer--Siegel theorem | open | Number Theory |
 | 10 | [`arxiv-1801.04636`](https://lefttosolve.com/p/arxiv-1801.04636) | Phase Transitions on the Markov and Lagrange Dynamical Spectra | unformalized | Dynamical Systems |
-| 11 | [`arxiv-1801.04770`](https://lefttosolve.com/p/arxiv-1801.04770) | On the Exponential Diophantine Equation $(a^2-2)(b^2-2)=x^2$ | unformalized | Number Theory |
-| 12 | [`arxiv-1801.05674`](https://lefttosolve.com/p/arxiv-1801.05674) | On the injective dimension of the Jacobson radical | unformalized | Group Theory |
-| 13 | [`arxiv-1801.06334`](https://lefttosolve.com/p/arxiv-1801.06334) | On the combinatorics of the Hopf algebra of dissection diagrams | unformalized | Combinatorics |
-| 14 | [`arxiv-1801.06737`](https://lefttosolve.com/p/arxiv-1801.06737) | At What Frequency Should the Kelly Bettor Bet? | unformalized | Approximation |
+| 11 | [`arxiv-1801.04770`](https://lefttosolve.com/p/arxiv-1801.04770) | On the Exponential Diophantine Equation (a²-2)(b²-2)=x² | open | Number Theory |
+| 12 | [`arxiv-1801.05674`](https://lefttosolve.com/p/arxiv-1801.05674) | On the injective dimension of the Jacobson radical | open | Group Theory |
+| 13 | [`arxiv-1801.06334`](https://lefttosolve.com/p/arxiv-1801.06334) | On the combinatorics of the Hopf algebra of dissection diagrams | open | Combinatorics |
+| 14 | [`arxiv-1801.06737`](https://lefttosolve.com/p/arxiv-1801.06737) | At What Frequency Should the Kelly Bettor Bet? | open | Approximation |
 | 15 | [`arxiv-1801.07200`](https://lefttosolve.com/p/arxiv-1801.07200) | Blob algebra approach to modular representation theory | unformalized | Group Theory |
-| 16 | [`arxiv-1801.07206`](https://lefttosolve.com/p/arxiv-1801.07206) | Pseudo-backstepping and its application to the control of Korteweg-de Vries equation from the right endpoint on a finite domain | unformalized | Approximation |
-| 17 | [`arxiv-1801.08071`](https://lefttosolve.com/p/arxiv-1801.08071) | An $A_{\\infty}$-coalgebra Structure on a Closed Compact Surface | unformalized | General Topology |
-| 18 | [`arxiv-1801.08751`](https://lefttosolve.com/p/arxiv-1801.08751) | Distances of optimal solutions of mixed-integer programs | unformalized | Approximation |
+| 16 | [`arxiv-1801.07206`](https://lefttosolve.com/p/arxiv-1801.07206) | Pseudo-backstepping and its application to the control of Korteweg-de Vries equation from the right endpoint on a finite domain | open | Approximation |
+| 17 | [`arxiv-1801.08071`](https://lefttosolve.com/p/arxiv-1801.08071) | An A_(∞)-coalgebra Structure on a Closed Compact Surface | unformalized | General Topology |
+| 18 | [`arxiv-1801.08751`](https://lefttosolve.com/p/arxiv-1801.08751) | Distances of optimal solutions of mixed-integer programs | open | Approximation |
 | 19 | [`arxiv-1801.08973`](https://lefttosolve.com/p/arxiv-1801.08973) | Flagged higher categories | unformalized | Category Theory |
 | 20 | [`arxiv-1801.09117`](https://lefttosolve.com/p/arxiv-1801.09117) | Centralizer fusion systems of central involutions in a finite group with soluble centralizer of involutions | unformalized | Group Theory |
-| 21 | [`arxiv-1801.10607`](https://lefttosolve.com/p/arxiv-1801.10607) | Hypercube Packings and Coverings with Higher Dimensional Rooks | unformalized | Combinatorics |
-| 22 | [`arxiv-1802.00248`](https://lefttosolve.com/p/arxiv-1802.00248) | Decomposable $(4,7)$ solutions in eleven-dimensional supergravity | unformalized | Manifolds |
+| 21 | [`arxiv-1801.10607`](https://lefttosolve.com/p/arxiv-1801.10607) | Hypercube Packings and Coverings with Higher Dimensional Rooks | open | Combinatorics |
+| 22 | [`arxiv-1802.00248`](https://lefttosolve.com/p/arxiv-1802.00248) | Decomposable (4,7) solutions in eleven-dimensional supergravity | unformalized | Manifolds |
 | 23 | [`arxiv-1802.02059`](https://lefttosolve.com/p/arxiv-1802.02059) | One-sided continuity properties for the Schonmann projection | unformalized | Probability |
 | 24 | [`arxiv-1802.04227`](https://lefttosolve.com/p/arxiv-1802.04227) | On a conjecture of Erdős on locally sparse Steiner triple systems | unformalized | Combinatorics |
-| 25 | [`arxiv-1802.04247`](https://lefttosolve.com/p/arxiv-1802.04247) | Some arithmetic aspects of polynomial maps | unformalized | Algebraic Geometry |
-| 26 | [`arxiv-1802.04685`](https://lefttosolve.com/p/arxiv-1802.04685) | The two-dimensional Centralizer Conjecture | unformalized | Commutative Algebra |
-| 27 | [`arxiv-1802.04840`](https://lefttosolve.com/p/arxiv-1802.04840) | The $S^1$-Equivariant signature for semi-free actions as an index formula | unformalized | Manifolds |
-| 28 | [`arxiv-1802.04935`](https://lefttosolve.com/p/arxiv-1802.04935) | Multiplicity of closed characteristics on $P$-symmetric compact convex hypersurfaces in $\\mathbb{R}^{2n}$ | unformalized | Dynamical Systems |
-| 29 | [`arxiv-1802.05200`](https://lefttosolve.com/p/arxiv-1802.05200) | Perfect shuffling by lazy swaps | unformalized | Probability |
-| 30 | [`arxiv-1802.05904`](https://lefttosolve.com/p/arxiv-1802.05904) | Error and Stability Estimates of a Least-Squares Variational Kernel-Based Method for Second Order Elliptic PDEs | unformalized | Approximation |
+| 25 | [`arxiv-1802.04247`](https://lefttosolve.com/p/arxiv-1802.04247) | Some arithmetic aspects of polynomial maps | known | Algebraic Geometry |
+| 26 | [`arxiv-1802.04685`](https://lefttosolve.com/p/arxiv-1802.04685) | The two-dimensional Centralizer Conjecture | open | Commutative Algebra |
+| 27 | [`arxiv-1802.04840`](https://lefttosolve.com/p/arxiv-1802.04840) | The S¹-Equivariant signature for semi-free actions as an index formula | unformalized | Manifolds |
+| 28 | [`arxiv-1802.04935`](https://lefttosolve.com/p/arxiv-1802.04935) | Multiplicity of closed characteristics on P-symmetric compact convex hypersurfaces in ℝ²ⁿ | open | Dynamical Systems |
+| 29 | [`arxiv-1802.05200`](https://lefttosolve.com/p/arxiv-1802.05200) | Perfect shuffling by lazy swaps | known | Probability |
+| 30 | [`arxiv-1802.05904`](https://lefttosolve.com/p/arxiv-1802.05904) | Error and Stability Estimates of a Least-Squares Variational Kernel-Based Method for Second Order Elliptic PDEs | open | Approximation |
 | 31 | [`arxiv-1802.07309`](https://lefttosolve.com/p/arxiv-1802.07309) | Detection limits in the high-dimensional spiked rectangular model | unformalized | Probability |
 | 32 | [`arxiv-1802.08097`](https://lefttosolve.com/p/arxiv-1802.08097) | On residual categories for Grassmannians | unformalized | Algebraic Geometry |
 | 33 | [`arxiv-1802.08329`](https://lefttosolve.com/p/arxiv-1802.08329) | Selmer groups of symmetric powers of ordinary modular Galois representations | unformalized | Number Theory |
 | 34 | [`arxiv-1802.08750`](https://lefttosolve.com/p/arxiv-1802.08750) | Spectral stability of traveling fronts for nonlinear hyperbolic equations of bistable type | unformalized | PDEs |
-| 35 | [`arxiv-1802.08796`](https://lefttosolve.com/p/arxiv-1802.08796) | Lexicographic and reverse lexicographic quadratic Gröbner bases of cut ideals | unformalized | Commutative Algebra |
-| 36 | [`arxiv-1803.00324`](https://lefttosolve.com/p/arxiv-1803.00324) | Primitive weird numbers having more than three distinct prime factors | unformalized | Number Theory |
+| 35 | [`arxiv-1802.08796`](https://lefttosolve.com/p/arxiv-1802.08796) | Lexicographic and reverse lexicographic quadratic Gröbner bases of cut ideals | open | Commutative Algebra |
+| 36 | [`arxiv-1803.00324`](https://lefttosolve.com/p/arxiv-1803.00324) | Primitive weird numbers having more than three distinct prime factors | known | Number Theory |
 | 37 | [`arxiv-1803.00379`](https://lefttosolve.com/p/arxiv-1803.00379) | Global analytic solutions of the semiconductor Boltzmann-Dirac-Benney equation with relaxation time approximation | unformalized | PDEs |
-| 38 | [`arxiv-1803.00416`](https://lefttosolve.com/p/arxiv-1803.00416) | Embeddability and quasi-isometric classification of partially commutative groups | unformalized | Group Theory |
-| 39 | [`arxiv-1803.00671`](https://lefttosolve.com/p/arxiv-1803.00671) | On the Classification of Topological Quandles | unformalized | General Topology |
+| 38 | [`arxiv-1803.00416`](https://lefttosolve.com/p/arxiv-1803.00416) | Embeddability and quasi-isometric classification of partially commutative groups | open | Group Theory |
+| 39 | [`arxiv-1803.00671`](https://lefttosolve.com/p/arxiv-1803.00671) | On the Classification of Topological Quandles | known | General Topology |
 | 40 | [`arxiv-1803.00792`](https://lefttosolve.com/p/arxiv-1803.00792) | A microscopic model for a one parameter class of fractional laplacians with dirichlet boundary conditions | unformalized | PDEs |
-| 41 | [`arxiv-1803.00823`](https://lefttosolve.com/p/arxiv-1803.00823) | The "No Justice in the Universe" phenomenon: why honesty of effort may not be rewarded in tournaments | unformalized | Probability |
-| 42 | [`arxiv-1803.01082`](https://lefttosolve.com/p/arxiv-1803.01082) | Large deviations analysis for the $M/H_2/n + M$ queue in the Halfin-Whitt regime | unformalized | Probability |
-| 43 | [`arxiv-1803.01377`](https://lefttosolve.com/p/arxiv-1803.01377) | Sets of universal sequences for the symmetric group and analogous semigroups | unformalized | Group Theory |
-| 44 | [`arxiv-1803.01603`](https://lefttosolve.com/p/arxiv-1803.01603) | Core Partitions With d-Distinct Parts | unformalized | Combinatorics |
-| 45 | [`arxiv-1803.02492`](https://lefttosolve.com/p/arxiv-1803.02492) | Combinatorics of $\\mathcal{X}$-variables in finite type cluster algebras | unformalized | Combinatorics |
-| 46 | [`arxiv-1803.02515`](https://lefttosolve.com/p/arxiv-1803.02515) | Staircases to analytic sum-sides for many new integer partition identities of Rogers-Ramanujan type | unformalized | Combinatorics |
-| 47 | [`arxiv-1803.02550`](https://lefttosolve.com/p/arxiv-1803.02550) | Broadcast domination and multipacking: bounds and the integrality gap | unformalized | Combinatorics |
+| 41 | [`arxiv-1803.00823`](https://lefttosolve.com/p/arxiv-1803.00823) | The "No Justice in the Universe" phenomenon: why honesty of effort may not be rewarded in tournaments | open | Probability |
+| 42 | [`arxiv-1803.01082`](https://lefttosolve.com/p/arxiv-1803.01082) | Large deviations analysis for the M/H₂/n + M queue in the Halfin-Whitt regime | unformalized | Probability |
+| 43 | [`arxiv-1803.01377`](https://lefttosolve.com/p/arxiv-1803.01377) | Sets of universal sequences for the symmetric group and analogous semigroups | open | Group Theory |
+| 44 | [`arxiv-1803.01603`](https://lefttosolve.com/p/arxiv-1803.01603) | Core Partitions With d-Distinct Parts | known | Combinatorics |
+| 45 | [`arxiv-1803.02492`](https://lefttosolve.com/p/arxiv-1803.02492) | Combinatorics of X-variables in finite type cluster algebras | open | Combinatorics |
+| 46 | [`arxiv-1803.02515`](https://lefttosolve.com/p/arxiv-1803.02515) | Staircases to analytic sum-sides for many new integer partition identities of Rogers-Ramanujan type | open | Combinatorics |
+| 47 | [`arxiv-1803.02550`](https://lefttosolve.com/p/arxiv-1803.02550) | Broadcast domination and multipacking: bounds and the integrality gap | known | Combinatorics |
 | 48 | [`arxiv-1803.03342`](https://lefttosolve.com/p/arxiv-1803.03342) | Chern characters in equivariant basic cohomology | unformalized | Manifolds |
-| 49 | [`arxiv-1803.03469`](https://lefttosolve.com/p/arxiv-1803.03469) | Deconvolution with Unknown Error Distribution Interpreted as Blind Isotonic Regression | unformalized | Probability |
-| 50 | [`arxiv-1803.03588`](https://lefttosolve.com/p/arxiv-1803.03588) | Towards Erdos-Hajnal for graphs with no 5-hole | unformalized | Combinatorics |
+| 49 | [`arxiv-1803.03469`](https://lefttosolve.com/p/arxiv-1803.03469) | Deconvolution with Unknown Error Distribution Interpreted as Blind Isotonic Regression | open | Probability |
+| 50 | [`arxiv-1803.03588`](https://lefttosolve.com/p/arxiv-1803.03588) | Towards Erdos-Hajnal for graphs with no 5-hole | known | Combinatorics |

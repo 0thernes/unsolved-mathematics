@@ -1,0 +1,23 @@
+{"fields": ["Combinatorics", "Probability"], "id": "aist-alon-random-permutation-universality", "kind": "open", "prize": null, "solved": false, "title": "Sharp length for a random permutation to contain every k-pattern (Alon's conjecture)"}
+{"fields": ["General Algebra", "Information & Communication"], "id": "aist-apn-x3-trace-ccz-permutation", "kind": "open", "prize": null, "solved": false, "title": "Is x³ + a⁻¹Tr(a³x⁹) never CCZ-equivalent to a permutation in even dimension?"}
+{"fields": ["Combinatorics", "Number Theory"], "id": "aist-arithmetic-kakeya-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Arithmetic Kakeya conjecture (Katz–Tao)"}
+{"fields": ["Algebraic Geometry", "Linear Algebra"], "id": "aist-border-rank-3x3-matrix-multiplication", "kind": "open", "prize": null, "solved": false, "title": "Border rank of 3×3 matrix multiplication"}
+{"fields": ["Combinatorics"], "id": "aist-cap-set-dimension-8", "kind": "open", "prize": null, "solved": false, "title": "Largest cap set in 𝔽₃⁸"}
+{"fields": ["Differential Geometry", "Manifolds"], "id": "aist-compact-4d-shrinking-ricci-solitons", "kind": "unformalized", "prize": null, "solved": false, "title": "Compact four-dimensional shrinking Ricci solitons: Einstein or Kähler?"}
+{"fields": ["Functional Analysis"], "id": "aist-complex-grothendieck-constant", "kind": "open", "prize": null, "solved": false, "title": "Value of the complex Grothendieck constant"}
+{"fields": ["Information & Communication", "Quantum Theory"], "id": "aist-depolarizing-qubit-quantum-capacity-threshold", "kind": "open", "prize": null, "solved": false, "title": "Quantum-capacity threshold of the qubit depolarizing channel"}
+{"fields": ["Combinatorics", "Number Theory"], "id": "aist-difference-bases-constant", "kind": "open", "prize": null, "solved": false, "title": "Asymptotic constant for difference bases of an interval"}
+{"fields": ["Convex & Discrete Geometry", "Geometry"], "id": "aist-erdos-squares-in-a-square", "kind": "known", "prize": null, "solved": true, "title": "Erdős's squares-in-a-square problem: is f(k²+1) = k?"}
+{"fields": ["Dynamical Systems"], "id": "aist-hebbian-antihebbian-global-stability", "kind": "open", "prize": null, "solved": false, "title": "Global stability of the Hebbian/anti-Hebbian subspace network for every timescale ratio τ ≤ 1/2"}
+{"fields": ["Combinatorics", "Geometry"], "id": "aist-isosceles-free-grid", "kind": "open", "prize": null, "solved": false, "title": "Largest isosceles-free subsets of the n×n grid"}
+{"fields": ["Combinatorics"], "id": "aist-latin-square-imbalance-1-mod-3", "kind": "open", "prize": null, "solved": false, "title": "Minimum imbalance of Latin squares of order n ≡ 1 (mod 3)"}
+{"fields": ["Combinatorics"], "id": "aist-loebl-komlos-sos-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Loebl–Komlós–Sós conjecture"}
+{"fields": ["Combinatorics", "Functional Analysis"], "id": "aist-optimal-komlos-constant", "kind": "open", "prize": null, "solved": false, "title": "Optimal constant in the Komlós vector-balancing theorem"}
+{"fields": ["Differential Geometry", "PDEs"], "id": "aist-ovals-problem-benguria-loss", "kind": "open", "prize": null, "solved": false, "title": "Ovals problem (Benguria–Loss conjecture)"}
+{"fields": ["Combinatorics", "Geometry"], "id": "aist-plane-six-colourings-second-distance", "kind": "open", "prize": null, "solved": false, "title": "Six-colourings of the plane with a second forbidden distance"}
+{"fields": ["Computational Complexity", "Linear Algebra"], "id": "aist-rank-3x3-matrix-multiplication", "kind": "open", "prize": null, "solved": false, "title": "Tensor rank of 3×3 matrix multiplication over ℂ"}
+{"fields": ["Computational Complexity", "Linear Algebra"], "id": "aist-rank-4x4-matrix-multiplication-char0", "kind": "open", "prize": null, "solved": false, "title": "Can 4×4 matrices be multiplied with 47 multiplications in characteristic 0?"}
+{"fields": ["Functional Analysis"], "id": "aist-real-grothendieck-constant", "kind": "open", "prize": null, "solved": false, "title": "Value of the real Grothendieck constant"}
+{"fields": ["Combinatorics"], "id": "aist-three-mols-order-10", "kind": "open", "prize": null, "solved": false, "title": "Do three mutually orthogonal Latin squares of order 10 exist?"}
+{"fields": ["Number Theory"], "id": "aist-transcendence-sum-n-over-lucas-2n", "kind": "open", "prize": null, "solved": false, "title": "Is Σ n/L₂ₙ transcendental?"}
+{"fields": ["Combinatorics", "Manifolds"], "id": "aist-zieve-conjecture-three-branch-points", "kind": "open", "prize": null, "solved": false, "title": "Zieve's realizability conjecture for branched covers of the sphere: three branch points"}

@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Books) · Open problems stated in research papers and books.
 
-Targets 26 · open 11 · solved by kind (site claim): `open: 1, known: 13` · kinds open/known/warmup/unformalized/other = 11/15/0/0/0 · snapshot `7cb07abf0cea37cb` (`2026-11-27T17:43:57Z`).
+Targets 26 · open 11 · solved by kind (site claim): `known: 13` · kinds open/known/warmup/unformalized/other = 11/15/0/0/0 · snapshot `cbdc486bb598c36e` (`2026-12-03T09:27:51Z`).
 
 Back to [all programs](../PROGRAMS.md).
 
@@ -27,11 +27,11 @@ Back to [all programs](../PROGRAMS.md).
 | 5 | [`Bugeaud06.boshernitzan`](https://lefttosolve.com/p/Bugeaud06.boshernitzan) | Boshernitzan's theorem | known | Number Theory |  | yes |
 | 6 | [`Bugeaud06.furstenberg_two_three`](https://lefttosolve.com/p/Bugeaud06.furstenberg_two_three) | Furstenberg's theorem | known | Number Theory |  | yes |
 | 7 | [`Bugeaud06.pollington_de_mathan`](https://lefttosolve.com/p/Bugeaud06.pollington_de_mathan) | Bugeaud Collection of Conjectures and Open Questions: Rapidly Increasing Sequences Dense Modulo One — pollington de mathan | known | Number Theory |  | yes |
-| 8 | [`Bugeaud06.problem_10_6_variant_1`](https://lefttosolve.com/p/Bugeaud06.problem_10_6_variant_1) | Bugeaud Collection of Conjectures and Open Questions: Rapidly Increasing Sequences Dense Modulo One — problem 10 6 variant 1 | open | Number Theory |  | yes |
+| 8 | [`Bugeaud06.problem_10_6_variant_1`](https://lefttosolve.com/p/Bugeaud06.problem_10_6_variant_1) | Bugeaud Collection of Conjectures and Open Questions: Rapidly Increasing Sequences Dense Modulo One — problem 10 6 variant 1 | open | Number Theory |  |  |
 | 9 | [`Bugeaud07.problem_10_7`](https://lefttosolve.com/p/Bugeaud07.problem_10_7) | Bugeaud Collection of Conjectures and Open Questions: Confined Powers of Non-Pisot Numbers | open | Number Theory |  |  |
-| 10 | [`Bugeaud08.problem_10_8`](https://lefttosolve.com/p/Bugeaud08.problem_10_8) | Bugeaud Collection of Conjectures and Open Questions: $p$-adic Littlewood Conjecture | open | Number Theory |  |  |
-| 11 | [`Bugeaud08.problem_10_8.variants.exceptional_set_dimH_zero`](https://lefttosolve.com/p/Bugeaud08.problem_10_8.variants.exceptional_set_dimH_zero) | Bugeaud Collection of Conjectures and Open Questions: $p$-adic Littlewood Conjecture — exceptional set dimH zero | known | Number Theory |  |  |
-| 12 | [`Bugeaud08.problem_10_8.variants.quadratic`](https://lefttosolve.com/p/Bugeaud08.problem_10_8.variants.quadratic) | Bugeaud Collection of Conjectures and Open Questions: $p$-adic Littlewood Conjecture — quadratic | known | Number Theory |  | yes |
+| 10 | [`Bugeaud08.problem_10_8`](https://lefttosolve.com/p/Bugeaud08.problem_10_8) | Bugeaud Collection of Conjectures and Open Questions: p-adic Littlewood Conjecture | open | Number Theory |  |  |
+| 11 | [`Bugeaud08.problem_10_8.variants.exceptional_set_dimH_zero`](https://lefttosolve.com/p/Bugeaud08.problem_10_8.variants.exceptional_set_dimH_zero) | Bugeaud Collection of Conjectures and Open Questions: p-adic Littlewood Conjecture — exceptional set dimH zero | known | Number Theory |  |  |
+| 12 | [`Bugeaud08.problem_10_8.variants.quadratic`](https://lefttosolve.com/p/Bugeaud08.problem_10_8.variants.quadratic) | Bugeaud Collection of Conjectures and Open Questions: p-adic Littlewood Conjecture — quadratic | known | Number Theory |  | yes |
 | 13 | [`Bugeaud09.problem_10_9`](https://lefttosolve.com/p/Bugeaud09.problem_10_9) | Bugeaud Collection of Conjectures and Open Questions: Mahler's Z-numbers | open | Number Theory |  |  |
 | 14 | [`Bugeaud09.problem_10_9.variants.dimH_lt_one`](https://lefttosolve.com/p/Bugeaud09.problem_10_9.variants.dimH_lt_one) | Bugeaud Collection of Conjectures and Open Questions: Mahler's Z-numbers — dimH lt one | known | Number Theory |  | yes |
 | 15 | [`Bugeaud09.problem_10_9.variants.measure_zero`](https://lefttosolve.com/p/Bugeaud09.problem_10_9.variants.measure_zero) | Bugeaud Collection of Conjectures and Open Questions: Mahler's Z-numbers — measure zero | known | Number Theory |  | yes |

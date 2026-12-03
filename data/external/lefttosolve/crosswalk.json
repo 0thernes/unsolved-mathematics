@@ -1,13 +1,13 @@
 {
   "schema_version": 2,
-  "snapshot_content_sha256": "7cb07abf0cea37cb0d308f147e960598e0a3de38a36a42f46516575b049fc19c",
+  "snapshot_content_sha256": "cbdc486bb598c36e0f52882b1156260605398725a23a44ad4513841a418572e0",
   "rule": "Across the 22 formal/curated programs (excluding raw Q&A/comment streams), an external item matches an Atlas problem when the NFKD-folded, lower-cased, punctuation-free item base title (text before ' — ') equals the Atlas title, optionally after stripping trailing generic words (conjecture/problem/hypothesis/theorem/question); data/external/crosswalk-overrides.yaml adds reviewed ids (optionally fixing their relation) or removes false positives. Default relation=primary iff the id has no '.variants.' segment and the title has no ' — ' suffix; 'related' links never raise status signals.",
   "summary": {
     "atlas_problems": 120,
-    "problems_with_matches": 113,
-    "problems_with_primary_match": 104,
-    "total_matches": 188,
-    "problems_with_signals": 4
+    "problems_with_matches": 110,
+    "problems_with_primary_match": 102,
+    "total_matches": 186,
+    "problems_with_signals": 6
   },
   "problems": [
     {
@@ -45,7 +45,7 @@
           "program": "Wikipedia list (not formalized)",
           "program_slug": "wikipedia-list-not-formalized",
           "title": "Hodge conjecture",
-          "kind": "unformalized",
+          "kind": "open",
           "site_solved_flag": false,
           "relation": "primary",
           "via": "normalized-title"
@@ -121,7 +121,7 @@
           "program": "Wikipedia (not formalized)",
           "program_slug": "wikipedia-not-formalized",
           "title": "Yang–Mills existence and mass gap",
-          "kind": "unformalized",
+          "kind": "open",
           "site_solved_flag": false,
           "relation": "primary",
           "via": "normalized-title"
@@ -212,7 +212,7 @@
           "id": "ABC.abc",
           "program": "Wikipedia",
           "program_slug": "wikipedia",
-          "title": "*abc* conjecture",
+          "title": "abc conjecture",
           "kind": "open",
           "site_solved_flag": false,
           "relation": "primary",
@@ -222,7 +222,7 @@
           "id": "ABC.abc.variants.lt_constant_mul",
           "program": "Wikipedia",
           "program_slug": "wikipedia",
-          "title": "*abc* conjecture — lt constant mul",
+          "title": "abc conjecture — lt constant mul",
           "kind": "open",
           "site_solved_flag": false,
           "relation": "variant",
@@ -232,7 +232,7 @@
           "id": "ABC.abc.variants.quality",
           "program": "Wikipedia",
           "program_slug": "wikipedia",
-          "title": "*abc* conjecture — quality",
+          "title": "abc conjecture — quality",
           "kind": "open",
           "site_solved_flag": false,
           "relation": "variant",
@@ -351,7 +351,7 @@
           "program": "Wikipedia list (not formalized)",
           "program_slug": "wikipedia-list-not-formalized",
           "title": "Hadwiger conjecture",
-          "kind": "unformalized",
+          "kind": "open",
           "site_solved_flag": false,
           "relation": "primary",
           "via": "normalized-title"
@@ -446,7 +446,7 @@
           "program_slug": "wikipedia",
           "title": "Inscribed square problem — exists inscribed rectangle",
           "kind": "known",
-          "site_solved_flag": false,
+          "site_solved_flag": true,
           "relation": "variant",
           "via": "normalized-title"
         },
@@ -466,7 +466,7 @@
           "program_slug": "wikipedia",
           "title": "Inscribed square problem — exists inscribed square of C2",
           "kind": "known",
-          "site_solved_flag": false,
+          "site_solved_flag": true,
           "relation": "variant",
           "via": "normalized-title"
         },
@@ -532,7 +532,7 @@
           "program_slug": "wikipedia",
           "title": "Union-closed sets conjecture — family card",
           "kind": "known",
-          "site_solved_flag": false,
+          "site_solved_flag": true,
           "relation": "variant",
           "via": "normalized-title"
         },
@@ -542,7 +542,7 @@
           "program_slug": "wikipedia",
           "title": "Union-closed sets conjecture — univ card",
           "kind": "known",
-          "site_solved_flag": false,
+          "site_solved_flag": true,
           "relation": "variant",
           "via": "normalized-title"
         },
@@ -591,18 +591,7 @@
       "slug": "polignac-conjecture",
       "title": "Polignac's Conjecture",
       "atlas_status": "active-progress",
-      "matches": [
-        {
-          "id": "wp-polignac-s-conjecture",
-          "program": "Wikipedia list (not formalized)",
-          "program_slug": "wikipedia-list-not-formalized",
-          "title": "Polignac's conjecture",
-          "kind": "unformalized",
-          "site_solved_flag": false,
-          "relation": "primary",
-          "via": "normalized-title"
-        }
-      ],
+      "matches": [],
       "signals": []
     },
     {
@@ -845,8 +834,8 @@
           "program": "Wikipedia",
           "program_slug": "wikipedia",
           "title": "Hadamard's conjecture — «167»",
-          "kind": "open",
-          "site_solved_flag": false,
+          "kind": "known",
+          "site_solved_flag": true,
           "relation": "variant",
           "via": "curated-override"
         },
@@ -873,13 +862,15 @@
           "program": "Wikipedia (not formalized)",
           "program_slug": "wikipedia-not-formalized",
           "title": "Crouzeix's conjecture",
-          "kind": "unformalized",
-          "site_solved_flag": false,
+          "kind": "known",
+          "site_solved_flag": true,
           "relation": "primary",
           "via": "normalized-title"
         }
       ],
-      "signals": []
+      "signals": [
+        "wpc-crouzeix-conjecture: formal-conjectures lists the primary statement as `known` while the Atlas status is `active-progress`"
+      ]
     },
     {
       "slug": "montgomery-pair-correlation",
@@ -982,7 +973,7 @@
           "program": "Wikipedia list (not formalized)",
           "program_slug": "wikipedia-list-not-formalized",
           "title": "Hilbert's sixteenth problem",
-          "kind": "unformalized",
+          "kind": "open",
           "site_solved_flag": false,
           "relation": "primary",
           "via": "normalized-title"
@@ -1027,8 +1018,8 @@
           "id": "wp-generalized-continuum-hypothesis",
           "program": "Wikipedia list (not formalized)",
           "program_slug": "wikipedia-list-not-formalized",
-          "title": "Generalized continuum hypothesis",
-          "kind": "unformalized",
+          "title": "Does GCH imply diamondsuit (E^(λ⁺)_cf(λ)) for every singular cardinal λ?",
+          "kind": "open",
           "site_solved_flag": false,
           "relation": "related",
           "via": "curated-override"
@@ -1103,7 +1094,7 @@
           "program_slug": "wikipedia",
           "title": "Inverse Galois problem — complex function field",
           "kind": "known",
-          "site_solved_flag": false,
+          "site_solved_flag": true,
           "relation": "variant",
           "via": "normalized-title"
         },
@@ -1113,7 +1104,7 @@
           "program_slug": "wikipedia",
           "title": "Inverse Galois problem — complex rational functions",
           "kind": "known",
-          "site_solved_flag": false,
+          "site_solved_flag": true,
           "relation": "variant",
           "via": "normalized-title"
         },
@@ -1140,7 +1131,7 @@
           "program": "Wikipedia list (not formalized)",
           "program_slug": "wikipedia-list-not-formalized",
           "title": "Novikov conjecture",
-          "kind": "unformalized",
+          "kind": "open",
           "site_solved_flag": false,
           "relation": "primary",
           "via": "normalized-title"
@@ -1176,7 +1167,7 @@
           "program": "Wikipedia list (not formalized)",
           "program_slug": "wikipedia-list-not-formalized",
           "title": "Unique games conjecture",
-          "kind": "unformalized",
+          "kind": "open",
           "site_solved_flag": false,
           "relation": "primary",
           "via": "normalized-title"
@@ -1194,7 +1185,7 @@
           "program": "Wikipedia list (not formalized)",
           "program_slug": "wikipedia-list-not-formalized",
           "title": "Whitehead conjecture",
-          "kind": "unformalized",
+          "kind": "open",
           "site_solved_flag": false,
           "relation": "primary",
           "via": "curated-override"
@@ -1240,7 +1231,7 @@
           "program": "Wikipedia list (not formalized)",
           "program_slug": "wikipedia-list-not-formalized",
           "title": "Sunflower conjecture",
-          "kind": "unformalized",
+          "kind": "open",
           "site_solved_flag": false,
           "relation": "primary",
           "via": "normalized-title"
@@ -1276,7 +1267,7 @@
           "program": "Wikipedia list (not formalized)",
           "program_slug": "wikipedia-list-not-formalized",
           "title": "Cycle double cover conjecture",
-          "kind": "unformalized",
+          "kind": "open",
           "site_solved_flag": false,
           "relation": "primary",
           "via": "normalized-title"
@@ -1325,16 +1316,6 @@
       "title": "The Moving Sofa Problem",
       "atlas_status": "active-progress",
       "matches": [
-        {
-          "id": "MovingSofa.ambidextrousSofaConstant_eq_romiksSofa_area",
-          "program": "Wikipedia",
-          "program_slug": "wikipedia",
-          "title": "Moving Sofa Problem — ambidextrousSofaConstant eq romiksSofa area",
-          "kind": "open",
-          "site_solved_flag": false,
-          "relation": "variant",
-          "via": "normalized-title"
-        },
         {
           "id": "MovingSofa.romiksSofa_area_le_ambidextrousSofaConstant",
           "program": "Wikipedia",
@@ -1396,7 +1377,7 @@
           "program": "Wikipedia list (not formalized)",
           "program_slug": "wikipedia-list-not-formalized",
           "title": "Falconer's conjecture",
-          "kind": "unformalized",
+          "kind": "open",
           "site_solved_flag": false,
           "relation": "primary",
           "via": "curated-override"
@@ -1435,7 +1416,7 @@
           "program_slug": "wikipedia",
           "title": "Artin's Conjecture on Primitive Roots",
           "kind": "known",
-          "site_solved_flag": false,
+          "site_solved_flag": true,
           "relation": "related",
           "via": "curated-override"
         }
@@ -1518,7 +1499,7 @@
           "program": "Wikipedia list (not formalized)",
           "program_slug": "wikipedia-list-not-formalized",
           "title": "Grand Riemann hypothesis",
-          "kind": "unformalized",
+          "kind": "open",
           "site_solved_flag": false,
           "relation": "primary",
           "via": "normalized-title"
@@ -1536,7 +1517,7 @@
           "program": "Wikipedia list (not formalized)",
           "program_slug": "wikipedia-list-not-formalized",
           "title": "Vojta's conjecture",
-          "kind": "unformalized",
+          "kind": "open",
           "site_solved_flag": false,
           "relation": "primary",
           "via": "normalized-title"
@@ -1554,7 +1535,7 @@
           "program": "Wikipedia list (not formalized)",
           "program_slug": "wikipedia-list-not-formalized",
           "title": "Bombieri–Lang conjecture",
-          "kind": "unformalized",
+          "kind": "open",
           "site_solved_flag": false,
           "relation": "primary",
           "via": "normalized-title"
@@ -1583,7 +1564,7 @@
           "program_slug": "wikipedia",
           "title": "Elliott–Halberstam conjecture — bombieri vinogradov",
           "kind": "known",
-          "site_solved_flag": false,
+          "site_solved_flag": true,
           "relation": "variant",
           "via": "normalized-title"
         },
@@ -1628,7 +1609,7 @@
           "program": "Wikipedia list (not formalized)",
           "program_slug": "wikipedia-list-not-formalized",
           "title": "Sarnak conjecture",
-          "kind": "unformalized",
+          "kind": "open",
           "site_solved_flag": false,
           "relation": "primary",
           "via": "curated-override"
@@ -1666,7 +1647,7 @@
           "program": "Wikipedia list (not formalized)",
           "program_slug": "wikipedia-list-not-formalized",
           "title": "MLC conjecture – is the Mandelbrot set locally connected?",
-          "kind": "unformalized",
+          "kind": "open",
           "site_solved_flag": false,
           "relation": "primary",
           "via": "curated-override"
@@ -1678,18 +1659,7 @@
       "slug": "birkhoff-conjecture",
       "title": "The Birkhoff Conjecture (Integrable Billiards)",
       "atlas_status": "active-progress",
-      "matches": [
-        {
-          "id": "wp-birkhoff",
-          "program": "Wikipedia list (not formalized)",
-          "program_slug": "wikipedia-list-not-formalized",
-          "title": "Birkhoff",
-          "kind": "unformalized",
-          "site_solved_flag": false,
-          "relation": "primary",
-          "via": "normalized-title"
-        }
-      ],
+      "matches": [],
       "signals": []
     },
     {
@@ -1702,7 +1672,7 @@
           "program": "Wikipedia list (not formalized)",
           "program_slug": "wikipedia-list-not-formalized",
           "title": "Weinstein conjecture",
-          "kind": "unformalized",
+          "kind": "open",
           "site_solved_flag": false,
           "relation": "primary",
           "via": "normalized-title"
@@ -1720,7 +1690,7 @@
           "program": "Open Problem Garden",
           "program_slug": "open-problem-garden",
           "title": "Smooth 4-dimensional Poincare conjecture",
-          "kind": "unformalized",
+          "kind": "open",
           "site_solved_flag": false,
           "relation": "primary",
           "via": "normalized-title"
@@ -1738,7 +1708,7 @@
           "program": "Wikipedia list (not formalized)",
           "program_slug": "wikipedia-list-not-formalized",
           "title": "Borel conjecture",
-          "kind": "unformalized",
+          "kind": "open",
           "site_solved_flag": false,
           "relation": "primary",
           "via": "normalized-title"
@@ -1756,7 +1726,7 @@
           "program": "Wikipedia list (not formalized)",
           "program_slug": "wikipedia-list-not-formalized",
           "title": "Volume conjecture",
-          "kind": "unformalized",
+          "kind": "open",
           "site_solved_flag": false,
           "relation": "primary",
           "via": "normalized-title"
@@ -1774,7 +1744,7 @@
           "program": "Open Problem Garden",
           "program_slug": "open-problem-garden",
           "title": "Slice-ribbon problem",
-          "kind": "unformalized",
+          "kind": "open",
           "site_solved_flag": false,
           "relation": "primary",
           "via": "curated-override"
@@ -1792,7 +1762,7 @@
           "program": "Wikipedia list (not formalized)",
           "program_slug": "wikipedia-list-not-formalized",
           "title": "Zeeman conjecture",
-          "kind": "unformalized",
+          "kind": "open",
           "site_solved_flag": false,
           "relation": "primary",
           "via": "normalized-title"
@@ -1810,13 +1780,15 @@
           "program": "Wikipedia list (not formalized)",
           "program_slug": "wikipedia-list-not-formalized",
           "title": "Eilenberg–Ganea conjecture",
-          "kind": "unformalized",
-          "site_solved_flag": false,
+          "kind": "known",
+          "site_solved_flag": true,
           "relation": "primary",
           "via": "normalized-title"
         }
       ],
-      "signals": []
+      "signals": [
+        "wp-eilenberg-ganea-conjecture: formal-conjectures lists the primary statement as `known` while the Atlas status is `open`"
+      ]
     },
     {
       "slug": "erdos-hajnal-conjecture",
@@ -1846,7 +1818,7 @@
           "program": "Open Problem Garden",
           "program_slug": "open-problem-garden",
           "title": "Seymour's Second Neighbourhood Conjecture",
-          "kind": "open",
+          "kind": "known",
           "site_solved_flag": true,
           "relation": "primary",
           "via": "curated-override"
@@ -1856,14 +1828,15 @@
           "program": "Wikipedia list (not formalized)",
           "program_slug": "wikipedia-list-not-formalized",
           "title": "Second neighborhood problem",
-          "kind": "unformalized",
-          "site_solved_flag": false,
+          "kind": "known",
+          "site_solved_flag": true,
           "relation": "primary",
           "via": "curated-override"
         }
       ],
       "signals": [
-        "opg-seymours-second-neighbourhood-conjecture: lefttosolve.com marks this still-`open` statement solved by its agents (unverified third-party claim)"
+        "opg-seymours-second-neighbourhood-conjecture: formal-conjectures lists the primary statement as `known` while the Atlas status is `open`",
+        "wp-second-neighborhood-problem: formal-conjectures lists the primary statement as `known` while the Atlas status is `open`"
       ]
     },
     {
@@ -1887,7 +1860,7 @@
           "program_slug": "wikipedia",
           "title": "The total colouring conjecture (Behzad 1965, Vizing 1968) — maxDegree le five",
           "kind": "known",
-          "site_solved_flag": false,
+          "site_solved_flag": true,
           "relation": "variant",
           "via": "curated-override"
         },
@@ -1896,7 +1869,7 @@
           "program": "Open Problem Garden",
           "program_slug": "open-problem-garden",
           "title": "Total Colouring Conjecture",
-          "kind": "unformalized",
+          "kind": "open",
           "site_solved_flag": false,
           "relation": "primary",
           "via": "curated-override"
@@ -1910,11 +1883,21 @@
       "atlas_status": "active-progress",
       "matches": [
         {
+          "id": "Conjecture_1_3_to_2_3.conjecture_1_3_to_2_3",
+          "program": "Wikipedia",
+          "program_slug": "wikipedia",
+          "title": "The 1/3–2/3 conjecture",
+          "kind": "open",
+          "site_solved_flag": false,
+          "relation": "primary",
+          "via": "normalized-title"
+        },
+        {
           "id": "wp-1-3-2-3-conjecture",
           "program": "Wikipedia list (not formalized)",
           "program_slug": "wikipedia-list-not-formalized",
           "title": "1/3–2/3 conjecture",
-          "kind": "unformalized",
+          "kind": "open",
           "site_solved_flag": false,
           "relation": "primary",
           "via": "normalized-title"
@@ -1943,7 +1926,7 @@
           "program_slug": "arxiv-papers",
           "title": "Zariski Cancellation — dim two",
           "kind": "known",
-          "site_solved_flag": false,
+          "site_solved_flag": true,
           "relation": "variant",
           "via": "normalized-title"
         },
@@ -1953,7 +1936,7 @@
           "program_slug": "arxiv-papers",
           "title": "Zariski Cancellation — false pos card",
           "kind": "known",
-          "site_solved_flag": false,
+          "site_solved_flag": true,
           "relation": "variant",
           "via": "normalized-title"
         }
@@ -1970,7 +1953,7 @@
           "program": "Wikipedia",
           "program_slug": "wikipedia",
           "title": "Köthe conjecture — KotheConjecture",
-          "kind": "open",
+          "kind": "known",
           "site_solved_flag": true,
           "relation": "primary",
           "via": "curated-override"
@@ -1980,7 +1963,7 @@
           "program": "Wikipedia",
           "program_slug": "wikipedia",
           "title": "Köthe conjecture — general matrix",
-          "kind": "open",
+          "kind": "known",
           "site_solved_flag": true,
           "relation": "variant",
           "via": "normalized-title"
@@ -1990,7 +1973,7 @@
           "program": "Wikipedia",
           "program_slug": "wikipedia",
           "title": "Köthe conjecture — le KotherRadical",
-          "kind": "open",
+          "kind": "known",
           "site_solved_flag": true,
           "relation": "variant",
           "via": "normalized-title"
@@ -2000,7 +1983,7 @@
           "program": "Wikipedia",
           "program_slug": "wikipedia",
           "title": "Köthe conjecture — matrixOver KotherRadical",
-          "kind": "open",
+          "kind": "known",
           "site_solved_flag": true,
           "relation": "variant",
           "via": "normalized-title"
@@ -2010,7 +1993,7 @@
           "program": "Wikipedia",
           "program_slug": "wikipedia",
           "title": "Köthe conjecture — two by two matrix",
-          "kind": "open",
+          "kind": "known",
           "site_solved_flag": true,
           "relation": "variant",
           "via": "normalized-title"
@@ -2027,11 +2010,7 @@
         }
       ],
       "signals": [
-        "Koethe.KotheConjecture: lefttosolve.com marks this still-`open` statement solved by its agents (unverified third-party claim)",
-        "Koethe.KotherConjecture.variants.general_matrix: lefttosolve.com marks this still-`open` statement solved by its agents (unverified third-party claim)",
-        "Koethe.KotherConjecture.variants.le_KotherRadical: lefttosolve.com marks this still-`open` statement solved by its agents (unverified third-party claim)",
-        "Koethe.KotherConjecture.variants.matrixOver_KotherRadical: lefttosolve.com marks this still-`open` statement solved by its agents (unverified third-party claim)",
-        "Koethe.KotherConjecture.variants.two_by_two_matrix: lefttosolve.com marks this still-`open` statement solved by its agents (unverified third-party claim)"
+        "Koethe.KotheConjecture: formal-conjectures lists the primary statement as `known` while the Atlas status is `open`"
       ]
     },
     {
@@ -2100,7 +2079,7 @@
           "program": "Wikipedia list (not formalized)",
           "program_slug": "wikipedia-list-not-formalized",
           "title": "Catalan–Dickson conjecture on aliquot sequences",
-          "kind": "unformalized",
+          "kind": "open",
           "site_solved_flag": false,
           "relation": "primary",
           "via": "curated-override"
@@ -2136,7 +2115,7 @@
           "program": "Wikipedia (not formalized)",
           "program_slug": "wikipedia-not-formalized",
           "title": "Stein's Fourier restriction conjecture",
-          "kind": "unformalized",
+          "kind": "open",
           "site_solved_flag": false,
           "relation": "primary",
           "via": "curated-override"
@@ -2176,6 +2155,16 @@
           "site_solved_flag": true,
           "relation": "related",
           "via": "curated-override"
+        },
+        {
+          "id": "wp-furstenberg",
+          "program": "Wikipedia list (not formalized)",
+          "program_slug": "wikipedia-list-not-formalized",
+          "title": "Furstenberg's ×2 ×3 conjecture",
+          "kind": "open",
+          "site_solved_flag": false,
+          "relation": "primary",
+          "via": "normalized-title"
         }
       ],
       "signals": []
@@ -2204,7 +2193,7 @@
           "program": "Wikipedia list (not formalized)",
           "program_slug": "wikipedia-list-not-formalized",
           "title": "Cherlin–Zilber conjecture",
-          "kind": "unformalized",
+          "kind": "open",
           "site_solved_flag": false,
           "relation": "primary",
           "via": "curated-override"
@@ -2222,7 +2211,7 @@
           "program": "Wikipedia list (not formalized)",
           "program_slug": "wikipedia-list-not-formalized",
           "title": "Ryser's conjecture",
-          "kind": "unformalized",
+          "kind": "open",
           "site_solved_flag": false,
           "relation": "primary",
           "via": "normalized-title"
@@ -2246,7 +2235,7 @@
           "id": "wp-weaire-phelan-structure",
           "program": "Wikipedia list (not formalized)",
           "program_slug": "wikipedia-list-not-formalized",
-          "title": "Weaire–Phelan structure",
+          "title": "Kelvin problem",
           "kind": "unformalized",
           "site_solved_flag": false,
           "relation": "related",
@@ -2265,7 +2254,7 @@
           "program": "Wikipedia list (not formalized)",
           "program_slug": "wikipedia-list-not-formalized",
           "title": "Finding a function to model n-step self-avoiding walks",
-          "kind": "unformalized",
+          "kind": "open",
           "site_solved_flag": false,
           "relation": "related",
           "via": "curated-override"
@@ -2338,7 +2327,7 @@
           "program": "Open Problem Garden",
           "program_slug": "open-problem-garden",
           "title": "Giuga's Conjecture on Primality",
-          "kind": "unformalized",
+          "kind": "open",
           "site_solved_flag": false,
           "relation": "primary",
           "via": "curated-override"
@@ -2356,7 +2345,7 @@
           "program": "Wikipedia list (not formalized)",
           "program_slug": "wikipedia-list-not-formalized",
           "title": "Pillai's conjecture",
-          "kind": "unformalized",
+          "kind": "open",
           "site_solved_flag": false,
           "relation": "primary",
           "via": "normalized-title"
@@ -2374,14 +2363,14 @@
           "program": "Wikipedia",
           "program_slug": "wikipedia",
           "title": "Brennan's Conjecture",
-          "kind": "open",
+          "kind": "known",
           "site_solved_flag": true,
           "relation": "primary",
           "via": "normalized-title"
         }
       ],
       "signals": [
-        "BrennanConjecture.brennan_universalSpectrumBounded: lefttosolve.com marks this still-`open` statement solved by its agents (unverified third-party claim)"
+        "BrennanConjecture.brennan_universalSpectrumBounded: formal-conjectures lists the primary statement as `known` while the Atlas status is `open`"
       ]
     },
     {
@@ -2450,7 +2439,7 @@
           "program": "Wikipedia list (not formalized)",
           "program_slug": "wikipedia-list-not-formalized",
           "title": "Section conjecture",
-          "kind": "unformalized",
+          "kind": "open",
           "site_solved_flag": false,
           "relation": "primary",
           "via": "curated-override"
@@ -2462,18 +2451,7 @@
       "slug": "fontaine-mazur-conjecture",
       "title": "The Fontaine–Mazur Conjecture",
       "atlas_status": "active-progress",
-      "matches": [
-        {
-          "id": "wp-fontaine-mazur-conjecture",
-          "program": "Wikipedia list (not formalized)",
-          "program_slug": "wikipedia-list-not-formalized",
-          "title": "Fontaine–Mazur conjecture",
-          "kind": "unformalized",
-          "site_solved_flag": false,
-          "relation": "primary",
-          "via": "normalized-title"
-        }
-      ],
+      "matches": [],
       "signals": []
     },
     {
@@ -2531,7 +2509,7 @@
           "program": "Erdős Problems",
           "program_slug": "erdos-problems",
           "title": "Erdős Problem 142 — lower",
-          "kind": "open",
+          "kind": "known",
           "site_solved_flag": false,
           "relation": "variant",
           "via": "normalized-title"
@@ -2643,7 +2621,7 @@
           "program": "Wikipedia",
           "program_slug": "wikipedia",
           "title": "Dirichlet divisor problem — divisor error dirichlet",
-          "kind": "warmup",
+          "kind": "known",
           "site_solved_flag": true,
           "relation": "variant",
           "via": "normalized-title"
@@ -2752,7 +2730,7 @@
           "id": "CohenLenstraHeuristics.cohen_lenstra_imaginary_quadratic_p_sylow_conjecture",
           "program": "Wikipedia",
           "program_slug": "wikipedia",
-          "title": "Cohen–Lenstra Heuristic (Imaginary Quadratic Case, $u = 0$)",
+          "title": "Cohen–Lenstra Heuristic (Imaginary Quadratic Case, u = 0)",
           "kind": "open",
           "site_solved_flag": false,
           "relation": "primary",
@@ -2762,7 +2740,7 @@
           "id": "CohenLenstraHeuristics.cohen_lenstra_real_quadratic_p_sylow_conjecture",
           "program": "Wikipedia",
           "program_slug": "wikipedia",
-          "title": "Cohen–Lenstra Heuristic (Real Quadratic Case, $u = 1$)",
+          "title": "Cohen–Lenstra Heuristic (Real Quadratic Case, u = 1)",
           "kind": "open",
           "site_solved_flag": false,
           "relation": "primary",
@@ -2827,14 +2805,14 @@
           "program": "Wikipedia",
           "program_slug": "wikipedia",
           "title": "The Beck–Fiala conjecture",
-          "kind": "open",
+          "kind": "known",
           "site_solved_flag": true,
           "relation": "primary",
           "via": "curated-override"
         }
       ],
       "signals": [
-        "BeckFiala.beck_fiala_conjecture: lefttosolve.com marks this still-`open` statement solved by its agents (unverified third-party claim)"
+        "BeckFiala.beck_fiala_conjecture: formal-conjectures lists the primary statement as `known` while the Atlas status is `active-progress`"
       ]
     },
     {

@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Written%20on%20the%20Wall%20II) · Open problems stated in research papers and books.
 
-Targets 31 · open 11 · solved by kind (site claim): `open: 7, known: 13, warmup: 7` · kinds open/known/warmup/unformalized/other = 11/13/7/0/0 · snapshot `7cb07abf0cea37cb` (`2026-11-27T17:43:57Z`).
+Targets 31 · open 4 · solved by kind (site claim): `known: 20, warmup: 7` · kinds open/known/warmup/unformalized/other = 4/20/7/0/0 · snapshot `cbdc486bb598c36e` (`2026-12-03T09:27:51Z`).
 
 Back to [all programs](../PROGRAMS.md).
 
@@ -32,18 +32,18 @@ Back to [all programs](../PROGRAMS.md).
 | 10 | [`WrittenOnTheWallII.GraphConjecture25.conjecture25`](https://lefttosolve.com/p/WrittenOnTheWallII.GraphConjecture25.conjecture25) | Written on the Wall II - Conjecture 25 | known | Combinatorics |  | yes |
 | 11 | [`WrittenOnTheWallII.GraphConjecture3.conjecture3`](https://lefttosolve.com/p/WrittenOnTheWallII.GraphConjecture3.conjecture3) | Written on the Wall II - Conjecture 3 | known | Combinatorics |  | yes |
 | 12 | [`WrittenOnTheWallII.GraphConjecture33.conjecture33`](https://lefttosolve.com/p/WrittenOnTheWallII.GraphConjecture33.conjecture33) | Written on the Wall II - Conjecture 33 | known | Combinatorics |  | yes |
-| 13 | [`WrittenOnTheWallII.GraphConjecture372.conjecture372`](https://lefttosolve.com/p/WrittenOnTheWallII.GraphConjecture372.conjecture372) | Written on the Wall II - Conjecture 372 | open | Combinatorics |  | yes |
-| 14 | [`WrittenOnTheWallII.GraphConjecture372.conjecture372.variants.regularized`](https://lefttosolve.com/p/WrittenOnTheWallII.GraphConjecture372.conjecture372.variants.regularized) | Written on the Wall II - Conjecture 372 — regularized | open | Combinatorics |  | yes |
-| 15 | [`WrittenOnTheWallII.GraphConjecture372.conjecture372.variants.two_paths`](https://lefttosolve.com/p/WrittenOnTheWallII.GraphConjecture372.conjecture372.variants.two_paths) | Written on the Wall II - Conjecture 372 — two paths | open | Combinatorics |  | yes |
+| 13 | [`WrittenOnTheWallII.GraphConjecture372.conjecture372`](https://lefttosolve.com/p/WrittenOnTheWallII.GraphConjecture372.conjecture372) | Written on the Wall II - Conjecture 372 | known | Combinatorics |  | yes |
+| 14 | [`WrittenOnTheWallII.GraphConjecture372.conjecture372.variants.regularized`](https://lefttosolve.com/p/WrittenOnTheWallII.GraphConjecture372.conjecture372.variants.regularized) | Written on the Wall II - Conjecture 372 — regularized | known | Combinatorics |  | yes |
+| 15 | [`WrittenOnTheWallII.GraphConjecture372.conjecture372.variants.two_paths`](https://lefttosolve.com/p/WrittenOnTheWallII.GraphConjecture372.conjecture372.variants.two_paths) | Written on the Wall II - Conjecture 372 — two paths | known | Combinatorics |  | yes |
 | 16 | [`WrittenOnTheWallII.GraphConjecture4.conjecture4`](https://lefttosolve.com/p/WrittenOnTheWallII.GraphConjecture4.conjecture4) | Written on the Wall II - Conjecture 4 | known | Combinatorics |  | yes |
 | 17 | [`WrittenOnTheWallII.GraphConjecture40.conjecture40`](https://lefttosolve.com/p/WrittenOnTheWallII.GraphConjecture40.conjecture40) | Written on the Wall II - Conjecture 40 | open | Combinatorics |  |  |
 | 18 | [`WrittenOnTheWallII.GraphConjecture5.conjecture5`](https://lefttosolve.com/p/WrittenOnTheWallII.GraphConjecture5.conjecture5) | Written on the Wall II - Conjecture 5 | known | Combinatorics |  | yes |
 | 19 | [`WrittenOnTheWallII.GraphConjecture6.conjecture6`](https://lefttosolve.com/p/WrittenOnTheWallII.GraphConjecture6.conjecture6) | Written on the Wall II - Conjecture 6 | known | Combinatorics |  | yes |
-| 20 | [`WrittenOnTheWallII.GraphConjecture61.conjecture61`](https://lefttosolve.com/p/WrittenOnTheWallII.GraphConjecture61.conjecture61) | Written on the Wall II - Conjecture 61 | open | Combinatorics |  | yes |
-| 21 | [`WrittenOnTheWallII.GraphConjecture72.conjecture72`](https://lefttosolve.com/p/WrittenOnTheWallII.GraphConjecture72.conjecture72) | Written on the Wall II - Conjecture 72 | open | Combinatorics |  | yes |
-| 22 | [`WrittenOnTheWallII.GraphConjecture84.conjecture84`](https://lefttosolve.com/p/WrittenOnTheWallII.GraphConjecture84.conjecture84) | Written on the Wall II - Conjecture 84 | open | Combinatorics |  | yes |
+| 20 | [`WrittenOnTheWallII.GraphConjecture61.conjecture61`](https://lefttosolve.com/p/WrittenOnTheWallII.GraphConjecture61.conjecture61) | Written on the Wall II - Conjecture 61 | known | Combinatorics |  | yes |
+| 21 | [`WrittenOnTheWallII.GraphConjecture72.conjecture72`](https://lefttosolve.com/p/WrittenOnTheWallII.GraphConjecture72.conjecture72) | Written on the Wall II - Conjecture 72 | known | Combinatorics |  | yes |
+| 22 | [`WrittenOnTheWallII.GraphConjecture84.conjecture84`](https://lefttosolve.com/p/WrittenOnTheWallII.GraphConjecture84.conjecture84) | Written on the Wall II - Conjecture 84 | known | Combinatorics |  | yes |
 | 23 | [`WrittenOnTheWallII.GraphConjecture91.conjecture91`](https://lefttosolve.com/p/WrittenOnTheWallII.GraphConjecture91.conjecture91) | Written on the Wall II - Conjecture 91 | known | Combinatorics |  | yes |
-| 24 | [`WrittenOnTheWallII.GraphConjecture96.conjecture96`](https://lefttosolve.com/p/WrittenOnTheWallII.GraphConjecture96.conjecture96) | Written on the Wall II - Conjecture 96 | open | Combinatorics |  | yes |
+| 24 | [`WrittenOnTheWallII.GraphConjecture96.conjecture96`](https://lefttosolve.com/p/WrittenOnTheWallII.GraphConjecture96.conjecture96) | Written on the Wall II - Conjecture 96 | known | Combinatorics |  | yes |
 | 25 | [`WrittenOnTheWallII.Test.C6_cvetkovic`](https://lefttosolve.com/p/WrittenOnTheWallII.Test.C6_cvetkovic) | Testing Graph Invariants — C6 cvetkovic | warmup | Combinatorics |  | yes |
 | 26 | [`WrittenOnTheWallII.Test.C6_girth`](https://lefttosolve.com/p/WrittenOnTheWallII.Test.C6_girth) | Testing Graph Invariants — C6 girth | warmup | Combinatorics |  | yes |
 | 27 | [`WrittenOnTheWallII.Test.K4_cvetkovic`](https://lefttosolve.com/p/WrittenOnTheWallII.Test.K4_cvetkovic) | Testing Graph Invariants — K4 cvetkovic | warmup | Combinatorics |  | yes |

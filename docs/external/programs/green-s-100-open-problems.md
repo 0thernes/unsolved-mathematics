@@ -14,27 +14,27 @@
 
 [Program page](https://lefttosolve.com/programs/Green%27s%20100%20Open%20Problems) · Ben Green's list of 100 open problems in additive combinatorics and related areas.
 
-Targets 285 · open 128 · solved by kind (site claim): `open: 9, known: 112, warmup: 1` · kinds open/known/warmup/unformalized/other = 128/156/1/0/0 · snapshot `7cb07abf0cea37cb` (`2026-11-27T17:43:57Z`).
+Targets 284 · open 112 · solved by kind (site claim): `known: 156` · kinds open/known/warmup/unformalized/other = 112/172/0/0/0 · snapshot `cbdc486bb598c36e` (`2026-12-03T09:27:51Z`).
 
 Back to [all programs](../PROGRAMS.md).
 
 | # | Item id | Title | Kind | Fields | Prize | Site-solved flag |
 |---:|---|---|---|---|---|---|
-| 1 | [`Green1.green_1`](https://lefttosolve.com/p/Green1.green_1) | Ben Green's Open Problem 1 | known | Combinatorics, Number Theory |  |  |
+| 1 | [`Green1.green_1`](https://lefttosolve.com/p/Green1.green_1) | Ben Green's Open Problem 1 | known | Combinatorics, Number Theory |  | yes |
 | 2 | [`Green100.green_100.parts.i`](https://lefttosolve.com/p/Green100.green_100.parts.i) | Ben Green's Open Problem 100 — i | known | Group Theory |  | yes |
-| 3 | [`Green100.green_100.parts.ii`](https://lefttosolve.com/p/Green100.green_100.parts.ii) | Ben Green's Open Problem 100 — ii | known | Functional Analysis, Group Theory |  |  |
+| 3 | [`Green100.green_100.parts.ii`](https://lefttosolve.com/p/Green100.green_100.parts.ii) | Ben Green's Open Problem 100 — ii | known | Functional Analysis, Group Theory |  | yes |
 | 4 | [`Green100.green_100.variants.helfgott_juschenko`](https://lefttosolve.com/p/Green100.green_100.variants.helfgott_juschenko) | Helfgott and Juschenko. | known | Group Theory, Number Theory |  | yes |
 | 5 | [`Green100.green_100.variants.higman_isHyperlinear`](https://lefttosolve.com/p/Green100.green_100.variants.higman_isHyperlinear) | Ben Green's Open Problem 100 — higman isHyperlinear | open | Functional Analysis, Group Theory |  |  |
 | 6 | [`Green100.green_100.variants.higman_isSofic`](https://lefttosolve.com/p/Green100.green_100.variants.higman_isSofic) | Ben Green's Open Problem 100 — higman isSofic | open | Group Theory |  |  |
-| 7 | [`Green100.green_100.variants.operator_norm`](https://lefttosolve.com/p/Green100.green_100.variants.operator_norm) | Ben Green's Open Problem 100 — operator norm | known | Functional Analysis, Group Theory |  |  |
+| 7 | [`Green100.green_100.variants.operator_norm`](https://lefttosolve.com/p/Green100.green_100.variants.operator_norm) | Ben Green's Open Problem 100 — operator norm | known | Functional Analysis, Group Theory |  | yes |
 | 8 | [`Green100.green_100.variants.residuallyFinite_isSofic`](https://lefttosolve.com/p/Green100.green_100.variants.residuallyFinite_isSofic) | Ben Green's Open Problem 100 — residuallyFinite isSofic | known | Group Theory |  | yes |
 | 9 | [`Green100.green_100.variants.sofic_isHyperlinear`](https://lefttosolve.com/p/Green100.green_100.variants.sofic_isHyperlinear) | Ben Green's Open Problem 100 — sofic isHyperlinear | known | Functional Analysis, Group Theory |  | yes |
 | 10 | [`Green12.green_12`](https://lefttosolve.com/p/Green12.green_12) | Green's Open Problem 12 | open | Combinatorics, Number Theory |  |  |
 | 11 | [`Green14.W_3_10`](https://lefttosolve.com/p/Green14.W_3_10) | Ben Green's Open Problem 14 — W 3 10 | known | Combinatorics, Number Theory |  | yes |
 | 12 | [`Green14.W_3_11`](https://lefttosolve.com/p/Green14.W_3_11) | Ben Green's Open Problem 14 — W 3 11 | known | Combinatorics, Number Theory |  | yes |
 | 13 | [`Green14.W_3_12`](https://lefttosolve.com/p/Green14.W_3_12) | Ben Green's Open Problem 14 — W 3 12 | known | Combinatorics, Number Theory |  | yes |
-| 14 | [`Green14.W_3_13`](https://lefttosolve.com/p/Green14.W_3_13) | Ben Green's Open Problem 14 — W 3 13 | known | Combinatorics, Number Theory |  |  |
-| 15 | [`Green14.W_3_14`](https://lefttosolve.com/p/Green14.W_3_14) | Ben Green's Open Problem 14 — W 3 14 | known | Combinatorics, Number Theory |  |  |
+| 14 | [`Green14.W_3_13`](https://lefttosolve.com/p/Green14.W_3_13) | Ben Green's Open Problem 14 — W 3 13 | known | Combinatorics, Number Theory |  | yes |
+| 15 | [`Green14.W_3_14`](https://lefttosolve.com/p/Green14.W_3_14) | Ben Green's Open Problem 14 — W 3 14 | known | Combinatorics, Number Theory |  | yes |
 | 16 | [`Green14.W_3_15`](https://lefttosolve.com/p/Green14.W_3_15) | Ben Green's Open Problem 14 — W 3 15 | known | Combinatorics, Number Theory |  |  |
 | 17 | [`Green14.W_3_16`](https://lefttosolve.com/p/Green14.W_3_16) | Ben Green's Open Problem 14 — W 3 16 | known | Combinatorics, Number Theory |  |  |
 | 18 | [`Green14.W_3_17`](https://lefttosolve.com/p/Green14.W_3_17) | Ben Green's Open Problem 14 — W 3 17 | known | Combinatorics, Number Theory |  |  |
@@ -83,12 +83,12 @@ Back to [all programs](../PROGRAMS.md).
 | 61 | [`Green14.green_14_quadratic`](https://lefttosolve.com/p/Green14.green_14_quadratic) | Ben Green's Open Problem 14 — green 14 quadratic | known | Combinatorics, Number Theory |  | yes |
 | 62 | [`Green14.green_14_upper_bound_kelley_meka`](https://lefttosolve.com/p/Green14.green_14_upper_bound_kelley_meka) | Ben Green's Open Problem 14 — green 14 upper bound kelley meka | known | Combinatorics, Number Theory |  | yes |
 | 63 | [`Green14.green_14_upper_bound_schoen`](https://lefttosolve.com/p/Green14.green_14_upper_bound_schoen) | Ben Green's Open Problem 14 — green 14 upper bound schoen | known | Combinatorics, Number Theory |  | yes |
-| 64 | [`Green14.green_14_variant_2r2`](https://lefttosolve.com/p/Green14.green_14_variant_2r2) | Ben Green's Open Problem 14 — green 14 variant 2r2 | open | Combinatorics, Number Theory |  |  |
-| 65 | [`Green15.green_15`](https://lefttosolve.com/p/Green15.green_15) | Green's Open Problem 15 — green 15 | open | Combinatorics, Number Theory |  | yes |
+| 64 | [`Green14.green_14_variant_2r2`](https://lefttosolve.com/p/Green14.green_14_variant_2r2) | Ben Green's Open Problem 14 — green 14 variant 2r2 | known | Combinatorics, Number Theory |  | yes |
+| 65 | [`Green15.green_15`](https://lefttosolve.com/p/Green15.green_15) | Green's Open Problem 15 — green 15 | known | Combinatorics, Number Theory |  | yes |
 | 66 | [`Green15.green_15_ap4`](https://lefttosolve.com/p/Green15.green_15_ap4) | Green's Open Problem 15 — green 15 ap4 | known | Combinatorics, Number Theory |  | yes |
 | 67 | [`Green16.green_16`](https://lefttosolve.com/p/Green16.green_16) | Ben Green's Open Problem 16 — green 16 | open | Combinatorics, Number Theory |  |  |
 | 68 | [`Green16.green_16_lower_bound`](https://lefttosolve.com/p/Green16.green_16_lower_bound) | Ben Green's Open Problem 16 — green 16 lower bound | known | Combinatorics, Number Theory |  | yes |
-| 69 | [`Green16.green_16_upper_bound`](https://lefttosolve.com/p/Green16.green_16_upper_bound) | Ben Green's Open Problem 16 — green 16 upper bound | known | Combinatorics, Number Theory |  |  |
+| 69 | [`Green16.green_16_upper_bound`](https://lefttosolve.com/p/Green16.green_16_upper_bound) | Ben Green's Open Problem 16 — green 16 upper bound | known | Combinatorics, Number Theory |  | yes |
 | 70 | [`Green16.zhao_question`](https://lefttosolve.com/p/Green16.zhao_question) | Ben Green's Open Problem 16 — zhao question | open | Combinatorics, Number Theory |  |  |
 | 71 | [`Green17.green_17.parts.i`](https://lefttosolve.com/p/Green17.green_17.parts.i) | Ben Green's Open Problem 17 — i | open | Combinatorics, Number Theory |  |  |
 | 72 | [`Green17.green_17.parts.ii`](https://lefttosolve.com/p/Green17.green_17.parts.ii) | Ben Green's Open Problem 17 — ii | open | Combinatorics, Number Theory |  |  |
@@ -97,9 +97,9 @@ Back to [all programs](../PROGRAMS.md).
 | 75 | [`Green17.green_17.variants.symmetric`](https://lefttosolve.com/p/Green17.green_17.variants.symmetric) | Hązła | known | Combinatorics, Number Theory |  | yes |
 | 76 | [`Green18.green_18`](https://lefttosolve.com/p/Green18.green_18) | Ben Green's Open Problem 18 | open | Combinatorics, Group Theory, Number Theory |  |  |
 | 77 | [`Green18.green_18.bmz_corners`](https://lefttosolve.com/p/Green18.green_18.bmz_corners) | Ben Green's Open Problem 18 — bmz corners | known | Combinatorics, Group Theory, Number Theory |  | yes |
-| 78 | [`Green19.green_19`](https://lefttosolve.com/p/Green19.green_19) | Ben Green's Open Problem 19 | known | Combinatorics, Number Theory |  |  |
+| 78 | [`Green19.green_19`](https://lefttosolve.com/p/Green19.green_19) | Ben Green's Open Problem 19 | known | Combinatorics, Number Theory |  | yes |
 | 79 | [`Green2.green_2`](https://lefttosolve.com/p/Green2.green_2) | Ben Green's Open Problem 2 — green 2 | open | Number Theory |  |  |
-| 80 | [`Green2.green_2_lower_bound_sanders`](https://lefttosolve.com/p/Green2.green_2_lower_bound_sanders) | Ben Green's Open Problem 2 — green 2 lower bound sanders | known | Number Theory |  |  |
+| 80 | [`Green2.green_2_lower_bound_sanders`](https://lefttosolve.com/p/Green2.green_2_lower_bound_sanders) | Ben Green's Open Problem 2 — green 2 lower bound sanders | known | Number Theory |  | yes |
 | 81 | [`Green2.green_2_upper_bound_choi`](https://lefttosolve.com/p/Green2.green_2_upper_bound_choi) | Ben Green's Open Problem 2 — green 2 upper bound choi | known | Number Theory |  | yes |
 | 82 | [`Green2.green_2_upper_bound_erdos`](https://lefttosolve.com/p/Green2.green_2_upper_bound_erdos) | Ben Green's Open Problem 2 — green 2 upper bound erdos | known | Number Theory |  | yes |
 | 83 | [`Green2.green_2_upper_bound_ruzsa`](https://lefttosolve.com/p/Green2.green_2_upper_bound_ruzsa) | Ben Green's Open Problem 2 — green 2 upper bound ruzsa | known | Number Theory |  | yes |
@@ -108,8 +108,8 @@ Back to [all programs](../PROGRAMS.md).
 | 86 | [`Green21.green_21.variants.fox_kleitman_modular`](https://lefttosolve.com/p/Green21.green_21.variants.fox_kleitman_modular) | Ben Green's Open Problem 21 — fox kleitman modular | open | Combinatorics, Number Theory |  |  |
 | 87 | [`Green21.green_21.variants.fox_kleitman_sharp`](https://lefttosolve.com/p/Green21.green_21.variants.fox_kleitman_sharp) | Ben Green's Open Problem 21 — fox kleitman sharp | open | Combinatorics, Number Theory |  |  |
 | 88 | [`Green21.green_21.variants.milicevic`](https://lefttosolve.com/p/Green21.green_21.variants.milicevic) | Ben Green's Open Problem 21 — milicevic | open | Combinatorics, Number Theory |  |  |
-| 89 | [`Green22.green_22`](https://lefttosolve.com/p/Green22.green_22) | Green's Open Problem 22 | open | Combinatorics, Number Theory |  |  |
-| 90 | [`Green22.green_22.variants.green_sawhney_bound`](https://lefttosolve.com/p/Green22.green_22.variants.green_sawhney_bound) | Green's Open Problem 22 — green sawhney bound | known | Combinatorics, Number Theory |  |  |
+| 89 | [`Green22.green_22`](https://lefttosolve.com/p/Green22.green_22) | Green's Open Problem 22 | known | Combinatorics, Number Theory |  | yes |
+| 90 | [`Green22.green_22.variants.green_sawhney_bound`](https://lefttosolve.com/p/Green22.green_22.variants.green_sawhney_bound) | Green's Open Problem 22 — green sawhney bound | known | Combinatorics, Number Theory |  | yes |
 | 91 | [`Green22.green_22.variants.lower_nine`](https://lefttosolve.com/p/Green22.green_22.variants.lower_nine) | Green's Open Problem 22 — lower nine | known | Combinatorics, Number Theory |  | yes |
 | 92 | [`Green22.green_22.variants.moreira_infinite`](https://lefttosolve.com/p/Green22.green_22.variants.moreira_infinite) | Green's Open Problem 22 — moreira infinite | known | Combinatorics, Number Theory |  | yes |
 | 93 | [`Green23.green_23`](https://lefttosolve.com/p/Green23.green_23) | Green's Open Problem 23 | known | Combinatorics, Number Theory |  |  |
@@ -119,7 +119,7 @@ Back to [all programs](../PROGRAMS.md).
 | 97 | [`Green24.variants.upper_HL`](https://lefttosolve.com/p/Green24.variants.upper_HL) | Green's Open Problem 24 — upper HL | known | Combinatorics, Number Theory |  | yes |
 | 98 | [`Green25.green_25`](https://lefttosolve.com/p/Green25.green_25) | Green's Open Problem 25 | open | Combinatorics, Number Theory |  |  |
 | 99 | [`Green25.green_25.lower`](https://lefttosolve.com/p/Green25.green_25.lower) | Green's Open Problem 25 — lower | open | Combinatorics, Number Theory |  |  |
-| 100 | [`Green25.green_25.upper`](https://lefttosolve.com/p/Green25.green_25.upper) | Green's Open Problem 25 — upper | open | Combinatorics, Number Theory |  |  |
+| 100 | [`Green25.green_25.upper`](https://lefttosolve.com/p/Green25.green_25.upper) | Green's Open Problem 25 — upper | known | Combinatorics, Number Theory |  | yes |
 | 101 | [`Green25.green_25.variants.lower_ess89`](https://lefttosolve.com/p/Green25.green_25.variants.lower_ess89) | Green's Open Problem 25 — lower ess89 | known | Combinatorics, Number Theory |  | yes |
 | 102 | [`Green25.green_25.variants.upper_ess89`](https://lefttosolve.com/p/Green25.green_25.variants.upper_ess89) | Green's Open Problem 25 — upper ess89 | known | Combinatorics, Number Theory |  | yes |
 | 103 | [`Green26.green_26`](https://lefttosolve.com/p/Green26.green_26) | Green's Open Problem 26 — green 26 | known | Combinatorics, Linear Algebra, Number Theory |  | yes |
@@ -138,14 +138,14 @@ Back to [all programs](../PROGRAMS.md).
 | 116 | [`Green29.green_29.variant`](https://lefttosolve.com/p/Green29.green_29.variant) | Ben Green's Open Problem 29 — variant | known | Group Theory |  | yes |
 | 117 | [`Green3.green_3`](https://lefttosolve.com/p/Green3.green_3) | Ben Green's Open Problem 3 | known | Number Theory |  | yes |
 | 118 | [`Green31.green_31.lower`](https://lefttosolve.com/p/Green31.green_31.lower) | Ben Green's Open Problem 31 — lower | open | Combinatorics, Number Theory |  |  |
-| 119 | [`Green31.green_31.upper`](https://lefttosolve.com/p/Green31.green_31.upper) | Ben Green's Open Problem 31 — upper | open | Combinatorics, Number Theory |  | yes |
+| 119 | [`Green31.green_31.upper`](https://lefttosolve.com/p/Green31.green_31.upper) | Ben Green's Open Problem 31 — upper | known | Combinatorics, Number Theory |  | yes |
 | 120 | [`Green31.green_31.variants.abelian`](https://lefttosolve.com/p/Green31.green_31.variants.abelian) | Ben Green's Open Problem 31 — abelian | open | Combinatorics, Number Theory |  |  |
 | 121 | [`Green31.green_31.variants.lower_eventually`](https://lefttosolve.com/p/Green31.green_31.variants.lower_eventually) | Ben Green's Open Problem 31 — lower eventually | open | Combinatorics, Number Theory |  |  |
 | 122 | [`Green31.green_31.variants.sidon_01n`](https://lefttosolve.com/p/Green31.green_31.variants.sidon_01n) | Ben Green's Open Problem 31 — sidon 01n | open | Combinatorics, Number Theory |  |  |
-| 123 | [`Green31.green_31.variants.sidon_01n_clz01`](https://lefttosolve.com/p/Green31.green_31.variants.sidon_01n_clz01) | Ben Green's Open Problem 31 — sidon 01n clz01 | known | Combinatorics, Number Theory |  |  |
+| 123 | [`Green31.green_31.variants.sidon_01n_clz01`](https://lefttosolve.com/p/Green31.green_31.variants.sidon_01n_clz01) | Ben Green's Open Problem 31 — sidon 01n clz01 | known | Combinatorics, Number Theory |  | yes |
 | 124 | [`Green31.green_31.variants.upper_bfr23`](https://lefttosolve.com/p/Green31.green_31.variants.upper_bfr23) | Ben Green's Open Problem 31 — upper bfr23 | known | Combinatorics, Number Theory |  | yes |
 | 125 | [`Green31.green_31.variants.upper_cho25`](https://lefttosolve.com/p/Green31.green_31.variants.upper_cho25) | Ben Green's Open Problem 31 — upper cho25 | known | Combinatorics, Number Theory |  | yes |
-| 126 | [`Green31.green_31.variants.upper_eventually`](https://lefttosolve.com/p/Green31.green_31.variants.upper_eventually) | Ben Green's Open Problem 31 — upper eventually | open | Combinatorics, Number Theory |  | yes |
+| 126 | [`Green31.green_31.variants.upper_eventually`](https://lefttosolve.com/p/Green31.green_31.variants.upper_eventually) | Ben Green's Open Problem 31 — upper eventually | known | Combinatorics, Number Theory |  | yes |
 | 127 | [`Green31.green_31.variants.upper_hz26`](https://lefttosolve.com/p/Green31.green_31.variants.upper_hz26) | Ben Green's Open Problem 31 — upper hz26 | known | Combinatorics, Number Theory |  | yes |
 | 128 | [`Green31.green_31.variants.upper_li69`](https://lefttosolve.com/p/Green31.green_31.variants.upper_li69) | Ben Green's Open Problem 31 — upper li69 | known | Combinatorics, Number Theory |  | yes |
 | 129 | [`Green31.green_31.variants.zmod_p`](https://lefttosolve.com/p/Green31.green_31.variants.zmod_p) | Ben Green's Open Problem 31 — zmod p | open | Combinatorics, Number Theory |  |  |
@@ -156,11 +156,11 @@ Back to [all programs](../PROGRAMS.md).
 | 134 | [`Green32.green_32.variants.sh20_sqrt`](https://lefttosolve.com/p/Green32.green_32.variants.sh20_sqrt) | Green's Open Problem 32 — sh20 sqrt | known | Combinatorics, Number Theory |  | yes |
 | 135 | [`Green32.green_32.variants.szemeredi_regime`](https://lefttosolve.com/p/Green32.green_32.variants.szemeredi_regime) | Green's Open Problem 32 — szemeredi regime | known | Combinatorics, Number Theory |  | yes |
 | 136 | [`Green33.green_33`](https://lefttosolve.com/p/Green33.green_33) | Ben Green's Open Problem 33 | open | Combinatorics, Number Theory |  |  |
-| 137 | [`Green35.green_35.lower`](https://lefttosolve.com/p/Green35.green_35.lower) | Ben Green's Open Problem 35 — lower | open | Harmonic Analysis, Measure & Integration, Real Functions |  | yes |
+| 137 | [`Green35.green_35.lower`](https://lefttosolve.com/p/Green35.green_35.lower) | Ben Green's Open Problem 35 — lower | known | Harmonic Analysis, Measure & Integration, Real Functions |  | yes |
 | 138 | [`Green35.green_35.upper`](https://lefttosolve.com/p/Green35.green_35.upper) | Ben Green's Open Problem 35 — upper | known | Harmonic Analysis, Measure & Integration, Real Functions |  | yes |
 | 139 | [`Green35.variants.c_2_lower`](https://lefttosolve.com/p/Green35.variants.c_2_lower) | Ben Green's Open Problem 35 — c 2 lower | known | Harmonic Analysis, Measure & Integration, Real Functions |  | yes |
 | 140 | [`Green35.variants.c_inf_lower`](https://lefttosolve.com/p/Green35.variants.c_inf_lower) | Ben Green's Open Problem 35 — c inf lower | known | Harmonic Analysis, Measure & Integration, Real Functions |  | yes |
-| 141 | [`Green35.variants.c_inf_lower_young`](https://lefttosolve.com/p/Green35.variants.c_inf_lower_young) | Ben Green's Open Problem 35 — c inf lower young | warmup | Harmonic Analysis, Measure & Integration, Real Functions |  | yes |
+| 141 | [`Green35.variants.c_inf_lower_young`](https://lefttosolve.com/p/Green35.variants.c_inf_lower_young) | Ben Green's Open Problem 35 — c inf lower young | known | Harmonic Analysis, Measure & Integration, Real Functions |  | yes |
 | 142 | [`Green35.variants.c_inf_upper`](https://lefttosolve.com/p/Green35.variants.c_inf_upper) | Ben Green's Open Problem 35 — c inf upper | known | Harmonic Analysis, Measure & Integration, Real Functions |  | yes |
 | 143 | [`Green35.variants.c_inf_upper_ae25`](https://lefttosolve.com/p/Green35.variants.c_inf_upper_ae25) | Ben Green's Open Problem 35 — c inf upper ae25 | known | Harmonic Analysis, Measure & Integration, Real Functions |  | yes |
 | 144 | [`Green35.variants.c_inf_upper_ggtw25`](https://lefttosolve.com/p/Green35.variants.c_inf_upper_ggtw25) | Ben Green's Open Problem 35 — c inf upper ggtw25 | known | Harmonic Analysis, Measure & Integration, Real Functions |  | yes |
@@ -176,19 +176,19 @@ Back to [all programs](../PROGRAMS.md).
 | 154 | [`Green38.green_38.variants.best_upper`](https://lefttosolve.com/p/Green38.green_38.variants.best_upper) | Green's Open Problem 38 — best upper | known | Combinatorics, Number Theory |  | yes |
 | 155 | [`Green38.green_38.variants.lower_itty_rosin_carstensen_reichman`](https://lefttosolve.com/p/Green38.green_38.variants.lower_itty_rosin_carstensen_reichman) | Green's Open Problem 38 — lower itty rosin carstensen reichman | known | Combinatorics, Number Theory |  | yes |
 | 156 | [`Green39.green_39`](https://lefttosolve.com/p/Green39.green_39) | Green's Open Problem 39 | open | Combinatorics, Probability |  |  |
-| 157 | [`Green39.green_39.variant_101`](https://lefttosolve.com/p/Green39.green_39.variant_101) | Green's Open Problem 39 — variant 101 | open | Combinatorics, Probability |  |  |
+| 157 | [`Green39.green_39.variant_101`](https://lefttosolve.com/p/Green39.green_39.variant_101) | Green's Open Problem 39 — variant 101 | known | Combinatorics, Probability |  | yes |
 | 158 | [`Green39.green_39.variant_theta`](https://lefttosolve.com/p/Green39.green_39.variant_theta) | Green's Open Problem 39 — variant theta | open | Combinatorics, Probability |  |  |
 | 159 | [`Green4.green_4`](https://lefttosolve.com/p/Green4.green_4) | Ben Green's Open Problem 4 — green 4 | open | Group Theory |  |  |
-| 160 | [`Green4.large_green_4`](https://lefttosolve.com/p/Green4.large_green_4) | Ben Green's Open Problem 4 — large green 4 | known | Group Theory |  |  |
+| 160 | [`Green4.large_green_4`](https://lefttosolve.com/p/Green4.large_green_4) | Ben Green's Open Problem 4 — large green 4 | known | Group Theory |  | yes |
 | 161 | [`Green40.green_40`](https://lefttosolve.com/p/Green40.green_40) | Ben Green's Open Problem 40 | open | Combinatorics, Information & Communication |  |  |
 | 162 | [`Green40.green_40.f_eq_one_for_all`](https://lefttosolve.com/p/Green40.green_40.f_eq_one_for_all) | Ben Green's Open Problem 40 — f eq one for all | open | Combinatorics, Information & Communication |  |  |
-| 163 | [`Green40.green_40.f_two_eq_one`](https://lefttosolve.com/p/Green40.green_40.f_two_eq_one) | Ben Green's Open Problem 40 — f two eq one | open | Combinatorics, Information & Communication |  | yes |
+| 163 | [`Green40.green_40.f_two_eq_one`](https://lefttosolve.com/p/Green40.green_40.f_two_eq_one) | Ben Green's Open Problem 40 — f two eq one | known | Combinatorics, Information & Communication |  | yes |
 | 164 | [`Green40.green_40.upper_bound_f_two`](https://lefttosolve.com/p/Green40.green_40.upper_bound_f_two) | Ben Green's Open Problem 40 — upper bound f two | known | Combinatorics, Information & Communication |  | yes |
 | 165 | [`Green40.green_40.variants.all_n`](https://lefttosolve.com/p/Green40.green_40.variants.all_n) | Ben Green's Open Problem 40 — all n | open | Combinatorics, Information & Communication |  |  |
 | 166 | [`Green40.green_40.variants.arbitrary_subsets`](https://lefttosolve.com/p/Green40.green_40.variants.arbitrary_subsets) | Ben Green's Open Problem 40 — arbitrary subsets | open | Combinatorics, Information & Communication |  |  |
 | 167 | [`Green40.green_40.variants.arbitrary_subsets_sanity_f_tilde_two`](https://lefttosolve.com/p/Green40.green_40.variants.arbitrary_subsets_sanity_f_tilde_two) | Ben Green's Open Problem 40 — arbitrary subsets sanity f tilde two | known | Combinatorics, Information & Communication |  | yes |
 | 168 | [`Green41.green_41`](https://lefttosolve.com/p/Green41.green_41) | Ben Green's Open Problem 41 — green 41 | open | Convex & Discrete Geometry, Geometry |  |  |
-| 169 | [`Green41.green_41.variants.double_exponential_bound`](https://lefttosolve.com/p/Green41.green_41.variants.double_exponential_bound) | Ben Green's Open Problem 41 — double exponential bound | open | Convex & Discrete Geometry, Geometry |  | yes |
+| 169 | [`Green41.green_41.variants.double_exponential_bound`](https://lefttosolve.com/p/Green41.green_41.variants.double_exponential_bound) | Ben Green's Open Problem 41 — double exponential bound | known | Convex & Discrete Geometry, Geometry |  | yes |
 | 170 | [`Green41.green_41.variants.kravitz_leng`](https://lefttosolve.com/p/Green41.green_41.variants.kravitz_leng) | Ben Green's Open Problem 41 — kravitz leng | known | Convex & Discrete Geometry, Geometry |  | yes |
 | 171 | [`Green41.green_41.variants.polynomial_bound`](https://lefttosolve.com/p/Green41.green_41.variants.polynomial_bound) | Ben Green's Open Problem 41 — polynomial bound | open | Convex & Discrete Geometry, Geometry |  |  |
 | 172 | [`Green41.minCopies_set_nonempty`](https://lefttosolve.com/p/Green41.minCopies_set_nonempty) | Ben Green's Open Problem 41 — minCopies set nonempty | known | Convex & Discrete Geometry, Geometry |  | yes |
@@ -199,13 +199,13 @@ Back to [all programs](../PROGRAMS.md).
 | 177 | [`Green43.green_43.variants.general_exponent_lt_half`](https://lefttosolve.com/p/Green43.green_43.variants.general_exponent_lt_half) | Ben Green's Open Problem 43 — general exponent lt half | known | Combinatorics, Number Theory |  | yes |
 | 178 | [`Green43.green_43.variants.range_N051_N052`](https://lefttosolve.com/p/Green43.green_43.variants.range_N051_N052) | Ben Green's Open Problem 43 — range N051 N052 | open | Combinatorics, Number Theory |  |  |
 | 179 | [`Green43.green_43.variants.range_N051_N052_linear`](https://lefttosolve.com/p/Green43.green_43.variants.range_N051_N052_linear) | Ben Green's Open Problem 43 — range N051 N052 linear | open | Combinatorics, Number Theory |  |  |
-| 180 | [`Green44.green_44`](https://lefttosolve.com/p/Green44.green_44) | Green's Open Problem 44 | open | Number Theory |  | yes |
+| 180 | [`Green44.green_44`](https://lefttosolve.com/p/Green44.green_44) | Green's Open Problem 44 | open | Number Theory |  |  |
 | 181 | [`Green44.green_44.variants.less_than_sqrt`](https://lefttosolve.com/p/Green44.green_44.variants.less_than_sqrt) | Green's Open Problem 44 — less than sqrt | known | Number Theory |  | yes |
 | 182 | [`Green45.green_45`](https://lefttosolve.com/p/Green45.green_45) | Ben Green's Open Problem 45 | open | Number Theory |  |  |
 | 183 | [`Green46.green_46.improve_lower`](https://lefttosolve.com/p/Green46.green_46.improve_lower) | Ben Green's Open Problem 46 — improve lower | open | Number Theory |  |  |
 | 184 | [`Green46.green_46.improve_upper_conjectured`](https://lefttosolve.com/p/Green46.green_46.improve_upper_conjectured) | Ben Green's Open Problem 46 — improve upper conjectured | open | Number Theory |  |  |
-| 185 | [`Green46.green_46.variants.lower`](https://lefttosolve.com/p/Green46.green_46.variants.lower) | Ben Green's Open Problem 46 — lower | known | Number Theory |  |  |
-| 186 | [`Green46.green_46.variants.upper`](https://lefttosolve.com/p/Green46.green_46.variants.upper) | Ben Green's Open Problem 46 — upper | known | Number Theory |  |  |
+| 185 | [`Green46.green_46.variants.lower`](https://lefttosolve.com/p/Green46.green_46.variants.lower) | Ben Green's Open Problem 46 — lower | known | Number Theory |  | yes |
+| 186 | [`Green46.green_46.variants.upper`](https://lefttosolve.com/p/Green46.green_46.variants.upper) | Ben Green's Open Problem 46 — upper | known | Number Theory |  | yes |
 | 187 | [`Green47.green_47.variants.finite_exceptions`](https://lefttosolve.com/p/Green47.green_47.variants.finite_exceptions) | Green's Open Problem 47 — finite exceptions | open | Number Theory |  |  |
 | 188 | [`Green49.green_49`](https://lefttosolve.com/p/Green49.green_49) | Green's Open Problem 49 | known | Combinatorics, Number Theory |  | yes |
 | 189 | [`Green5.green_5`](https://lefttosolve.com/p/Green5.green_5) | Ben Green's Open Problem 5 | open | Combinatorics, Group Theory |  |  |
@@ -215,14 +215,14 @@ Back to [all programs](../PROGRAMS.md).
 | 193 | [`Green50.green_50`](https://lefttosolve.com/p/Green50.green_50) | Ben Green's Open Problem 50 | open | Combinatorics, Number Theory |  |  |
 | 194 | [`Green51.green_51`](https://lefttosolve.com/p/Green51.green_51) | Green's Open Problem 51 | open | Combinatorics, Number Theory |  |  |
 | 195 | [`Green51.green_51.lower`](https://lefttosolve.com/p/Green51.green_51.lower) | Green's Open Problem 51 — lower | known | Combinatorics, Number Theory |  | yes |
-| 196 | [`Green51.green_51.lower_ap`](https://lefttosolve.com/p/Green51.green_51.lower_ap) | Green's Open Problem 51 — lower ap | known | Combinatorics, Number Theory |  |  |
-| 197 | [`Green51.green_51.one_half`](https://lefttosolve.com/p/Green51.green_51.one_half) | Green's Open Problem 51 — one half | open | Combinatorics, Number Theory |  | yes |
+| 196 | [`Green51.green_51.lower_ap`](https://lefttosolve.com/p/Green51.green_51.lower_ap) | Green's Open Problem 51 — lower ap | known | Combinatorics, Number Theory |  | yes |
+| 197 | [`Green51.green_51.one_half`](https://lefttosolve.com/p/Green51.green_51.one_half) | Green's Open Problem 51 — one half | known | Combinatorics, Number Theory |  | yes |
 | 198 | [`Green51.green_51.upper`](https://lefttosolve.com/p/Green51.green_51.upper) | Green's Open Problem 51 — upper | known | Combinatorics, Number Theory |  | yes |
-| 199 | [`Green51.green_51.upper_ap`](https://lefttosolve.com/p/Green51.green_51.upper_ap) | Green's Open Problem 51 — upper ap | known | Combinatorics, Number Theory |  |  |
+| 199 | [`Green51.green_51.upper_ap`](https://lefttosolve.com/p/Green51.green_51.upper_ap) | Green's Open Problem 51 — upper ap | known | Combinatorics, Number Theory |  | yes |
 | 200 | [`Green52.green_52`](https://lefttosolve.com/p/Green52.green_52) | Green's Open Problem 52 | open | Combinatorics, Number Theory |  |  |
 | 201 | [`Green53.green_53`](https://lefttosolve.com/p/Green53.green_53) | Green's Open Problem 53 | open | Combinatorics, Number Theory |  |  |
-| 202 | [`Green54.green_54`](https://lefttosolve.com/p/Green54.green_54) | Ben Green's Open Problem 54 — green 54 | known | Convex & Discrete Geometry, Functional Analysis, Probability |  |  |
-| 203 | [`Green54.green_54_known_case`](https://lefttosolve.com/p/Green54.green_54_known_case) | Ben Green's Open Problem 54 — green 54 known case | known | Convex & Discrete Geometry, Functional Analysis, Probability |  |  |
+| 202 | [`Green54.green_54`](https://lefttosolve.com/p/Green54.green_54) | Ben Green's Open Problem 54 — green 54 | known | Convex & Discrete Geometry, Functional Analysis, Probability |  | yes |
+| 203 | [`Green54.green_54_known_case`](https://lefttosolve.com/p/Green54.green_54_known_case) | Ben Green's Open Problem 54 — green 54 known case | known | Convex & Discrete Geometry, Functional Analysis, Probability |  | yes |
 | 204 | [`Green55.green_55`](https://lefttosolve.com/p/Green55.green_55) | Ben Green's Open Problem 55 | open | Combinatorics, Number Theory |  |  |
 | 205 | [`Green58.green_58`](https://lefttosolve.com/p/Green58.green_58) | Ben Green's Open Problem 58 | open | Combinatorics, Number Theory |  |  |
 | 206 | [`Green59.green_59`](https://lefttosolve.com/p/Green59.green_59) | Ben Green's Open Problem 59 | open | Number Theory |  |  |
@@ -230,78 +230,77 @@ Back to [all programs](../PROGRAMS.md).
 | 208 | [`Green60.green_60`](https://lefttosolve.com/p/Green60.green_60) | Ben Green's Open Problem 60 | open | Number Theory |  |  |
 | 209 | [`Green61.green_61`](https://lefttosolve.com/p/Green61.green_61) | Ben Green's Open Problem 61 | open | Number Theory |  |  |
 | 210 | [`Green62.green_62`](https://lefttosolve.com/p/Green62.green_62) | Ben Green's Open Problem 62 | open | Number Theory |  |  |
-| 211 | [`Green64.green_64`](https://lefttosolve.com/p/Green64.green_64) | Green's Open Problem 64 | open | Number Theory |  |  |
-| 212 | [`Green64.green_64.variants.p_sub_one`](https://lefttosolve.com/p/Green64.green_64.variants.p_sub_one) | Green's Open Problem 64 — p sub one | open | Number Theory |  |  |
-| 213 | [`Green65.green_65`](https://lefttosolve.com/p/Green65.green_65) | Ben Green's Open Problem 65 | open | Combinatorics, Number Theory |  |  |
-| 214 | [`Green65.green_65.variants.prime_minus_one`](https://lefttosolve.com/p/Green65.green_65.variants.prime_minus_one) | Ben Green's Open Problem 65 — prime minus one | known | Combinatorics, Number Theory |  |  |
-| 215 | [`Green66.green_66`](https://lefttosolve.com/p/Green66.green_66) | Ben Green's Open Problem 66 | open | Number Theory |  |  |
-| 216 | [`Green68.green_68`](https://lefttosolve.com/p/Green68.green_68) | Ben Green's Open Problem 68 | open | Algebraic Geometry, Combinatorics, Geometry |  |  |
-| 217 | [`Green68.green_68.variants.blocking_set`](https://lefttosolve.com/p/Green68.green_68.variants.blocking_set) | Ben Green's Open Problem 68 — blocking set | open | Combinatorics, Geometry |  |  |
-| 218 | [`Green68.green_68.variants.bounded_intersection`](https://lefttosolve.com/p/Green68.green_68.variants.bounded_intersection) | Ben Green's Open Problem 68 — bounded intersection | open | Algebraic Geometry, Combinatorics, Geometry |  |  |
-| 219 | [`Green68.green_68.variants.f_four_little_o`](https://lefttosolve.com/p/Green68.green_68.variants.f_four_little_o) | Ben Green's Open Problem 68 — f four little o | open | Combinatorics, Geometry |  |  |
-| 220 | [`Green68.green_68.variants.f_four_polynomial`](https://lefttosolve.com/p/Green68.green_68.variants.f_four_polynomial) | Ben Green's Open Problem 68 — f four polynomial | open | Combinatorics, Geometry |  |  |
-| 221 | [`Green68.green_68.variants.voloch`](https://lefttosolve.com/p/Green68.green_68.variants.voloch) | Voloch's theorem. | known | Algebraic Geometry, Combinatorics, Geometry |  |  |
-| 222 | [`Green69.green_69`](https://lefttosolve.com/p/Green69.green_69) | Ben Green's Open Problem 69 | open | Algebraic Geometry, Combinatorics, Convex & Discrete Geometry |  |  |
-| 223 | [`Green69.green_69.variants.elekes_szabo`](https://lefttosolve.com/p/Green69.green_69.variants.elekes_szabo) | Elekes–Szabó conjecture. | open | Algebraic Geometry, Combinatorics, Convex & Discrete Geometry |  |  |
-| 224 | [`Green7.green_7.variants.positive_density`](https://lefttosolve.com/p/Green7.green_7.variants.positive_density) | Ben Green's Open Problem 7 — positive density | open | Harmonic Analysis, Number Theory |  |  |
-| 225 | [`Green70.green_70`](https://lefttosolve.com/p/Green70.green_70) | Ben Green's Open Problem 70 | open | Combinatorics, Convex & Discrete Geometry |  |  |
-| 226 | [`Green70.green_70.variants.empty_pentagon`](https://lefttosolve.com/p/Green70.green_70.variants.empty_pentagon) | Ben Green's Open Problem 70 — empty pentagon | known | Combinatorics, Convex & Discrete Geometry |  | yes |
-| 227 | [`Green70.green_70.variants.five_visible`](https://lefttosolve.com/p/Green70.green_70.variants.five_visible) | Ben Green's Open Problem 70 — five visible | known | Combinatorics, Convex & Discrete Geometry |  | yes |
-| 228 | [`Green72.NoKInLine`](https://lefttosolve.com/p/Green72.NoKInLine) | Ben Green's Open Problem 72 — NoKInLine | open | Combinatorics, Convex & Discrete Geometry |  |  |
-| 229 | [`Green72.green_72`](https://lefttosolve.com/p/Green72.green_72) | Green's Open Problem 72 / No-three-in-line problem | open | Combinatorics, Convex & Discrete Geometry |  |  |
-| 230 | [`Green72.green_72.variants.eventually`](https://lefttosolve.com/p/Green72.green_72.variants.eventually) | Ben Green's Open Problem 72 — eventually | open | Combinatorics, Convex & Discrete Geometry |  |  |
-| 231 | [`Green72.no_k_in_line_big`](https://lefttosolve.com/p/Green72.no_k_in_line_big) | Ben Green's Open Problem 72 — no k in line big | known | Combinatorics, Convex & Discrete Geometry |  |  |
-| 232 | [`Green72.no_three_in_line_le`](https://lefttosolve.com/p/Green72.no_three_in_line_le) | Ben Green's Open Problem 72 — no three in line le | known | Combinatorics, Convex & Discrete Geometry |  | yes |
-| 233 | [`Green74.green_74`](https://lefttosolve.com/p/Green74.green_74) | Ben Green's Open Problem 74 | open | Combinatorics, Convex & Discrete Geometry |  |  |
-| 234 | [`Green74.green_74.variants.large`](https://lefttosolve.com/p/Green74.green_74.variants.large) | Ben Green's Open Problem 74 — large | open | Combinatorics, Convex & Discrete Geometry |  |  |
-| 235 | [`Green74.green_74.variants.order`](https://lefttosolve.com/p/Green74.green_74.variants.order) | Ben Green's Open Problem 74 — order | open | Combinatorics, Convex & Discrete Geometry |  |  |
-| 236 | [`Green75.green_75`](https://lefttosolve.com/p/Green75.green_75) | Ben Green's Open Problem 75 | open | Combinatorics, Convex & Discrete Geometry |  |  |
-| 237 | [`Green75.green_75.variants.alon`](https://lefttosolve.com/p/Green75.green_75.variants.alon) | Ben Green's Open Problem 75 — alon | known | Combinatorics, Convex & Discrete Geometry |  | yes |
-| 238 | [`Green75.green_75.variants.exists_constant`](https://lefttosolve.com/p/Green75.green_75.variants.exists_constant) | Ben Green's Open Problem 75 — exists constant | open | Combinatorics, Convex & Discrete Geometry |  |  |
-| 239 | [`Green75.green_75.variants.pinchasi`](https://lefttosolve.com/p/Green75.green_75.variants.pinchasi) | Ben Green's Open Problem 75 — pinchasi | known | Combinatorics, Convex & Discrete Geometry |  |  |
-| 240 | [`Green76.green_76`](https://lefttosolve.com/p/Green76.green_76) | Ben Green's Open Problem 76 | open | Combinatorics, Convex & Discrete Geometry |  |  |
-| 241 | [`Green76.green_76.variants.exists_constant`](https://lefttosolve.com/p/Green76.green_76.variants.exists_constant) | Ben Green's Open Problem 76 — exists constant | open | Combinatorics, Convex & Discrete Geometry |  |  |
-| 242 | [`Green76.green_76.variants.subset`](https://lefttosolve.com/p/Green76.green_76.variants.subset) | Ben Green's Open Problem 76 — subset | known | Combinatorics, Convex & Discrete Geometry |  | yes |
-| 243 | [`Green76.green_76.variants.subset_log_log`](https://lefttosolve.com/p/Green76.green_76.variants.subset_log_log) | Ben Green's Open Problem 76 — subset log log | known | Combinatorics, Convex & Discrete Geometry |  | yes |
-| 244 | [`Green76.green_76.variants.weak_net`](https://lefttosolve.com/p/Green76.green_76.variants.weak_net) | Ben Green's Open Problem 76 — weak net | open | Combinatorics, Convex & Discrete Geometry |  |  |
-| 245 | [`Green77.green_77`](https://lefttosolve.com/p/Green77.green_77) | Ben Green's Open Problem 77 | open | Combinatorics, Convex & Discrete Geometry |  |  |
-| 246 | [`Green82.green_82`](https://lefttosolve.com/p/Green82.green_82) | Ben Green's Open Problem 82 — green 82 | open | Harmonic Analysis, Number Theory |  |  |
-| 247 | [`Green82.green_82_lower_bound`](https://lefttosolve.com/p/Green82.green_82_lower_bound) | Ben Green's Open Problem 82 — green 82 lower bound | known | Harmonic Analysis, Number Theory |  |  |
-| 248 | [`Green82.green_82_upper_bound`](https://lefttosolve.com/p/Green82.green_82_upper_bound) | Ben Green's Open Problem 82 — green 82 upper bound | known | Harmonic Analysis, Number Theory |  |  |
-| 249 | [`Green84.green_84`](https://lefttosolve.com/p/Green84.green_84) | Ben Green's Open Problem 84 | known | Combinatorics, Harmonic Analysis |  | yes |
-| 250 | [`Green84.green_84.variants.bbmst`](https://lefttosolve.com/p/Green84.green_84.variants.bbmst) | Flat Littlewood polynomials exist. | known | Combinatorics, Complex Analysis, Harmonic Analysis |  | yes |
-| 251 | [`Green84.green_84.variants.golay`](https://lefttosolve.com/p/Green84.green_84.variants.golay) | Ben Green's Open Problem 84 — golay | known | Combinatorics, Harmonic Analysis |  | yes |
-| 252 | [`Green84.green_84.variants.littlewood`](https://lefttosolve.com/p/Green84.green_84.variants.littlewood) | Ben Green's Open Problem 84 — littlewood | open | Combinatorics, Complex Analysis, Harmonic Analysis |  |  |
-| 253 | [`Green84.green_84.variants.ultraflat_mod`](https://lefttosolve.com/p/Green84.green_84.variants.ultraflat_mod) | Ben Green's Open Problem 84 — ultraflat mod | open | Combinatorics, Harmonic Analysis, Number Theory |  |  |
-| 254 | [`Green85.green_85`](https://lefttosolve.com/p/Green85.green_85) | Green's Open Problem 85 — green 85 | open | Convex & Discrete Geometry, Measure & Integration |  |  |
-| 255 | [`Green85.green_85_loose`](https://lefttosolve.com/p/Green85.green_85_loose) | Green's Open Problem 85 — green 85 loose | known | Convex & Discrete Geometry, Measure & Integration |  | yes |
-| 256 | [`Green86.green_86`](https://lefttosolve.com/p/Green86.green_86) | Ben Green's Open Problem 86 | open | Number Theory |  |  |
-| 257 | [`Green87.green_87.asymptotic`](https://lefttosolve.com/p/Green87.green_87.asymptotic) | Green's Open Problem 87 — asymptotic | open | Combinatorics, Group Theory, Probability |  |  |
-| 258 | [`Green87.green_87.decreasing`](https://lefttosolve.com/p/Green87.green_87.decreasing) | Green's Open Problem 87 — decreasing | open | Combinatorics, Group Theory, Probability |  |  |
-| 259 | [`Green87.green_87.variants.exists_tendsto`](https://lefttosolve.com/p/Green87.green_87.variants.exists_tendsto) | Green's Open Problem 87 — exists tendsto | known | Combinatorics, Group Theory, Probability |  | yes |
-| 260 | [`Green87.green_87.variants.order`](https://lefttosolve.com/p/Green87.green_87.variants.order) | Green's Open Problem 87 — order | known | Combinatorics, Group Theory, Probability |  |  |
-| 261 | [`Green88.green_88`](https://lefttosolve.com/p/Green88.green_88) | Ben Green's Open Problem 88 | open | Combinatorics, Convex & Discrete Geometry |  |  |
-| 262 | [`Green9.green_9_i`](https://lefttosolve.com/p/Green9.green_9_i) | Green's Open Problem 9 — green 9 i | known | Combinatorics |  | yes |
-| 263 | [`Green9.green_9_ii`](https://lefttosolve.com/p/Green9.green_9_ii) | Green's Open Problem 9 — green 9 ii | open | Combinatorics |  |  |
-| 264 | [`Green9.green_9_iii`](https://lefttosolve.com/p/Green9.green_9_iii) | Green's Open Problem 9 — green 9 iii | open | Combinatorics |  |  |
-| 265 | [`Green91.green_91`](https://lefttosolve.com/p/Green91.green_91) | Ben Green's Open Problem 91 | known | Combinatorics, Probability |  |  |
-| 266 | [`Green91.green_91.variants.all_friendly`](https://lefttosolve.com/p/Green91.green_91.variants.all_friendly) | Ben Green's Open Problem 91 — all friendly | known | Combinatorics, Probability |  |  |
-| 267 | [`Green91.green_91.variants.fknss`](https://lefttosolve.com/p/Green91.green_91.variants.fknss) | Ferber, Kwan, Narayanan, Sah and Sawhney. | known | Combinatorics, Probability |  |  |
-| 268 | [`Green92.green_92`](https://lefttosolve.com/p/Green92.green_92) | Ben Green's Open Problem 92 | open | Computer Science, Probability |  |  |
-| 269 | [`Green92.green_92.variants.chase_lower`](https://lefttosolve.com/p/Green92.green_92.variants.chase_lower) | Chase's lower bound. | known | Computer Science, Probability |  |  |
-| 270 | [`Green92.green_92.variants.chase_upper`](https://lefttosolve.com/p/Green92.green_92.variants.chase_upper) | Chase's upper bound. | known | Computer Science, Probability |  |  |
-| 271 | [`Green93.green_93`](https://lefttosolve.com/p/Green93.green_93) | Ben Green's Open Problem 93 | open | Field Theory, Number Theory, Probability |  | yes |
-| 272 | [`Green93.green_93.variants.breuillard_varju`](https://lefttosolve.com/p/Green93.green_93.variants.breuillard_varju) | Breuillard and Varjú. | known | Field Theory, Number Theory, Probability |  | yes |
-| 273 | [`Green93.green_93.variants.bskk_large`](https://lefttosolve.com/p/Green93.green_93.variants.bskk_large) | Ben Green's Open Problem 93 — bskk large | known | Field Theory, Number Theory, Probability |  |  |
-| 274 | [`Green93.green_93.variants.bskk_small`](https://lefttosolve.com/p/Green93.green_93.variants.bskk_small) | Ben Green's Open Problem 93 — bskk small | known | Field Theory, Number Theory, Probability |  |  |
-| 275 | [`Green93.green_93.variants.konyagin`](https://lefttosolve.com/p/Green93.green_93.variants.konyagin) | Ben Green's Open Problem 93 — konyagin | known | Field Theory, Number Theory, Probability |  | yes |
-| 276 | [`Green95.green_95`](https://lefttosolve.com/p/Green95.green_95) | Ben Green's Open Problem 95 | known | Number Theory |  | yes |
-| 277 | [`Green95.green_95.variants.lower_bound`](https://lefttosolve.com/p/Green95.green_95.variants.lower_bound) | Cilleruelo, Luca and Baxter. — lower bound | known | Number Theory |  | yes |
-| 278 | [`Green95.green_95.variants.three_palindromes`](https://lefttosolve.com/p/Green95.green_95.variants.three_palindromes) | Cilleruelo, Luca and Baxter. — three palindromes | known | Number Theory |  | yes |
-| 279 | [`Green95.green_95.variants.zakharov`](https://lefttosolve.com/p/Green95.green_95.variants.zakharov) | Zakharov's theorem. | known | Number Theory |  | yes |
-| 280 | [`Green97.green_97`](https://lefttosolve.com/p/Green97.green_97) | Ben Green's Open Problem 97 | open | Combinatorics |  |  |
-| 281 | [`Green97.green_97.variants.alpha`](https://lefttosolve.com/p/Green97.green_97.variants.alpha) | Ben Green's Open Problem 97 — alpha | open | Combinatorics |  |  |
-| 282 | [`Green97.green_97.variants.bowtell_keevash`](https://lefttosolve.com/p/Green97.green_97.variants.bowtell_keevash) | Bowtell and Keevash. | known | Combinatorics |  |  |
-| 283 | [`Green97.green_97.variants.eberhard_manners_mrazovic`](https://lefttosolve.com/p/Green97.green_97.variants.eberhard_manners_mrazovic) | Eberhard, Manners and Mrazović. | known | Combinatorics |  |  |
-| 284 | [`Green97.green_97.variants.simkin`](https://lefttosolve.com/p/Green97.green_97.variants.simkin) | Simkin's theorem. | known | Combinatorics |  |  |
-| 285 | [`Green97.green_97.variants.toroidal`](https://lefttosolve.com/p/Green97.green_97.variants.toroidal) | Ben Green's Open Problem 97 — toroidal | open | Combinatorics |  |  |
+| 211 | [`Green64.green_64.variants.p_sub_one`](https://lefttosolve.com/p/Green64.green_64.variants.p_sub_one) | Green's Open Problem 64 — p sub one | open | Number Theory |  |  |
+| 212 | [`Green65.green_65`](https://lefttosolve.com/p/Green65.green_65) | Ben Green's Open Problem 65 | known | Combinatorics, Number Theory |  | yes |
+| 213 | [`Green65.green_65.variants.prime_minus_one`](https://lefttosolve.com/p/Green65.green_65.variants.prime_minus_one) | Ben Green's Open Problem 65 — prime minus one | known | Combinatorics, Number Theory |  |  |
+| 214 | [`Green66.green_66`](https://lefttosolve.com/p/Green66.green_66) | Ben Green's Open Problem 66 | open | Number Theory |  |  |
+| 215 | [`Green68.green_68`](https://lefttosolve.com/p/Green68.green_68) | Ben Green's Open Problem 68 | open | Algebraic Geometry, Combinatorics, Geometry |  |  |
+| 216 | [`Green68.green_68.variants.blocking_set`](https://lefttosolve.com/p/Green68.green_68.variants.blocking_set) | Ben Green's Open Problem 68 — blocking set | open | Combinatorics, Geometry |  |  |
+| 217 | [`Green68.green_68.variants.bounded_intersection`](https://lefttosolve.com/p/Green68.green_68.variants.bounded_intersection) | Ben Green's Open Problem 68 — bounded intersection | open | Algebraic Geometry, Combinatorics, Geometry |  |  |
+| 218 | [`Green68.green_68.variants.f_four_little_o`](https://lefttosolve.com/p/Green68.green_68.variants.f_four_little_o) | Ben Green's Open Problem 68 — f four little o | open | Combinatorics, Geometry |  |  |
+| 219 | [`Green68.green_68.variants.f_four_polynomial`](https://lefttosolve.com/p/Green68.green_68.variants.f_four_polynomial) | Ben Green's Open Problem 68 — f four polynomial | open | Combinatorics, Geometry |  |  |
+| 220 | [`Green68.green_68.variants.voloch`](https://lefttosolve.com/p/Green68.green_68.variants.voloch) | Voloch's theorem. | known | Algebraic Geometry, Combinatorics, Geometry |  | yes |
+| 221 | [`Green69.green_69`](https://lefttosolve.com/p/Green69.green_69) | Ben Green's Open Problem 69 | open | Algebraic Geometry, Combinatorics, Convex & Discrete Geometry |  |  |
+| 222 | [`Green69.green_69.variants.elekes_szabo`](https://lefttosolve.com/p/Green69.green_69.variants.elekes_szabo) | Elekes–Szabó conjecture. | open | Algebraic Geometry, Combinatorics, Convex & Discrete Geometry |  |  |
+| 223 | [`Green7.green_7.variants.positive_density`](https://lefttosolve.com/p/Green7.green_7.variants.positive_density) | Ben Green's Open Problem 7 — positive density | open | Harmonic Analysis, Number Theory |  |  |
+| 224 | [`Green70.green_70`](https://lefttosolve.com/p/Green70.green_70) | Ben Green's Open Problem 70 | open | Combinatorics, Convex & Discrete Geometry |  |  |
+| 225 | [`Green70.green_70.variants.empty_pentagon`](https://lefttosolve.com/p/Green70.green_70.variants.empty_pentagon) | Ben Green's Open Problem 70 — empty pentagon | known | Combinatorics, Convex & Discrete Geometry |  | yes |
+| 226 | [`Green70.green_70.variants.five_visible`](https://lefttosolve.com/p/Green70.green_70.variants.five_visible) | Ben Green's Open Problem 70 — five visible | known | Combinatorics, Convex & Discrete Geometry |  | yes |
+| 227 | [`Green72.NoKInLine`](https://lefttosolve.com/p/Green72.NoKInLine) | Ben Green's Open Problem 72 — NoKInLine | open | Combinatorics, Convex & Discrete Geometry |  |  |
+| 228 | [`Green72.green_72`](https://lefttosolve.com/p/Green72.green_72) | Green's Open Problem 72 / No-three-in-line problem | open | Combinatorics, Convex & Discrete Geometry |  |  |
+| 229 | [`Green72.green_72.variants.eventually`](https://lefttosolve.com/p/Green72.green_72.variants.eventually) | Ben Green's Open Problem 72 — eventually | open | Combinatorics, Convex & Discrete Geometry |  |  |
+| 230 | [`Green72.no_k_in_line_big`](https://lefttosolve.com/p/Green72.no_k_in_line_big) | Ben Green's Open Problem 72 — no k in line big | known | Combinatorics, Convex & Discrete Geometry |  | yes |
+| 231 | [`Green72.no_three_in_line_le`](https://lefttosolve.com/p/Green72.no_three_in_line_le) | Ben Green's Open Problem 72 — no three in line le | known | Combinatorics, Convex & Discrete Geometry |  | yes |
+| 232 | [`Green74.green_74`](https://lefttosolve.com/p/Green74.green_74) | Ben Green's Open Problem 74 | open | Combinatorics, Convex & Discrete Geometry |  |  |
+| 233 | [`Green74.green_74.variants.large`](https://lefttosolve.com/p/Green74.green_74.variants.large) | Ben Green's Open Problem 74 — large | open | Combinatorics, Convex & Discrete Geometry |  |  |
+| 234 | [`Green74.green_74.variants.order`](https://lefttosolve.com/p/Green74.green_74.variants.order) | Ben Green's Open Problem 74 — order | open | Combinatorics, Convex & Discrete Geometry |  |  |
+| 235 | [`Green75.green_75`](https://lefttosolve.com/p/Green75.green_75) | Ben Green's Open Problem 75 | open | Combinatorics, Convex & Discrete Geometry |  |  |
+| 236 | [`Green75.green_75.variants.alon`](https://lefttosolve.com/p/Green75.green_75.variants.alon) | Ben Green's Open Problem 75 — alon | known | Combinatorics, Convex & Discrete Geometry |  | yes |
+| 237 | [`Green75.green_75.variants.exists_constant`](https://lefttosolve.com/p/Green75.green_75.variants.exists_constant) | Ben Green's Open Problem 75 — exists constant | open | Combinatorics, Convex & Discrete Geometry |  |  |
+| 238 | [`Green75.green_75.variants.pinchasi`](https://lefttosolve.com/p/Green75.green_75.variants.pinchasi) | Ben Green's Open Problem 75 — pinchasi | known | Combinatorics, Convex & Discrete Geometry |  | yes |
+| 239 | [`Green76.green_76`](https://lefttosolve.com/p/Green76.green_76) | Ben Green's Open Problem 76 | open | Combinatorics, Convex & Discrete Geometry |  |  |
+| 240 | [`Green76.green_76.variants.exists_constant`](https://lefttosolve.com/p/Green76.green_76.variants.exists_constant) | Ben Green's Open Problem 76 — exists constant | open | Combinatorics, Convex & Discrete Geometry |  |  |
+| 241 | [`Green76.green_76.variants.subset`](https://lefttosolve.com/p/Green76.green_76.variants.subset) | Ben Green's Open Problem 76 — subset | known | Combinatorics, Convex & Discrete Geometry |  | yes |
+| 242 | [`Green76.green_76.variants.subset_log_log`](https://lefttosolve.com/p/Green76.green_76.variants.subset_log_log) | Ben Green's Open Problem 76 — subset log log | known | Combinatorics, Convex & Discrete Geometry |  | yes |
+| 243 | [`Green76.green_76.variants.weak_net`](https://lefttosolve.com/p/Green76.green_76.variants.weak_net) | Ben Green's Open Problem 76 — weak net | open | Combinatorics, Convex & Discrete Geometry |  |  |
+| 244 | [`Green77.green_77`](https://lefttosolve.com/p/Green77.green_77) | Ben Green's Open Problem 77 | known | Combinatorics, Convex & Discrete Geometry |  | yes |
+| 245 | [`Green82.green_82`](https://lefttosolve.com/p/Green82.green_82) | Ben Green's Open Problem 82 — green 82 | open | Harmonic Analysis, Number Theory |  |  |
+| 246 | [`Green82.green_82_lower_bound`](https://lefttosolve.com/p/Green82.green_82_lower_bound) | Ben Green's Open Problem 82 — green 82 lower bound | known | Harmonic Analysis, Number Theory |  | yes |
+| 247 | [`Green82.green_82_upper_bound`](https://lefttosolve.com/p/Green82.green_82_upper_bound) | Ben Green's Open Problem 82 — green 82 upper bound | known | Harmonic Analysis, Number Theory |  | yes |
+| 248 | [`Green84.green_84`](https://lefttosolve.com/p/Green84.green_84) | Ben Green's Open Problem 84 | known | Combinatorics, Harmonic Analysis |  | yes |
+| 249 | [`Green84.green_84.variants.bbmst`](https://lefttosolve.com/p/Green84.green_84.variants.bbmst) | Flat Littlewood polynomials exist. | known | Combinatorics, Complex Analysis, Harmonic Analysis |  | yes |
+| 250 | [`Green84.green_84.variants.golay`](https://lefttosolve.com/p/Green84.green_84.variants.golay) | Ben Green's Open Problem 84 — golay | known | Combinatorics, Harmonic Analysis |  | yes |
+| 251 | [`Green84.green_84.variants.littlewood`](https://lefttosolve.com/p/Green84.green_84.variants.littlewood) | Ben Green's Open Problem 84 — littlewood | open | Combinatorics, Complex Analysis, Harmonic Analysis |  |  |
+| 252 | [`Green84.green_84.variants.ultraflat_mod`](https://lefttosolve.com/p/Green84.green_84.variants.ultraflat_mod) | Ben Green's Open Problem 84 — ultraflat mod | known | Combinatorics, Harmonic Analysis, Number Theory |  | yes |
+| 253 | [`Green85.green_85`](https://lefttosolve.com/p/Green85.green_85) | Green's Open Problem 85 — green 85 | open | Convex & Discrete Geometry, Measure & Integration |  |  |
+| 254 | [`Green85.green_85_loose`](https://lefttosolve.com/p/Green85.green_85_loose) | Green's Open Problem 85 — green 85 loose | known | Convex & Discrete Geometry, Measure & Integration |  | yes |
+| 255 | [`Green86.green_86`](https://lefttosolve.com/p/Green86.green_86) | Ben Green's Open Problem 86 | open | Number Theory |  |  |
+| 256 | [`Green87.green_87.asymptotic`](https://lefttosolve.com/p/Green87.green_87.asymptotic) | Green's Open Problem 87 — asymptotic | open | Combinatorics, Group Theory, Probability |  |  |
+| 257 | [`Green87.green_87.decreasing`](https://lefttosolve.com/p/Green87.green_87.decreasing) | Green's Open Problem 87 — decreasing | open | Combinatorics, Group Theory, Probability |  |  |
+| 258 | [`Green87.green_87.variants.exists_tendsto`](https://lefttosolve.com/p/Green87.green_87.variants.exists_tendsto) | Green's Open Problem 87 — exists tendsto | known | Combinatorics, Group Theory, Probability |  | yes |
+| 259 | [`Green87.green_87.variants.order`](https://lefttosolve.com/p/Green87.green_87.variants.order) | Green's Open Problem 87 — order | known | Combinatorics, Group Theory, Probability |  | yes |
+| 260 | [`Green88.green_88`](https://lefttosolve.com/p/Green88.green_88) | Ben Green's Open Problem 88 | open | Combinatorics, Convex & Discrete Geometry |  |  |
+| 261 | [`Green9.green_9_i`](https://lefttosolve.com/p/Green9.green_9_i) | Green's Open Problem 9 — green 9 i | known | Combinatorics |  | yes |
+| 262 | [`Green9.green_9_ii`](https://lefttosolve.com/p/Green9.green_9_ii) | Green's Open Problem 9 — green 9 ii | open | Combinatorics |  |  |
+| 263 | [`Green9.green_9_iii`](https://lefttosolve.com/p/Green9.green_9_iii) | Green's Open Problem 9 — green 9 iii | open | Combinatorics |  |  |
+| 264 | [`Green91.green_91`](https://lefttosolve.com/p/Green91.green_91) | Ben Green's Open Problem 91 | known | Combinatorics, Probability |  | yes |
+| 265 | [`Green91.green_91.variants.all_friendly`](https://lefttosolve.com/p/Green91.green_91.variants.all_friendly) | Ben Green's Open Problem 91 — all friendly | known | Combinatorics, Probability |  |  |
+| 266 | [`Green91.green_91.variants.fknss`](https://lefttosolve.com/p/Green91.green_91.variants.fknss) | Ferber, Kwan, Narayanan, Sah and Sawhney. | known | Combinatorics, Probability |  | yes |
+| 267 | [`Green92.green_92`](https://lefttosolve.com/p/Green92.green_92) | Ben Green's Open Problem 92 | open | Computer Science, Probability |  |  |
+| 268 | [`Green92.green_92.variants.chase_lower`](https://lefttosolve.com/p/Green92.green_92.variants.chase_lower) | Chase's lower bound. | known | Computer Science, Probability |  | yes |
+| 269 | [`Green92.green_92.variants.chase_upper`](https://lefttosolve.com/p/Green92.green_92.variants.chase_upper) | Chase's upper bound. | known | Computer Science, Probability |  | yes |
+| 270 | [`Green93.green_93`](https://lefttosolve.com/p/Green93.green_93) | Ben Green's Open Problem 93 | known | Field Theory, Number Theory, Probability |  | yes |
+| 271 | [`Green93.green_93.variants.breuillard_varju`](https://lefttosolve.com/p/Green93.green_93.variants.breuillard_varju) | Breuillard and Varjú. | known | Field Theory, Number Theory, Probability |  | yes |
+| 272 | [`Green93.green_93.variants.bskk_large`](https://lefttosolve.com/p/Green93.green_93.variants.bskk_large) | Ben Green's Open Problem 93 — bskk large | known | Field Theory, Number Theory, Probability |  |  |
+| 273 | [`Green93.green_93.variants.bskk_small`](https://lefttosolve.com/p/Green93.green_93.variants.bskk_small) | Ben Green's Open Problem 93 — bskk small | known | Field Theory, Number Theory, Probability |  |  |
+| 274 | [`Green93.green_93.variants.konyagin`](https://lefttosolve.com/p/Green93.green_93.variants.konyagin) | Ben Green's Open Problem 93 — konyagin | known | Field Theory, Number Theory, Probability |  | yes |
+| 275 | [`Green95.green_95`](https://lefttosolve.com/p/Green95.green_95) | Ben Green's Open Problem 95 | known | Number Theory |  | yes |
+| 276 | [`Green95.green_95.variants.lower_bound`](https://lefttosolve.com/p/Green95.green_95.variants.lower_bound) | Cilleruelo, Luca and Baxter. — lower bound | known | Number Theory |  | yes |
+| 277 | [`Green95.green_95.variants.three_palindromes`](https://lefttosolve.com/p/Green95.green_95.variants.three_palindromes) | Cilleruelo, Luca and Baxter. — three palindromes | known | Number Theory |  | yes |
+| 278 | [`Green95.green_95.variants.zakharov`](https://lefttosolve.com/p/Green95.green_95.variants.zakharov) | Zakharov's theorem. | known | Number Theory |  | yes |
+| 279 | [`Green97.green_97`](https://lefttosolve.com/p/Green97.green_97) | Ben Green's Open Problem 97 | open | Combinatorics |  |  |
+| 280 | [`Green97.green_97.variants.alpha`](https://lefttosolve.com/p/Green97.green_97.variants.alpha) | Ben Green's Open Problem 97 — alpha | open | Combinatorics |  |  |
+| 281 | [`Green97.green_97.variants.bowtell_keevash`](https://lefttosolve.com/p/Green97.green_97.variants.bowtell_keevash) | Bowtell and Keevash. | known | Combinatorics |  |  |
+| 282 | [`Green97.green_97.variants.eberhard_manners_mrazovic`](https://lefttosolve.com/p/Green97.green_97.variants.eberhard_manners_mrazovic) | Eberhard, Manners and Mrazović. | known | Combinatorics |  | yes |
+| 283 | [`Green97.green_97.variants.simkin`](https://lefttosolve.com/p/Green97.green_97.variants.simkin) | Simkin's theorem. | known | Combinatorics |  |  |
+| 284 | [`Green97.green_97.variants.toroidal`](https://lefttosolve.com/p/Green97.green_97.variants.toroidal) | Ben Green's Open Problem 97 — toroidal | open | Combinatorics |  |  |

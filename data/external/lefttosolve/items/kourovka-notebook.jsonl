@@ -1,4 +1,4 @@
-{"fields": ["Group Theory"], "id": "Kourovka.1.35c.kourovka_1_35c", "kind": "open", "prize": null, "solved": false, "title": "Conjecture 1.35(c)"}
+{"fields": ["Group Theory"], "id": "Kourovka.1.35c.kourovka_1_35c", "kind": "known", "prize": null, "solved": true, "title": "Conjecture 1.35(c)"}
 {"fields": ["Group Theory"], "id": "Kourovka.1.40.kourovka_1_40", "kind": "open", "prize": null, "solved": false, "title": "Conjecture 1.40"}
 {"fields": ["Group Theory", "Topological Groups"], "id": "Kourovka.1.74.kourovka_1_74", "kind": "open", "prize": null, "solved": false, "title": "Conjecture 1.74 (Minimal topological groups)"}
 {"fields": ["Group Theory", "Topological Groups"], "id": "Kourovka.1.74.kourovka_1_74.variants.tarski_monster", "kind": "known", "prize": null, "solved": false, "title": "Conjecture 1.74 (Minimal topological groups) — tarski monster"}

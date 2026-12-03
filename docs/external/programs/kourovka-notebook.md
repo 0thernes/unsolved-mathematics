@@ -14,13 +14,13 @@
 
 [Program page](https://lefttosolve.com/programs/Kourovka%20Notebook) · Unsolved problems in group theory from the Kourovka Notebook.
 
-Targets 9 · open 5 · solved by kind (site claim): `known: 2` · kinds open/known/warmup/unformalized/other = 5/4/0/0/0 · snapshot `7cb07abf0cea37cb` (`2026-11-27T17:43:57Z`).
+Targets 9 · open 4 · solved by kind (site claim): `known: 3` · kinds open/known/warmup/unformalized/other = 4/5/0/0/0 · snapshot `cbdc486bb598c36e` (`2026-12-03T09:27:51Z`).
 
 Back to [all programs](../PROGRAMS.md).
 
 | # | Item id | Title | Kind | Fields | Prize | Site-solved flag |
 |---:|---|---|---|---|---|---|
-| 1 | [`Kourovka.1.35c.kourovka_1_35c`](https://lefttosolve.com/p/Kourovka.1.35c.kourovka_1_35c) | Conjecture 1.35(c) | open | Group Theory |  |  |
+| 1 | [`Kourovka.1.35c.kourovka_1_35c`](https://lefttosolve.com/p/Kourovka.1.35c.kourovka_1_35c) | Conjecture 1.35(c) | known | Group Theory |  | yes |
 | 2 | [`Kourovka.1.40.kourovka_1_40`](https://lefttosolve.com/p/Kourovka.1.40.kourovka_1_40) | Conjecture 1.40 | open | Group Theory |  |  |
 | 3 | [`Kourovka.1.74.kourovka_1_74`](https://lefttosolve.com/p/Kourovka.1.74.kourovka_1_74) | Conjecture 1.74 (Minimal topological groups) | open | Group Theory, Topological Groups |  |  |
 | 4 | [`Kourovka.1.74.kourovka_1_74.variants.tarski_monster`](https://lefttosolve.com/p/Kourovka.1.74.kourovka_1_74.variants.tarski_monster) | Conjecture 1.74 (Minimal topological groups) — tarski monster | known | Group Theory, Topological Groups |  |  |
