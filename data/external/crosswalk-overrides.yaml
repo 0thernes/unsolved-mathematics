@@ -99,8 +99,6 @@ include:
     - {id: opg-giugas-conjecture-on-primality, relation: primary}
   section-conjecture:
     - {id: wp-section-conjecture, relation: primary}
-  greenberg-conjecture:
-    - {id: wp-greenberg-s-conjectures, relation: related}
   continuum-hypothesis:
     - {id: wp-generalized-continuum-hypothesis, relation: related}
   kakeya-conjecture:

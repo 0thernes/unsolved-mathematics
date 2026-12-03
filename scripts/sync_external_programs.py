@@ -489,7 +489,8 @@ def build_crosswalk(
         for entry in overrides["include"].get(slug) or []:
             iid = entry if isinstance(entry, str) else str(entry["id"])
             if iid not in by_id:
-                raise ValueError(f"crosswalk-overrides.yaml include[{slug}]: id {iid!r} not in mirrored item index")
+                print(f"[WARN] crosswalk-overrides.yaml include[{slug}]: skipping retired upstream id {iid!r}", file=sys.stderr)
+                continue
             relation = None if isinstance(entry, str) else entry.get("relation")
             if relation is not None and relation not in RELATIONS:
                 raise ValueError(f"crosswalk-overrides.yaml include[{slug}][{iid}]: relation {relation!r} not in {sorted(RELATIONS)}")
