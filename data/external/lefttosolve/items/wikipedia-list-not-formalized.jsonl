@@ -137,7 +137,7 @@
 {"fields": ["Logic & Foundations"], "id": "wp-generalized-star-height-problem", "kind": "known", "prize": null, "solved": true, "title": "Generalized star height problem"}
 {"fields": ["Combinatorics"], "id": "wp-gilbert-pollak-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Gilbert–Pollak conjecture"}
 {"fields": ["Number Theory"], "id": "wp-gillies-conjecture-on-the-distribution-of-prime-divisors-of-mersenne-numbers", "kind": "open", "prize": null, "solved": false, "title": "Gillies' conjecture on the distribution of prime divisors of Mersenne numbers."}
-{"fields": ["Combinatorics"], "id": "wp-give-a-combinatorial-interpretation-of-the-kronecker-coefficients", "kind": "unformalized", "prize": null, "solved": false, "title": "Give a combinatorial interpretation of the Kronecker coefficients"}
+{"fields": ["Combinatorics"], "id": "wp-give-a-combinatorial-interpretation-of-the-kronecker-coefficients", "kind": "open", "prize": null, "solved": false, "title": "Give a combinatorial interpretation of the Kronecker coefficients"}
 {"fields": ["Combinatorics"], "id": "wp-gnrs-conjecture", "kind": "open", "prize": null, "solved": false, "title": "GNRS conjecture"}
 {"fields": ["Order Theory"], "id": "wp-gold-partition-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Gold partition conjecture"}
 {"fields": ["Combinatorics"], "id": "wp-goldberg-seymour-conjecture", "kind": "known", "prize": null, "solved": false, "title": "Goldberg–Seymour conjecture"}
@@ -191,7 +191,7 @@
 {"fields": ["Iterative Methods"], "id": "wp-kung-traub-conjecture", "kind": "known", "prize": null, "solved": true, "title": "Kung–Traub conjecture"}
 {"fields": ["Convex & Discrete Geometry"], "id": "wp-kusner-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Kusner conjecture"}
 {"fields": ["General Algebra"], "id": "wp-lander-s-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Lander's conjecture"}
-{"fields": ["Geometry"], "id": "wp-lebesgue-s-universal-covering-problem", "kind": "unformalized", "prize": null, "solved": false, "title": "Lebesgue's universal covering problem"}
+{"fields": ["Geometry"], "id": "wp-lebesgue-s-universal-covering-problem", "kind": "open", "prize": null, "solved": false, "title": "Lebesgue's universal covering problem"}
 {"fields": ["Number Theory"], "id": "wp-lenstra-pomerance-wagstaff-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Lenstra–Pomerance–Wagstaff conjecture"}
 {"fields": ["Number Theory"], "id": "wp-leopoldt-s-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Leopoldt's conjecture"}
 {"fields": ["Number Theory"], "id": "wp-lindelof-hypothesis-that-for-all-varepsilon-0-zeta-1-2-it-o-t-varepsilon", "kind": "open", "prize": null, "solved": false, "title": "Lindelöf hypothesis that for all ε > 0, ζ(1/2 + it) = o(t^ε)"}
@@ -308,11 +308,11 @@
 {"fields": ["Combinatorics"], "id": "wp-what-is-the-largest-possible-pathwidth-of-an-vertex-cubic-graph", "kind": "open", "prize": null, "solved": false, "title": "What is the largest possible pathwidth of an n-vertex cubic graph?"}
 {"fields": ["Geometry"], "id": "wp-what-is-the-lowest-number-of-faces-possible-for-a-holyhedron", "kind": "open", "prize": null, "solved": false, "title": "What is the lowest number of faces possible for a holyhedron?"}
 {"fields": ["Game Theory & Economics"], "id": "wp-what-is-the-maximum-number-of-givens-for-a-minimal-puzzle", "kind": "open", "prize": null, "solved": false, "title": "What is the maximum number of givens for a minimal puzzle?"}
-{"fields": ["Game Theory & Economics"], "id": "wp-what-is-the-perfect-value-of-komi", "kind": "unformalized", "prize": null, "solved": false, "title": "What is the perfect value of Komi?"}
+{"fields": ["Game Theory & Economics"], "id": "wp-what-is-the-perfect-value-of-komi", "kind": "open", "prize": null, "solved": false, "title": "What is the perfect value of Komi?"}
 {"fields": ["Number Theory"], "id": "wp-what-is-the-smallest-skewes-s-number", "kind": "open", "prize": null, "solved": false, "title": "What is the smallest Skewes's number?"}
 {"fields": ["Number Theory"], "id": "wp-which-transcendental-numbers-are-exponential-periods", "kind": "open", "prize": null, "solved": false, "title": "Which transcendental numbers are (exponential) periods?"}
 {"fields": ["General Topology"], "id": "wp-whitehead-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Whitehead conjecture"}
-{"fields": ["General Algebra"], "id": "wp-williamson-conjecture", "kind": "known", "prize": null, "solved": false, "title": "Williamson conjecture"}
+{"fields": ["General Algebra"], "id": "wp-williamson-conjecture", "kind": "known", "prize": null, "solved": true, "title": "Williamson conjecture"}
 {"fields": ["Combinatorics"], "id": "wp-woodall-s-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Woodall's conjecture"}
 {"fields": ["Logic & Foundations"], "id": "wp-woodin", "kind": "open", "prize": null, "solved": false, "title": "Woodin's question: does GCH below a strongly compact cardinal imply GCH?"}
 {"fields": ["Differential Geometry"], "id": "wp-yau-s-conjecture-on-the-first-eigenvalue", "kind": "open", "prize": null, "solved": false, "title": "Yau's conjecture on the first eigenvalue"}

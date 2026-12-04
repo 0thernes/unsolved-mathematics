@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Open%20Problem%20Garden) · Problems from the Open Problem Garden wiki (graph theory, combinatorics, number theory…), not yet stated in Lean.
 
-Targets 316 · open 222 · solved by kind (site claim): `open: 6, known: 71` · kinds open/known/warmup/unformalized/other = 230/81/0/5/0 · snapshot `cbdc486bb598c36e` (`2026-12-03T09:27:51Z`).
+Targets 316 · open 221 · solved by kind (site claim): `open: 9, known: 73` · kinds open/known/warmup/unformalized/other = 229/83/0/4/0 · snapshot `0369e2e00facf5a8` (`2026-12-04T07:44:19Z`).
 
 Back to [all programs](../PROGRAMS.md).
 
@@ -31,7 +31,7 @@ Back to [all programs](../PROGRAMS.md).
 | 9 | [`opg-5-flow-conjecture`](https://lefttosolve.com/p/opg-5-flow-conjecture) | 5-flow conjecture | open | Combinatorics |  |  |
 | 10 | [`opg-5-local-tensions`](https://lefttosolve.com/p/opg-5-local-tensions) | 5-local-tensions | open | Combinatorics |  |  |
 | 11 | [`opg-57-regular-moore-graph`](https://lefttosolve.com/p/opg-57-regular-moore-graph) | 57-regular Moore graph? | open | Combinatorics |  |  |
-| 12 | [`opg-a-conjecture-about-direct-product-of-funcoids`](https://lefttosolve.com/p/opg-a-conjecture-about-direct-product-of-funcoids) | A conjecture about direct product of funcoids | open | General Topology |  |  |
+| 12 | [`opg-a-conjecture-about-direct-product-of-funcoids`](https://lefttosolve.com/p/opg-a-conjecture-about-direct-product-of-funcoids) | A conjecture about direct product of funcoids | open | General Topology |  | yes |
 | 13 | [`opg-a-conjecture-on-iterated-circumcentres`](https://lefttosolve.com/p/opg-a-conjecture-on-iterated-circumcentres) | A conjecture on iterated circumcentres | known | Geometry |  | yes |
 | 14 | [`opg-a-diagram-about-funcoids-and-reloids`](https://lefttosolve.com/p/opg-a-diagram-about-funcoids-and-reloids) | A diagram about funcoids and reloids | open | General Topology |  |  |
 | 15 | [`opg-a-discrete-iteration-related-to-pierce-expansions`](https://lefttosolve.com/p/opg-a-discrete-iteration-related-to-pierce-expansions) | A discrete iteration related to Pierce expansions | open | Number Theory |  |  |
@@ -61,7 +61,7 @@ Back to [all programs](../PROGRAMS.md).
 | 39 | [`opg-are-different-notions-of-the-crossing-number-the-same`](https://lefttosolve.com/p/opg-are-different-notions-of-the-crossing-number-the-same) | Are different notions of the crossing number the same? | open | Combinatorics |  |  |
 | 40 | [`opg-are-there-an-infinite-number-of-lucky-primes`](https://lefttosolve.com/p/opg-are-there-an-infinite-number-of-lucky-primes) | Are there an infinite number of lucky primes? | open | Number Theory |  |  |
 | 41 | [`opg-asymptotic-distribution-of-form-of-polyhedra`](https://lefttosolve.com/p/opg-asymptotic-distribution-of-form-of-polyhedra) | Asymptotic Distribution of Form of Polyhedra | open | Combinatorics |  |  |
-| 42 | [`opg-atomicity-of-the-poset-of-multifuncoids`](https://lefttosolve.com/p/opg-atomicity-of-the-poset-of-multifuncoids) | Atomicity of the poset of completary multifuncoids | open | General Topology |  |  |
+| 42 | [`opg-atomicity-of-the-poset-of-multifuncoids`](https://lefttosolve.com/p/opg-atomicity-of-the-poset-of-multifuncoids) | Atomicity of the poset of completary multifuncoids | open | General Topology |  | yes |
 | 43 | [`opg-atomicity-of-the-poset-of-multifuncoids-0`](https://lefttosolve.com/p/opg-atomicity-of-the-poset-of-multifuncoids-0) | Atomicity of the poset of multifuncoids | open | General Topology |  | yes |
 | 44 | [`opg-average-diameter-of-a-bounded-cell-of-a-simple-arrangement`](https://lefttosolve.com/p/opg-average-diameter-of-a-bounded-cell-of-a-simple-arrangement) | Average diameter of a bounded cell of a simple arrangement | open | Geometry |  |  |
 | 45 | [`opg-bases-of-many-weights`](https://lefttosolve.com/p/opg-bases-of-many-weights) | Bases of many weights | open | Combinatorics |  |  |
@@ -83,7 +83,7 @@ Back to [all programs](../PROGRAMS.md).
 | 61 | [`opg-chromatic-number-of-random-lifts-of-complete-graphs`](https://lefttosolve.com/p/opg-chromatic-number-of-random-lifts-of-complete-graphs) | Chromatic number of random lifts of complete graphs | open | Combinatorics |  |  |
 | 62 | [`opg-circular-choosability-of-planar-graphs`](https://lefttosolve.com/p/opg-circular-choosability-of-planar-graphs) | Circular choosability of planar graphs | open | Combinatorics |  |  |
 | 63 | [`opg-circular-chromatic-number-of-triangle-free-planar-graphs`](https://lefttosolve.com/p/opg-circular-chromatic-number-of-triangle-free-planar-graphs) | Circular coloring triangle-free subcubic planar graphs | open | Combinatorics |  |  |
-| 64 | [`opg-circular-colouring-the-orthogonality-graph`](https://lefttosolve.com/p/opg-circular-colouring-the-orthogonality-graph) | Circular colouring the orthogonality graph | open | Combinatorics |  |  |
+| 64 | [`opg-circular-colouring-the-orthogonality-graph`](https://lefttosolve.com/p/opg-circular-colouring-the-orthogonality-graph) | Circular colouring the orthogonality graph | known | Combinatorics |  | yes |
 | 65 | [`opg-circular-flow-number-of-regular-class-1-graphs`](https://lefttosolve.com/p/opg-circular-flow-number-of-regular-class-1-graphs) | Circular flow number of regular class 1 graphs | known | Combinatorics |  | yes |
 | 66 | [`opg-circular-flow-numbers-of-r-graphs`](https://lefttosolve.com/p/opg-circular-flow-numbers-of-r-graphs) | Circular flow numbers of r-graphs | known | Combinatorics |  | yes |
 | 67 | [`opg-closing-lemma-for-diffeomorphism-dynamical-systems`](https://lefttosolve.com/p/opg-closing-lemma-for-diffeomorphism-dynamical-systems) | Closing Lemma for Diffeomorphism (Dynamical Systems) | open | General Topology |  |  |
@@ -111,7 +111,7 @@ Back to [all programs](../PROGRAMS.md).
 | 89 | [`opg-d-urers-conjecture`](https://lefttosolve.com/p/opg-d-urers-conjecture) | Durer's Conjecture | open | Geometry |  |  |
 | 90 | [`opg-decomposing-a-connected-graph-into-paths`](https://lefttosolve.com/p/opg-decomposing-a-connected-graph-into-paths) | Decomposing a connected graph into paths. | open | Combinatorics |  |  |
 | 91 | [`opg-decomposing-an-eulerian-graph-into-cycles`](https://lefttosolve.com/p/opg-decomposing-an-eulerian-graph-into-cycles) | Decomposing an eulerian graph into cycles. | open | Combinatorics |  |  |
-| 92 | [`opg-decomposing-an-eulerian-graph-into-cycles-with-no-two-consecutives-edges-on-a-pr`](https://lefttosolve.com/p/opg-decomposing-an-eulerian-graph-into-cycles-with-no-two-consecutives-edges-on-a-pr) | Decomposing an eulerian graph into cycles with no two consecutives edges on a prescribed eulerian tour. | open | Combinatorics |  |  |
+| 92 | [`opg-decomposing-an-eulerian-graph-into-cycles-with-no-two-consecutives-edges-on-a-pr`](https://lefttosolve.com/p/opg-decomposing-an-eulerian-graph-into-cycles-with-no-two-consecutives-edges-on-a-pr) | Decomposing an eulerian graph into cycles with no two consecutives edges on a prescribed eulerian tour. | known | Combinatorics |  | yes |
 | 93 | [`opg-decomposing-an-even-tournament-in-directed-paths`](https://lefttosolve.com/p/opg-decomposing-an-even-tournament-in-directed-paths) | Decomposing an even tournament in directed paths. | open | Combinatorics |  |  |
 | 94 | [`opg-decomposing-k-arc-strong-tournament-into-k-spanning-strong-digraphs`](https://lefttosolve.com/p/opg-decomposing-k-arc-strong-tournament-into-k-spanning-strong-digraphs) | Decomposing k-arc-strong tournament into k spanning strong digraphs | open | Combinatorics |  |  |
 | 95 | [`opg-decomposing-the-prism-of-a-3-connected-cubic-planar-graphs-in-hamilton-cycles`](https://lefttosolve.com/p/opg-decomposing-the-prism-of-a-3-connected-cubic-planar-graphs-in-hamilton-cycles) | Hamilton decomposition of prisms over 3-connected cubic planar graphs | open | Combinatorics |  |  |
@@ -282,7 +282,7 @@ Back to [all programs](../PROGRAMS.md).
 | 260 | [`opg-star-chromatic-index-of-complete-graphs`](https://lefttosolve.com/p/opg-star-chromatic-index-of-complete-graphs) | Star chromatic index of complete graphs | open | Combinatorics |  |  |
 | 261 | [`opg-star-chromatic-index-of-cubic-graphs`](https://lefttosolve.com/p/opg-star-chromatic-index-of-cubic-graphs) | Star chromatic index of cubic graphs | open | Combinatorics |  |  |
 | 262 | [`opg-strange-series`](https://lefttosolve.com/p/opg-strange-series) | The 3n+1 conjecture | open | Number Theory |  |  |
-| 263 | [`opg-strict-inequalities-for-products-of-filters`](https://lefttosolve.com/p/opg-strict-inequalities-for-products-of-filters) | Strict inequalities for products of filters | open | General Topology |  |  |
+| 263 | [`opg-strict-inequalities-for-products-of-filters`](https://lefttosolve.com/p/opg-strict-inequalities-for-products-of-filters) | Strict inequalities for products of filters | open | General Topology |  | yes |
 | 264 | [`opg-strong-5-cycle-double-cover-conjecture`](https://lefttosolve.com/p/opg-strong-5-cycle-double-cover-conjecture) | Strong 5-cycle double cover conjecture | open | Combinatorics |  |  |
 | 265 | [`opg-strong-colorability`](https://lefttosolve.com/p/opg-strong-colorability) | Strong colorability | open | Combinatorics |  |  |
 | 266 | [`opg-strong-edge-colouring-conjecture`](https://lefttosolve.com/p/opg-strong-edge-colouring-conjecture) | Strong edge colouring conjecture | open | Combinatorics |  |  |
@@ -332,7 +332,7 @@ Back to [all programs](../PROGRAMS.md).
 | 310 | [`opg-what-is-the-homotopy-type-of-the-group-of-diffeomorphisms-of-the-4-sphere`](https://lefttosolve.com/p/opg-what-is-the-homotopy-type-of-the-group-of-diffeomorphisms-of-the-4-sphere) | What is the homotopy type of the group of diffeomorphisms of the 4-sphere? | open | General Topology |  |  |
 | 311 | [`opg-what-is-the-largest-graph-of-positive-curvature`](https://lefttosolve.com/p/opg-what-is-the-largest-graph-of-positive-curvature) | What is the largest graph of positive curvature? | known | Combinatorics |  |  |
 | 312 | [`opg-what-is-the-smallest-number-of-disjoint-spanning-trees-made-a-graph-hamiltonian`](https://lefttosolve.com/p/opg-what-is-the-smallest-number-of-disjoint-spanning-trees-made-a-graph-hamiltonian) | What is the smallest number of disjoint spanning trees made a graph Hamiltonian | known | Combinatorics |  | yes |
-| 313 | [`opg-what-outer-reloids-are-equal-to-inner-ones`](https://lefttosolve.com/p/opg-what-outer-reloids-are-equal-to-inner-ones) | Which outer reloids are equal to inner ones | unformalized | General Topology |  |  |
+| 313 | [`opg-what-outer-reloids-are-equal-to-inner-ones`](https://lefttosolve.com/p/opg-what-outer-reloids-are-equal-to-inner-ones) | Which outer reloids are equal to inner ones | open | General Topology |  |  |
 | 314 | [`opg-which-compact-boundaryless-3-manifolds-embed-smoothly-in-the-4-sphere`](https://lefttosolve.com/p/opg-which-compact-boundaryless-3-manifolds-embed-smoothly-in-the-4-sphere) | Which compact boundaryless 3-manifolds embed smoothly in the 4-sphere? | open | General Topology |  |  |
 | 315 | [`opg-which-homology-3-spheres-bound-homology-4-balls`](https://lefttosolve.com/p/opg-which-homology-3-spheres-bound-homology-4-balls) | Which homology 3-spheres bound homology 4-balls? | open | General Topology |  |  |
 | 316 | [`opg-wide-partition-conjecture`](https://lefttosolve.com/p/opg-wide-partition-conjecture) | Wide partition conjecture | open | Combinatorics |  |  |

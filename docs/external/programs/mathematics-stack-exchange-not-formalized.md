@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Mathematics%20Stack%20Exchange%20%28not%20formalized%29) · Open questions from Mathematics Stack Exchange, still without an accepted answer.
 
-Targets 392 · open 274 · solved by kind (site claim): `open: 18, known: 78` · kinds open/known/warmup/unformalized/other = 246/86/0/60/0 · snapshot `cbdc486bb598c36e` (`2026-12-03T09:27:51Z`).
+Targets 392 · open 274 · solved by kind (site claim): `open: 18, known: 78` · kinds open/known/warmup/unformalized/other = 251/86/0/55/0 · snapshot `0369e2e00facf5a8` (`2026-12-04T07:44:19Z`).
 
 Back to [all programs](../PROGRAMS.md).
 
@@ -131,7 +131,7 @@ Back to [all programs](../PROGRAMS.md).
 | 109 | [`mse-2476338`](https://lefttosolve.com/p/mse-2476338) | Conjectured continued fraction for the Generalized Rogers-Ramanujan continued fraction | known | Number Theory |  | yes |
 | 110 | [`mse-2490483`](https://lefttosolve.com/p/mse-2490483) | The set of numbers of the form q₁+q₂²+q₃³+q₄⁴+q₅⁵ where all qₖ are primes. | open | Number Theory |  |  |
 | 111 | [`mse-2493889`](https://lefttosolve.com/p/mse-2493889) | The fractal dimension of the Kolakoski sequence is 2-1/e | open | Number Theory |  |  |
-| 112 | [`mse-2494916`](https://lefttosolve.com/p/mse-2494916) | Consequences of the Classification of Finite Simple Groups | unformalized | General Algebra |  |  |
+| 112 | [`mse-2494916`](https://lefttosolve.com/p/mse-2494916) | Consequences of the Classification of Finite Simple Groups | open | General Algebra |  |  |
 | 113 | [`mse-253518`](https://lefttosolve.com/p/mse-253518) | Dissecting a polyomino to tile a copy rotated 45^∘ and scaled by √2 | open | Geometry |  |  |
 | 114 | [`mse-2577336`](https://lefttosolve.com/p/mse-2577336) | Is there a closed form for ₄ F₃(1,1,1,3; 3/2,5/2,5/2;1)? | unformalized | Measure & Integration, Sequences & Series |  |  |
 | 115 | [`mse-2580732`](https://lefttosolve.com/p/mse-2580732) | Is there a concept of a 'measurable manifold'? | open | General Topology, Measure & Integration |  |  |
@@ -190,7 +190,7 @@ Back to [all programs](../PROGRAMS.md).
 | 168 | [`mse-3219050`](https://lefttosolve.com/p/mse-3219050) | Are 3, 9 the only natural numbers n for which both 2ⁿ-n and 2ⁿ+n are prime? | open | Number Theory |  |  |
 | 169 | [`mse-3230707`](https://lefttosolve.com/p/mse-3230707) | Is there a maximum number of consecutive sexy prime pair sums that are all divisible by 10? | open | Number Theory |  |  |
 | 170 | [`mse-3241568`](https://lefttosolve.com/p/mse-3241568) | An asymptotic series for small ∏_(k=n)^∞sinc(2⁻ᵏπ), n→∞ | known | Number Theory |  | yes |
-| 171 | [`mse-3257042`](https://lefttosolve.com/p/mse-3257042) | Is there an identity between the Clausen function rm Cl₈(frac π3) and ∑_(n=1)^∞ frac 1n⁹ binom 2nn? | unformalized | Measure & Integration, Special Functions |  |  |
+| 171 | [`mse-3257042`](https://lefttosolve.com/p/mse-3257042) | Is there an identity between the Clausen function rm Cl₈(frac π3) and ∑_(n=1)^∞ frac 1n⁹ binom 2nn? | open | Measure & Integration, Special Functions |  |  |
 | 172 | [`mse-3257373`](https://lefttosolve.com/p/mse-3257373) | Is ⌊ ζ(-n) ⌋ only prime for n=23? | open | Number Theory |  |  |
 | 173 | [`mse-3261953`](https://lefttosolve.com/p/mse-3261953) | Refinement of Bertrand's Postulate | open | Number Theory |  |  |
 | 174 | [`mse-3268475`](https://lefttosolve.com/p/mse-3268475) | Collatz conjecture, Tao-Collatz remainder and mod n. | open | Number Theory |  |  |
@@ -289,7 +289,7 @@ Back to [all programs](../PROGRAMS.md).
 | 267 | [`mse-447334`](https://lefttosolve.com/p/mse-447334) | Asymptotics of the lower approximation of a pair of natural numbers by a coprime pair | open | Number Theory |  |  |
 | 268 | [`mse-4498168`](https://lefttosolve.com/p/mse-4498168) | On the eighth powers A⁸+B⁸=C⁸+D⁸. Are there non-trivial solutions to it? | open | Number Theory |  |  |
 | 269 | [`mse-4499061`](https://lefttosolve.com/p/mse-4499061) | Is there any other known relationship between even perfect numbers and odd perfect numbers, apart from their multiplicative forms? | open | Number Theory |  |  |
-| 270 | [`mse-4507749`](https://lefttosolve.com/p/mse-4507749) | Are there conjectured closed forms for factorial rational zeta series? | unformalized | Number Theory |  |  |
+| 270 | [`mse-4507749`](https://lefttosolve.com/p/mse-4507749) | Are there conjectured closed forms for factorial rational zeta series? | open | Number Theory |  |  |
 | 271 | [`mse-4520132`](https://lefttosolve.com/p/mse-4520132) | Express any positive integer as ⌊ (√)^m (4(!ⁿ))⌋? | open | Number Theory |  |  |
 | 272 | [`mse-4522800`](https://lefttosolve.com/p/mse-4522800) | Another generalization of open mapping theorem | known | Number Theory |  | yes |
 | 273 | [`mse-453261`](https://lefttosolve.com/p/mse-453261) | tan (n) > n for infinitely many positive integers | open | Number Theory |  |  |
@@ -306,7 +306,7 @@ Back to [all programs](../PROGRAMS.md).
 | 284 | [`mse-468037`](https://lefttosolve.com/p/mse-468037) | Can an odd perfect number be divisible by 101? | open | Number Theory |  |  |
 | 285 | [`mse-4690736`](https://lefttosolve.com/p/mse-4690736) | Does Han-Kobayashi attain the maximal rate-sum of a discrete memoryless very weak interference channel? | open | Number Theory |  |  |
 | 286 | [`mse-470527`](https://lefttosolve.com/p/mse-470527) | Does the sum ∑_(n=1)^(∞)(tan n)/(n²) converge? | open | Number Theory |  |  |
-| 287 | [`mse-4740065`](https://lefttosolve.com/p/mse-4740065) | Five new results on Conway's 99-graph problem | unformalized | Combinatorics |  |  |
+| 287 | [`mse-4740065`](https://lefttosolve.com/p/mse-4740065) | Five new results on Conway's 99-graph problem | open | Combinatorics |  |  |
 | 288 | [`mse-4745174`](https://lefttosolve.com/p/mse-4745174) | Can all primes greater than 5 be decomposed into the difference of a primorial and a prime? | open | Number Theory |  |  |
 | 289 | [`mse-4750578`](https://lefttosolve.com/p/mse-4750578) | Asymptotic of specific type of recurrence using Riemann integral approximation | open | Real Functions |  |  |
 | 290 | [`mse-4756846`](https://lefttosolve.com/p/mse-4756846) | Conjecture about prime numbers and fibonacci numbers | open | Number Theory |  |  |
@@ -331,7 +331,7 @@ Back to [all programs](../PROGRAMS.md).
 | 309 | [`mse-4912917`](https://lefttosolve.com/p/mse-4912917) | Is there a path-connected, "anti-convex" subset of ℝ² containing (ℝsmallsetminus ℚ)²? | known | General Topology, Real Functions |  | yes |
 | 310 | [`mse-4930059`](https://lefttosolve.com/p/mse-4930059) | For each integer k, does there exist a k-tuple of primes, (pₙ)_(n=1)ᵏ, s.t. for each n, pₙ₊₁=2pₙ- 1 or pₙ₊₁ =2pₙ+1? | known | Number Theory |  | yes |
 | 311 | [`mse-4932316`](https://lefttosolve.com/p/mse-4932316) | The n-th number open problems | unformalized | Combinatorics |  |  |
-| 312 | [`mse-4932367`](https://lefttosolve.com/p/mse-4932367) | Implications of having access to the Busy Beaver oracle | unformalized | Number Theory |  |  |
+| 312 | [`mse-4932367`](https://lefttosolve.com/p/mse-4932367) | Implications of having access to the Busy Beaver oracle | open | Number Theory |  |  |
 | 313 | [`mse-4934709`](https://lefttosolve.com/p/mse-4934709) | The 27 dots problem | open | Combinatorics |  |  |
 | 314 | [`mse-4937560`](https://lefttosolve.com/p/mse-4937560) | Does the Sequence formed by Intersecting Angle Bisector in a Pentagon converges? | open | Geometry, Sequences & Series |  |  |
 | 315 | [`mse-4941096`](https://lefttosolve.com/p/mse-4941096) | Is there a digraph with these 3 properties? | open | Combinatorics |  |  |

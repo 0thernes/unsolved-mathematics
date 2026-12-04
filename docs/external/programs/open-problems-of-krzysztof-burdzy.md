@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Open%20problems%20of%20Krzysztof%20Burdzy) · Open problems stated in research papers and books.
 
-Targets 11 · open 10 · solved by kind (site claim): `open: 1` · kinds open/known/warmup/unformalized/other = 7/0/0/4/0 · snapshot `cbdc486bb598c36e` (`2026-12-03T09:27:51Z`).
+Targets 11 · open 10 · solved by kind (site claim): `open: 1` · kinds open/known/warmup/unformalized/other = 10/0/0/1/0 · snapshot `0369e2e00facf5a8` (`2026-12-04T07:44:19Z`).
 
 Back to [all programs](../PROGRAMS.md).
 
@@ -23,11 +23,11 @@ Back to [all programs](../PROGRAMS.md).
 | 1 | [`burdzy-brownian-trace-arcs-finite-intersection`](https://lefttosolve.com/p/burdzy-brownian-trace-arcs-finite-intersection) | Jordan arcs meeting the planar Brownian trace in finitely many points | open | General Topology, Probability |  |  |
 | 2 | [`burdzy-brownian-trace-inner-points-totally-disconnected`](https://lefttosolve.com/p/burdzy-brownian-trace-inner-points-totally-disconnected) | Is the set of trace points off all complementary boundaries of planar Brownian motion totally disconnected? | open | General Topology, Probability |  |  |
 | 3 | [`burdzy-concatenated-bounded-brownian-pieces`](https://lefttosolve.com/p/burdzy-concatenated-bounded-brownian-pieces) | Do concatenated bounded Brownian pieces form a two-sided Brownian motion? | open | Probability |  |  |
-| 4 | [`burdzy-efficient-coupling-acute-triangles`](https://lefttosolve.com/p/burdzy-efficient-coupling-acute-triangles) | Efficient couplings of reflected Brownian motion in acute triangles | unformalized | PDEs, Probability |  |  |
+| 4 | [`burdzy-efficient-coupling-acute-triangles`](https://lefttosolve.com/p/burdzy-efficient-coupling-acute-triangles) | Efficient couplings of reflected Brownian motion in acute triangles | open | PDEs, Probability |  |  |
 | 5 | [`burdzy-exit-directions-sphere-hemisphere`](https://lefttosolve.com/p/burdzy-exit-directions-sphere-hemisphere) | Asymptotic directions of Brownian motion at its exit time: sphere or hemisphere? (d ≥ 3) | unformalized | Potential Theory, Probability |  |  |
-| 6 | [`burdzy-fleming-viot-lipschitz-nonextinction`](https://lefttosolve.com/p/burdzy-fleming-viot-lipschitz-nonextinction) | Non-extinction of the Brownian Fleming–Viot particle system in every bounded Lipschitz domain | unformalized | Probability |  |  |
+| 6 | [`burdzy-fleming-viot-lipschitz-nonextinction`](https://lefttosolve.com/p/burdzy-fleming-viot-lipschitz-nonextinction) | Non-extinction of the Brownian Fleming–Viot particle system in every bounded Lipschitz domain | open | Probability |  |  |
 | 7 | [`burdzy-kendall-shy-couplings-rigid`](https://lefttosolve.com/p/burdzy-kendall-shy-couplings-rigid) | Are shy couplings of reflected Brownian motion necessarily rigid? | open | Probability |  |  |
 | 8 | [`burdzy-percolation-dimension-planar-brownian-trace`](https://lefttosolve.com/p/burdzy-percolation-dimension-planar-brownian-trace) | Percolation dimension of the planar Brownian trace | open | Measure & Integration, Probability |  |  |
-| 9 | [`burdzy-synchronous-coupling-bounded-domain`](https://lefttosolve.com/p/burdzy-synchronous-coupling-bounded-domain) | Synchronous couplings of reflected Brownian motion that do not converge in a bounded planar domain | unformalized | Probability |  |  |
+| 9 | [`burdzy-synchronous-coupling-bounded-domain`](https://lefttosolve.com/p/burdzy-synchronous-coupling-bounded-domain) | Synchronous couplings of reflected Brownian motion that do not converge in a bounded planar domain | open | Probability |  |  |
 | 10 | [`burdzy-synchronous-coupling-exterior-of-disc`](https://lefttosolve.com/p/burdzy-synchronous-coupling-exterior-of-disc) | Synchronous couplings of reflected Brownian motion outside a disc | open | Probability |  | yes |
 | 11 | [`burdzy-twin-peaks-grid`](https://lefttosolve.com/p/burdzy-twin-peaks-grid) | Do the two peaks of a random labeling of the square grid repel each other? | open | Combinatorics, Probability |  |  |

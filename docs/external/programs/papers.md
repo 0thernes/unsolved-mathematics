@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Papers) · Open problems stated in research papers and books.
 
-Targets 180 · open 73 · solved by kind (site claim): `open: 2, known: 72, warmup: 5` · kinds open/known/warmup/unformalized/other = 75/100/5/0/0 · snapshot `cbdc486bb598c36e` (`2026-12-03T09:27:51Z`).
+Targets 180 · open 73 · solved by kind (site claim): `open: 2, known: 74, warmup: 5` · kinds open/known/warmup/unformalized/other = 75/100/5/0/0 · snapshot `0369e2e00facf5a8` (`2026-12-04T07:44:19Z`).
 
 Back to [all programs](../PROGRAMS.md).
 
@@ -29,7 +29,7 @@ Back to [all programs](../PROGRAMS.md).
 | 7 | [`BollobasEldridgeCatlinConjecture.bollobas_eldridge_catlin_conjecture`](https://lefttosolve.com/p/BollobasEldridgeCatlinConjecture.bollobas_eldridge_catlin_conjecture) | The Bollobás–Eldridge–Catlin conjecture (1978). | open | Combinatorics |  |  |
 | 8 | [`BollobasEldridgeCatlinConjecture.bollobas_eldridge_catlin_conjecture.variants.maxDegree_le_two`](https://lefttosolve.com/p/BollobasEldridgeCatlinConjecture.bollobas_eldridge_catlin_conjecture.variants.maxDegree_le_two) | Maximum degree two (Aigner–Brandt 1993). | known | Combinatorics |  | yes |
 | 9 | [`BollobasEldridgeCatlinConjecture.bollobas_eldridge_catlin_conjecture.variants.maxDegree_three_large_n`](https://lefttosolve.com/p/BollobasEldridgeCatlinConjecture.bollobas_eldridge_catlin_conjecture.variants.maxDegree_three_large_n) | Maximum degree three, for large n (Csaba–Shokoufandeh–Szemerédi 2003). | known | Combinatorics |  |  |
-| 10 | [`BranchingVAS.reachability_decidable`](https://lefttosolve.com/p/BranchingVAS.reachability_decidable) | Decidability of reachability for branching vector addition systems | known | Computer Science, Logic & Foundations |  |  |
+| 10 | [`BranchingVAS.reachability_decidable`](https://lefttosolve.com/p/BranchingVAS.reachability_decidable) | Decidability of reachability for branching vector addition systems | known | Computer Science, Logic & Foundations |  | yes |
 | 11 | [`BurningNumberConjecture.burning_number_conjecture`](https://lefttosolve.com/p/BurningNumberConjecture.burning_number_conjecture) | The burning number conjecture | open | Combinatorics |  |  |
 | 12 | [`BurningNumberConjecture.burning_number_conjecture.variants.norin_turcotte`](https://lefttosolve.com/p/BurningNumberConjecture.burning_number_conjecture.variants.norin_turcotte) | Norin–Turcotte (2024): the burning number conjecture holds asymptotically. | known | Combinatorics |  | yes |
 | 13 | [`BurningNumberConjecture.burning_number_conjecture.variants.path`](https://lefttosolve.com/p/BurningNumberConjecture.burning_number_conjecture.variants.path) | Paths attain the conjectured bound | known | Combinatorics |  | yes |
@@ -134,7 +134,7 @@ Back to [all programs](../PROGRAMS.md).
 | 112 | [`PartitionParity.ahlgren.even`](https://lefttosolve.com/p/PartitionParity.ahlgren.even) | Parities of partition numbers — even | known | Number Theory |  |  |
 | 113 | [`PartitionParity.ahlgren.odd`](https://lefttosolve.com/p/PartitionParity.ahlgren.odd) | Parities of partition numbers — odd | known | Number Theory |  |  |
 | 114 | [`PartitionParity.bellaiche_green_soundararajan.odd`](https://lefttosolve.com/p/PartitionParity.bellaiche_green_soundararajan.odd) | Parities of partition numbers — odd | known | Number Theory |  |  |
-| 115 | [`PartitionParity.bellaiche_nicolas.even`](https://lefttosolve.com/p/PartitionParity.bellaiche_nicolas.even) | Parities of partition numbers — even | known | Number Theory |  |  |
+| 115 | [`PartitionParity.bellaiche_nicolas.even`](https://lefttosolve.com/p/PartitionParity.bellaiche_nicolas.even) | Parities of partition numbers — even | known | Number Theory |  | yes |
 | 116 | [`PartitionParity.bellaiche_nicolas.even_explicit`](https://lefttosolve.com/p/PartitionParity.bellaiche_nicolas.even_explicit) | Parities of partition numbers — even explicit | known | Number Theory |  |  |
 | 117 | [`PartitionParity.bellaiche_nicolas.odd_explicit`](https://lefttosolve.com/p/PartitionParity.bellaiche_nicolas.odd_explicit) | Parities of partition numbers — odd explicit | known | Number Theory |  |  |
 | 118 | [`PartitionParity.classNumber_eq_ncard_reducedForms`](https://lefttosolve.com/p/PartitionParity.classNumber_eq_ncard_reducedForms) | Parities of partition numbers — classNumber eq ncard reducedForms | known | Number Theory |  | yes |

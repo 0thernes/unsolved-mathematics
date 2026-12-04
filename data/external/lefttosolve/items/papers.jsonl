@@ -7,7 +7,7 @@
 {"fields": ["Combinatorics"], "id": "BollobasEldridgeCatlinConjecture.bollobas_eldridge_catlin_conjecture", "kind": "open", "prize": null, "solved": false, "title": "The Bollobás–Eldridge–Catlin conjecture (1978)."}
 {"fields": ["Combinatorics"], "id": "BollobasEldridgeCatlinConjecture.bollobas_eldridge_catlin_conjecture.variants.maxDegree_le_two", "kind": "known", "prize": null, "solved": true, "title": "Maximum degree two (Aigner–Brandt 1993)."}
 {"fields": ["Combinatorics"], "id": "BollobasEldridgeCatlinConjecture.bollobas_eldridge_catlin_conjecture.variants.maxDegree_three_large_n", "kind": "known", "prize": null, "solved": false, "title": "Maximum degree three, for large n (Csaba–Shokoufandeh–Szemerédi 2003)."}
-{"fields": ["Computer Science", "Logic & Foundations"], "id": "BranchingVAS.reachability_decidable", "kind": "known", "prize": null, "solved": false, "title": "Decidability of reachability for branching vector addition systems"}
+{"fields": ["Computer Science", "Logic & Foundations"], "id": "BranchingVAS.reachability_decidable", "kind": "known", "prize": null, "solved": true, "title": "Decidability of reachability for branching vector addition systems"}
 {"fields": ["Combinatorics"], "id": "BurningNumberConjecture.burning_number_conjecture", "kind": "open", "prize": null, "solved": false, "title": "The burning number conjecture"}
 {"fields": ["Combinatorics"], "id": "BurningNumberConjecture.burning_number_conjecture.variants.norin_turcotte", "kind": "known", "prize": null, "solved": true, "title": "Norin–Turcotte (2024): the burning number conjecture holds asymptotically."}
 {"fields": ["Combinatorics"], "id": "BurningNumberConjecture.burning_number_conjecture.variants.path", "kind": "known", "prize": null, "solved": true, "title": "Paths attain the conjectured bound"}
@@ -112,7 +112,7 @@
 {"fields": ["Number Theory"], "id": "PartitionParity.ahlgren.even", "kind": "known", "prize": null, "solved": false, "title": "Parities of partition numbers — even"}
 {"fields": ["Number Theory"], "id": "PartitionParity.ahlgren.odd", "kind": "known", "prize": null, "solved": false, "title": "Parities of partition numbers — odd"}
 {"fields": ["Number Theory"], "id": "PartitionParity.bellaiche_green_soundararajan.odd", "kind": "known", "prize": null, "solved": false, "title": "Parities of partition numbers — odd"}
-{"fields": ["Number Theory"], "id": "PartitionParity.bellaiche_nicolas.even", "kind": "known", "prize": null, "solved": false, "title": "Parities of partition numbers — even"}
+{"fields": ["Number Theory"], "id": "PartitionParity.bellaiche_nicolas.even", "kind": "known", "prize": null, "solved": true, "title": "Parities of partition numbers — even"}
 {"fields": ["Number Theory"], "id": "PartitionParity.bellaiche_nicolas.even_explicit", "kind": "known", "prize": null, "solved": false, "title": "Parities of partition numbers — even explicit"}
 {"fields": ["Number Theory"], "id": "PartitionParity.bellaiche_nicolas.odd_explicit", "kind": "known", "prize": null, "solved": false, "title": "Parities of partition numbers — odd explicit"}
 {"fields": ["Number Theory"], "id": "PartitionParity.classNumber_eq_ncard_reducedForms", "kind": "known", "prize": null, "solved": true, "title": "Parities of partition numbers — classNumber eq ncard reducedForms"}

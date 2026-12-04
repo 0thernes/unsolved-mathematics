@@ -12,12 +12,12 @@
 > never misread as solved open conjectures. This Atlas has **not** verified external claims, and nothing in this mirror
 > modifies `data/problems.yaml`. Not affiliated with Left to Solve.
 
-- **Last content change (UTC):** `2026-12-03T09:27:51Z` — re-checked daily by [`sync-external.yml`](../../.github/workflows/sync-external.yml); a commit appears only when the data changes.
+- **Last content change (UTC):** `2026-12-04T07:44:19Z` — re-checked daily by [`sync-external.yml`](../../.github/workflows/sync-external.yml); a commit appears only when the data changes.
 - **Upstream Lean statements:** [https://github.com/google-deepmind/formal-conjectures](https://github.com/google-deepmind/formal-conjectures) @ `9097e2f90e66`
-- **Snapshot content SHA-256:** `cbdc486bb598c36e0f52882b1156260605398725a23a44ad4513841a418572e0`
-- **Full item coverage:** **62,697 / 62,697 items mirrored** across all **30 programs** (card targets 62,697 · API total 62,697 · consistent: `True`)
-- **Catalogue kinds:** `open` 30,178 · `known` 7,887 · `warmup` 82 · `unformalized` 24,550 · `other` 0
-- **Site `solved` flags disaggregated by kind (`10,274` total):** `open: 2645, known: 7547, warmup: 82` — **0 `open` conjectures** are flagged solved; nearly all flags are `known` literature theorems or `warmup` exercises.
+- **Snapshot content SHA-256:** `0369e2e00facf5a893031dea1a737912b4435fa34ea9a6f0bb519e797fb0ac14`
+- **Full item coverage:** **62,704 / 62,704 items mirrored** across all **30 programs** (card targets 62,704 · API total 62,704 · consistent: `True`)
+- **Catalogue kinds:** `open` 31,632 · `known` 8,150 · `warmup` 82 · `unformalized` 22,840 · `other` 0
+- **Site `solved` flags disaggregated by kind (`10,587` total):** `open: 2691, known: 7814, warmup: 82` — **0 `open` conjectures** are flagged solved; nearly all flags are `known` literature theorems or `warmup` exercises.
 - **Crosswalk:** 110 of 120 curated Atlas problems matched to external formal items (6 with review signals) — see [CROSSWALK.md](CROSSWALK.md).
 - **Unified local search (curated Atlas + all 59k+ items):** `python scripts/search_all_problems.py --query "prime"`
 
@@ -25,17 +25,17 @@
 
 | # | Program | Targets | Open | Solved by kind (site claim) | Kinds: open / known / warmup / unformalized | Item index |
 |---:|---|---:|---:|---|---|---|
-| 1 | [MathOverflow (not formalized)](https://lefttosolve.com/programs/MathOverflow%20%28not%20formalized%29) | 35,749 | 31,922 | open: 210, known: 932 | 12094 / 963 / 0 / 22692 | [35,749 items (2 shards)](programs/mathoverflow-not-formalized.md) |
-| 2 | [OEIS conjectures (not formalized)](https://lefttosolve.com/programs/OEIS%20conjectures%20%28not%20formalized%29) | 18,410 | 7,875 | open: 2348, known: 4115 | 13838 / 4161 / 0 / 411 | [18,410 items](programs/oeis-conjectures-not-formalized.md) |
-| 3 | [arXiv abstracts (not formalized)](https://lefttosolve.com/programs/arXiv%20abstracts%20%28not%20formalized%29) | 3,362 | 2,662 | open: 26, known: 384 | 1634 / 399 / 0 / 1329 | [3,362 items](programs/arxiv-abstracts-not-formalized.md) |
-| 4 | [Erdős Problems](https://lefttosolve.com/programs/Erd%C5%91s%20Problems) | 2,068 | 716 | open: 11, known: 1243, warmup: 14 | 728 / 1326 / 14 / 0 | [2,068 items](programs/erdos-problems.md) |
-| 5 | [Wikipedia](https://lefttosolve.com/programs/Wikipedia) | 614 | 319 | open: 2, known: 229, warmup: 5 | 321 / 288 / 5 / 0 | [614 items](programs/wikipedia.md) |
+| 1 | [MathOverflow (not formalized)](https://lefttosolve.com/programs/MathOverflow%20%28not%20formalized%29) | 35,751 | 31,130 | open: 253, known: 1099 | 13128 / 1132 / 0 / 21491 | [35,751 items (2 shards)](programs/mathoverflow-not-formalized.md) |
+| 2 | [OEIS conjectures (not formalized)](https://lefttosolve.com/programs/OEIS%20conjectures%20%28not%20formalized%29) | 18,412 | 7,831 | open: 2348, known: 4202 | 13793 / 4242 / 0 / 377 | [18,412 items](programs/oeis-conjectures-not-formalized.md) |
+| 3 | [arXiv abstracts (not formalized)](https://lefttosolve.com/programs/arXiv%20abstracts%20%28not%20formalized%29) | 3,365 | 2,631 | open: 26, known: 392 | 2089 / 410 / 0 / 866 | [3,365 items](programs/arxiv-abstracts-not-formalized.md) |
+| 4 | [Erdős Problems](https://lefttosolve.com/programs/Erd%C5%91s%20Problems) | 2,068 | 715 | open: 11, known: 1243, warmup: 14 | 728 / 1326 / 14 / 0 | [2,068 items](programs/erdos-problems.md) |
+| 5 | [Wikipedia](https://lefttosolve.com/programs/Wikipedia) | 614 | 318 | open: 2, known: 229, warmup: 5 | 321 / 288 / 5 / 0 | [614 items](programs/wikipedia.md) |
 | 6 | [OEIS](https://lefttosolve.com/programs/OEIS) | 461 | 337 | open: 15, known: 59, warmup: 42 | 354 / 65 / 42 / 0 | [461 items](programs/oeis.md) |
-| 7 | [Mathematics Stack Exchange (not formalized)](https://lefttosolve.com/programs/Mathematics%20Stack%20Exchange%20%28not%20formalized%29) | 392 | 274 | open: 18, known: 78 | 246 / 86 / 0 / 60 | [392 items](programs/mathematics-stack-exchange-not-formalized.md) |
-| 8 | [Wikipedia list (not formalized)](https://lefttosolve.com/programs/Wikipedia%20list%20%28not%20formalized%29) | 323 | 297 | known: 20 | 275 / 26 / 0 / 22 | [323 items](programs/wikipedia-list-not-formalized.md) |
-| 9 | [Open Problem Garden](https://lefttosolve.com/programs/Open%20Problem%20Garden) | 316 | 222 | open: 6, known: 71 | 230 / 81 / 0 / 5 | [316 items](programs/open-problem-garden.md) |
-| 10 | [Green's 100 Open Problems](https://lefttosolve.com/programs/Green%27s%20100%20Open%20Problems) | 284 | 112 | known: 156 | 112 / 172 / 0 / 0 | [284 items](programs/green-s-100-open-problems.md) |
-| 11 | [Papers](https://lefttosolve.com/programs/Papers) | 180 | 73 | open: 2, known: 72, warmup: 5 | 75 / 100 / 5 / 0 | [180 items](programs/papers.md) |
+| 7 | [Mathematics Stack Exchange (not formalized)](https://lefttosolve.com/programs/Mathematics%20Stack%20Exchange%20%28not%20formalized%29) | 392 | 274 | open: 18, known: 78 | 251 / 86 / 0 / 55 | [392 items](programs/mathematics-stack-exchange-not-formalized.md) |
+| 8 | [Wikipedia list (not formalized)](https://lefttosolve.com/programs/Wikipedia%20list%20%28not%20formalized%29) | 323 | 297 | known: 21 | 278 / 26 / 0 / 19 | [323 items](programs/wikipedia-list-not-formalized.md) |
+| 9 | [Open Problem Garden](https://lefttosolve.com/programs/Open%20Problem%20Garden) | 316 | 221 | open: 9, known: 73 | 229 / 83 / 0 / 4 | [316 items](programs/open-problem-garden.md) |
+| 10 | [Green's 100 Open Problems](https://lefttosolve.com/programs/Green%27s%20100%20Open%20Problems) | 284 | 111 | known: 156 | 112 / 172 / 0 / 0 | [284 items](programs/green-s-100-open-problems.md) |
+| 11 | [Papers](https://lefttosolve.com/programs/Papers) | 180 | 73 | open: 2, known: 74, warmup: 5 | 75 / 100 / 5 / 0 | [180 items](programs/papers.md) |
 | 12 | [Erdős Problems (not formalized)](https://lefttosolve.com/programs/Erd%C5%91s%20Problems%20%28not%20formalized%29) | 116 | 77 | known: 39 | 73 / 39 / 0 / 4 | [116 items](programs/erdos-problems-not-formalized.md) |
 | 13 | [arXiv papers](https://lefttosolve.com/programs/arXiv%20papers) | 105 | 34 | open: 2, known: 60, warmup: 3 | 36 / 66 / 3 / 0 | [105 items](programs/arxiv-papers.md) |
 | 14 | [Wikipedia (not formalized)](https://lefttosolve.com/programs/Wikipedia%20%28not%20formalized%29) | 60 | 52 | known: 7 | 43 / 8 / 0 / 9 | [60 items](programs/wikipedia-not-formalized.md) |
@@ -48,14 +48,14 @@
 | 21 | [Millennium Prize](https://lefttosolve.com/programs/Millennium%20Prize) | 21 | 12 | warmup: 2 | 12 / 7 / 2 / 0 | [21 items](programs/millennium-prize.md) |
 | 22 | [Open Quantum Problems](https://lefttosolve.com/programs/Open%20Quantum%20Problems) | 20 | 16 | warmup: 4 | 16 / 0 / 4 / 0 | [20 items](programs/open-quantum-problems.md) |
 | 23 | [Literature (not formalized)](https://lefttosolve.com/programs/Literature%20%28not%20formalized%29) | 14 | 14 | 0 | 1 / 0 / 0 / 13 | [14 items](programs/literature-not-formalized.md) |
-| 24 | [Open problems of Krzysztof Burdzy](https://lefttosolve.com/programs/Open%20problems%20of%20Krzysztof%20Burdzy) | 11 | 10 | open: 1 | 7 / 0 / 0 / 4 | [11 items](programs/open-problems-of-krzysztof-burdzy.md) |
+| 24 | [Open problems of Krzysztof Burdzy](https://lefttosolve.com/programs/Open%20problems%20of%20Krzysztof%20Burdzy) | 11 | 10 | open: 1 | 10 / 0 / 0 / 1 | [11 items](programs/open-problems-of-krzysztof-burdzy.md) |
 | 25 | [Kourovka Notebook](https://lefttosolve.com/programs/Kourovka%20Notebook) | 9 | 4 | known: 3 | 4 / 5 / 0 / 0 | [9 items](programs/kourovka-notebook.md) |
 | 26 | [Hilbert's Problems](https://lefttosolve.com/programs/Hilbert%27s%20Problems) | 8 | 2 | known: 3 | 2 / 6 / 0 / 0 | [8 items](programs/hilbert-s-problems.md) |
 | 27 | [Open problems in information theory (gokhanmergen)](https://lefttosolve.com/programs/Open%20problems%20in%20information%20theory%20%28gokhanmergen%29) | 6 | 4 | known: 1 | 5 / 1 / 0 / 0 | [6 items](programs/open-problems-in-information-theory-gokhanmergen.md) |
 | 28 | [Conjectures of Luc Gillibert](https://lefttosolve.com/programs/Conjectures%20of%20Luc%20Gillibert) | 3 | 1 | open: 2 | 3 / 0 / 0 / 0 | [3 items](programs/conjectures-of-luc-gillibert.md) |
 | 29 | [Litt's Problems](https://lefttosolve.com/programs/Litt%27s%20Problems) | 3 | 2 | known: 1 | 2 / 1 / 0 / 0 | [3 items](programs/litt-s-problems.md) |
 | 30 | [Graph labeling conjectures](https://lefttosolve.com/programs/Graph%20labeling%20conjectures) | 1 | 1 | 0 | 1 / 0 / 0 / 0 | [1 items](programs/graph-labeling-conjectures.md) |
-| | **Total** | **62,697** | **45,103** | **open: 2645, known: 7547, warmup: 82** | **30178 / 7887 / 82 / 24550** | **62,697 mirrored** |
+| | **Total** | **62,704** | **44,232** | **open: 2691, known: 7814, warmup: 82** | **31632 / 8150 / 82 / 22840** | **62,704 mirrored** |
 
 ## Program descriptions
 

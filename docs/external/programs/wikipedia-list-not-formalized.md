@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Wikipedia%20list%20%28not%20formalized%29) · Wikipedia's list of unsolved problems and list of conjectures: everything not yet stated in Lean. Step one is a faithful statement.
 
-Targets 323 · open 297 · solved by kind (site claim): `known: 20` · kinds open/known/warmup/unformalized/other = 275/26/0/22/0 · snapshot `cbdc486bb598c36e` (`2026-12-03T09:27:51Z`).
+Targets 323 · open 297 · solved by kind (site claim): `known: 21` · kinds open/known/warmup/unformalized/other = 278/26/0/19/0 · snapshot `0369e2e00facf5a8` (`2026-12-04T07:44:19Z`).
 
 Back to [all programs](../PROGRAMS.md).
 
@@ -159,7 +159,7 @@ Back to [all programs](../PROGRAMS.md).
 | 137 | [`wp-generalized-star-height-problem`](https://lefttosolve.com/p/wp-generalized-star-height-problem) | Generalized star height problem | known | Logic & Foundations |  | yes |
 | 138 | [`wp-gilbert-pollak-conjecture`](https://lefttosolve.com/p/wp-gilbert-pollak-conjecture) | Gilbert–Pollak conjecture | open | Combinatorics |  |  |
 | 139 | [`wp-gillies-conjecture-on-the-distribution-of-prime-divisors-of-mersenne-numbers`](https://lefttosolve.com/p/wp-gillies-conjecture-on-the-distribution-of-prime-divisors-of-mersenne-numbers) | Gillies' conjecture on the distribution of prime divisors of Mersenne numbers. | open | Number Theory |  |  |
-| 140 | [`wp-give-a-combinatorial-interpretation-of-the-kronecker-coefficients`](https://lefttosolve.com/p/wp-give-a-combinatorial-interpretation-of-the-kronecker-coefficients) | Give a combinatorial interpretation of the Kronecker coefficients | unformalized | Combinatorics |  |  |
+| 140 | [`wp-give-a-combinatorial-interpretation-of-the-kronecker-coefficients`](https://lefttosolve.com/p/wp-give-a-combinatorial-interpretation-of-the-kronecker-coefficients) | Give a combinatorial interpretation of the Kronecker coefficients | open | Combinatorics |  |  |
 | 141 | [`wp-gnrs-conjecture`](https://lefttosolve.com/p/wp-gnrs-conjecture) | GNRS conjecture | open | Combinatorics |  |  |
 | 142 | [`wp-gold-partition-conjecture`](https://lefttosolve.com/p/wp-gold-partition-conjecture) | Gold partition conjecture | open | Order Theory |  |  |
 | 143 | [`wp-goldberg-seymour-conjecture`](https://lefttosolve.com/p/wp-goldberg-seymour-conjecture) | Goldberg–Seymour conjecture | known | Combinatorics |  |  |
@@ -213,7 +213,7 @@ Back to [all programs](../PROGRAMS.md).
 | 191 | [`wp-kung-traub-conjecture`](https://lefttosolve.com/p/wp-kung-traub-conjecture) | Kung–Traub conjecture | known | Iterative Methods |  | yes |
 | 192 | [`wp-kusner-conjecture`](https://lefttosolve.com/p/wp-kusner-conjecture) | Kusner conjecture | open | Convex & Discrete Geometry |  |  |
 | 193 | [`wp-lander-s-conjecture`](https://lefttosolve.com/p/wp-lander-s-conjecture) | Lander's conjecture | open | General Algebra |  |  |
-| 194 | [`wp-lebesgue-s-universal-covering-problem`](https://lefttosolve.com/p/wp-lebesgue-s-universal-covering-problem) | Lebesgue's universal covering problem | unformalized | Geometry |  |  |
+| 194 | [`wp-lebesgue-s-universal-covering-problem`](https://lefttosolve.com/p/wp-lebesgue-s-universal-covering-problem) | Lebesgue's universal covering problem | open | Geometry |  |  |
 | 195 | [`wp-lenstra-pomerance-wagstaff-conjecture`](https://lefttosolve.com/p/wp-lenstra-pomerance-wagstaff-conjecture) | Lenstra–Pomerance–Wagstaff conjecture | open | Number Theory |  |  |
 | 196 | [`wp-leopoldt-s-conjecture`](https://lefttosolve.com/p/wp-leopoldt-s-conjecture) | Leopoldt's conjecture | open | Number Theory |  |  |
 | 197 | [`wp-lindelof-hypothesis-that-for-all-varepsilon-0-zeta-1-2-it-o-t-varepsilon`](https://lefttosolve.com/p/wp-lindelof-hypothesis-that-for-all-varepsilon-0-zeta-1-2-it-o-t-varepsilon) | Lindelöf hypothesis that for all ε > 0, ζ(1/2 + it) = o(t^ε) | open | Number Theory |  |  |
@@ -330,11 +330,11 @@ Back to [all programs](../PROGRAMS.md).
 | 308 | [`wp-what-is-the-largest-possible-pathwidth-of-an-vertex-cubic-graph`](https://lefttosolve.com/p/wp-what-is-the-largest-possible-pathwidth-of-an-vertex-cubic-graph) | What is the largest possible pathwidth of an n-vertex cubic graph? | open | Combinatorics |  |  |
 | 309 | [`wp-what-is-the-lowest-number-of-faces-possible-for-a-holyhedron`](https://lefttosolve.com/p/wp-what-is-the-lowest-number-of-faces-possible-for-a-holyhedron) | What is the lowest number of faces possible for a holyhedron? | open | Geometry |  |  |
 | 310 | [`wp-what-is-the-maximum-number-of-givens-for-a-minimal-puzzle`](https://lefttosolve.com/p/wp-what-is-the-maximum-number-of-givens-for-a-minimal-puzzle) | What is the maximum number of givens for a minimal puzzle? | open | Game Theory & Economics |  |  |
-| 311 | [`wp-what-is-the-perfect-value-of-komi`](https://lefttosolve.com/p/wp-what-is-the-perfect-value-of-komi) | What is the perfect value of Komi? | unformalized | Game Theory & Economics |  |  |
+| 311 | [`wp-what-is-the-perfect-value-of-komi`](https://lefttosolve.com/p/wp-what-is-the-perfect-value-of-komi) | What is the perfect value of Komi? | open | Game Theory & Economics |  |  |
 | 312 | [`wp-what-is-the-smallest-skewes-s-number`](https://lefttosolve.com/p/wp-what-is-the-smallest-skewes-s-number) | What is the smallest Skewes's number? | open | Number Theory |  |  |
 | 313 | [`wp-which-transcendental-numbers-are-exponential-periods`](https://lefttosolve.com/p/wp-which-transcendental-numbers-are-exponential-periods) | Which transcendental numbers are (exponential) periods? | open | Number Theory |  |  |
 | 314 | [`wp-whitehead-conjecture`](https://lefttosolve.com/p/wp-whitehead-conjecture) | Whitehead conjecture | open | General Topology |  |  |
-| 315 | [`wp-williamson-conjecture`](https://lefttosolve.com/p/wp-williamson-conjecture) | Williamson conjecture | known | General Algebra |  |  |
+| 315 | [`wp-williamson-conjecture`](https://lefttosolve.com/p/wp-williamson-conjecture) | Williamson conjecture | known | General Algebra |  | yes |
 | 316 | [`wp-woodall-s-conjecture`](https://lefttosolve.com/p/wp-woodall-s-conjecture) | Woodall's conjecture | open | Combinatorics |  |  |
 | 317 | [`wp-woodin`](https://lefttosolve.com/p/wp-woodin) | Woodin's question: does GCH below a strongly compact cardinal imply GCH? | open | Logic & Foundations |  |  |
 | 318 | [`wp-yau-s-conjecture-on-the-first-eigenvalue`](https://lefttosolve.com/p/wp-yau-s-conjecture-on-the-first-eigenvalue) | Yau's conjecture on the first eigenvalue | open | Differential Geometry |  |  |

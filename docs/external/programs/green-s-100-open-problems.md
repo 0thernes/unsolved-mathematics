@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Green%27s%20100%20Open%20Problems) · Ben Green's list of 100 open problems in additive combinatorics and related areas.
 
-Targets 284 · open 112 · solved by kind (site claim): `known: 156` · kinds open/known/warmup/unformalized/other = 112/172/0/0/0 · snapshot `cbdc486bb598c36e` (`2026-12-03T09:27:51Z`).
+Targets 284 · open 111 · solved by kind (site claim): `known: 156` · kinds open/known/warmup/unformalized/other = 112/172/0/0/0 · snapshot `0369e2e00facf5a8` (`2026-12-04T07:44:19Z`).
 
 Back to [all programs](../PROGRAMS.md).
 

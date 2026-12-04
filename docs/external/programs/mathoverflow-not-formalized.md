@@ -14,11 +14,11 @@
 
 [Program page](https://lefttosolve.com/programs/MathOverflow%20%28not%20formalized%29) · Open questions asked by research mathematicians on MathOverflow, still without an accepted answer.
 
-Targets 35,749 · open 31,922 · solved by kind (site claim): `open: 210, known: 932` · kinds open/known/warmup/unformalized/other = 12094/963/0/22692/0 · snapshot `cbdc486bb598c36e` (`2026-12-03T09:27:51Z`).
+Targets 35,751 · open 31,130 · solved by kind (site claim): `open: 253, known: 1099` · kinds open/known/warmup/unformalized/other = 13128/1132/0/21491/0 · snapshot `0369e2e00facf5a8` (`2026-12-04T07:44:19Z`).
 
 Back to [all programs](../PROGRAMS.md).
 
-This program contains **35,749** mirrored items stored across **2** JSONL shard(s) under `data/external/lefttosolve/items/` (each strictly < 5 MB). Search all items locally with `python scripts/search_all_problems.py --program "MathOverflow (not formalized)" --query "<term>"`.
+This program contains **35,751** mirrored items stored across **2** JSONL shard(s) under `data/external/lefttosolve/items/` (each strictly < 5 MB). Search all items locally with `python scripts/search_all_problems.py --program "MathOverflow (not formalized)" --query "<term>"`.
 
 ## JSONL Shards
 
@@ -29,7 +29,7 @@ This program contains **35,749** mirrored items stored across **2** JSONL shard(
 
 | Field | Items |
 |---|---:|
-| General Algebra | 8,807 |
+| General Algebra | 8,808 |
 | Algebraic Geometry | 6,138 |
 | Number Theory | 4,662 |
 | General Topology | 4,245 |
@@ -40,7 +40,7 @@ This program contains **35,749** mirrored items stored across **2** JSONL shard(
 | Probability | 2,550 |
 | Harmonic Analysis | 2,437 |
 | Uncategorised | 2,312 |
-| Group Theory | 1,904 |
+| Group Theory | 1,905 |
 | Convex & Discrete Geometry | 1,616 |
 | Real Functions | 1,392 |
 | Dynamical Systems | 631 |
@@ -77,17 +77,17 @@ This program contains **35,749** mirrored items stored across **2** JSONL shard(
 | 24 | [`mo-100595`](https://lefttosolve.com/p/mo-100595) | How about the Wadge rank of A union B when A and B are Wadge equivalent? | unformalized | Logic & Foundations |
 | 25 | [`mo-100612`](https://lefttosolve.com/p/mo-100612) | contractible open sets | open | General Topology |
 | 26 | [`mo-100636`](https://lefttosolve.com/p/mo-100636) | Hodge numbers of a Calabi-Yau 3-fold via deformation theory | unformalized | Algebraic Geometry |
-| 27 | [`mo-100638`](https://lefttosolve.com/p/mo-100638) | Equitable division of a contiguous resource | unformalized | Uncategorised |
+| 27 | [`mo-100638`](https://lefttosolve.com/p/mo-100638) | Equitable division of a contiguous resource | open | Uncategorised |
 | 28 | [`mo-100645`](https://lefttosolve.com/p/mo-100645) | axiomatizing the abelian part of the topological fundamental groupoid functor on algebraic varieties | unformalized | Algebraic Geometry, Logic & Foundations |
 | 29 | [`mo-100670`](https://lefttosolve.com/p/mo-100670) | On cyclic homology of Ginzburg's DG algebra | unformalized | Algebraic Geometry, General Algebra |
 | 30 | [`mo-100687`](https://lefttosolve.com/p/mo-100687) | prove that flat shape maximizes a functional | open | Harmonic Analysis |
 | 31 | [`mo-100695`](https://lefttosolve.com/p/mo-100695) | H^(p,q)(CY singularity) vs H^(p,q)(its resolution) | unformalized | Algebraic Geometry |
 | 32 | [`mo-100712`](https://lefttosolve.com/p/mo-100712) | Proving generating functions equality | known | Combinatorics, Number Theory |
-| 33 | [`mo-100739`](https://lefttosolve.com/p/mo-100739) | Smoothness of the convolution of a singular measure with itself | unformalized | Convex & Discrete Geometry, Harmonic Analysis |
+| 33 | [`mo-100739`](https://lefttosolve.com/p/mo-100739) | Smoothness of the convolution of a singular measure with itself | open | Convex & Discrete Geometry, Harmonic Analysis |
 | 34 | [`mo-100747`](https://lefttosolve.com/p/mo-100747) | Vertex embeddings of quantum groups via quivers | unformalized | General Algebra |
 | 35 | [`mo-100776`](https://lefttosolve.com/p/mo-100776) | braids and dynamics of roots of a polynomial | open | Algebraic Geometry, General Algebra |
 | 36 | [`mo-100804`](https://lefttosolve.com/p/mo-100804) | Deforming isometric embeddings in low codimension | unformalized | Differential Geometry |
-| 37 | [`mo-100816`](https://lefttosolve.com/p/mo-100816) | Maximal class of simple graphs of order n with mutually distinct numbers of spanning trees | open | Combinatorics |
+| 37 | [`mo-100816`](https://lefttosolve.com/p/mo-100816) | Maximal class of simple graphs of order n with mutually distinct numbers of spanning trees | known | Combinatorics |
 | 38 | [`mo-100844`](https://lefttosolve.com/p/mo-100844) | Invariant for group actions | open | Number Theory |
 | 39 | [`mo-100854`](https://lefttosolve.com/p/mo-100854) | Is there a concrete description of relative jet spaces that invokes neither internal Hom nor individual generators? | unformalized | Algebraic Geometry |
 | 40 | [`mo-100857`](https://lefttosolve.com/p/mo-100857) | Is the "Toeplitz algebra" the representation ring of a Hopf algebra related to SU(2)? | open | General Algebra |

@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Erd%C5%91s%20Problems) · Paul Erdős's problems, many with cash prizes, as catalogued on erdosproblems.com by Thomas Bloom.
 
-Targets 2,068 · open 716 · solved by kind (site claim): `open: 11, known: 1243, warmup: 14` · kinds open/known/warmup/unformalized/other = 728/1326/14/0/0 · snapshot `cbdc486bb598c36e` (`2026-12-03T09:27:51Z`).
+Targets 2,068 · open 715 · solved by kind (site claim): `open: 11, known: 1243, warmup: 14` · kinds open/known/warmup/unformalized/other = 728/1326/14/0/0 · snapshot `0369e2e00facf5a8` (`2026-12-04T07:44:19Z`).
 
 Back to [all programs](../PROGRAMS.md).
 

@@ -9,7 +9,7 @@
 {"fields": ["Combinatorics"], "id": "opg-5-flow-conjecture", "kind": "open", "prize": null, "solved": false, "title": "5-flow conjecture"}
 {"fields": ["Combinatorics"], "id": "opg-5-local-tensions", "kind": "open", "prize": null, "solved": false, "title": "5-local-tensions"}
 {"fields": ["Combinatorics"], "id": "opg-57-regular-moore-graph", "kind": "open", "prize": null, "solved": false, "title": "57-regular Moore graph?"}
-{"fields": ["General Topology"], "id": "opg-a-conjecture-about-direct-product-of-funcoids", "kind": "open", "prize": null, "solved": false, "title": "A conjecture about direct product of funcoids"}
+{"fields": ["General Topology"], "id": "opg-a-conjecture-about-direct-product-of-funcoids", "kind": "open", "prize": null, "solved": true, "title": "A conjecture about direct product of funcoids"}
 {"fields": ["Geometry"], "id": "opg-a-conjecture-on-iterated-circumcentres", "kind": "known", "prize": null, "solved": true, "title": "A conjecture on iterated circumcentres"}
 {"fields": ["General Topology"], "id": "opg-a-diagram-about-funcoids-and-reloids", "kind": "open", "prize": null, "solved": false, "title": "A diagram about funcoids and reloids"}
 {"fields": ["Number Theory"], "id": "opg-a-discrete-iteration-related-to-pierce-expansions", "kind": "open", "prize": null, "solved": false, "title": "A discrete iteration related to Pierce expansions"}
@@ -39,7 +39,7 @@
 {"fields": ["Combinatorics"], "id": "opg-are-different-notions-of-the-crossing-number-the-same", "kind": "open", "prize": null, "solved": false, "title": "Are different notions of the crossing number the same?"}
 {"fields": ["Number Theory"], "id": "opg-are-there-an-infinite-number-of-lucky-primes", "kind": "open", "prize": null, "solved": false, "title": "Are there an infinite number of lucky primes?"}
 {"fields": ["Combinatorics"], "id": "opg-asymptotic-distribution-of-form-of-polyhedra", "kind": "open", "prize": null, "solved": false, "title": "Asymptotic Distribution of Form of Polyhedra"}
-{"fields": ["General Topology"], "id": "opg-atomicity-of-the-poset-of-multifuncoids", "kind": "open", "prize": null, "solved": false, "title": "Atomicity of the poset of completary multifuncoids"}
+{"fields": ["General Topology"], "id": "opg-atomicity-of-the-poset-of-multifuncoids", "kind": "open", "prize": null, "solved": true, "title": "Atomicity of the poset of completary multifuncoids"}
 {"fields": ["General Topology"], "id": "opg-atomicity-of-the-poset-of-multifuncoids-0", "kind": "open", "prize": null, "solved": true, "title": "Atomicity of the poset of multifuncoids"}
 {"fields": ["Geometry"], "id": "opg-average-diameter-of-a-bounded-cell-of-a-simple-arrangement", "kind": "open", "prize": null, "solved": false, "title": "Average diameter of a bounded cell of a simple arrangement"}
 {"fields": ["Combinatorics"], "id": "opg-bases-of-many-weights", "kind": "open", "prize": null, "solved": false, "title": "Bases of many weights"}
@@ -61,7 +61,7 @@
 {"fields": ["Combinatorics"], "id": "opg-chromatic-number-of-random-lifts-of-complete-graphs", "kind": "open", "prize": null, "solved": false, "title": "Chromatic number of random lifts of complete graphs"}
 {"fields": ["Combinatorics"], "id": "opg-circular-choosability-of-planar-graphs", "kind": "open", "prize": null, "solved": false, "title": "Circular choosability of planar graphs"}
 {"fields": ["Combinatorics"], "id": "opg-circular-chromatic-number-of-triangle-free-planar-graphs", "kind": "open", "prize": null, "solved": false, "title": "Circular coloring triangle-free subcubic planar graphs"}
-{"fields": ["Combinatorics"], "id": "opg-circular-colouring-the-orthogonality-graph", "kind": "open", "prize": null, "solved": false, "title": "Circular colouring the orthogonality graph"}
+{"fields": ["Combinatorics"], "id": "opg-circular-colouring-the-orthogonality-graph", "kind": "known", "prize": null, "solved": true, "title": "Circular colouring the orthogonality graph"}
 {"fields": ["Combinatorics"], "id": "opg-circular-flow-number-of-regular-class-1-graphs", "kind": "known", "prize": null, "solved": true, "title": "Circular flow number of regular class 1 graphs"}
 {"fields": ["Combinatorics"], "id": "opg-circular-flow-numbers-of-r-graphs", "kind": "known", "prize": null, "solved": true, "title": "Circular flow numbers of r-graphs"}
 {"fields": ["General Topology"], "id": "opg-closing-lemma-for-diffeomorphism-dynamical-systems", "kind": "open", "prize": null, "solved": false, "title": "Closing Lemma for Diffeomorphism (Dynamical Systems)"}
@@ -89,7 +89,7 @@
 {"fields": ["Geometry"], "id": "opg-d-urers-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Durer's Conjecture"}
 {"fields": ["Combinatorics"], "id": "opg-decomposing-a-connected-graph-into-paths", "kind": "open", "prize": null, "solved": false, "title": "Decomposing a connected graph into paths."}
 {"fields": ["Combinatorics"], "id": "opg-decomposing-an-eulerian-graph-into-cycles", "kind": "open", "prize": null, "solved": false, "title": "Decomposing an eulerian graph into cycles."}
-{"fields": ["Combinatorics"], "id": "opg-decomposing-an-eulerian-graph-into-cycles-with-no-two-consecutives-edges-on-a-pr", "kind": "open", "prize": null, "solved": false, "title": "Decomposing an eulerian graph into cycles with no two consecutives edges on a prescribed eulerian tour."}
+{"fields": ["Combinatorics"], "id": "opg-decomposing-an-eulerian-graph-into-cycles-with-no-two-consecutives-edges-on-a-pr", "kind": "known", "prize": null, "solved": true, "title": "Decomposing an eulerian graph into cycles with no two consecutives edges on a prescribed eulerian tour."}
 {"fields": ["Combinatorics"], "id": "opg-decomposing-an-even-tournament-in-directed-paths", "kind": "open", "prize": null, "solved": false, "title": "Decomposing an even tournament in directed paths."}
 {"fields": ["Combinatorics"], "id": "opg-decomposing-k-arc-strong-tournament-into-k-spanning-strong-digraphs", "kind": "open", "prize": null, "solved": false, "title": "Decomposing k-arc-strong tournament into k spanning strong digraphs"}
 {"fields": ["Combinatorics"], "id": "opg-decomposing-the-prism-of-a-3-connected-cubic-planar-graphs-in-hamilton-cycles", "kind": "open", "prize": null, "solved": false, "title": "Hamilton decomposition of prisms over 3-connected cubic planar graphs"}
@@ -260,7 +260,7 @@
 {"fields": ["Combinatorics"], "id": "opg-star-chromatic-index-of-complete-graphs", "kind": "open", "prize": null, "solved": false, "title": "Star chromatic index of complete graphs"}
 {"fields": ["Combinatorics"], "id": "opg-star-chromatic-index-of-cubic-graphs", "kind": "open", "prize": null, "solved": false, "title": "Star chromatic index of cubic graphs"}
 {"fields": ["Number Theory"], "id": "opg-strange-series", "kind": "open", "prize": null, "solved": false, "title": "The 3n+1 conjecture"}
-{"fields": ["General Topology"], "id": "opg-strict-inequalities-for-products-of-filters", "kind": "open", "prize": null, "solved": false, "title": "Strict inequalities for products of filters"}
+{"fields": ["General Topology"], "id": "opg-strict-inequalities-for-products-of-filters", "kind": "open", "prize": null, "solved": true, "title": "Strict inequalities for products of filters"}
 {"fields": ["Combinatorics"], "id": "opg-strong-5-cycle-double-cover-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Strong 5-cycle double cover conjecture"}
 {"fields": ["Combinatorics"], "id": "opg-strong-colorability", "kind": "open", "prize": null, "solved": false, "title": "Strong colorability"}
 {"fields": ["Combinatorics"], "id": "opg-strong-edge-colouring-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Strong edge colouring conjecture"}
@@ -310,7 +310,7 @@
 {"fields": ["General Topology"], "id": "opg-what-is-the-homotopy-type-of-the-group-of-diffeomorphisms-of-the-4-sphere", "kind": "open", "prize": null, "solved": false, "title": "What is the homotopy type of the group of diffeomorphisms of the 4-sphere?"}
 {"fields": ["Combinatorics"], "id": "opg-what-is-the-largest-graph-of-positive-curvature", "kind": "known", "prize": null, "solved": false, "title": "What is the largest graph of positive curvature?"}
 {"fields": ["Combinatorics"], "id": "opg-what-is-the-smallest-number-of-disjoint-spanning-trees-made-a-graph-hamiltonian", "kind": "known", "prize": null, "solved": true, "title": "What is the smallest number of disjoint spanning trees made a graph Hamiltonian"}
-{"fields": ["General Topology"], "id": "opg-what-outer-reloids-are-equal-to-inner-ones", "kind": "unformalized", "prize": null, "solved": false, "title": "Which outer reloids are equal to inner ones"}
+{"fields": ["General Topology"], "id": "opg-what-outer-reloids-are-equal-to-inner-ones", "kind": "open", "prize": null, "solved": false, "title": "Which outer reloids are equal to inner ones"}
 {"fields": ["General Topology"], "id": "opg-which-compact-boundaryless-3-manifolds-embed-smoothly-in-the-4-sphere", "kind": "open", "prize": null, "solved": false, "title": "Which compact boundaryless 3-manifolds embed smoothly in the 4-sphere?"}
 {"fields": ["General Topology"], "id": "opg-which-homology-3-spheres-bound-homology-4-balls", "kind": "open", "prize": null, "solved": false, "title": "Which homology 3-spheres bound homology 4-balls?"}
 {"fields": ["Combinatorics"], "id": "opg-wide-partition-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Wide partition conjecture"}
