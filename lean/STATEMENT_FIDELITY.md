@@ -19,7 +19,7 @@
 | `isqrt n`, `divSum n`, `IsPerfect n` | Exact floor square root $\lfloor\sqrt{n}\rfloor$, divisor sum $\sigma(n) = \sum_{d \mid n} d$, and $\sigma(n) = 2n$ ($n > 0$) | Euclid (*Elements* IX.36), Euler (1747) | `isqrt` binary search with fuel `n` is **proved unconditionally exact** for all $n \in \mathbb{N}$ (`isqrt_spec`), and `divSum n` is proved equal to direct linear divisor sum `divSumLin n n` for ALL $n \in \mathbb{N}$ (`divSum_eq_divSumLin` in `PerfectNumbers.lean`). |
 | `HasMonoTriangle c`, `HasColorTriangle c col`, `HasColorK4 c col` | Monochromatic $K_3$, color-`col` $K_3$, and color-`col` $K_4$ in a 2-coloring of $K_k$ | Ramsey (1930); Greenwood–Gleason (1955) | Strict ascending vertex tuples (`a < b < d` or `a < b < d < e` in `Fin k`) with all pairwise edges equal to `col`. |
 
-## 2. Headline Theorem Fidelity & Non-Vacuity Audit (`Challenge.lean` ↔ `Solution.lean`, 74 Theorems across 8 Domains)
+## 2. Headline Theorem Fidelity & Non-Vacuity Audit (`Challenge.lean` ↔ `Solution.lean`, 81 Theorems across 8 Domains)
 
 ### Domain I: Collatz Conjecture, Fine–Wilf 2-Adic Valuation Ceilings, Chiral/3-Adic Laws & Cycle Obstructions (`FormalAtlas/Collatz.lean`, 36 Theorems)
 
@@ -61,6 +61,20 @@
 | 34 | `thm_collatz_intercept_not_div3` | $\forall w,\ o(w) \ge 1 \implies 3 \nmid c(w)$ | Universal 3-adic unit law for affine intercepts & spines | Unconditional ($\forall w$ with $o(w) \ge 1$) | **Exact match** |
 | 35 | `thm_collatz_cycle_no_div3` | $\forall d \ge 1, x \ne 0,\ T^d(x) = x \implies 3 \nmid x$ | Global 3-adic exclusion of nonzero multiples of 3 from ALL Collatz cycles | `adv_collatz_no_mult3_nonzero_cycle` | **Exact match (all $d \ge 1, x \ne 0$)** |
 | 36 | `thm_collatz_positive_cycle_four_odd` | $\forall d \ge 1, x > 0,\ T^d(x) = x \land o = 4 \implies d = 8 \land x \in \{1, 2\}$ | Unconditional 4-odd-step positive-cycle exclusion (odd-quotient elimination + 3-adic obstruction + 2-adic cascade mod 128) | `witness_collatz_four_odd_trivial_cycle`; `adv_collatz_no_nontrivial_four_odd_cycle` | **Exact match (all $d \ge 1$)** |
+
+#### Domain I(b): Eliahou-Style Odd-Step Lower Bound (`FormalAtlas/CollatzCycleBounds.lean`, `v0.11.0`, 7 Theorems)
+
+Definitions added to `FormalAtlas/Defs.lean`: `oddOrbitProd d x = ∏_{i<d, T^i x odd} T^i x`, `oddOrbitLiftProd d x = ∏_{i<d, T^i x odd} (3 T^i x + 1)` (plus `evenOrbitProd`, `orbitProd`). Finite checks use `decide +kernel` (Lean kernel with GMP-accelerated `Nat`; no `native_decide`, no `Lean.ofReduceBool`).
+
+| # | Challenge Theorem | Mathematical Claim | Literature Anchor | Non-Vacuity / Adversarial Guard | Status |
+|---|---|---|---|---|---|
+| 75 | `thm_collatz_cycle_product_identity` | $x > 0,\ T^d(x) = x \implies 2^d \prod_{\text{odd}} x_i = \prod_{\text{odd}} (3x_i + 1)$ | Eliahou (1993) product formula | `witness_collatz_product_identity_trivial` ($d=2$: $4 \cdot 1 = 4$) | **Exact match** |
+| 76 | `thm_collatz_cycle_ratio_sandwich` | $d \ge 1, x > 0$, cycle, all odd $x_i \ge L \ge 1 \implies 3^o < 2^d \land 2^d L^o \le (3L+1)^o$ | Eliahou (1993) cleared-denominator sandwich $o\log_2 3 < d \le o \log_2(3 + 1/L)$ | Instantiated by Theorems 79 and 81 | **Exact match** |
+| 77 | `thm_collatz_descent_verified_le_2pow18` | $\forall n,\ 3 \le n \le 2^{18} \implies \exists j \ge 1,\ T^j(n) < n$ | Finite stopping-time verification (kernel-checked, far below Barina 2025's $2^{71}$) | `witness_collatz_verified_hypothesis_B8` ($n = 27$ first drops at $j = 59$) | **Exact match (computed by kernel)** |
+| 78 | `thm_collatz_nontrivial_cycle_elements_gt_2pow18` | $d \ge 1, x > 0, x \notin \{1,2\}$, cycle $\implies \forall i,\ T^i(x) > 2^{18}$ | Minimal-element argument | `adv_collatz_cycle_bound_needs_nontrivial` (trivial cycle not excluded) | **Exact match** |
+| 79 | `thm_collatz_nontrivial_cycle_odd_steps_ge_971` | $d \ge 1, x > 0, x \notin \{1,2\}$, cycle $\implies o \ge 971 \land d \ge 1539$ | Eliahou (1993) method with $X_0 = 2^{18}$ (much weaker than published bounds) | `adv_collatz_odd_step_bound_needs_positivity` ($-1,-5,-17$ cycles); `adv_collatz_odd_step_bound_fails_3nminus1`; `witness_collatz_5x1_short_cycle` | **Exact match** |
+| 80 | `thm_collatz_nontrivial_cycle_elements_gt_of_verified` | (hyp.: $\forall 1 \le n \le B,\ \exists k,\ T^k(n) = 1$) $\implies$ nontrivial positive cycle elements $> B$ | Transfer of any verification bound (e.g. Barina 2025, $B = 2^{71}$, supplied as an explicit hypothesis, NOT proved here) | `witness_collatz_verified_hypothesis_B8` (hypothesis satisfiable) | **Exact match (conditional)** |
+| 81 | `thm_collatz_cycle_sandwich_of_verified` | same hyp., $B \ge 0 \implies 3^o < 2^d \land 2^d (B+1)^o \le (3B+4)^o$ | Eliahou (1993) reduction, parametric in $B$ | As for 80 | **Exact match (conditional)** |
 
 ### Domain II: Erdős–Straus Conjecture (`FormalAtlas/ErdosStraus.lean`, 5 Theorems)
 
@@ -148,7 +162,7 @@
 
 ## 4. Exact Verbatim `#print axioms` Output (`VerifyAxioms.lean`, Lean 4.35.0)
 
-Every one of the **118 audited declarations** (74 headline theorems, 20 non-vacuity witnesses, 24 adversarial false-variant refutations) depends strictly on subsets of `{propext, Classical.choice, Quot.sound}` (**16 declarations require zero axioms**):
+Every one of the **131 audited declarations** (81 headline theorems, 23 non-vacuity witnesses, 27 adversarial false-variant refutations) depends strictly on subsets of `{propext, Classical.choice, Quot.sound}` (**16 declarations require zero axioms**):
 
 ```text
 'FormalAtlas.Challenge.thm_collatz_cylinder_affine_law' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -187,6 +201,13 @@ Every one of the **118 audited declarations** (74 headline theorems, 20 non-vacu
 'FormalAtlas.Challenge.thm_collatz_intercept_not_div3' depends on axioms: [propext, Quot.sound]
 'FormalAtlas.Challenge.thm_collatz_cycle_no_div3' depends on axioms: [propext, Classical.choice, Quot.sound]
 'FormalAtlas.Challenge.thm_collatz_positive_cycle_four_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FormalAtlas.Challenge.thm_collatz_cycle_product_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FormalAtlas.Challenge.thm_collatz_cycle_ratio_sandwich' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FormalAtlas.Challenge.thm_collatz_descent_verified_le_2pow18' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FormalAtlas.Challenge.thm_collatz_nontrivial_cycle_elements_gt_2pow18' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FormalAtlas.Challenge.thm_collatz_nontrivial_cycle_odd_steps_ge_971' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FormalAtlas.Challenge.thm_collatz_nontrivial_cycle_elements_gt_of_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FormalAtlas.Challenge.thm_collatz_cycle_sandwich_of_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
 'FormalAtlas.Challenge.thm_erdos_straus_mordell_840' depends on axioms: [propext, Quot.sound]
 'FormalAtlas.Challenge.thm_erdos_straus_multiplicative_closure' depends on axioms: [propext]
 'FormalAtlas.Challenge.thm_erdos_straus_mordell_exceptions_small' depends on axioms: [propext, Quot.sound]
@@ -245,6 +266,9 @@ Every one of the **118 audited declarations** (74 headline theorems, 20 non-vacu
 'FormalAtlas.NonVacuity.witness_collatz_intercept_bound_sharp' does not depend on any axioms
 'FormalAtlas.NonVacuity.witness_collatz_mod3_chiral_asymmetry' depends on axioms: [propext, Classical.choice, Quot.sound]
 'FormalAtlas.NonVacuity.witness_collatz_four_odd_trivial_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FormalAtlas.NonVacuity.witness_collatz_product_identity_trivial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FormalAtlas.NonVacuity.witness_collatz_verified_hypothesis_B8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FormalAtlas.NonVacuity.witness_collatz_5x1_short_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
 'FormalAtlas.Adversarial.adv_erdos_straus_zero_denom_blocked' depends on axioms: [propext, Quot.sound]
 'FormalAtlas.Adversarial.adv_erdos_straus_wrong_witness_refuted' does not depend on any axioms
 'FormalAtlas.Adversarial.adv_collatz_no_universal_descent_d1' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -269,6 +293,9 @@ Every one of the **118 audited declarations** (74 headline theorems, 20 non-vacu
 'FormalAtlas.Adversarial.adv_collatz_intercept_bound_strict_false' does not depend on any axioms
 'FormalAtlas.Adversarial.adv_collatz_no_mult3_nonzero_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
 'FormalAtlas.Adversarial.adv_collatz_no_nontrivial_four_odd_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FormalAtlas.Adversarial.adv_collatz_cycle_bound_needs_nontrivial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FormalAtlas.Adversarial.adv_collatz_odd_step_bound_needs_positivity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FormalAtlas.Adversarial.adv_collatz_odd_step_bound_fails_3nminus1' depends on axioms: [propext, Classical.choice, Quot.sound]
 ```
 
 ## 5. Multi-Kernel Replay Verdict (6/6 Independent Kernels + Live Negative Rejection)

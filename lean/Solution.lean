@@ -13,7 +13,7 @@ with exact signature match for `lake comparator --config comparator.json --paran
 
 namespace FormalAtlas.Challenge
 
--- I. Collatz (36)
+-- I. Collatz (43)
 public theorem thm_collatz_cylinder_affine_law (d : Nat) (q r : Int) :
     iter T d ((2 : Int) ^ d * q + r) =
       (3 : Int) ^ (oddCount T d r) * q + iter T d r :=
@@ -200,6 +200,49 @@ public theorem thm_collatz_positive_cycle_four_odd (d : Nat) (x : Int)
     (hd : 1 ≤ d) (hx : 0 < x) (hcyc : iter T d x = x) (ho : oddCount T d x = 4) :
     d = 8 ∧ (x = 1 ∨ x = 2) :=
   collatz_positive_cycle_four_odd d x hd hx hcyc ho
+
+-- I(b). Collatz v0.11.0: Eliahou-style odd-step lower bound pipeline (7 theorems)
+
+public theorem thm_collatz_cycle_product_identity (d : Nat) (x : Int)
+    (hx : 0 < x) (hcyc : iter T d x = x) :
+    (2 : Int) ^ d * oddOrbitProd d x = oddOrbitLiftProd d x :=
+  collatz_cycle_product_identity d x hx hcyc
+
+public theorem thm_collatz_cycle_ratio_sandwich (d : Nat) (x L : Int)
+    (hd : 1 ≤ d) (hx : 0 < x) (hL : 1 ≤ L) (hcyc : iter T d x = x)
+    (hodd : ∀ i, i < d → parityBit (iter T i x) = true → L ≤ iter T i x) :
+    (3 : Int) ^ (oddCount T d x) < (2 : Int) ^ d ∧
+    (2 : Int) ^ d * L ^ (oddCount T d x) ≤ (3 * L + 1) ^ (oddCount T d x) :=
+  collatz_cycle_ratio_sandwich d x L hd hx hL hcyc hodd
+
+public theorem thm_collatz_descent_verified_le_2pow18 (n : Int) (h3 : 3 ≤ n) (hn : n ≤ 262144) :
+    ∃ j, 1 ≤ j ∧ iter T j n < n :=
+  collatz_descent_verified_le_2pow18 n h3 hn
+
+public theorem thm_collatz_nontrivial_cycle_elements_gt_2pow18 (d : Nat) (x : Int)
+    (hd : 1 ≤ d) (hx : 0 < x) (hcyc : iter T d x = x) (h1 : x ≠ 1) (h2 : x ≠ 2) :
+    ∀ i, 262144 < iter T i x :=
+  collatz_nontrivial_cycle_elements_gt_2pow18 d x hd hx hcyc h1 h2
+
+public theorem thm_collatz_nontrivial_cycle_odd_steps_ge_971 (d : Nat) (x : Int)
+    (hd : 1 ≤ d) (hx : 0 < x) (hcyc : iter T d x = x) (h1 : x ≠ 1) (h2 : x ≠ 2) :
+    971 ≤ oddCount T d x ∧ 1539 ≤ d :=
+  collatz_nontrivial_cycle_odd_steps_ge_971 d x hd hx hcyc h1 h2
+
+public theorem thm_collatz_nontrivial_cycle_elements_gt_of_verified (B : Int)
+    (hver : ∀ n : Int, 1 ≤ n → n ≤ B → ∃ k : Nat, iter T k n = 1)
+    (d : Nat) (x : Int) (hd : 1 ≤ d) (hx : 0 < x) (hcyc : iter T d x = x)
+    (h1 : x ≠ 1) (h2 : x ≠ 2) :
+    ∀ i, B < iter T i x :=
+  collatz_nontrivial_cycle_elements_gt_of_verified B hver d x hd hx hcyc h1 h2
+
+public theorem thm_collatz_cycle_sandwich_of_verified (B : Int) (hB : 0 ≤ B)
+    (hver : ∀ n : Int, 1 ≤ n → n ≤ B → ∃ k : Nat, iter T k n = 1)
+    (d : Nat) (x : Int) (hd : 1 ≤ d) (hx : 0 < x) (hcyc : iter T d x = x)
+    (h1 : x ≠ 1) (h2 : x ≠ 2) :
+    (3 : Int) ^ (oddCount T d x) < (2 : Int) ^ d ∧
+    (2 : Int) ^ d * (B + 1) ^ (oddCount T d x) ≤ (3 * B + 4) ^ (oddCount T d x) :=
+  collatz_cycle_sandwich_of_verified B hB hver d x hd hx hcyc h1 h2
 
 -- II. Erdős–Straus (5)
 public theorem thm_erdos_straus_mordell_840 (n : Nat) (hn : 2 ≤ n)

@@ -6,7 +6,7 @@ public import FormalAtlas
 /-!
 # Adversarial — Explicit Refutation of Weakened / False Variants (`v0.10.0`, Playbook #12)
 
-Tests all 8 formal domains adversarially by proving 24 deliberately false, overclaimed,
+Tests all 8 formal domains adversarially by proving 27 deliberately false, overclaimed,
 or degenerately weakened statements are PROVABLY FALSE under our definitions.
 -/
 
@@ -223,6 +223,40 @@ public theorem adv_collatz_no_nontrivial_four_odd_cycle :
     ¬ (∃ d : Nat, ∃ x : Int, 1 ≤ d ∧ 3 ≤ x ∧ iter T d x = x ∧ oddCount T d x = 4) := by
   intro ⟨d, x, hd, hx, hcyc, ho⟩
   have ⟨_, hx12⟩ := collatz_positive_cycle_four_odd d x hd (by omega) hcyc ho
+  omega
+
+/-- 25. The nontriviality hypotheses `x ≠ 1, x ≠ 2` cannot be dropped: the trivial cycle has
+    elements `≤ 2^18` (Bruckman test: the bound must not exclude `1 → 2 → 1`). -/
+public theorem adv_collatz_cycle_bound_needs_nontrivial :
+    ¬ (∀ d : Nat, ∀ x : Int, 1 ≤ d → 0 < x → iter T d x = x → ∀ i, 262144 < iter T i x) := by
+  intro h
+  have := h 2 1 (by omega) (by omega) (by decide) 0
+  simp [iter] at this
+
+/-- 26. Positivity cannot be dropped: `-1`, `-5`, `-17` lie on cycles of `T` with `1`, `2`, `7` odd
+    steps (periods `1`, `3`, `11`), all far below `971`. -/
+public theorem adv_collatz_odd_step_bound_needs_positivity :
+    iter T 1 (-1) = -1 ∧ oddCount T 1 (-1) = 1 ∧
+    iter T 3 (-5) = -5 ∧ oddCount T 3 (-5) = 2 ∧
+    iter T 11 (-17) = -17 ∧ oddCount T 11 (-17) = 7 ∧
+    ¬ (∀ d : Nat, ∀ x : Int, 1 ≤ d → x ≠ 0 → x ≠ 1 → x ≠ 2 → iter T d x = x →
+        971 ≤ oddCount T d x) := by
+  refine ⟨by decide, by decide, by decide, by decide, by decide, by decide, ?_⟩
+  intro h
+  have := h 1 (-1) (by omega) (by omega) (by omega) (by omega) (by decide)
+  have h1 : oddCount T 1 (-1) = 1 := by decide
+  omega
+
+/-- 27. The multiplier/offset matter: the `3n-1` sibling has the positive cycle `5 → 7 → 10 → 5`
+    with `2` odd steps, so no `ε`-blind argument can give the `T` odd-step bound. -/
+public theorem adv_collatz_odd_step_bound_fails_3nminus1 :
+    iter TMinus 3 5 = 5 ∧ oddCount TMinus 3 5 = 2 ∧
+    ¬ (∀ d : Nat, ∀ x : Int, 1 ≤ d → 0 < x → x ≠ 1 → x ≠ 2 → iter TMinus d x = x →
+        971 ≤ oddCount TMinus d x) := by
+  refine ⟨by decide, by decide, ?_⟩
+  intro h
+  have := h 3 5 (by omega) (by omega) (by omega) (by omega) (by decide)
+  have h1 : oddCount TMinus 3 5 = 2 := by decide
   omega
 
 end FormalAtlas.Adversarial

@@ -1509,7 +1509,7 @@ def test_regression_v0100_blueprint_74_theorems_and_hydra_site(tmp_path: Path):
     import build_site
 
     comp = json.loads((ROOT / "lean" / "comparator.json").read_text(encoding="utf-8"))
-    assert len(comp["theorem_names"]) == 74
+    assert len(comp["theorem_names"]) == 81
     build_site.build_site(tmp_path / "_site")
 
     bp_txt = (tmp_path / "_site" / "blueprint.html").read_text(encoding="utf-8")

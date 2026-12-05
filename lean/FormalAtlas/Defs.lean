@@ -64,6 +64,28 @@ namespace FormalAtlas
   | false :: ws => 2 * wordIntercept ws
   | true :: ws => (3 : Int) ^ (wordOddCount ws) + 2 * wordIntercept ws
 
+/-! ### Orbit products (v0.11.0, Eliahou-style cycle bounds) -/
+
+/-- Product of the odd elements among the first `d` iterates `x, T x, …, T^{d-1} x`. -/
+@[expose] public def oddOrbitProd : Nat → Int → Int
+  | 0, _ => 1
+  | d + 1, x => (if parityBit x then x else 1) * oddOrbitProd d (T x)
+
+/-- Product of `3 x_i + 1` over the odd elements among the first `d` iterates. -/
+@[expose] public def oddOrbitLiftProd : Nat → Int → Int
+  | 0, _ => 1
+  | d + 1, x => (if parityBit x then 3 * x + 1 else 1) * oddOrbitLiftProd d (T x)
+
+/-- Product of the even elements among the first `d` iterates. -/
+@[expose] public def evenOrbitProd : Nat → Int → Int
+  | 0, _ => 1
+  | d + 1, x => (if parityBit x then 1 else x) * evenOrbitProd d (T x)
+
+/-- Product of all of the first `d` iterates. -/
+@[expose] public def orbitProd : Nat → Int → Int
+  | 0, _ => 1
+  | d + 1, x => x * orbitProd d (T x)
+
 /-- Rotate a parity word one step left: `b :: ws ↦ ws ++ [b]`. -/
 @[expose] public def rotateWord : List Bool → List Bool
   | [] => []

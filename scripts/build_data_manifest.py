@@ -49,6 +49,7 @@ TRACKED_FILES = [
     "lean/FormalAtlas.lean",
     "lean/FormalAtlas/Defs.lean",
     "lean/FormalAtlas/Collatz.lean",
+    "lean/FormalAtlas/CollatzCycleBounds.lean",
     "lean/FormalAtlas/ErdosStraus.lean",
     "lean/FormalAtlas/LonelyRunner.lean",
     "lean/FormalAtlas/Brocard.lean",

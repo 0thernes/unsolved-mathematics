@@ -35,7 +35,7 @@
 
 ## Planned Next Targets (`v0.11.0+`)
 
-1. [ ] **Continued-fraction & Baker-style lower bounds** for nontrivial positive $3n+1$ cycle lengths ($o \ge 5$, building on `thm_collatz_positive_cycle_four_odd`, `thm_collatz_cycle_no_div3`, and `thm_collatz_cycle_amplitude_ceiling` toward Eliahou 1993 / Hercher 2023).
+1. [~] **Continued-fraction & Baker-style lower bounds** (partial, Unreleased: `thm_collatz_nontrivial_cycle_odd_steps_ge_971` gives $o \ge 971$ unconditionally and a parametric-$B$ sandwich; next is a best-approximation lemma for $\log_2 3$ so the Barina $2^{71}$ hypothesis yields $o \gtrsim 10^{11}$) for nontrivial positive $3n+1$ cycle lengths ($o \ge 5$, building on `thm_collatz_positive_cycle_four_odd`, `thm_collatz_cycle_no_div3`, and `thm_collatz_cycle_amplitude_ceiling` toward Eliahou 1993 / Hercher 2023).
 2. [ ] **Lonely Runner $n = 4$** constructive proof and **Ramsey $R(3,5) = 14$ / $R(4,4) = 18$** (Paley graph $P_{17}$ lower bound) in pure Lean Core.
 3. [ ] **Odd Perfect Number Euler Structure Theorem:** prove Euler's $N = p^\alpha m^2$ ($p \equiv \alpha \equiv 1 \pmod 4$) structural constraint for any odd perfect number in pure Lean Core.
 4. [ ] **Optional Mathlib bridge package (`lean-mathlib/`):** Separate opt-in Lean sub-package (keeping `lean/` zero-Mathlib) for analytic/geometric definitions (Riemann $\zeta$ zero-free regions, Kakeya Besicovitch sets, Navier–Stokes scaling invariance).

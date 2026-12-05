@@ -8,7 +8,7 @@ public import FormalAtlas
 
 Per the Defensible Independent AI Research Playbook v1.3, every conditional hypothesis
 bundle in `Challenge.lean` across all 8 domains is paired with an explicit concrete
-non-vacuity witness (20 witnesses total).
+non-vacuity witness (23 witnesses total).
 -/
 
 namespace FormalAtlas.NonVacuity
@@ -137,5 +137,37 @@ public theorem witness_collatz_mod3_chiral_asymmetry :
 public theorem witness_collatz_four_odd_trivial_cycle :
     iter T 8 1 = 1 ∧ oddCount T 8 1 = 4 ∧ iter T 8 2 = 2 ∧ oddCount T 8 2 = 4 := by
   exact ⟨by decide, by decide, by decide, by decide⟩
+
+/-- Witness 21: Product identity on the trivial cycle `1 → 2 → 1` (`d = 2`): `2² · 1 = 3·1 + 1`. -/
+public theorem witness_collatz_product_identity_trivial :
+    iter T 2 1 = 1 ∧ (2 : Int) ^ 2 * oddOrbitProd 2 1 = oddOrbitLiftProd 2 1 := by
+  exact ⟨by decide, by decide⟩
+
+/-- Witness 22: the verification hypothesis `hver` is satisfiable (it holds for `B = 8`), and the
+    descent theorem has content (`27` needs `j = 59` shortcut steps to fall below itself). -/
+public theorem witness_collatz_verified_hypothesis_B8 :
+    (∀ n : Int, 1 ≤ n → n ≤ 8 → ∃ k : Nat, iter T k n = 1) ∧
+    iter T 58 27 ≥ 27 ∧ iter T 59 27 < 27 := by
+  refine ⟨?_, by decide +kernel, by decide +kernel⟩
+  intro n h1 h8
+  have : n = 1 ∨ n = 2 ∨ n = 3 ∨ n = 4 ∨ n = 5 ∨ n = 6 ∨ n = 7 ∨ n = 8 := by omega
+  rcases this with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl
+  · exact ⟨0, rfl⟩
+  · exact ⟨1, by decide⟩
+  · exact ⟨5, by decide⟩
+  · exact ⟨2, by decide⟩
+  · exact ⟨4, by decide⟩
+  · exact ⟨6, by decide⟩
+  · exact ⟨11, by decide⟩
+  · exact ⟨3, by decide⟩
+
+/-- Witness 23 (mutation regression, `a = 5`): the shortcut `5x+1` map has the positive cycle
+    `13 → 33 → 83 → 208 → 104 → 52 → 26 → 13` with only `3` odd steps, so the `971`-odd-step bound
+    genuinely depends on the multiplier `3`. -/
+public def T5 (x : Int) : Int := if x % 2 == 0 then x / 2 else (5 * x + 1) / 2
+
+public theorem witness_collatz_5x1_short_cycle :
+    iter T5 7 13 = 13 ∧ oddCount T5 7 13 = 3 := by
+  exact ⟨by decide, by decide⟩
 
 end FormalAtlas.NonVacuity

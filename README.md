@@ -344,6 +344,13 @@ An independent statement audit on 2026-11-26 ([audit log](https://github.com/0th
 'FormalAtlas.Challenge.thm_collatz_intercept_not_div3' depends on axioms: [propext, Quot.sound]
 'FormalAtlas.Challenge.thm_collatz_cycle_no_div3' depends on axioms: [propext, Classical.choice, Quot.sound]
 'FormalAtlas.Challenge.thm_collatz_positive_cycle_four_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FormalAtlas.Challenge.thm_collatz_cycle_product_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FormalAtlas.Challenge.thm_collatz_cycle_ratio_sandwich' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FormalAtlas.Challenge.thm_collatz_descent_verified_le_2pow18' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FormalAtlas.Challenge.thm_collatz_nontrivial_cycle_elements_gt_2pow18' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FormalAtlas.Challenge.thm_collatz_nontrivial_cycle_odd_steps_ge_971' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FormalAtlas.Challenge.thm_collatz_nontrivial_cycle_elements_gt_of_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FormalAtlas.Challenge.thm_collatz_cycle_sandwich_of_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
 'FormalAtlas.Challenge.thm_erdos_straus_mordell_840' depends on axioms: [propext, Quot.sound]
 'FormalAtlas.Challenge.thm_erdos_straus_multiplicative_closure' depends on axioms: [propext]
 'FormalAtlas.Challenge.thm_erdos_straus_mordell_exceptions_small' depends on axioms: [propext, Quot.sound]
@@ -402,6 +409,9 @@ An independent statement audit on 2026-11-26 ([audit log](https://github.com/0th
 'FormalAtlas.NonVacuity.witness_collatz_intercept_bound_sharp' does not depend on any axioms
 'FormalAtlas.NonVacuity.witness_collatz_mod3_chiral_asymmetry' depends on axioms: [propext, Classical.choice, Quot.sound]
 'FormalAtlas.NonVacuity.witness_collatz_four_odd_trivial_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FormalAtlas.NonVacuity.witness_collatz_product_identity_trivial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FormalAtlas.NonVacuity.witness_collatz_verified_hypothesis_B8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FormalAtlas.NonVacuity.witness_collatz_5x1_short_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
 'FormalAtlas.Adversarial.adv_erdos_straus_zero_denom_blocked' depends on axioms: [propext, Quot.sound]
 'FormalAtlas.Adversarial.adv_erdos_straus_wrong_witness_refuted' does not depend on any axioms
 'FormalAtlas.Adversarial.adv_collatz_no_universal_descent_d1' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -426,6 +436,9 @@ An independent statement audit on 2026-11-26 ([audit log](https://github.com/0th
 'FormalAtlas.Adversarial.adv_collatz_intercept_bound_strict_false' does not depend on any axioms
 'FormalAtlas.Adversarial.adv_collatz_no_mult3_nonzero_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
 'FormalAtlas.Adversarial.adv_collatz_no_nontrivial_four_odd_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FormalAtlas.Adversarial.adv_collatz_cycle_bound_needs_nontrivial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FormalAtlas.Adversarial.adv_collatz_odd_step_bound_needs_positivity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FormalAtlas.Adversarial.adv_collatz_odd_step_bound_fails_3nminus1' depends on axioms: [propext, Classical.choice, Quot.sound]
 ```
 <!-- AXIOMS:END -->
 

@@ -49,6 +49,13 @@ Every declaration must depend strictly on a subset of `{propext, Classical.choic
 #print axioms FormalAtlas.Challenge.thm_collatz_intercept_not_div3
 #print axioms FormalAtlas.Challenge.thm_collatz_cycle_no_div3
 #print axioms FormalAtlas.Challenge.thm_collatz_positive_cycle_four_odd
+#print axioms FormalAtlas.Challenge.thm_collatz_cycle_product_identity
+#print axioms FormalAtlas.Challenge.thm_collatz_cycle_ratio_sandwich
+#print axioms FormalAtlas.Challenge.thm_collatz_descent_verified_le_2pow18
+#print axioms FormalAtlas.Challenge.thm_collatz_nontrivial_cycle_elements_gt_2pow18
+#print axioms FormalAtlas.Challenge.thm_collatz_nontrivial_cycle_odd_steps_ge_971
+#print axioms FormalAtlas.Challenge.thm_collatz_nontrivial_cycle_elements_gt_of_verified
+#print axioms FormalAtlas.Challenge.thm_collatz_cycle_sandwich_of_verified
 #print axioms FormalAtlas.Challenge.thm_erdos_straus_mordell_840
 #print axioms FormalAtlas.Challenge.thm_erdos_straus_multiplicative_closure
 #print axioms FormalAtlas.Challenge.thm_erdos_straus_mordell_exceptions_small
@@ -107,6 +114,9 @@ Every declaration must depend strictly on a subset of `{propext, Classical.choic
 #print axioms FormalAtlas.NonVacuity.witness_collatz_intercept_bound_sharp
 #print axioms FormalAtlas.NonVacuity.witness_collatz_mod3_chiral_asymmetry
 #print axioms FormalAtlas.NonVacuity.witness_collatz_four_odd_trivial_cycle
+#print axioms FormalAtlas.NonVacuity.witness_collatz_product_identity_trivial
+#print axioms FormalAtlas.NonVacuity.witness_collatz_verified_hypothesis_B8
+#print axioms FormalAtlas.NonVacuity.witness_collatz_5x1_short_cycle
 #print axioms FormalAtlas.Adversarial.adv_erdos_straus_zero_denom_blocked
 #print axioms FormalAtlas.Adversarial.adv_erdos_straus_wrong_witness_refuted
 #print axioms FormalAtlas.Adversarial.adv_collatz_no_universal_descent_d1
@@ -131,3 +141,6 @@ Every declaration must depend strictly on a subset of `{propext, Classical.choic
 #print axioms FormalAtlas.Adversarial.adv_collatz_intercept_bound_strict_false
 #print axioms FormalAtlas.Adversarial.adv_collatz_no_mult3_nonzero_cycle
 #print axioms FormalAtlas.Adversarial.adv_collatz_no_nontrivial_four_odd_cycle
+#print axioms FormalAtlas.Adversarial.adv_collatz_cycle_bound_needs_nontrivial
+#print axioms FormalAtlas.Adversarial.adv_collatz_odd_step_bound_needs_positivity
+#print axioms FormalAtlas.Adversarial.adv_collatz_odd_step_bound_fails_3nminus1
