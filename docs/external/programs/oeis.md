@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/OEIS) · Conjectures attached to sequences in the On-Line Encyclopedia of Integer Sequences. Often numerically explorable.
 
-Targets 461 · open 337 · solved by kind (site claim): `open: 15, known: 59, warmup: 42` · kinds open/known/warmup/unformalized/other = 354/65/42/0/0 · snapshot `0369e2e00facf5a8` (`2026-12-04T07:44:19Z`).
+Targets 461 · open 337 · solved by kind (site claim): `open: 15, known: 60, warmup: 42` · kinds open/known/warmup/unformalized/other = 353/66/42/0/0 · snapshot `8dfec189d6b90dfa` (`2026-12-05T07:46:11Z`).
 
 Back to [all programs](../PROGRAMS.md).
 
@@ -110,7 +110,7 @@ Back to [all programs](../PROGRAMS.md).
 | 88 | [`OeisA179524.conjecture3`](https://lefttosolve.com/p/OeisA179524.conjecture3) | Central binomial sum a(n) = ∑_(k=0)ⁿ (-4)ᵏ C(n, k)² C(n-k, k)² — conjecture3 | open | Number Theory |  | yes |
 | 89 | [`OeisA179524.conjecture4`](https://lefttosolve.com/p/OeisA179524.conjecture4) | Central binomial sum a(n) = ∑_(k=0)ⁿ (-4)ᵏ C(n, k)² C(n-k, k)² — conjecture4 | open | Number Theory |  | yes |
 | 90 | [`OeisA179524.conjecture5`](https://lefttosolve.com/p/OeisA179524.conjecture5) | Central binomial sum a(n) = ∑_(k=0)ⁿ (-4)ᵏ C(n, k)² C(n-k, k)² — conjecture5 | open | Number Theory |  | yes |
-| 91 | [`OeisA179537.conjecture1`](https://lefttosolve.com/p/OeisA179537.conjecture1) | Central binomial sum a(n) = ∑_(k=0)ⁿ C(n, k)² C(n-k, k)² (-16)ᵏ — conjecture1 | open | Number Theory |  |  |
+| 91 | [`OeisA179537.conjecture1`](https://lefttosolve.com/p/OeisA179537.conjecture1) | Central binomial sum a(n) = ∑_(k=0)ⁿ C(n, k)² C(n-k, k)² (-16)ᵏ — conjecture1 | known | Number Theory |  | yes |
 | 92 | [`OeisA179537.conjecture2`](https://lefttosolve.com/p/OeisA179537.conjecture2) | Central binomial sum a(n) = ∑_(k=0)ⁿ C(n, k)² C(n-k, k)² (-16)ᵏ — conjecture2 | known | Number Theory |  | yes |
 | 93 | [`OeisA179537.conjecture3`](https://lefttosolve.com/p/OeisA179537.conjecture3) | Central binomial sum a(n) = ∑_(k=0)ⁿ C(n, k)² C(n-k, k)² (-16)ᵏ — conjecture3 | open | Number Theory |  | yes |
 | 94 | [`OeisA179537.conjecture4`](https://lefttosolve.com/p/OeisA179537.conjecture4) | Central binomial sum a(n) = ∑_(k=0)ⁿ C(n, k)² C(n-k, k)² (-16)ᵏ — conjecture4 | open | Number Theory |  | yes |

@@ -3,7 +3,7 @@
 {"fields": ["Combinatorics", "Number Theory"], "id": "aist-arithmetic-kakeya-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Arithmetic Kakeya conjecture (Katz–Tao)"}
 {"fields": ["Algebraic Geometry", "Linear Algebra"], "id": "aist-border-rank-3x3-matrix-multiplication", "kind": "open", "prize": null, "solved": false, "title": "Border rank of 3×3 matrix multiplication"}
 {"fields": ["Combinatorics"], "id": "aist-cap-set-dimension-8", "kind": "open", "prize": null, "solved": false, "title": "Largest cap set in 𝔽₃⁸"}
-{"fields": ["Differential Geometry", "Manifolds"], "id": "aist-compact-4d-shrinking-ricci-solitons", "kind": "unformalized", "prize": null, "solved": false, "title": "Compact four-dimensional shrinking Ricci solitons: Einstein or Kähler?"}
+{"fields": ["Differential Geometry", "Manifolds"], "id": "aist-compact-4d-shrinking-ricci-solitons", "kind": "open", "prize": null, "solved": false, "title": "Compact four-dimensional shrinking Ricci solitons: Einstein or Kähler?"}
 {"fields": ["Functional Analysis"], "id": "aist-complex-grothendieck-constant", "kind": "open", "prize": null, "solved": false, "title": "Value of the complex Grothendieck constant"}
 {"fields": ["Information & Communication", "Quantum Theory"], "id": "aist-depolarizing-qubit-quantum-capacity-threshold", "kind": "open", "prize": null, "solved": false, "title": "Quantum-capacity threshold of the qubit depolarizing channel"}
 {"fields": ["Combinatorics", "Number Theory"], "id": "aist-difference-bases-constant", "kind": "open", "prize": null, "solved": false, "title": "Asymptotic constant for difference bases of an interval"}

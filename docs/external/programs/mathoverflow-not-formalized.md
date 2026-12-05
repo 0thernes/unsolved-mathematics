@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/MathOverflow%20%28not%20formalized%29) · Open questions asked by research mathematicians on MathOverflow, still without an accepted answer.
 
-Targets 35,751 · open 31,130 · solved by kind (site claim): `open: 253, known: 1099` · kinds open/known/warmup/unformalized/other = 13128/1132/0/21491/0 · snapshot `0369e2e00facf5a8` (`2026-12-04T07:44:19Z`).
+Targets 35,751 · open 29,546 · solved by kind (site claim): `open: 253, known: 1159` · kinds open/known/warmup/unformalized/other = 15296/1188/0/19267/0 · snapshot `8dfec189d6b90dfa` (`2026-12-05T07:46:11Z`).
 
 Back to [all programs](../PROGRAMS.md).
 
@@ -74,7 +74,7 @@ This program contains **35,751** mirrored items stored across **2** JSONL shard(
 | 21 | [`mo-100554`](https://lefttosolve.com/p/mo-100554) | Possible structures for minimal tiling sets | open | Combinatorics |
 | 22 | [`mo-100557`](https://lefttosolve.com/p/mo-100557) | Motivic DT-Invariants for the Algebro-Geophobic | unformalized | Algebraic Geometry, General Algebra |
 | 23 | [`mo-100562`](https://lefttosolve.com/p/mo-100562) | English version of Manin's "Correspondences, motifs and monoidal transformations " | unformalized | Algebraic Geometry |
-| 24 | [`mo-100595`](https://lefttosolve.com/p/mo-100595) | How about the Wadge rank of A union B when A and B are Wadge equivalent? | unformalized | Logic & Foundations |
+| 24 | [`mo-100595`](https://lefttosolve.com/p/mo-100595) | How about the Wadge rank of A union B when A and B are Wadge equivalent? | open | Logic & Foundations |
 | 25 | [`mo-100612`](https://lefttosolve.com/p/mo-100612) | contractible open sets | open | General Topology |
 | 26 | [`mo-100636`](https://lefttosolve.com/p/mo-100636) | Hodge numbers of a Calabi-Yau 3-fold via deformation theory | unformalized | Algebraic Geometry |
 | 27 | [`mo-100638`](https://lefttosolve.com/p/mo-100638) | Equitable division of a contiguous resource | open | Uncategorised |
@@ -96,8 +96,8 @@ This program contains **35,751** mirrored items stored across **2** JSONL shard(
 | 43 | [`mo-100876`](https://lefttosolve.com/p/mo-100876) | Proof of the existence of hyperimmune-free degrees | unformalized | Logic & Foundations |
 | 44 | [`mo-100880`](https://lefttosolve.com/p/mo-100880) | Versions of Helly's Theorem for Unbounded Parallelpipeds | open | Algebraic Geometry, Convex & Discrete Geometry |
 | 45 | [`mo-100903`](https://lefttosolve.com/p/mo-100903) | Where does directed random walk hit the boundary of a region? | unformalized | Probability |
-| 46 | [`mo-100941`](https://lefttosolve.com/p/mo-100941) | Bonnesen's inequality for non-simple curves | unformalized | Uncategorised |
-| 47 | [`mo-100962`](https://lefttosolve.com/p/mo-100962) | Actions of the discrete Heisenberg group by formal power series of two variables | unformalized | Dynamical Systems, Group Theory |
+| 46 | [`mo-100941`](https://lefttosolve.com/p/mo-100941) | Bonnesen's inequality for non-simple curves | open | Uncategorised |
+| 47 | [`mo-100962`](https://lefttosolve.com/p/mo-100962) | Actions of the discrete Heisenberg group by formal power series of two variables | open | Dynamical Systems, Group Theory |
 | 48 | [`mo-100972`](https://lefttosolve.com/p/mo-100972) | Cohomologies of polyvector fields of a toric variety. | unformalized | Algebraic Geometry |
 | 49 | [`mo-100975`](https://lefttosolve.com/p/mo-100975) | What relates to measure spaces as topological spaces relate to metric spaces ? | unformalized | General Topology |
 | 50 | [`mo-100977`](https://lefttosolve.com/p/mo-100977) | How does one understand geometric CFT in terms of modularity? | unformalized | Algebraic Geometry, Number Theory |

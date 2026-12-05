@@ -103,7 +103,7 @@
 {"fields": ["Logic & Foundations"], "id": "wp-does-there-exist-a-jonsson-algebra-on", "kind": "open", "prize": null, "solved": false, "title": "Does there exist a Jónsson algebra on ℵω?"}
 {"fields": ["Combinatorics"], "id": "wp-earth-moon-problem", "kind": "open", "prize": null, "solved": false, "title": "Earth–Moon problem"}
 {"fields": ["Dynamical Systems"], "id": "wp-eden-s-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Eden's conjecture"}
-{"fields": ["Geometry"], "id": "wp-ehrhart-s-volume-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Ehrhart's volume conjecture"}
+{"fields": ["Geometry"], "id": "wp-ehrhart-s-volume-conjecture", "kind": "known", "prize": null, "solved": false, "title": "Ehrhart's volume conjecture"}
 {"fields": ["General Algebra"], "id": "wp-eilenberg-ganea-conjecture", "kind": "known", "prize": null, "solved": true, "title": "Eilenberg–Ganea conjecture"}
 {"fields": ["Combinatorics"], "id": "wp-erdos-faber-lovasz-conjecture-on-coloring-unions-of-cliques", "kind": "open", "prize": null, "solved": false, "title": "Erdős–Faber–Lovász conjecture on coloring unions of cliques"}
 {"fields": ["Combinatorics"], "id": "wp-erdos-gyarfas-conjecture-on-cycles-with-power-of-two-lengths-in-cubic-graphs", "kind": "open", "prize": null, "solved": false, "title": "Erdős–Gyárfás conjecture on cycles with power-of-two lengths in cubic graphs"}
@@ -164,7 +164,7 @@
 {"fields": ["Algebraic Geometry"], "id": "wp-hodge-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Hodge conjecture"}
 {"fields": ["Differential Geometry"], "id": "wp-hopf-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Hopf conjecture on the sign of the Euler characteristic"}
 {"fields": ["Game Theory & Economics"], "id": "wp-how-many-puzzles-with-exactly-one-solution-are-minimal", "kind": "open", "prize": null, "solved": false, "title": "How many puzzles with exactly one solution are minimal?"}
-{"fields": ["Convex & Discrete Geometry"], "id": "wp-how-many-unit-distances-can-be-determined-by-a-set-of-points-in-the-euclidean-pl", "kind": "known", "prize": null, "solved": false, "title": "How many unit distances can be determined by a set of points in the Euclidean plane?"}
+{"fields": ["Convex & Discrete Geometry"], "id": "wp-how-many-unit-distances-can-be-determined-by-a-set-of-points-in-the-euclidean-pl", "kind": "known", "prize": null, "solved": true, "title": "How many unit distances can be determined by a set of points in the Euclidean plane?"}
 {"fields": ["Probability"], "id": "wp-ibragimov-iosifescu-conjecture-for-mixing-sequences", "kind": "open", "prize": null, "solved": false, "title": "Ibragimov–Iosifescu conjecture for φ-mixing sequences"}
 {"fields": ["Combinatorics"], "id": "wp-imbalance-conjecture", "kind": "known", "prize": null, "solved": true, "title": "Imbalance conjecture"}
 {"fields": ["Combinatorics"], "id": "wp-implicit-graph-conjecture", "kind": "known", "prize": null, "solved": true, "title": "Implicit graph conjecture"}
@@ -245,7 +245,7 @@
 {"fields": ["Combinatorics"], "id": "wp-representation", "kind": "open", "prize": null, "solved": false, "title": "Graphs needing more than ⌊n/2⌋ copies of each letter in a word-representant"}
 {"fields": ["Dynamical Systems"], "id": "wp-rokhlin-s", "kind": "open", "prize": null, "solved": false, "title": "Rokhlin's multiple mixing problem"}
 {"fields": ["General Algebra"], "id": "wp-rota-s-basis-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Rota's basis conjecture"}
-{"fields": ["Combinatorics"], "id": "wp-ryser-s-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Ryser's conjecture"}
+{"fields": ["Combinatorics"], "id": "wp-ryser-s-conjecture", "kind": "known", "prize": null, "solved": false, "title": "Ryser's conjecture"}
 {"fields": ["General Algebra"], "id": "wp-ryser-s-conjecture-on-circulant-hadamard-matrices", "kind": "known", "prize": null, "solved": true, "title": "Ryser's conjecture on circulant Hadamard matrices"}
 {"fields": ["Topological Entropy"], "id": "wp-sarnak-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Sarnak conjecture"}
 {"fields": ["Combinatorics"], "id": "wp-second-neighborhood-problem", "kind": "known", "prize": null, "solved": true, "title": "Second neighborhood problem"}
@@ -267,13 +267,13 @@
 {"fields": ["Combinatorics"], "id": "wp-strong-papadimitriou-ratajczak-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Strong Papadimitriou–Ratajczak conjecture"}
 {"fields": ["Combinatorics"], "id": "wp-strongly-regular", "kind": "open", "prize": null, "solved": false, "title": "Strongly regular geodetic graphs"}
 {"fields": ["Combinatorics"], "id": "wp-sumner-s-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Sumner's conjecture"}
-{"fields": ["Combinatorics"], "id": "wp-sunflower-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Sunflower conjecture"}
-{"fields": ["Combinatorics"], "id": "wp-superpermutation", "kind": "open", "prize": null, "solved": false, "title": "Superpermutation"}
+{"fields": ["Combinatorics"], "id": "wp-sunflower-conjecture", "kind": "known", "prize": null, "solved": false, "title": "Sunflower conjecture"}
+{"fields": ["Combinatorics"], "id": "wp-superpermutation", "kind": "known", "prize": null, "solved": false, "title": "Superpermutation"}
 {"fields": ["Number Theory"], "id": "wp-supersingular-primes", "kind": "open", "prize": null, "solved": false, "title": "Lang–Trotter conjecture on supersingular primes"}
 {"fields": ["Number Theory"], "id": "wp-szpiro-s-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Szpiro's conjecture"}
 {"fields": ["Combinatorics"], "id": "wp-szymanski-s-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Szymanski's conjecture"}
 {"fields": ["Convex & Discrete Geometry"], "id": "wp-tammes-problem-for-numbers-of-nodes-greater-than-14-except-24", "kind": "open", "prize": null, "solved": false, "title": "Tammes problem for numbers of nodes greater than 14 (except 24)."}
-{"fields": ["Algebraic Geometry"], "id": "wp-tate-conjecture", "kind": "unformalized", "prize": null, "solved": false, "title": "Tate conjecture"}
+{"fields": ["Algebraic Geometry"], "id": "wp-tate-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Tate conjecture"}
 {"fields": ["General Topology"], "id": "wp-telescope-conjecture", "kind": "unformalized", "prize": null, "solved": false, "title": "Telescope conjecture"}
 {"fields": ["Combinatorics"], "id": "wp-teschner-s-bondage-number-conjecture", "kind": "known", "prize": null, "solved": true, "title": "Teschner's bondage number conjecture"}
 {"fields": ["Geometry"], "id": "wp-thomson-problem", "kind": "open", "prize": null, "solved": false, "title": "Thomson problem"}

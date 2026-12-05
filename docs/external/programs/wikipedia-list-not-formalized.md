@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Wikipedia%20list%20%28not%20formalized%29) · Wikipedia's list of unsolved problems and list of conjectures: everything not yet stated in Lean. Step one is a faithful statement.
 
-Targets 323 · open 297 · solved by kind (site claim): `known: 21` · kinds open/known/warmup/unformalized/other = 278/26/0/19/0 · snapshot `0369e2e00facf5a8` (`2026-12-04T07:44:19Z`).
+Targets 323 · open 292 · solved by kind (site claim): `known: 22` · kinds open/known/warmup/unformalized/other = 275/30/0/18/0 · snapshot `8dfec189d6b90dfa` (`2026-12-05T07:46:11Z`).
 
 Back to [all programs](../PROGRAMS.md).
 
@@ -125,7 +125,7 @@ Back to [all programs](../PROGRAMS.md).
 | 103 | [`wp-does-there-exist-a-jonsson-algebra-on`](https://lefttosolve.com/p/wp-does-there-exist-a-jonsson-algebra-on) | Does there exist a Jónsson algebra on ℵω? | open | Logic & Foundations |  |  |
 | 104 | [`wp-earth-moon-problem`](https://lefttosolve.com/p/wp-earth-moon-problem) | Earth–Moon problem | open | Combinatorics |  |  |
 | 105 | [`wp-eden-s-conjecture`](https://lefttosolve.com/p/wp-eden-s-conjecture) | Eden's conjecture | open | Dynamical Systems |  |  |
-| 106 | [`wp-ehrhart-s-volume-conjecture`](https://lefttosolve.com/p/wp-ehrhart-s-volume-conjecture) | Ehrhart's volume conjecture | open | Geometry |  |  |
+| 106 | [`wp-ehrhart-s-volume-conjecture`](https://lefttosolve.com/p/wp-ehrhart-s-volume-conjecture) | Ehrhart's volume conjecture | known | Geometry |  |  |
 | 107 | [`wp-eilenberg-ganea-conjecture`](https://lefttosolve.com/p/wp-eilenberg-ganea-conjecture) | Eilenberg–Ganea conjecture | known | General Algebra |  | yes |
 | 108 | [`wp-erdos-faber-lovasz-conjecture-on-coloring-unions-of-cliques`](https://lefttosolve.com/p/wp-erdos-faber-lovasz-conjecture-on-coloring-unions-of-cliques) | Erdős–Faber–Lovász conjecture on coloring unions of cliques | open | Combinatorics |  |  |
 | 109 | [`wp-erdos-gyarfas-conjecture-on-cycles-with-power-of-two-lengths-in-cubic-graphs`](https://lefttosolve.com/p/wp-erdos-gyarfas-conjecture-on-cycles-with-power-of-two-lengths-in-cubic-graphs) | Erdős–Gyárfás conjecture on cycles with power-of-two lengths in cubic graphs | open | Combinatorics |  |  |
@@ -186,7 +186,7 @@ Back to [all programs](../PROGRAMS.md).
 | 164 | [`wp-hodge-conjecture`](https://lefttosolve.com/p/wp-hodge-conjecture) | Hodge conjecture | open | Algebraic Geometry |  |  |
 | 165 | [`wp-hopf-conjecture`](https://lefttosolve.com/p/wp-hopf-conjecture) | Hopf conjecture on the sign of the Euler characteristic | open | Differential Geometry |  |  |
 | 166 | [`wp-how-many-puzzles-with-exactly-one-solution-are-minimal`](https://lefttosolve.com/p/wp-how-many-puzzles-with-exactly-one-solution-are-minimal) | How many puzzles with exactly one solution are minimal? | open | Game Theory & Economics |  |  |
-| 167 | [`wp-how-many-unit-distances-can-be-determined-by-a-set-of-points-in-the-euclidean-pl`](https://lefttosolve.com/p/wp-how-many-unit-distances-can-be-determined-by-a-set-of-points-in-the-euclidean-pl) | How many unit distances can be determined by a set of points in the Euclidean plane? | known | Convex & Discrete Geometry |  |  |
+| 167 | [`wp-how-many-unit-distances-can-be-determined-by-a-set-of-points-in-the-euclidean-pl`](https://lefttosolve.com/p/wp-how-many-unit-distances-can-be-determined-by-a-set-of-points-in-the-euclidean-pl) | How many unit distances can be determined by a set of points in the Euclidean plane? | known | Convex & Discrete Geometry |  | yes |
 | 168 | [`wp-ibragimov-iosifescu-conjecture-for-mixing-sequences`](https://lefttosolve.com/p/wp-ibragimov-iosifescu-conjecture-for-mixing-sequences) | Ibragimov–Iosifescu conjecture for φ-mixing sequences | open | Probability |  |  |
 | 169 | [`wp-imbalance-conjecture`](https://lefttosolve.com/p/wp-imbalance-conjecture) | Imbalance conjecture | known | Combinatorics |  | yes |
 | 170 | [`wp-implicit-graph-conjecture`](https://lefttosolve.com/p/wp-implicit-graph-conjecture) | Implicit graph conjecture | known | Combinatorics |  | yes |
@@ -267,7 +267,7 @@ Back to [all programs](../PROGRAMS.md).
 | 245 | [`wp-representation`](https://lefttosolve.com/p/wp-representation) | Graphs needing more than ⌊n/2⌋ copies of each letter in a word-representant | open | Combinatorics |  |  |
 | 246 | [`wp-rokhlin-s`](https://lefttosolve.com/p/wp-rokhlin-s) | Rokhlin's multiple mixing problem | open | Dynamical Systems |  |  |
 | 247 | [`wp-rota-s-basis-conjecture`](https://lefttosolve.com/p/wp-rota-s-basis-conjecture) | Rota's basis conjecture | open | General Algebra |  |  |
-| 248 | [`wp-ryser-s-conjecture`](https://lefttosolve.com/p/wp-ryser-s-conjecture) | Ryser's conjecture | open | Combinatorics |  |  |
+| 248 | [`wp-ryser-s-conjecture`](https://lefttosolve.com/p/wp-ryser-s-conjecture) | Ryser's conjecture | known | Combinatorics |  |  |
 | 249 | [`wp-ryser-s-conjecture-on-circulant-hadamard-matrices`](https://lefttosolve.com/p/wp-ryser-s-conjecture-on-circulant-hadamard-matrices) | Ryser's conjecture on circulant Hadamard matrices | known | General Algebra |  | yes |
 | 250 | [`wp-sarnak-conjecture`](https://lefttosolve.com/p/wp-sarnak-conjecture) | Sarnak conjecture | open | Topological Entropy |  |  |
 | 251 | [`wp-second-neighborhood-problem`](https://lefttosolve.com/p/wp-second-neighborhood-problem) | Second neighborhood problem | known | Combinatorics |  | yes |
@@ -289,13 +289,13 @@ Back to [all programs](../PROGRAMS.md).
 | 267 | [`wp-strong-papadimitriou-ratajczak-conjecture`](https://lefttosolve.com/p/wp-strong-papadimitriou-ratajczak-conjecture) | Strong Papadimitriou–Ratajczak conjecture | open | Combinatorics |  |  |
 | 268 | [`wp-strongly-regular`](https://lefttosolve.com/p/wp-strongly-regular) | Strongly regular geodetic graphs | open | Combinatorics |  |  |
 | 269 | [`wp-sumner-s-conjecture`](https://lefttosolve.com/p/wp-sumner-s-conjecture) | Sumner's conjecture | open | Combinatorics |  |  |
-| 270 | [`wp-sunflower-conjecture`](https://lefttosolve.com/p/wp-sunflower-conjecture) | Sunflower conjecture | open | Combinatorics |  |  |
-| 271 | [`wp-superpermutation`](https://lefttosolve.com/p/wp-superpermutation) | Superpermutation | open | Combinatorics |  |  |
+| 270 | [`wp-sunflower-conjecture`](https://lefttosolve.com/p/wp-sunflower-conjecture) | Sunflower conjecture | known | Combinatorics |  |  |
+| 271 | [`wp-superpermutation`](https://lefttosolve.com/p/wp-superpermutation) | Superpermutation | known | Combinatorics |  |  |
 | 272 | [`wp-supersingular-primes`](https://lefttosolve.com/p/wp-supersingular-primes) | Lang–Trotter conjecture on supersingular primes | open | Number Theory |  |  |
 | 273 | [`wp-szpiro-s-conjecture`](https://lefttosolve.com/p/wp-szpiro-s-conjecture) | Szpiro's conjecture | open | Number Theory |  |  |
 | 274 | [`wp-szymanski-s-conjecture`](https://lefttosolve.com/p/wp-szymanski-s-conjecture) | Szymanski's conjecture | open | Combinatorics |  |  |
 | 275 | [`wp-tammes-problem-for-numbers-of-nodes-greater-than-14-except-24`](https://lefttosolve.com/p/wp-tammes-problem-for-numbers-of-nodes-greater-than-14-except-24) | Tammes problem for numbers of nodes greater than 14 (except 24). | open | Convex & Discrete Geometry |  |  |
-| 276 | [`wp-tate-conjecture`](https://lefttosolve.com/p/wp-tate-conjecture) | Tate conjecture | unformalized | Algebraic Geometry |  |  |
+| 276 | [`wp-tate-conjecture`](https://lefttosolve.com/p/wp-tate-conjecture) | Tate conjecture | open | Algebraic Geometry |  |  |
 | 277 | [`wp-telescope-conjecture`](https://lefttosolve.com/p/wp-telescope-conjecture) | Telescope conjecture | unformalized | General Topology |  |  |
 | 278 | [`wp-teschner-s-bondage-number-conjecture`](https://lefttosolve.com/p/wp-teschner-s-bondage-number-conjecture) | Teschner's bondage number conjecture | known | Combinatorics |  | yes |
 | 279 | [`wp-thomson-problem`](https://lefttosolve.com/p/wp-thomson-problem) | Thomson problem | open | Geometry |  |  |

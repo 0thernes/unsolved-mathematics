@@ -14,14 +14,14 @@
 
 [Program page](https://lefttosolve.com/programs/Optimization%20Constants) · Open problems stated in research papers and books.
 
-Targets 31 · open 7 · solved by kind (site claim): `known: 15` · kinds open/known/warmup/unformalized/other = 7/24/0/0/0 · snapshot `0369e2e00facf5a8` (`2026-12-04T07:44:19Z`).
+Targets 31 · open 7 · solved by kind (site claim): `known: 16` · kinds open/known/warmup/unformalized/other = 7/24/0/0/0 · snapshot `8dfec189d6b90dfa` (`2026-12-05T07:46:11Z`).
 
 Back to [all programs](../PROGRAMS.md).
 
 | # | Item id | Title | Kind | Fields | Prize | Site-solved flag |
 |---:|---|---|---|---|---|---|
 | 1 | [`Constant14.c14_ge_4`](https://lefttosolve.com/p/Constant14.c14_ge_4) | Tao's Optimization Constant 14 / Smallest n for which the value of BB(n) is undecidable — c14 ge 4 | known | Computer Science, Logic & Foundations |  | yes |
-| 2 | [`Constant14.c14_ge_5`](https://lefttosolve.com/p/Constant14.c14_ge_5) | Tao's Optimization Constant 14 / Smallest n for which the value of BB(n) is undecidable — c14 ge 5 | known | Computer Science, Logic & Foundations |  |  |
+| 2 | [`Constant14.c14_ge_5`](https://lefttosolve.com/p/Constant14.c14_ge_5) | Tao's Optimization Constant 14 / Smallest n for which the value of BB(n) is undecidable — c14 ge 5 | known | Computer Science, Logic & Foundations |  | yes |
 | 3 | [`Constant14.c14_le_20`](https://lefttosolve.com/p/Constant14.c14_le_20) | Tao's Optimization Constant 14 / Smallest n for which the value of BB(n) is undecidable — c14 le 20 | open | Computer Science, Logic & Foundations |  |  |
 | 4 | [`Constant14.c14_le_432`](https://lefttosolve.com/p/Constant14.c14_le_432) | Tao's Optimization Constant 14 / Smallest n for which the value of BB(n) is undecidable — c14 le 432 | known | Computer Science, Logic & Foundations |  |  |
 | 5 | [`Constant14.c14_le_748`](https://lefttosolve.com/p/Constant14.c14_le_748) | Tao's Optimization Constant 14 / Smallest n for which the value of BB(n) is undecidable — c14 le 748 | known | Computer Science, Logic & Foundations |  |  |

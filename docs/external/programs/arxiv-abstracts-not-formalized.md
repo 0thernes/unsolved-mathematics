@@ -14,11 +14,11 @@
 
 [Program page](https://lefttosolve.com/programs/arXiv%20abstracts%20%28not%20formalized%29) · Open problems stated in research papers and books.
 
-Targets 3,365 · open 2,631 · solved by kind (site claim): `open: 26, known: 392` · kinds open/known/warmup/unformalized/other = 2089/410/0/866/0 · snapshot `0369e2e00facf5a8` (`2026-12-04T07:44:19Z`).
+Targets 3,367 · open 2,381 · solved by kind (site claim): `open: 26, known: 400` · kinds open/known/warmup/unformalized/other = 2237/417/0/713/0 · snapshot `8dfec189d6b90dfa` (`2026-12-05T07:46:11Z`).
 
 Back to [all programs](../PROGRAMS.md).
 
-This program contains **3,365** mirrored items stored across **1** JSONL shard(s) under `data/external/lefttosolve/items/` (each strictly < 5 MB). Search all items locally with `python scripts/search_all_problems.py --program "arXiv abstracts (not formalized)" --query "<term>"`.
+This program contains **3,367** mirrored items stored across **1** JSONL shard(s) under `data/external/lefttosolve/items/` (each strictly < 5 MB). Search all items locally with `python scripts/search_all_problems.py --program "arXiv abstracts (not formalized)" --query "<term>"`.
 
 ## JSONL Shards
 
@@ -29,9 +29,9 @@ This program contains **3,365** mirrored items stored across **1** JSONL shard(s
 | Field | Items |
 |---|---:|
 | Combinatorics | 820 |
-| Number Theory | 382 |
+| Number Theory | 383 |
 | Probability | 312 |
-| Algebraic Geometry | 308 |
+| Algebraic Geometry | 309 |
 | Approximation | 232 |
 | Group Theory | 221 |
 | PDEs | 199 |
@@ -54,7 +54,7 @@ This program contains **3,365** mirrored items stored across **1** JSONL shard(s
 
 | # | Item id | Title | Kind | Fields |
 |---:|---|---|---|---|
-| 1 | [`arxiv-1801.01878`](https://lefttosolve.com/p/arxiv-1801.01878) | A rank 2 Dijkgraaf-Moore-Verlinde-Verlinde formula | unformalized | Algebraic Geometry |
+| 1 | [`arxiv-1801.01878`](https://lefttosolve.com/p/arxiv-1801.01878) | A rank 2 Dijkgraaf-Moore-Verlinde-Verlinde formula | open | Algebraic Geometry |
 | 2 | [`arxiv-1801.01942`](https://lefttosolve.com/p/arxiv-1801.01942) | Vanishing theorems for representation homology and the derived cotangent complex | unformalized | General Topology |
 | 3 | [`arxiv-1801.02164`](https://lefttosolve.com/p/arxiv-1801.02164) | Spectrality of product domains and Fuglede's conjecture for convex polytopes | open | Real Functions |
 | 4 | [`arxiv-1801.02369`](https://lefttosolve.com/p/arxiv-1801.02369) | Elementary matrix factorizations over Bézout domains | known | Commutative Algebra |
@@ -86,7 +86,7 @@ This program contains **3,365** mirrored items stored across **1** JSONL shard(s
 | 30 | [`arxiv-1802.05904`](https://lefttosolve.com/p/arxiv-1802.05904) | Error and Stability Estimates of a Least-Squares Variational Kernel-Based Method for Second Order Elliptic PDEs | open | Approximation |
 | 31 | [`arxiv-1802.07309`](https://lefttosolve.com/p/arxiv-1802.07309) | Detection limits in the high-dimensional spiked rectangular model | open | Probability |
 | 32 | [`arxiv-1802.08097`](https://lefttosolve.com/p/arxiv-1802.08097) | On residual categories for Grassmannians | unformalized | Algebraic Geometry |
-| 33 | [`arxiv-1802.08329`](https://lefttosolve.com/p/arxiv-1802.08329) | Selmer groups of symmetric powers of ordinary modular Galois representations | unformalized | Number Theory |
+| 33 | [`arxiv-1802.08329`](https://lefttosolve.com/p/arxiv-1802.08329) | Selmer groups of symmetric powers of ordinary modular Galois representations | open | Number Theory |
 | 34 | [`arxiv-1802.08750`](https://lefttosolve.com/p/arxiv-1802.08750) | Spectral stability of traveling fronts for nonlinear hyperbolic equations of bistable type | unformalized | PDEs |
 | 35 | [`arxiv-1802.08796`](https://lefttosolve.com/p/arxiv-1802.08796) | Lexicographic and reverse lexicographic quadratic Gröbner bases of cut ideals | open | Commutative Algebra |
 | 36 | [`arxiv-1803.00324`](https://lefttosolve.com/p/arxiv-1803.00324) | Primitive weird numbers having more than three distinct prime factors | known | Number Theory |

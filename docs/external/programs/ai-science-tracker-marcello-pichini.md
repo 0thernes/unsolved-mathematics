@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/AI%20Science%20Tracker%20%28Marcello%20Pichini%29) · Open problems stated in research papers and books.
 
-Targets 23 · open 22 · solved by kind (site claim): `known: 1` · kinds open/known/warmup/unformalized/other = 21/1/0/1/0 · snapshot `0369e2e00facf5a8` (`2026-12-04T07:44:19Z`).
+Targets 23 · open 19 · solved by kind (site claim): `known: 1` · kinds open/known/warmup/unformalized/other = 22/1/0/0/0 · snapshot `8dfec189d6b90dfa` (`2026-12-05T07:46:11Z`).
 
 Back to [all programs](../PROGRAMS.md).
 
@@ -25,7 +25,7 @@ Back to [all programs](../PROGRAMS.md).
 | 3 | [`aist-arithmetic-kakeya-conjecture`](https://lefttosolve.com/p/aist-arithmetic-kakeya-conjecture) | Arithmetic Kakeya conjecture (Katz–Tao) | open | Combinatorics, Number Theory |  |  |
 | 4 | [`aist-border-rank-3x3-matrix-multiplication`](https://lefttosolve.com/p/aist-border-rank-3x3-matrix-multiplication) | Border rank of 3×3 matrix multiplication | open | Algebraic Geometry, Linear Algebra |  |  |
 | 5 | [`aist-cap-set-dimension-8`](https://lefttosolve.com/p/aist-cap-set-dimension-8) | Largest cap set in 𝔽₃⁸ | open | Combinatorics |  |  |
-| 6 | [`aist-compact-4d-shrinking-ricci-solitons`](https://lefttosolve.com/p/aist-compact-4d-shrinking-ricci-solitons) | Compact four-dimensional shrinking Ricci solitons: Einstein or Kähler? | unformalized | Differential Geometry, Manifolds |  |  |
+| 6 | [`aist-compact-4d-shrinking-ricci-solitons`](https://lefttosolve.com/p/aist-compact-4d-shrinking-ricci-solitons) | Compact four-dimensional shrinking Ricci solitons: Einstein or Kähler? | open | Differential Geometry, Manifolds |  |  |
 | 7 | [`aist-complex-grothendieck-constant`](https://lefttosolve.com/p/aist-complex-grothendieck-constant) | Value of the complex Grothendieck constant | open | Functional Analysis |  |  |
 | 8 | [`aist-depolarizing-qubit-quantum-capacity-threshold`](https://lefttosolve.com/p/aist-depolarizing-qubit-quantum-capacity-threshold) | Quantum-capacity threshold of the qubit depolarizing channel | open | Information & Communication, Quantum Theory |  |  |
 | 9 | [`aist-difference-bases-constant`](https://lefttosolve.com/p/aist-difference-bases-constant) | Asymptotic constant for difference bases of an interval | open | Combinatorics, Number Theory |  |  |

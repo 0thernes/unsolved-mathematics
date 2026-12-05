@@ -1700,7 +1700,7 @@
 {"fields": ["Number Theory"], "id": "Erdos821.erdos_821.variants.lichtman", "kind": "known", "prize": null, "solved": false, "title": "Erdős Problem 821 — lichtman"}
 {"fields": ["Number Theory"], "id": "Erdos821.erdos_821.variants.pillai", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 821 — pillai"}
 {"fields": ["Number Theory"], "id": "Erdos823.erdos_823.variants.totient", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 823 — totient"}
-{"fields": ["Number Theory"], "id": "Erdos824.erdos_824.variants.pollack_pomerance", "kind": "known", "prize": null, "solved": false, "title": "Erdős Problem 824 — pollack pomerance"}
+{"fields": ["Number Theory"], "id": "Erdos824.erdos_824.variants.pollack_pomerance", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 824 — pollack pomerance"}
 {"fields": ["Number Theory"], "id": "Erdos824.erdos_824.variants.squarefree", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 824 — squarefree"}
 {"fields": ["Number Theory"], "id": "Erdos826.erdos_826", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 826"}
 {"fields": ["Convex & Discrete Geometry"], "id": "Erdos827.erdos_827", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 827"}
@@ -1846,7 +1846,7 @@
 {"fields": ["Number Theory"], "id": "Erdos897.erdos_897.variants.parts.ii", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 897 — ii"}
 {"fields": ["Combinatorics", "Number Theory"], "id": "Erdos9.erdos_9", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 9"}
 {"fields": ["Convex & Discrete Geometry"], "id": "Erdos90.erdos_90", "kind": "known", "prize": "$500", "solved": true, "title": "Erdős Problem 90: The unit distance problem"}
-{"fields": ["Convex & Discrete Geometry"], "id": "Erdos90.erdos_90.variants.sawin_explicit", "kind": "known", "prize": "$500", "solved": false, "title": "Sawin's explicit exponent."}
+{"fields": ["Convex & Discrete Geometry"], "id": "Erdos90.erdos_90.variants.sawin_explicit", "kind": "known", "prize": "$500", "solved": true, "title": "Sawin's explicit exponent."}
 {"fields": ["Convex & Discrete Geometry"], "id": "Erdos90.sawin_lattice_reduction", "kind": "known", "prize": "$500", "solved": true, "title": "Sawin's Lemma 2: lattice geometry of unit distances"}
 {"fields": ["Combinatorics"], "id": "Erdos901.erdos_901", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 901"}
 {"fields": ["Combinatorics"], "id": "Erdos902.erdos_902", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 902"}
@@ -1867,7 +1867,7 @@
 {"fields": ["Convex & Discrete Geometry"], "id": "Erdos91.erdos_91.variants.five", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 91 — five"}
 {"fields": ["Convex & Discrete Geometry"], "id": "Erdos91.erdos_91.variants.nine", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 91 — nine"}
 {"fields": ["General Topology"], "id": "Erdos910.erdos_910.parts.i", "kind": "known", "prize": null, "solved": false, "title": "Erdős Problem 910 — i"}
-{"fields": ["General Topology"], "id": "Erdos910.erdos_910.parts.ii", "kind": "known", "prize": null, "solved": false, "title": "Erdős Problem 910 — ii"}
+{"fields": ["General Topology"], "id": "Erdos910.erdos_910.parts.ii", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 910 — ii"}
 {"fields": ["General Topology"], "id": "Erdos910.erdos_910.variants.rudin_CH", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 910 — rudin CH"}
 {"fields": ["Combinatorics"], "id": "Erdos911.erdos_911", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 911"}
 {"fields": ["Number Theory"], "id": "Erdos912.erdos_912", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 912"}
@@ -2002,7 +2002,7 @@
 {"fields": ["Complex Analysis", "Number Theory"], "id": "Erdos967.erdos_967.variants.yip", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 967 — yip"}
 {"fields": ["Number Theory"], "id": "Erdos968.erdos_968.variants.decreasing_steps_pos_lower_density", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 968 — decreasing steps pos lower density"}
 {"fields": ["Number Theory"], "id": "Erdos968.erdos_968.variants.infinite_decreasingTriples", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 968 — infinite decreasingTriples"}
-{"fields": ["Number Theory"], "id": "Erdos968.erdos_968.variants.infinite_increasingTriples", "kind": "known", "prize": null, "solved": false, "title": "Erdős Problem 968 — infinite increasingTriples"}
+{"fields": ["Number Theory"], "id": "Erdos968.erdos_968.variants.infinite_increasingTriples", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 968 — infinite increasingTriples"}
 {"fields": ["Number Theory"], "id": "Erdos968.erdos_968.variants.sum_abs_diff_isTheta_log_sq", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 968 — sum abs diff isTheta log sq"}
 {"fields": ["Number Theory"], "id": "Erdos969.erdos_969", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 969"}
 {"fields": ["Number Theory"], "id": "Erdos969.erdos_969.variants.evelyn_linfoot", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 969 — evelyn linfoot"}

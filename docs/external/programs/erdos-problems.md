@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Erd%C5%91s%20Problems) · Paul Erdős's problems, many with cash prizes, as catalogued on erdosproblems.com by Thomas Bloom.
 
-Targets 2,068 · open 715 · solved by kind (site claim): `open: 11, known: 1243, warmup: 14` · kinds open/known/warmup/unformalized/other = 728/1326/14/0/0 · snapshot `0369e2e00facf5a8` (`2026-12-04T07:44:19Z`).
+Targets 2,068 · open 712 · solved by kind (site claim): `open: 11, known: 1246, warmup: 14` · kinds open/known/warmup/unformalized/other = 729/1325/14/0/0 · snapshot `8dfec189d6b90dfa` (`2026-12-05T07:46:11Z`).
 
 Back to [all programs](../PROGRAMS.md).
 
@@ -1722,7 +1722,7 @@ Back to [all programs](../PROGRAMS.md).
 | 1700 | [`Erdos821.erdos_821.variants.lichtman`](https://lefttosolve.com/p/Erdos821.erdos_821.variants.lichtman) | Erdős Problem 821 — lichtman | known | Number Theory |  |  |
 | 1701 | [`Erdos821.erdos_821.variants.pillai`](https://lefttosolve.com/p/Erdos821.erdos_821.variants.pillai) | Erdős Problem 821 — pillai | known | Number Theory |  | yes |
 | 1702 | [`Erdos823.erdos_823.variants.totient`](https://lefttosolve.com/p/Erdos823.erdos_823.variants.totient) | Erdős Problem 823 — totient | known | Number Theory |  | yes |
-| 1703 | [`Erdos824.erdos_824.variants.pollack_pomerance`](https://lefttosolve.com/p/Erdos824.erdos_824.variants.pollack_pomerance) | Erdős Problem 824 — pollack pomerance | known | Number Theory |  |  |
+| 1703 | [`Erdos824.erdos_824.variants.pollack_pomerance`](https://lefttosolve.com/p/Erdos824.erdos_824.variants.pollack_pomerance) | Erdős Problem 824 — pollack pomerance | known | Number Theory |  | yes |
 | 1704 | [`Erdos824.erdos_824.variants.squarefree`](https://lefttosolve.com/p/Erdos824.erdos_824.variants.squarefree) | Erdős Problem 824 — squarefree | open | Number Theory |  |  |
 | 1705 | [`Erdos826.erdos_826`](https://lefttosolve.com/p/Erdos826.erdos_826) | Erdős Problem 826 | open | Number Theory |  |  |
 | 1706 | [`Erdos827.erdos_827`](https://lefttosolve.com/p/Erdos827.erdos_827) | Erdős Problem 827 | open | Convex & Discrete Geometry |  |  |
@@ -1868,7 +1868,7 @@ Back to [all programs](../PROGRAMS.md).
 | 1846 | [`Erdos897.erdos_897.variants.parts.ii`](https://lefttosolve.com/p/Erdos897.erdos_897.variants.parts.ii) | Erdős Problem 897 — ii | open | Number Theory |  |  |
 | 1847 | [`Erdos9.erdos_9`](https://lefttosolve.com/p/Erdos9.erdos_9) | Erdős Problem 9 | open | Combinatorics, Number Theory |  |  |
 | 1848 | [`Erdos90.erdos_90`](https://lefttosolve.com/p/Erdos90.erdos_90) | Erdős Problem 90: The unit distance problem | known | Convex & Discrete Geometry | $500 | yes |
-| 1849 | [`Erdos90.erdos_90.variants.sawin_explicit`](https://lefttosolve.com/p/Erdos90.erdos_90.variants.sawin_explicit) | Sawin's explicit exponent. | known | Convex & Discrete Geometry | $500 |  |
+| 1849 | [`Erdos90.erdos_90.variants.sawin_explicit`](https://lefttosolve.com/p/Erdos90.erdos_90.variants.sawin_explicit) | Sawin's explicit exponent. | known | Convex & Discrete Geometry | $500 | yes |
 | 1850 | [`Erdos90.sawin_lattice_reduction`](https://lefttosolve.com/p/Erdos90.sawin_lattice_reduction) | Sawin's Lemma 2: lattice geometry of unit distances | known | Convex & Discrete Geometry | $500 | yes |
 | 1851 | [`Erdos901.erdos_901`](https://lefttosolve.com/p/Erdos901.erdos_901) | Erdős Problem 901 | open | Combinatorics |  |  |
 | 1852 | [`Erdos902.erdos_902`](https://lefttosolve.com/p/Erdos902.erdos_902) | Erdős Problem 902 | open | Combinatorics |  |  |
@@ -1889,7 +1889,7 @@ Back to [all programs](../PROGRAMS.md).
 | 1867 | [`Erdos91.erdos_91.variants.five`](https://lefttosolve.com/p/Erdos91.erdos_91.variants.five) | Erdős Problem 91 — five | known | Convex & Discrete Geometry |  | yes |
 | 1868 | [`Erdos91.erdos_91.variants.nine`](https://lefttosolve.com/p/Erdos91.erdos_91.variants.nine) | Erdős Problem 91 — nine | known | Convex & Discrete Geometry |  | yes |
 | 1869 | [`Erdos910.erdos_910.parts.i`](https://lefttosolve.com/p/Erdos910.erdos_910.parts.i) | Erdős Problem 910 — i | known | General Topology |  |  |
-| 1870 | [`Erdos910.erdos_910.parts.ii`](https://lefttosolve.com/p/Erdos910.erdos_910.parts.ii) | Erdős Problem 910 — ii | known | General Topology |  |  |
+| 1870 | [`Erdos910.erdos_910.parts.ii`](https://lefttosolve.com/p/Erdos910.erdos_910.parts.ii) | Erdős Problem 910 — ii | open | General Topology |  |  |
 | 1871 | [`Erdos910.erdos_910.variants.rudin_CH`](https://lefttosolve.com/p/Erdos910.erdos_910.variants.rudin_CH) | Erdős Problem 910 — rudin CH | known | General Topology |  | yes |
 | 1872 | [`Erdos911.erdos_911`](https://lefttosolve.com/p/Erdos911.erdos_911) | Erdős Problem 911 | open | Combinatorics |  |  |
 | 1873 | [`Erdos912.erdos_912`](https://lefttosolve.com/p/Erdos912.erdos_912) | Erdős Problem 912 | open | Number Theory |  |  |
@@ -2024,7 +2024,7 @@ Back to [all programs](../PROGRAMS.md).
 | 2002 | [`Erdos967.erdos_967.variants.yip`](https://lefttosolve.com/p/Erdos967.erdos_967.variants.yip) | Erdős Problem 967 — yip | known | Complex Analysis, Number Theory |  | yes |
 | 2003 | [`Erdos968.erdos_968.variants.decreasing_steps_pos_lower_density`](https://lefttosolve.com/p/Erdos968.erdos_968.variants.decreasing_steps_pos_lower_density) | Erdős Problem 968 — decreasing steps pos lower density | known | Number Theory |  | yes |
 | 2004 | [`Erdos968.erdos_968.variants.infinite_decreasingTriples`](https://lefttosolve.com/p/Erdos968.erdos_968.variants.infinite_decreasingTriples) | Erdős Problem 968 — infinite decreasingTriples | known | Number Theory |  | yes |
-| 2005 | [`Erdos968.erdos_968.variants.infinite_increasingTriples`](https://lefttosolve.com/p/Erdos968.erdos_968.variants.infinite_increasingTriples) | Erdős Problem 968 — infinite increasingTriples | known | Number Theory |  |  |
+| 2005 | [`Erdos968.erdos_968.variants.infinite_increasingTriples`](https://lefttosolve.com/p/Erdos968.erdos_968.variants.infinite_increasingTriples) | Erdős Problem 968 — infinite increasingTriples | known | Number Theory |  | yes |
 | 2006 | [`Erdos968.erdos_968.variants.sum_abs_diff_isTheta_log_sq`](https://lefttosolve.com/p/Erdos968.erdos_968.variants.sum_abs_diff_isTheta_log_sq) | Erdős Problem 968 — sum abs diff isTheta log sq | known | Number Theory |  | yes |
 | 2007 | [`Erdos969.erdos_969`](https://lefttosolve.com/p/Erdos969.erdos_969) | Erdős Problem 969 | open | Number Theory |  |  |
 | 2008 | [`Erdos969.erdos_969.variants.evelyn_linfoot`](https://lefttosolve.com/p/Erdos969.erdos_969.variants.evelyn_linfoot) | Erdős Problem 969 — evelyn linfoot | known | Number Theory |  | yes |

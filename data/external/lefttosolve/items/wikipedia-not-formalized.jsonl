@@ -53,7 +53,7 @@
 {"fields": ["Differential Geometry"], "id": "wpc-strong-cosmic-censorship", "kind": "unformalized", "prize": null, "solved": false, "title": "Strong cosmic censorship conjecture (Christodoulou's formulation)"}
 {"fields": ["Differential Geometry"], "id": "wpc-syz-conjecture", "kind": "unformalized", "prize": null, "solved": false, "title": "Strominger–Yau–Zaslow (SYZ) conjecture"}
 {"fields": ["Differential Geometry"], "id": "wpc-thomas-yau-conjecture", "kind": "unformalized", "prize": null, "solved": false, "title": "Thomas–Yau conjecture"}
-{"fields": ["Computational Complexity"], "id": "wpc-vp-vs-vnp", "kind": "open", "prize": null, "solved": false, "title": "VP versus VNP (Valiant's conjecture)"}
+{"fields": ["Computational Complexity"], "id": "wpc-vp-vs-vnp", "kind": "known", "prize": null, "solved": false, "title": "VP versus VNP (Valiant's conjecture)"}
 {"fields": ["Differential Geometry"], "id": "wpc-weak-cosmic-censorship", "kind": "unformalized", "prize": null, "solved": false, "title": "Weak cosmic censorship conjecture"}
 {"fields": ["Computer Science"], "id": "wpc-x-plus-y-sorting", "kind": "open", "prize": null, "solved": false, "title": "X + Y sorting"}
 {"fields": ["Quantum Theory"], "id": "wpc-yang-mills-existence-and-mass-gap", "kind": "open", "prize": null, "solved": false, "title": "Yang–Mills existence and mass gap"}

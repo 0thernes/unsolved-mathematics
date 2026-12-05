@@ -14,23 +14,23 @@
 
 [Program page](https://lefttosolve.com/programs/Literature%20%28not%20formalized%29) · Open problems stated in research papers and books.
 
-Targets 14 · open 14 · solved by kind (site claim): `0` · kinds open/known/warmup/unformalized/other = 1/0/0/13/0 · snapshot `0369e2e00facf5a8` (`2026-12-04T07:44:19Z`).
+Targets 14 · open 14 · solved by kind (site claim): `0` · kinds open/known/warmup/unformalized/other = 11/0/0/3/0 · snapshot `8dfec189d6b90dfa` (`2026-12-05T07:46:11Z`).
 
 Back to [all programs](../PROGRAMS.md).
 
 | # | Item id | Title | Kind | Fields | Prize | Site-solved flag |
 |---:|---|---|---|---|---|---|
-| 1 | [`alspach-hamilton-decomposition-abelian-cayley`](https://lefttosolve.com/p/alspach-hamilton-decomposition-abelian-cayley) | Alspach's conjecture: Hamilton decompositions of Cayley graphs of abelian groups | unformalized | Combinatorics, Group Theory |  |  |
-| 2 | [`bondy-small-cycle-double-cover`](https://lefttosolve.com/p/bondy-small-cycle-double-cover) | Bondy's small cycle double cover conjecture | unformalized | Combinatorics |  |  |
-| 3 | [`flatness-constant-dimension-three`](https://lefttosolve.com/p/flatness-constant-dimension-three) | Flatness constant in dimension 3: is every hollow convex body of lattice width at most 2 + √2? | unformalized | Convex Geometry, Geometry of Numbers |  |  |
+| 1 | [`alspach-hamilton-decomposition-abelian-cayley`](https://lefttosolve.com/p/alspach-hamilton-decomposition-abelian-cayley) | Alspach's conjecture: Hamilton decompositions of Cayley graphs of abelian groups | open | Combinatorics, Group Theory |  |  |
+| 2 | [`bondy-small-cycle-double-cover`](https://lefttosolve.com/p/bondy-small-cycle-double-cover) | Bondy's small cycle double cover conjecture | open | Combinatorics |  |  |
+| 3 | [`flatness-constant-dimension-three`](https://lefttosolve.com/p/flatness-constant-dimension-three) | Flatness constant in dimension 3: is every hollow convex body of lattice width at most 2 + √2? | open | Convex Geometry, Geometry of Numbers |  |  |
 | 4 | [`graham-haggkvist-conjecture`](https://lefttosolve.com/p/graham-haggkvist-conjecture) | Graham–Häggkvist conjecture: 2m-regular graphs decompose into copies of any tree with m edges | unformalized | Combinatorics |  |  |
 | 5 | [`hartsfield-ringel-antimagic-conjecture`](https://lefttosolve.com/p/hartsfield-ringel-antimagic-conjecture) | Hartsfield–Ringel antimagic graph conjecture | unformalized | Combinatorics |  |  |
-| 6 | [`higman-porc-conjecture`](https://lefttosolve.com/p/higman-porc-conjecture) | Higman's PORC conjecture on the number of groups of order pⁿ | unformalized | Group Theory |  |  |
-| 7 | [`hippchen-longest-paths-conjecture`](https://lefttosolve.com/p/hippchen-longest-paths-conjecture) | Hippchen's conjecture: two longest paths in a k-connected graph share k vertices | unformalized | Combinatorics |  |  |
+| 6 | [`higman-porc-conjecture`](https://lefttosolve.com/p/higman-porc-conjecture) | Higman's PORC conjecture on the number of groups of order pⁿ | open | Group Theory |  |  |
+| 7 | [`hippchen-longest-paths-conjecture`](https://lefttosolve.com/p/hippchen-longest-paths-conjecture) | Hippchen's conjecture: two longest paths in a k-connected graph share k vertices | open | Combinatorics |  |  |
 | 8 | [`isometric-immersion-hyperbolic-plane-r4`](https://lefttosolve.com/p/isometric-immersion-hyperbolic-plane-r4) | Isometric immersion of the hyperbolic plane into R⁴ | open | Differential Geometry |  |  |
-| 9 | [`minkowski-product-linear-forms`](https://lefttosolve.com/p/minkowski-product-linear-forms) | Minkowski's conjecture on products of inhomogeneous linear forms | unformalized | Geometry of Numbers, Number Theory |  |  |
-| 10 | [`orientable-five-cycle-double-cover`](https://lefttosolve.com/p/orientable-five-cycle-double-cover) | Orientable 5-cycle double cover conjecture (Archdeacon, Jaeger) | unformalized | Combinatorics |  |  |
+| 9 | [`minkowski-product-linear-forms`](https://lefttosolve.com/p/minkowski-product-linear-forms) | Minkowski's conjecture on products of inhomogeneous linear forms | open | Geometry of Numbers, Number Theory |  |  |
+| 10 | [`orientable-five-cycle-double-cover`](https://lefttosolve.com/p/orientable-five-cycle-double-cover) | Orientable 5-cycle double cover conjecture (Archdeacon, Jaeger) | open | Combinatorics |  |  |
 | 11 | [`sierksma-tverberg-partitions-conjecture`](https://lefttosolve.com/p/sierksma-tverberg-partitions-conjecture) | Sierksma's conjecture on the number of Tverberg partitions (Dutch cheese problem) | unformalized | Combinatorics, Convex Geometry |  |  |
-| 12 | [`smith-longest-cycles-conjecture`](https://lefttosolve.com/p/smith-longest-cycles-conjecture) | Smith's conjecture: two longest cycles in a k-connected graph share k vertices | unformalized | Combinatorics |  |  |
-| 13 | [`vizing-independence-critical-graphs`](https://lefttosolve.com/p/vizing-independence-critical-graphs) | Vizing's independence number conjecture for edge-chromatic critical graphs | unformalized | Combinatorics |  |  |
-| 14 | [`zariski-cancellation-affine-three-space`](https://lefttosolve.com/p/zariski-cancellation-affine-three-space) | Zariski cancellation problem for affine 3-space over ℂ | unformalized | Algebraic Geometry, Commutative Algebra |  |  |
+| 12 | [`smith-longest-cycles-conjecture`](https://lefttosolve.com/p/smith-longest-cycles-conjecture) | Smith's conjecture: two longest cycles in a k-connected graph share k vertices | open | Combinatorics |  |  |
+| 13 | [`vizing-independence-critical-graphs`](https://lefttosolve.com/p/vizing-independence-critical-graphs) | Vizing's independence number conjecture for edge-chromatic critical graphs | open | Combinatorics |  |  |
+| 14 | [`zariski-cancellation-affine-three-space`](https://lefttosolve.com/p/zariski-cancellation-affine-three-space) | Zariski cancellation problem for affine 3-space over ℂ | open | Algebraic Geometry, Commutative Algebra |  |  |

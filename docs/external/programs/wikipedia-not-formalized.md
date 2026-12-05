@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Wikipedia%20%28not%20formalized%29) · Open problems stated in research papers and books.
 
-Targets 60 · open 52 · solved by kind (site claim): `known: 7` · kinds open/known/warmup/unformalized/other = 43/8/0/9/0 · snapshot `0369e2e00facf5a8` (`2026-12-04T07:44:19Z`).
+Targets 60 · open 49 · solved by kind (site claim): `known: 7` · kinds open/known/warmup/unformalized/other = 42/9/0/9/0 · snapshot `8dfec189d6b90dfa` (`2026-12-05T07:46:11Z`).
 
 Back to [all programs](../PROGRAMS.md).
 
@@ -75,7 +75,7 @@ Back to [all programs](../PROGRAMS.md).
 | 53 | [`wpc-strong-cosmic-censorship`](https://lefttosolve.com/p/wpc-strong-cosmic-censorship) | Strong cosmic censorship conjecture (Christodoulou's formulation) | unformalized | Differential Geometry |  |  |
 | 54 | [`wpc-syz-conjecture`](https://lefttosolve.com/p/wpc-syz-conjecture) | Strominger–Yau–Zaslow (SYZ) conjecture | unformalized | Differential Geometry |  |  |
 | 55 | [`wpc-thomas-yau-conjecture`](https://lefttosolve.com/p/wpc-thomas-yau-conjecture) | Thomas–Yau conjecture | unformalized | Differential Geometry |  |  |
-| 56 | [`wpc-vp-vs-vnp`](https://lefttosolve.com/p/wpc-vp-vs-vnp) | VP versus VNP (Valiant's conjecture) | open | Computational Complexity |  |  |
+| 56 | [`wpc-vp-vs-vnp`](https://lefttosolve.com/p/wpc-vp-vs-vnp) | VP versus VNP (Valiant's conjecture) | known | Computational Complexity |  |  |
 | 57 | [`wpc-weak-cosmic-censorship`](https://lefttosolve.com/p/wpc-weak-cosmic-censorship) | Weak cosmic censorship conjecture | unformalized | Differential Geometry |  |  |
 | 58 | [`wpc-x-plus-y-sorting`](https://lefttosolve.com/p/wpc-x-plus-y-sorting) | X + Y sorting | open | Computer Science |  |  |
 | 59 | [`wpc-yang-mills-existence-and-mass-gap`](https://lefttosolve.com/p/wpc-yang-mills-existence-and-mass-gap) | Yang–Mills existence and mass gap | open | Quantum Theory |  |  |

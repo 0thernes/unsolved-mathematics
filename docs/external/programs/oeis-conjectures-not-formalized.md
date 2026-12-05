@@ -14,11 +14,11 @@
 
 [Program page](https://lefttosolve.com/programs/OEIS%20conjectures%20%28not%20formalized%29) · Conjectures stated in the On-Line Encyclopedia of Integer Sequences that are not marked proved or refuted. Often testable by computation first.
 
-Targets 18,412 · open 7,831 · solved by kind (site claim): `open: 2348, known: 4202` · kinds open/known/warmup/unformalized/other = 13793/4242/0/377/0 · snapshot `0369e2e00facf5a8` (`2026-12-04T07:44:19Z`).
+Targets 18,417 · open 7,617 · solved by kind (site claim): `open: 2348, known: 4259` · kinds open/known/warmup/unformalized/other = 13783/4302/0/332/0 · snapshot `8dfec189d6b90dfa` (`2026-12-05T07:46:11Z`).
 
 Back to [all programs](../PROGRAMS.md).
 
-This program contains **18,412** mirrored items stored across **1** JSONL shard(s) under `data/external/lefttosolve/items/` (each strictly < 5 MB). Search all items locally with `python scripts/search_all_problems.py --program "OEIS conjectures (not formalized)" --query "<term>"`.
+This program contains **18,417** mirrored items stored across **1** JSONL shard(s) under `data/external/lefttosolve/items/` (each strictly < 5 MB). Search all items locally with `python scripts/search_all_problems.py --program "OEIS conjectures (not formalized)" --query "<term>"`.
 
 ## JSONL Shards
 
@@ -28,8 +28,8 @@ This program contains **18,412** mirrored items stored across **1** JSONL shard(
 
 | Field | Items |
 |---|---:|
-| Number Theory | 15,557 |
-| Combinatorics | 1,904 |
+| Number Theory | 15,561 |
+| Combinatorics | 1,905 |
 | General Algebra | 536 |
 | Geometry | 415 |
 

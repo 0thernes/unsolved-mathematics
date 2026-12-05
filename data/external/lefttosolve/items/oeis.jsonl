@@ -88,7 +88,7 @@
 {"fields": ["Number Theory"], "id": "OeisA179524.conjecture3", "kind": "open", "prize": null, "solved": true, "title": "Central binomial sum a(n) = ∑_(k=0)ⁿ (-4)ᵏ C(n, k)² C(n-k, k)² — conjecture3"}
 {"fields": ["Number Theory"], "id": "OeisA179524.conjecture4", "kind": "open", "prize": null, "solved": true, "title": "Central binomial sum a(n) = ∑_(k=0)ⁿ (-4)ᵏ C(n, k)² C(n-k, k)² — conjecture4"}
 {"fields": ["Number Theory"], "id": "OeisA179524.conjecture5", "kind": "open", "prize": null, "solved": true, "title": "Central binomial sum a(n) = ∑_(k=0)ⁿ (-4)ᵏ C(n, k)² C(n-k, k)² — conjecture5"}
-{"fields": ["Number Theory"], "id": "OeisA179537.conjecture1", "kind": "open", "prize": null, "solved": false, "title": "Central binomial sum a(n) = ∑_(k=0)ⁿ C(n, k)² C(n-k, k)² (-16)ᵏ — conjecture1"}
+{"fields": ["Number Theory"], "id": "OeisA179537.conjecture1", "kind": "known", "prize": null, "solved": true, "title": "Central binomial sum a(n) = ∑_(k=0)ⁿ C(n, k)² C(n-k, k)² (-16)ᵏ — conjecture1"}
 {"fields": ["Number Theory"], "id": "OeisA179537.conjecture2", "kind": "known", "prize": null, "solved": true, "title": "Central binomial sum a(n) = ∑_(k=0)ⁿ C(n, k)² C(n-k, k)² (-16)ᵏ — conjecture2"}
 {"fields": ["Number Theory"], "id": "OeisA179537.conjecture3", "kind": "open", "prize": null, "solved": true, "title": "Central binomial sum a(n) = ∑_(k=0)ⁿ C(n, k)² C(n-k, k)² (-16)ᵏ — conjecture3"}
 {"fields": ["Number Theory"], "id": "OeisA179537.conjecture4", "kind": "open", "prize": null, "solved": true, "title": "Central binomial sum a(n) = ∑_(k=0)ⁿ C(n, k)² C(n-k, k)² (-16)ᵏ — conjecture4"}

@@ -1,13 +1,13 @@
 {
   "schema_version": 2,
-  "snapshot_content_sha256": "0369e2e00facf5a893031dea1a737912b4435fa34ea9a6f0bb519e797fb0ac14",
+  "snapshot_content_sha256": "8dfec189d6b90dfae4eec5743a4e63963c803c414157971f3c102f84e1a73c3a",
   "rule": "Across the 22 formal/curated programs (excluding raw Q&A/comment streams), an external item matches an Atlas problem when the NFKD-folded, lower-cased, punctuation-free item base title (text before ' — ') equals the Atlas title, optionally after stripping trailing generic words (conjecture/problem/hypothesis/theorem/question); data/external/crosswalk-overrides.yaml adds reviewed ids (optionally fixing their relation) or removes false positives. Default relation=primary iff the id has no '.variants.' segment and the title has no ' — ' suffix; 'related' links never raise status signals.",
   "summary": {
     "atlas_problems": 120,
     "problems_with_matches": 110,
     "problems_with_primary_match": 102,
     "total_matches": 186,
-    "problems_with_signals": 6
+    "problems_with_signals": 8
   },
   "problems": [
     {
@@ -1037,7 +1037,7 @@
           "program": "Wikipedia list (not formalized)",
           "program_slug": "wikipedia-list-not-formalized",
           "title": "Tate conjecture",
-          "kind": "unformalized",
+          "kind": "open",
           "site_solved_flag": false,
           "relation": "primary",
           "via": "normalized-title"
@@ -1231,13 +1231,15 @@
           "program": "Wikipedia list (not formalized)",
           "program_slug": "wikipedia-list-not-formalized",
           "title": "Sunflower conjecture",
-          "kind": "open",
+          "kind": "known",
           "site_solved_flag": false,
           "relation": "primary",
           "via": "normalized-title"
         }
       ],
-      "signals": []
+      "signals": [
+        "wp-sunflower-conjecture: formal-conjectures lists the primary statement as `known` while the Atlas status is `active-progress`"
+      ]
     },
     {
       "slug": "reconstruction-conjecture",
@@ -1350,7 +1352,7 @@
           "program_slug": "erdos-problems",
           "title": "Sawin's explicit exponent.",
           "kind": "known",
-          "site_solved_flag": false,
+          "site_solved_flag": true,
           "relation": "variant",
           "via": "curated-override"
         },
@@ -2211,13 +2213,15 @@
           "program": "Wikipedia list (not formalized)",
           "program_slug": "wikipedia-list-not-formalized",
           "title": "Ryser's conjecture",
-          "kind": "open",
+          "kind": "known",
           "site_solved_flag": false,
           "relation": "primary",
           "via": "normalized-title"
         }
       ],
-      "signals": []
+      "signals": [
+        "wp-ryser-s-conjecture: formal-conjectures lists the primary statement as `known` while the Atlas status is `active-progress`"
+      ]
     },
     {
       "slug": "hadwiger-covering-conjecture",
