@@ -4,11 +4,12 @@ module
 public import FormalAtlas
 
 /-!
-# NonVacuity — Concrete Witnesses Defeating Vacuous-Hypothesis Objections (`v0.10.0`)
+# NonVacuity — Concrete Witnesses Defeating Vacuous-Hypothesis Objections (`v0.11.0`)
 
 Per the Defensible Independent AI Research Playbook v1.3, every conditional hypothesis
 bundle in `Challenge.lean` across all 8 domains is paired with an explicit concrete
 non-vacuity witness (23 witnesses total).
+non-vacuity witness (22 witnesses total).
 -/
 
 namespace FormalAtlas.NonVacuity
@@ -169,5 +170,19 @@ public def T5 (x : Int) : Int := if x % 2 == 0 then x / 2 else (5 * x + 1) / 2
 public theorem witness_collatz_5x1_short_cycle :
     iter T5 7 13 = 13 ∧ oddCount T5 7 13 = 3 := by
   exact ⟨by decide, by decide⟩
+/-- Witness 24: Concrete 3:1 Chiral Base-3 Conservation Break on `1 ↔ 2` (`3n+1`: `3 = 3·1 + 2·0`),
+    `5 → 7 → 10 → 5` (`3n-1`: `8 = 1·2 + 2·3`), and the `17`-cycle (`3n-1`, `d=11, o=7`: `35 = 7 + 2·14`). -/
+public theorem witness_collatz_base3_chiral_conservation_break :
+    (orbitSumNat base3DigitSum T 2 1 = 3 * oddCount T 2 1 + 2 * orbitSumNat base3OddPrefixes T 2 1) ∧
+    (orbitSumNat base3DigitSum TMinus 3 5 = oddCount TMinus 3 5 + 2 * orbitSumNat base3OddPrefixes TMinus 3 5) ∧
+    (orbitSumNat base3DigitSum TMinus 11 17 = oddCount TMinus 11 17 + 2 * orbitSumNat base3OddPrefixes TMinus 11 17) := by
+  exact ⟨by decide, by decide, by decide⟩
+
+/-- Witness 25: Concrete Steiner 1-circuit witness at `o = 1, d = 2, x = 1`. -/
+public theorem witness_collatz_steiner_one_circuit_trivial :
+    iter T 0 1 % 2 ≠ 0 ∧ iter T 1 1 % 2 = 0 ∧ iter T 2 1 = 1 ∧
+    ((1 : Int) + 1) % ((2 : Int) ^ 1) = 0 ∧
+    (1 : Int) * ((2 : Int) ^ 2 - (3 : Int) ^ 1) = (3 : Int) ^ 1 - (2 : Int) ^ 1 := by
+  exact ⟨by decide, by decide, by decide, by decide, by decide⟩
 
 end FormalAtlas.NonVacuity

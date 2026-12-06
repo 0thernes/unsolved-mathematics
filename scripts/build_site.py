@@ -7,8 +7,9 @@ JSON/data files (data/problems.json, data/citation-verification-log.json,
 data/retraction-audit.json, lean/comparator.json, lean/VerifyAxioms.lean, VERSION)
 and emits:
   - _site/index.html         (searchable curated Atlas explorer)
-  - _site/blueprint.html     (interactive 8-domain, 74-theorem Lean 4.35.0 Proof Blueprint & DAG)
+  - _site/blueprint.html     (interactive 8-domain, 79-theorem Lean 4.35.0 Proof Blueprint & DAG)
   - _site/collatz-hydra.html (interactive 5-vector Asymmetric Hydra Collatz visual dashboard)
+  - _site/collatz-chimera.html (interactive 6-vector Operation Chimera Collatz visual dashboard)
   - _site/problems.json
   - _site/social-preview.svg
   - _site/programs.html + external-programs.json + external-crosswalk.json
@@ -19,6 +20,7 @@ from __future__ import annotations
 
 import html
 import json
+import math
 import re
 import shutil
 from pathlib import Path
@@ -63,6 +65,18 @@ THEOREM_CATALOG: list[tuple[str, str, str, str, str]] = [
     ("thm_collatz_intercept_not_div3", "Collatz", "FormalAtlas/Collatz.lean", "1 <= wordOddCount w => wordIntercept w mod 3 != 0", "Universal 3-adic unit law for affine intercepts and rational spines"),
     ("thm_collatz_cycle_no_div3", "Collatz", "FormalAtlas/Collatz.lean", "d>=1 & x!=0 & T^d(x)=x => x mod 3 != 0", "Global 3-adic exclusion: no nonzero multiple of 3 lies on any Collatz cycle"),
     ("thm_collatz_positive_cycle_four_odd", "Collatz", "FormalAtlas/Collatz.lean", "d>=1 & x>0 & T^d(x)=x & o=4 => d=8 & x in {1,2}", "Unconditional 4-odd-step positive-cycle exclusion for all periods d >= 1"),
+    ("thm_collatz_cycle_product_identity", "Collatz", "FormalAtlas/CollatzCycleBounds.lean", "2^d * prod_odd x_i = prod_odd (3*x_i + 1)", "Eliahou (1993) exact cleared-denominator cycle product identity"),
+    ("thm_collatz_cycle_ratio_sandwich", "Collatz", "FormalAtlas/CollatzCycleBounds.lean", "odd x_i >= L => 3^o < 2^d & 2^d * L^o <= (3L+1)^o", "Eliahou (1993) cleared-denominator cycle ratio sandwich"),
+    ("thm_collatz_descent_verified_le_2pow18", "Collatz", "FormalAtlas/CollatzCycleBounds.lean", "3 <= n <= 262144 => exists j >= 1, T^j(n) < n", "Kernel-checked stopping-time descent verification through 2^18 (decide +kernel)"),
+    ("thm_collatz_nontrivial_cycle_elements_gt_2pow18", "Collatz", "FormalAtlas/CollatzCycleBounds.lean", "nontrivial positive cycle => forall i, 262144 < T^i(x)", "Minimal-element lower bound on nontrivial positive Collatz cycles"),
+    ("thm_collatz_nontrivial_cycle_odd_steps_ge_971", "Collatz", "FormalAtlas/CollatzCycleBounds.lean", "nontrivial positive cycle => o >= 971 & d >= 1539", "Unconditional Eliahou-style lower bound (o >= 971, d >= 1539; semiconvergent 1539/971)"),
+    ("thm_collatz_nontrivial_cycle_elements_gt_of_verified", "Collatz", "FormalAtlas/CollatzCycleBounds.lean", "(verified <= B) => nontrivial positive cycle > B", "Parametric verification-bound transfer (e.g. Barina 2^71 as explicit hypothesis)"),
+    ("thm_collatz_cycle_sandwich_of_verified", "Collatz", "FormalAtlas/CollatzCycleBounds.lean", "(verified <= B) => 3^o < 2^d & 2^d(B+1)^o <= (3B+4)^o", "Parametric Eliahou ratio sandwich conditioned on a finite verification bound B"),
+    ("thm_collatz_base3_halving_carry_law", "Collatz", "FormalAtlas/Collatz.lean", "2 * s3(m/2) + m%2 = s3(m) + 2 * R3(m)", "Exact dual-base (base-2/base-3) halving-carry transducer identity for all m : Nat"),
+    ("thm_collatz_base3_telescoping_law", "Collatz", "FormalAtlas/Collatz.lean", "sum s3 + 2*s3(T^d x) = 2*s3(x) + 3*o + 2*sum R3", "Exact finite-orbit base-3 digit-vs-carry telescoping law for all d >= 0, x >= 0"),
+    ("thm_collatz_cycle_base3_conservation", "Collatz", "FormalAtlas/Collatz.lean", "T^d(x)=x => sum (s3 - 2*R3) = 3 * o", "Unconditional base-3 chiral cycle conservation law for all nonnegative 3n+1 cycles"),
+    ("thm_collatz_minus_cycle_base3_conservation", "Collatz", "FormalAtlas/Collatz.lean", "TMinus^d(x)=x => sum (s3 - 2*R3) = 1 * o", "Exact 3:1 chiral base-3 conservation break on positive 3n-1 cycles vs 3n+1"),
+    ("thm_collatz_steiner_one_circuit_lock", "Collatz", "FormalAtlas/Collatz.lean", "2^o | x+1 & x(2^d-3^o)=3^o-2^o & 2^d-3^o <= 2^(d-o)-1", "Steiner (1977) exact 1-circuit Diophantine lock connecting convergents of log2(3)"),
     ("thm_erdos_straus_mordell_840", "Erdos-Straus", "FormalAtlas/ErdosStraus.lean", "n mod 840 not in {1,121,169,289,361,529}", "Mordell (1967) 834/840 modular reduction (99.29%)"),
     ("thm_erdos_straus_multiplicative_closure", "Erdos-Straus", "FormalAtlas/ErdosStraus.lean", "HasErdosStraus m => HasErdosStraus (m*k)", "Multiplicative closure / reduction to primes"),
     ("thm_erdos_straus_mordell_exceptions_small", "Erdos-Straus", "FormalAtlas/ErdosStraus.lean", "n in {121,169,289,361,529,841}", "Resolution of all 6 smallest exceptional squares"),
@@ -165,13 +179,14 @@ def _build_blueprint_html(version: str, n_theorems: int, n_decls: int, n_problem
     <nav>
       <a href="index.html">← Atlas Problem Explorer ({n_problems} Problems)</a>
       <a href="collatz-hydra.html">Asymmetric Collatz Hydra (5 Vectors)</a>
+      <a href="collatz-chimera.html">Operation Chimera (6 Alien Vectors)</a>
       <a href="programs.html">External Programs (Left to Solve · Daily)</a>
       <a href="https://github.com/0thernes/unsolved-mathematics/tree/main/lean">lean/ Source</a>
       <a href="https://github.com/0thernes/unsolved-mathematics/blob/main/lean/STATEMENT_FIDELITY.md">Statement Fidelity Audit</a>
       <a href="https://github.com/0thernes/unsolved-mathematics/blob/main/paper/Donahue_2026_unsolved_mathematics_atlas.pdf">White Paper PDF</a>
     </nav>
     <h1>FormalAtlas Lean 4.35.0 Proof Blueprint <small style="color:var(--muted)">v{html.escape(version)}</small></h1>
-    <p class="sub">Standalone zero-Mathlib Lean 4.35.0 formal core (<code>autoImplicit = false</code>) across <strong>8 open-problem domains</strong>: <strong>{n_theorems} headline theorems</strong> + <strong>20 non-vacuity witnesses</strong> + <strong>24 adversarial false-variant refutations</strong> = <strong>{n_decls} audited declarations</strong> · axioms strictly within <code>&#123;propext, Classical.choice, Quot.sound&#125;</code> · verified across all <strong>6 independent kernels</strong> + live negative kernel rejection. <em>None of these theorems claims to solve an open conjecture.</em></p>
+    <p class="sub">Standalone zero-Mathlib Lean 4.35.0 formal core (<code>autoImplicit = false</code>) across <strong>8 open-problem domains</strong>: <strong>{n_theorems} headline theorems</strong> + <strong>25 non-vacuity witnesses</strong> + <strong>29 adversarial false-variant refutations</strong> = <strong>{n_decls} audited declarations</strong> · axioms strictly within <code>&#123;propext, Classical.choice, Quot.sound&#125;</code> · verified across all <strong>6 independent kernels</strong> + live negative kernel rejection. <em>None of these theorems claims to solve an open conjecture.</em></p>
 
     <h2>Eight-Domain Dependency &amp; Multi-Kernel Verification DAG</h2>
     <div class="dag-box">
@@ -183,10 +198,10 @@ def _build_blueprint_html(version: str, n_theorems: int, n_decls: int, n_problem
         </defs>
         <rect x="16" y="136" width="170" height="66" rx="10" fill="#0f172a" stroke="#60a5fa" stroke-width="2"/>
         <text x="101" y="164" fill="#f1f5f9" text-anchor="middle" font-size="13" font-weight="700">FormalAtlas.Defs</text>
-        <text x="101" y="184" fill="#94a3b8" text-anchor="middle" font-size="11">202 LOC · Zero Mathlib</text>
+        <text x="101" y="184" fill="#94a3b8" text-anchor="middle" font-size="11">247 LOC · Zero Mathlib</text>
 
         <rect x="248" y="8" width="206" height="34" rx="7" fill="#1e3a8a" stroke="#93c5fd"/>
-        <text x="351" y="30" fill="#f1f5f9" text-anchor="middle" font-size="11.5" font-weight="700">Collatz (36 theorems)</text>
+        <text x="351" y="30" fill="#f1f5f9" text-anchor="middle" font-size="11.5" font-weight="700">Collatz (48 theorems)</text>
         <rect x="248" y="49" width="206" height="34" rx="7" fill="#065f46" stroke="#6ee7b7"/>
         <text x="351" y="71" fill="#f1f5f9" text-anchor="middle" font-size="11.5" font-weight="700">Erdős–Straus (5 theorems)</text>
         <rect x="248" y="90" width="206" height="34" rx="7" fill="#5b21b6" stroke="#c4b5fd"/>
@@ -212,11 +227,11 @@ def _build_blueprint_html(version: str, n_theorems: int, n_decls: int, n_problem
 
         <rect x="524" y="174" width="192" height="52" rx="8" fill="#1e293b" stroke="#60a5fa"/>
         <text x="620" y="197" fill="#f1f5f9" text-anchor="middle" font-size="12" font-weight="700">NonVacuity.lean</text>
-        <text x="620" y="214" fill="#93c5fd" text-anchor="middle" font-size="10.5">20 concrete witnesses</text>
+        <text x="620" y="214" fill="#93c5fd" text-anchor="middle" font-size="10.5">25 concrete witnesses</text>
 
         <rect x="524" y="246" width="192" height="52" rx="8" fill="#1e293b" stroke="#f87171"/>
         <text x="620" y="269" fill="#f1f5f9" text-anchor="middle" font-size="12" font-weight="700">Adversarial.lean</text>
-        <text x="620" y="286" fill="#fca5a5" text-anchor="middle" font-size="10.5">24 false-variant refutations</text>
+        <text x="620" y="286" fill="#fca5a5" text-anchor="middle" font-size="10.5">29 false-variant refutations</text>
 
         <rect x="788" y="64" width="290" height="84" rx="10" fill="#0f172a" stroke="#34d399" stroke-width="2"/>
         <text x="933" y="92" fill="#34d399" text-anchor="middle" font-size="13" font-weight="700">6-Kernel bwrap Replay</text>
@@ -434,7 +449,8 @@ def _build_collatz_hydra_html(version: str) -> str | None:
   <main>
     <nav>
       <a href="index.html">← Atlas Problem Explorer</a>
-      <a href="blueprint.html">Lean 4.35.0 Proof Blueprint (74 Theorems)</a>
+      <a href="blueprint.html">Lean 4.35.0 Proof Blueprint (79 Theorems)</a>
+      <a href="collatz-chimera.html">Operation Chimera (6 Alien Vectors)</a>
       <a href="programs.html">External Programs (Left to Solve)</a>
       <a href="{gh}/problems/collatz-conjecture/experiments/COLLATZ-ASYMMETRIC-HYDRA-2026-11-27.md">Full Technical Report</a>
       <a href="{gh}/problems/collatz-conjecture/native/collatz_asymmetric_hydra.c">C17 Source</a>
@@ -533,6 +549,244 @@ def _build_collatz_hydra_html(version: str) -> str | None:
         b.classList.add('active');
         const f = b.dataset.eps;
         for (const r of lrows) r.style.display = (f === 'all' || r.dataset.eps === f) ? '' : 'none';
+      }});
+    }}
+  </script>
+</body>
+</html>
+"""
+
+
+def _build_collatz_chimera_html(version: str) -> str | None:
+    """Interactive 6-Vector Operation Chimera Dashboard (self-contained SVG + vanilla JS)."""
+    res_path = (
+        ROOT
+        / "problems"
+        / "collatz-conjecture"
+        / "experiments"
+        / "results"
+        / "collatz_chimera_20261206.json"
+    )
+    if not res_path.exists():
+        return None
+    d = json.loads(res_path.read_text(encoding="utf-8"))
+    v1 = d["vector_1_chiral_base3_transducer"]
+    v2 = d["vector_2_spectral_commutator_and_cut"]
+    v3 = d["vector_3_stackelberg_entropy_game"]
+    v4 = d["vector_4_persistent_homology_and_ricci"]
+    v5 = d["vector_5_convergent_steiner_sniper"]
+    v6 = d["vector_6_base6_lightcone_and_qwalk"]
+
+    # SVG 1: Vector 2 Chiral Commutator ||[P_k+, P_k-]||_F & Archimedean Box Survival Break
+    mod_tiers = v2["modular_tiers"]
+    max_comm = max(t["commutator_frob"] for t in mod_tiers)
+    comm_bars = []
+    for idx, t in enumerate(mod_tiers):
+        x = 76 + idx * 102
+        bh = int((t["commutator_frob"] / max(max_comm, 1.0)) * 148)
+        comm_bars.append(
+            f'<rect x="{x - 24}" y="{195 - bh}" width="48" height="{bh}" rx="4" fill="#a855f7" opacity="0.85"/>'
+            f'<text x="{x}" y="{187 - bh}" fill="#e9d5ff" text-anchor="middle" font-size="10">{t["commutator_frob"]:.2f}</text>'
+            f'<text x="{x}" y="214" fill="#cbd5e1" text-anchor="middle" font-size="10.5">k={t["k"]} (N={t["states"]})</text>'
+        )
+
+    # SVG 2: Vector 3 2-Adic Adversary Entropy Burn Curve (d = 4..26)
+    burn_rows = v3["entropy_burn_frontier"]
+    max_burn = max(r["adversary_entropy_burn_bits_per_step"] for r in burn_rows)
+    burn_pts = []
+    burn_dots = []
+    for idx, r in enumerate(burn_rows):
+        x = 46 + idx * 46
+        h = r["adversary_entropy_burn_bits_per_step"]
+        y = 195 - int((h / max(max_burn, 0.1)) * 145)
+        burn_pts.append(f"{x},{y}")
+        if idx % 2 == 0 or idx == len(burn_rows) - 1:
+            burn_dots.append(
+                f'<circle cx="{x}" cy="{y}" r="4" fill="#38bdf8"/>'
+                f'<text x="{x}" y="{y - 9}" fill="#bae6fd" text-anchor="middle" font-size="9.5">{h:.3f}</text>'
+                f'<text x="{x}" y="214" fill="#cbd5e1" text-anchor="middle" font-size="9.5">d={r["depth"]}</text>'
+            )
+        else:
+            burn_dots.append(f'<circle cx="{x}" cy="{y}" r="3" fill="#38bdf8"/>')
+    burn_poly = " ".join(burn_pts)
+
+    # SVG 3: Vector 5 Steiner 1-Circuit Violation Ratio log10(|Delta|/(2^(d-o)-1)) across convergents
+    convs = v5["convergents"]
+    max_logr = max(max(0.5, math.log10(max(c["steiner_ratio"], 1.0))) for c in convs)
+    st_bars = []
+    for idx, c in enumerate(convs):
+        x = 44 + idx * 60
+        lr = math.log10(max(c["steiner_ratio"], 1.0))
+        bh = max(6, int((lr / max_logr) * 148))
+        fill = "#34d399" if c["exact_1circuit_solution"] else ("#f43f5e" if c["sign"] == 1 else "#f59e0b")
+        lbl = f"{c['steiner_ratio']:.1e}" if c["steiner_ratio"] >= 1000 else f"{c['steiner_ratio']:.2f}"
+        st_bars.append(
+            f'<rect x="{x - 18}" y="{195 - bh}" width="36" height="{bh}" rx="3" fill="{fill}" opacity="0.86"/>'
+            f'<text x="{x}" y="{188 - bh}" fill="#f1f5f9" text-anchor="middle" font-size="8.8">{lbl}</text>'
+            f'<text x="{x}" y="214" fill="#cbd5e1" text-anchor="middle" font-size="9.5">({c["d"]},{c["o"]})</text>'
+        )
+
+    pill_exact = '<span class="pill pass">EXACT 1-CIRCUIT</span>'
+    pill_killed = '<span class="pill nogo">KILLED BY THM #79</span>'
+    conv_rows = "".join(
+        f'<tr data-sign="{c["sign"]}"><td><code>({c["d"]}, {c["o"]})</code></td>'
+        f'<td>{"+ (3n+1)" if c["sign"] == 1 else "&minus; (3n&minus;1)"}</td>'
+        f'<td><code>{c["abs_delta"]:,}</code></td><td><code>{c["steiner_cap"]:,}</code></td>'
+        f'<td><strong>{c["steiner_ratio"]:,.3f}</strong></td>'
+        f'<td>{pill_exact if c["exact_1circuit_solution"] else pill_killed}</td>'
+        f'<td><code>{c["smallest_prime_factor"]:,}</code></td><td>{c["log2_rel_margin"]:.3f}</td></tr>'
+        for c in convs
+    )
+
+    betti_rows = "".join(
+        f"<tr><td>{cp['N']:,}</td><td>{cp['beta0_plus']:,}</td><td><strong>{cp['beta1_plus']}</strong></td>"
+        f"<td>{cp['beta0_minus']:,}</td><td style=\"color:#fca5a5\"><strong>{cp['beta1_minus']}</strong></td></tr>"
+        for cp in v4["betti_checkpoints"]
+    )
+
+    qw = v6["grover_quantum_walk"]
+    lc = v6["base6_lightcone"]
+    cut512 = v2["archimedean_cuts"][-1]
+    st20 = v3["stackelberg_tiers"][-1]
+    h0p = v4["h0_barcode_plus"]
+    h0m = v4["h0_barcode_minus"]
+    gh = "https://github.com/0thernes/unsolved-mathematics/blob/main"
+    return f"""<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Operation Chimera (6 Convergent Alien Vectors) — Unsolved Mathematics Atlas v{html.escape(version)}</title>
+  <style>
+    :root {{ --bg:#0b1020; --card:#131c36; --line:#243259; --fg:#f1f5f9; --muted:#94a3b8; --accent:#60a5fa; --ok:#34d399; --warn:#f59e0b; --bad:#f43f5e; }}
+    body {{ margin:0; font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif; background:var(--bg); color:var(--fg); line-height:1.5; }}
+    main {{ max-width:1180px; margin:0 auto; padding:2rem 1.25rem 4rem; }}
+    nav {{ margin-bottom:1.25rem; display:flex; gap:1rem; flex-wrap:wrap; font-size:.94rem; }}
+    a {{ color:#93c5fd; text-decoration:none; }} a:hover {{ text-decoration:underline; }}
+    h1 {{ font-size:2rem; margin:0 0 .35rem; }}
+    h2 {{ font-size:1.28rem; margin:2rem 0 .7rem; }}
+    .sub {{ color:var(--muted); margin:0 0 1.25rem; }}
+    .note {{ background:#1e293b; border-left:4px solid var(--ok); padding:.85rem 1rem; border-radius:6px; margin-bottom:1.4rem; font-size:.92rem; }}
+    .cards {{ display:grid; grid-template-columns:repeat(auto-fit,minmax(210px,1fr)); gap:.85rem; margin-bottom:1.5rem; }}
+    .card {{ background:var(--card); border:1px solid var(--line); border-radius:10px; padding:.95rem; }}
+    .card .num {{ font-size:1.45rem; font-weight:700; color:var(--accent); }}
+    .card .lbl {{ font-size:.84rem; color:var(--muted); }}
+    .charts {{ display:grid; grid-template-columns:repeat(auto-fit,minmax(350px,1fr)); gap:1rem; margin:1rem 0 1.5rem; }}
+    .panel {{ background:var(--card); border:1px solid var(--line); border-radius:12px; padding:1rem; }}
+    .panel h3 {{ margin:0 0 .4rem; font-size:1.02rem; }}
+    .panel p {{ margin:0 0 .6rem; color:var(--muted); font-size:.84rem; }}
+    table {{ width:100%; border-collapse:collapse; background:var(--card); border:1px solid var(--line); margin-bottom:1.6rem; }}
+    th, td {{ padding:.5rem .68rem; border-bottom:1px solid var(--line); text-align:left; font-size:.87rem; }}
+    th {{ background:#0f172a; color:#cbd5e1; }}
+    .pill {{ display:inline-block; padding:.12rem .52rem; border-radius:999px; font-size:.76rem; font-weight:700; }}
+    .pass {{ background:#065f46; color:#d1fae5; }}
+    .warn {{ background:#92400e; color:#fef3c7; }}
+    .nogo {{ background:#7f1d1d; color:#fee2e2; }}
+    .filters {{ display:flex; gap:.45rem; margin:.6rem 0 .9rem; }}
+    button.fbtn {{ background:var(--card); color:var(--fg); border:1px solid var(--line); border-radius:999px; padding:.34rem .8rem; cursor:pointer; font-size:.84rem; }}
+    button.fbtn.active {{ background:#1d4ed8; border-color:#60a5fa; }}
+    footer {{ margin-top:2.4rem; color:var(--muted); font-size:.88rem; }}
+  </style>
+</head>
+<body>
+  <main>
+    <nav>
+      <a href="index.html">← Atlas Problem Explorer</a>
+      <a href="blueprint.html">Lean 4.35.0 Proof Blueprint (79 Theorems)</a>
+      <a href="collatz-hydra.html">Asymmetric Collatz Hydra (5 Vectors)</a>
+      <a href="programs.html">External Programs (Left to Solve)</a>
+      <a href="{gh}/problems/collatz-conjecture/experiments/COLLATZ-CHIMERA-2026-12-06.md">Full Technical Report</a>
+      <a href="{gh}/problems/collatz-conjecture/native/collatz_chimera.c">C17 Source</a>
+      <a href="{gh}/problems/collatz-conjecture/native/collatz_chimera_oracle.rs">Safe Rust Oracle</a>
+    </nav>
+
+    <h1>Operation Chimera <small style="color:var(--muted)">v{html.escape(version)}</small></h1>
+    <p class="sub">Six convergent cross-disciplinary weapons attacking the Collatz Adelic&ndash;Archimedean chasm (Dual-Base &Phi;<sub>3</sub> Carry Transducer · Non-Normal Commutator &amp; Cut · Catalytic Stackelberg Entropy Game · Persistent Homology &amp; Forman&ndash;Ricci Curvature · Continued-Fraction Steiner Sniper · Base-6 CA Lightcone &amp; Unitary Grover Quantum Walk), anchored by 41 machine-checked Lean 4.35.0 Collatz theorems.</p>
+
+    <div class="note"><strong>Strict Epistemic Boundary:</strong> Every result below is exact, deterministic, UBSan-fuzzed (250,000 Chimera / 750,000 combined native cases, 0 traps), and bit-exact cross-checked between C17 ({d['total_elapsed_seconds']:.4f} s) and a zero-<code>unsafe</code> Rust oracle. <strong>The Collatz Conjecture remains OPEN.</strong> Modular mirror walls and &epsilon;-blind metrics are flagged honestly alongside genuine chiral and Archimedean symmetry breaks.</div>
+
+    <div class="cards">
+      <div class="card"><div class="num">{d['total_elapsed_seconds']:.3f} s</div><div class="lbl">Full 6-Vector C17 Runtime (100% C17 == Safe Rust bit-exact parity)</div></div>
+      <div class="card"><div class="num">3o vs 1o</div><div class="lbl">Exact Lean-Proved 3:1 Chiral Base-3 Conservation Break (&Phi;<sub>3</sub> sums: {v1['cycle_1_2_phi3_sum']} vs {v1['cycle_5_phi3_sum']} &amp; {v1['cycle_17_phi3_sum']})</div></div>
+      <div class="card"><div class="num">{h0p['longest_birth']} &rarr; {h0p['longest_death']:,}</div><div class="lbl">Longest Finite H<sub>0</sub> Persistence Bar (life {h0p['longest_life']:,}; &beta;<sub>1</sub>: {h0p['immortal_h1']} vs {h0m['immortal_h1']})</div></div>
+      <div class="card"><div class="num">{v5['positive_convergents_killed_by_steiner_lock']}/4 Killed</div><div class="lbl">Positive log<sub>2</sub>(3) Convergents Killed by Steiner Lock Thm #79 (ratio up to 2.51&times;10<sup>10</sup>)</div></div>
+    </div>
+
+    <h2>Visual Diagnostics Across Six Converging Vectors</h2>
+    <div class="charts">
+      <div class="panel">
+        <h3>Vector 2: Chiral Commutator ||[P<sub>k</sub><sup>+</sup>, P<sub>k</sub><sup>&minus;</sup>]||<sub>F</sub> = &radic;(3&middot;2<sup>k&minus;3</sup>)</h3>
+        <p>Exact non-commutativity of 3n+1 and 3n&minus;1 on Z/2<sup>k</sup>Z grows as &radic;(3N/8), even while transient mirror diff = 0.000; cutting state 1 on [2,512] yields {cut512['surv_plus_t200']} vs {cut512['trapped_minus_core']} survivors.</p>
+        <svg viewBox="0 0 560 230" width="100%" height="230" role="img" aria-label="Chiral Commutator Frobenius Norm">
+          <line x1="28" y1="195" x2="540" y2="195" stroke="#334155" stroke-width="1"/>
+          {"".join(comm_bars)}
+        </svg>
+      </div>
+
+      <div class="panel">
+        <h3>Vector 3: Catalytic 2-Adic Adversary Entropy Burn H<sub>adv</sub>(d)</h3>
+        <p>Exact bits of 2-adic secrecy burned per step to stay strictly supercritical through d=26 ({burn_rows[-1]['stay_above_words']:,} survivors, density {burn_rows[-1]['survivor_density']:.6f}); mod-64 sieve traps {st20['defender_mod64_rate_plus']*100:.2f}%.</p>
+        <svg viewBox="0 0 600 230" width="100%" height="230" role="img" aria-label="2-Adic Adversary Entropy Burn">
+          <line x1="30" y1="195" x2="575" y2="195" stroke="#334155" stroke-width="1"/>
+          <polyline fill="none" stroke="#38bdf8" stroke-width="2.4" points="{burn_poly}"/>
+          {"".join(burn_dots)}
+        </svg>
+      </div>
+
+      <div class="panel">
+        <h3>Vector 5: Steiner 1-Circuit Violation log<sub>10</sub>(|&Delta;|/(2<sup>d&minus;o</sup>&minus;1))</h3>
+        <p>Green: exact 1-circuits ((1,1), (2,1), (3,2)). Rose: positive 3n+1 convergents unconditionally killed by Lean Thm #79. Amber: negative 3n&minus;1 convergents.</p>
+        <svg viewBox="0 0 580 230" width="100%" height="230" role="img" aria-label="Steiner 1-Circuit Convergent Violation Ratio">
+          <line x1="20" y1="195" x2="565" y2="195" stroke="#334155" stroke-width="1"/>
+          {"".join(st_bars)}
+        </svg>
+      </div>
+    </div>
+
+    <h2>Honest Six-Vector Sibling-Control Convergence Matrix</h2>
+    <table>
+      <thead><tr><th>Vector</th><th>Breaks &epsilon;-Symmetry?</th><th>Lean 4.35.0 Anchor</th><th>Key Verified Finding &amp; Honest Boundary</th></tr></thead>
+      <tbody>
+        <tr><td><strong>1. Chiral Base-3 &Phi;<sub>3</sub></strong></td><td><span class="pill pass">YES (3:1 law)</span></td><td><code>thm_collatz_cycle_base3_conservation</code>, <code>thm_collatz_minus_cycle_base3_conservation</code></td><td>0/{v1['halving_law_checked']:,} halving &amp; 0/{v1['telescoping_checked']:,} telescoping mismatches; 3:1 cycle break. Honest boundary: E[&Phi;<sub>3</sub>|3&nmid;n] = {v1['mean_phi3_nd3']:.4f} &gt; 3&theta; ({v1['threshold_3n_plus_1']:.4f}), so &Phi;<sub>3</sub> mean alone is not a cycle no-go.</td></tr>
+        <tr><td><strong>2. Spectral Commutator</strong></td><td><span class="pill nogo">NO mod 2<sup>k</sup></span> / <span class="pill pass">YES box</span></td><td><code>thm_collatz_sign_conjugacy</code></td><td>||[P<sub>k</sub><sup>+</sup>,P<sub>k</sub><sup>&minus;</sup>]||<sub>F</sub> = &radic;(3&middot;2<sup>k&minus;3</sup>) yet modular mirror diff = 0; Archimedean cut [2,512] collapses 3n+1 to {cut512['surv_plus_t200']} (DAG depth {cut512['max_dag_depth_plus']}) vs {cut512['trapped_minus_core']} trapped in 3n&minus;1.</td></tr>
+        <tr><td><strong>3. Stackelberg Game</strong></td><td><span class="pill nogo">NO 2-adic</span> / <span class="pill pass">YES 2<sup>B</sup></span></td><td><code>thm_terras_parity_word_bijection</code></td><td>2-adic stay burn ({burn_rows[-1]['adversary_entropy_burn_bits_per_step']:.4f} bits/step at d=26) is &epsilon;-invariant; at B=20 mod-64 sieve traps {st20['defender_mod64_rate_plus']*100:.2f}% (Demon {st20['demon_stay_plus']:,}, {st20['max_stay_plus']} steps) vs {st20['infinite_stay_minus_frac']*100:.2f}% infinite stay for 3n&minus;1.</td></tr>
+        <tr><td><strong>4. Persistent Homology</strong></td><td><span class="pill pass">YES (&beta;<sub>1</sub>, mod-3)</span> / <span class="pill warn">NO (Ricci mean)</span></td><td><code>thm_collatz_mod3_chiral_asymmetry</code></td><td>&beta;<sub>1</sub> stays 1 for 3n+1 vs 1&rarr;2&rarr;3 for 3n&minus;1; longest H<sub>0</sub> bar discovers Demon {h0p['longest_birth']}&rarr;{h0p['longest_death']:,}. Mean Forman&ndash;Ricci ({v4['mean_forman_ricci_plus']:.4f} vs {v4['mean_forman_ricci_minus']:.4f}) is &epsilon;-symmetric, yet branch merges flip 100% mod 3 ({v4['branch_merges_mod3_plus'][2]:,} on r=2 vs {v4['branch_merges_mod3_minus'][1]:,} on r=1).</td></tr>
+        <tr><td><strong>5. Convergent Sniper</strong></td><td><span class="pill pass">YES (Steiner lock)</span></td><td><code>thm_collatz_steiner_one_circuit_lock</code></td><td>4/4 nontrivial positive convergents through (65,41) killed unconditionally by Thm #79 (ratio up to 2.51&times;10<sup>10</sup>); negative (3,2) yields exact 3n&minus;1 5-cycle.</td></tr>
+        <tr><td><strong>6. Base-6 CA &amp; Q-Walk</strong></td><td><span class="pill warn">NO (CA)</span> / <span class="pill pass">YES (box walk)</span></td><td>Empirical dynamical probe</td><td>Base-6 CA width is &epsilon;-blind ({lc['mean_width_plus']:.3f} vs {lc['mean_width_minus']:.3f}; 5n+1 = {lc['mean_width_5n1']:.3f}). Unitary Grover walk (err {qw['max_unitarity_err_plus']:.1e}) traps {qw['qwalk_core_prob_minus']*100:.2f}% on 3n&minus;1 cycle core vs {qw['cwalk_core_prob_minus']*100:.2f}% classical (3.84&times; quantum localization).</td></tr>
+      </tbody>
+    </table>
+
+    <h2>Vector 5: Principal log<sub>2</sub>(3) Convergent Sniper &amp; Steiner 1-Circuit Lock</h2>
+    <div class="filters">
+      <button class="fbtn active" data-sign="all">All Convergents (9)</button>
+      <button class="fbtn" data-sign="1">Positive 3n+1 Targets (5)</button>
+      <button class="fbtn" data-sign="-1">Negative 3n&minus;1 Targets (4)</button>
+    </div>
+    <table id="convtbl">
+      <thead><tr><th>(d, o)</th><th>Target Sign</th><th>|2<sup>d</sup> &minus; 3<sup>o</sup>|</th><th>Steiner Cap 2<sup>d&minus;o</sup>&minus;1</th><th>Ratio |&Delta;|/Cap</th><th>Thm #79 Verdict</th><th>Smallest Prime</th><th>log<sub>2</sub> Margin</th></tr></thead>
+      <tbody>{conv_rows}</tbody>
+    </table>
+
+    <h2>Vector 4: Exact Sublevel Persistent Homology Betti Checkpoints ([1, 100,000])</h2>
+    <table>
+      <thead><tr><th>Filtration N</th><th>&beta;<sub>0</sub> (3n+1)</th><th>&beta;<sub>1</sub> (3n+1)</th><th>&beta;<sub>0</sub> (3n&minus;1)</th><th>&beta;<sub>1</sub> (3n&minus;1)</th></tr></thead>
+      <tbody>{betti_rows}</tbody>
+    </table>
+
+    <footer>
+      Curated by <strong>Alexander S. Donahue</strong> (ORCID <a href="https://orcid.org/0009-0006-8168-9648">0009-0006-8168-9648</a>, independent researcher) ·
+      <a href="index.html">Atlas Explorer</a> · <a href="blueprint.html">Lean Blueprint</a> · <a href="collatz-hydra.html">Hydra Lab</a> · MIT / CC BY 4.0.
+    </footer>
+  </main>
+  <script>
+    const cbtns = Array.from(document.querySelectorAll('button.fbtn'));
+    const crows = Array.from(document.querySelectorAll('#convtbl tbody tr'));
+    for (const b of cbtns) {{
+      b.addEventListener('click', () => {{
+        for (const o of cbtns) o.classList.remove('active');
+        b.classList.add('active');
+        const f = b.dataset.sign;
+        for (const r of crows) r.style.display = (f === 'all' || r.dataset.sign === f) ? '' : 'none';
       }});
     }}
   </script>
@@ -750,6 +1004,7 @@ def build_site(out_dir: Path = OUT_DIR) -> Path:
     <nav>
       <a href="blueprint.html"><strong>→ Interactive Lean 4.35.0 Proof Blueprint ({n_theorems} Theorems / {n_decls} Decls)</strong></a>
       <a href="collatz-hydra.html"><strong>→ Asymmetric Collatz Hydra (5 Vectors)</strong></a>
+      <a href="collatz-chimera.html"><strong>→ Operation Chimera (6 Alien Vectors)</strong></a>
       <a href="programs.html">External Programs (Left to Solve, daily)</a>
       <a href="https://github.com/0thernes/unsolved-mathematics/blob/main/docs/external/DISCOVERED_MATERIALS.md">Discovered Materials annex (5, unranked)</a>
       <a href="https://github.com/0thernes/unsolved-mathematics/blob/main/paper/Donahue_2026_unsolved_mathematics_atlas.pdf">White Paper PDF</a>
@@ -823,6 +1078,9 @@ def build_site(out_dir: Path = OUT_DIR) -> Path:
     hydra_page = _build_collatz_hydra_html(version)
     if hydra_page is not None:
         (out_dir / "collatz-hydra.html").write_text(hydra_page, encoding="utf-8", newline="\n")
+    chimera_page = _build_collatz_chimera_html(version)
+    if chimera_page is not None:
+        (out_dir / "collatz-chimera.html").write_text(chimera_page, encoding="utf-8", newline="\n")
     shutil.copy2(ROOT / "data" / "problems.json", out_dir / "problems.json")
     shutil.copy2(ROOT / "docs" / "media" / "social-preview.svg", out_dir / "social-preview.svg")
     programs_page = _build_programs_html(version)

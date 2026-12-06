@@ -2454,4 +2454,539 @@ public theorem collatz_positive_cycle_four_odd (d : Nat) (x : Int)
         rw [ha1] at hx_nat; simp at hx_nat; right; omega
     exact ⟨hd8, hx12⟩
 
+-- ============================================================================
+-- IX. Operation Chimera (v0.11.0): Dual-Base (Base-2 / Base-3) Carry-Transducer
+--     Conservation Laws, 3:1 Chiral Break vs 3n-1, and Steiner's Exact 1-Circuit Lock
+-- ============================================================================
+
+theorem base3DigitSumAux_eq_of_ge : ∀ (f1 f2 n : Nat), n ≤ f1 → n ≤ f2 →
+    base3DigitSumAux f1 n = base3DigitSumAux f2 n := by
+  intro f1
+  induction f1 with
+  | zero =>
+    intro f2 n h1 h2
+    have h0 : n = 0 := by omega
+    subst h0
+    cases f2 <;> rfl
+  | succ k1 ih =>
+    intro f2 n h1 h2
+    cases f2 with
+    | zero =>
+      have h0 : n = 0 := by omega
+      subst h0; rfl
+    | succ k2 =>
+      by_cases h0 : n = 0
+      · subst h0; rfl
+      · have hbeq : (n == 0) = false := by cases n with | zero => contradiction | succ _ => rfl
+        simp only [base3DigitSumAux, hbeq, Bool.false_eq_true, ↓reduceIte]
+        have hrec := ih k2 (n / 3) (by omega) (by omega)
+        rw [hrec]
+
+theorem base3DigitSum_zero : base3DigitSum 0 = 0 := rfl
+
+theorem base3DigitSum_unfold (n : Nat) (hn : n ≠ 0) :
+    base3DigitSum n = n % 3 + base3DigitSum (n / 3) := by
+  cases n with
+  | zero => contradiction
+  | succ m =>
+    unfold base3DigitSum
+    have hbeq : (m + 1 == 0) = false := rfl
+    simp only [base3DigitSumAux, hbeq, Bool.false_eq_true, ↓reduceIte]
+    have heq := base3DigitSumAux_eq_of_ge m ((m + 1) / 3) ((m + 1) / 3) (by omega) (Nat.le_refl _)
+    rw [heq]
+
+theorem base3DigitSum_three_mul_add (q r : Nat) (hr : r < 3) :
+    base3DigitSum (3 * q + r) = r + base3DigitSum q := by
+  by_cases h0 : 3 * q + r = 0
+  · have hq0 : q = 0 := by omega
+    have hr0 : r = 0 := by omega
+    subst hq0; subst hr0; rfl
+  · rw [base3DigitSum_unfold (3 * q + r) h0]
+    have hmod : (3 * q + r) % 3 = r := by omega
+    have hdiv : (3 * q + r) / 3 = q := by omega
+    rw [hmod, hdiv]
+
+theorem base3PrefixParitiesAux_eq_of_ge : ∀ (f1 f2 n : Nat), n ≤ f1 → n ≤ f2 →
+    base3PrefixParitiesAux f1 n = base3PrefixParitiesAux f2 n := by
+  intro f1
+  induction f1 with
+  | zero =>
+    intro f2 n h1 h2
+    have h0 : n = 0 := by omega
+    subst h0
+    cases f2 <;> rfl
+  | succ k1 ih =>
+    intro f2 n h1 h2
+    cases f2 with
+    | zero =>
+      have h0 : n = 0 := by omega
+      subst h0; rfl
+    | succ k2 =>
+      by_cases h0 : n = 0
+      · subst h0; rfl
+      · have hbeq : (n == 0) = false := by cases n with | zero => contradiction | succ _ => rfl
+        simp only [base3PrefixParitiesAux, hbeq, Bool.false_eq_true, ↓reduceIte]
+        have hrec := ih k2 (n / 3) (by omega) (by omega)
+        rw [hrec]
+
+theorem base3OddPrefixes_eq_aux (n : Nat) :
+    base3OddPrefixes n = base3PrefixParitiesAux (n / 3) (n / 3) := by
+  unfold base3OddPrefixes
+  exact base3PrefixParitiesAux_eq_of_ge n (n / 3) (n / 3) (Nat.div_le_self n 3) (Nat.le_refl _)
+
+theorem base3OddPrefixes_unfold (n : Nat) :
+    base3OddPrefixes n = (n / 3) % 2 + base3OddPrefixes (n / 3) := by
+  rw [base3OddPrefixes_eq_aux n, base3OddPrefixes_eq_aux (n / 3)]
+  cases hq : n / 3 with
+  | zero => rfl
+  | succ m =>
+    have hbeq : (m + 1 == 0) = false := rfl
+    simp only [base3PrefixParitiesAux, hbeq, Bool.false_eq_true, ↓reduceIte]
+    have heq := base3PrefixParitiesAux_eq_of_ge m ((m + 1) / 3) ((m + 1) / 3) (by omega) (Nat.le_refl _)
+    rw [heq]
+
+theorem base3OddPrefixes_three_mul_add (q r : Nat) (hr : r < 3) :
+    base3OddPrefixes (3 * q + r) = q % 2 + base3OddPrefixes q := by
+  rw [base3OddPrefixes_unfold (3 * q + r)]
+  have hdiv : (3 * q + r) / 3 = q := by omega
+  rw [hdiv]
+
+/-- **Dual-Base Halving-Carry Transducer Law (v0.11.0):**
+    For EVERY natural number `m : Nat` (even or odd), halving in base 3 satisfies the exact identity
+    `2 * s₃(m / 2) + (m % 2) = s₃(m) + 2 * R₃(m)`, where `R₃(m) = ∑_{k ≥ 1} (⌊m / 3^k⌋ mod 2)`. -/
+public theorem collatz_base3_halving_carry_law : ∀ m : Nat,
+    2 * base3DigitSum (m / 2) + m % 2 = base3DigitSum m + 2 * base3OddPrefixes m := by
+  have hstrong : ∀ (bound m : Nat), m ≤ bound →
+      2 * base3DigitSum (m / 2) + m % 2 = base3DigitSum m + 2 * base3OddPrefixes m := by
+    intro bound
+    induction bound with
+    | zero =>
+      intro m hm
+      have h0 : m = 0 := by omega
+      subst h0; rfl
+    | succ B ih =>
+      intro m hm
+      by_cases hm0 : m = 0
+      · subst hm0; rfl
+      · let q := m / 3
+        let r := m % 3
+        have hr : r < 3 := Nat.mod_lt m (by decide)
+        have hm_eq : m = 3 * q + r := by dsimp only [q, r]; omega
+        have hq_le : q ≤ B := by dsimp only [q]; omega
+        have ihq := ih q hq_le
+        have hs_m : base3DigitSum m = r + base3DigitSum q := by
+          rw [hm_eq]; exact base3DigitSum_three_mul_add q r hr
+        have hR_m : base3OddPrefixes m = q % 2 + base3OddPrefixes q := by
+          rw [hm_eq]; exact base3OddPrefixes_three_mul_add q r hr
+        rw [hs_m, hR_m]
+        by_cases hqe : q % 2 = 0
+        · have hdiv2 : m / 2 = 3 * (q / 2) + r / 2 := by omega
+          have hmod2 : m % 2 = r % 2 := by omega
+          have hr2 : r / 2 < 3 := by omega
+          have hs_half : base3DigitSum (m / 2) = r / 2 + base3DigitSum (q / 2) := by
+            rw [hdiv2]; exact base3DigitSum_three_mul_add (q / 2) (r / 2) hr2
+          rw [hs_half, hmod2]
+          omega
+        · have hqo : q % 2 = 1 := by omega
+          by_cases hr0 : r = 0
+          · have hdiv2 : m / 2 = 3 * (q / 2) + 1 := by omega
+            have hmod2 : m % 2 = 1 := by omega
+            have hs_half : base3DigitSum (m / 2) = 1 + base3DigitSum (q / 2) := by
+              rw [hdiv2]; exact base3DigitSum_three_mul_add (q / 2) 1 (by decide)
+            rw [hs_half, hmod2]; omega
+          · by_cases hr1 : r = 1
+            · have hdiv2 : m / 2 = 3 * (q / 2) + 2 := by omega
+              have hmod2 : m % 2 = 0 := by omega
+              have hs_half : base3DigitSum (m / 2) = 2 + base3DigitSum (q / 2) := by
+                rw [hdiv2]; exact base3DigitSum_three_mul_add (q / 2) 2 (by decide)
+              rw [hs_half, hmod2]; omega
+            · have hr2 : r = 2 := by omega
+              have hdiv2 : m / 2 = 3 * (q / 2) + 2 := by omega
+              have hmod2 : m % 2 = 1 := by omega
+              have hs_half : base3DigitSum (m / 2) = 2 + base3DigitSum (q / 2) := by
+                rw [hdiv2]; exact base3DigitSum_three_mul_add (q / 2) 2 (by decide)
+              rw [hs_half, hmod2]; omega
+  intro m
+  exact hstrong m m (Nat.le_refl m)
+
+theorem collatz_T_nonneg (x : Int) (hx : 0 ≤ x) : 0 ≤ T x := by
+  unfold T
+  split <;> omega
+
+theorem collatz_iter_T_nonneg (d : Nat) (x : Int) (hx : 0 ≤ x) : 0 ≤ iter T d x := by
+  induction d generalizing x with
+  | zero => exact hx
+  | succ k ih => exact ih (T x) (collatz_T_nonneg x hx)
+
+theorem collatz_base3_single_step (x : Int) (hx : 0 ≤ x) :
+    2 * base3DigitSum (T x).toNat =
+      base3DigitSum x.toNat + 3 * (if parityBit x then 1 else 0) + 2 * base3OddPrefixes x.toNat := by
+  have hx_cast : (x.toNat : Int) = x := by omega
+  by_cases he : x % 2 = 0
+  · have hpb : parityBit x = false := by
+      unfold parityBit; simp [he]
+    have hTx : T x = x / 2 := by unfold T; simp [he]
+    have htoNat : (T x).toNat = x.toNat / 2 := by rw [hTx]; omega
+    have hxm : x.toNat % 2 = 0 := by omega
+    have hlaw := collatz_base3_halving_carry_law x.toNat
+    rw [hpb, htoNat, hxm] at *
+    simp only [Bool.false_eq_true, ↓reduceIte]
+    omega
+  · have hpb : parityBit x = true := by
+      unfold parityBit
+      have hne : x % 2 ≠ 0 := he
+      simp [hne]
+    have hTx : T x = (3 * x + 1) / 2 := by
+      unfold T
+      have hbeq : (x % 2 == 0) = false := by
+        cases h : (x % 2 == 0)
+        · rfl
+        · exfalso; exact he (eq_of_beq h)
+      simp [hbeq]
+    have htoNat : (T x).toNat = (3 * x.toNat + 1) / 2 := by rw [hTx]; omega
+    have hxm : x.toNat % 2 = 1 := by omega
+    have h3x1_even : (3 * x.toNat + 1) % 2 = 0 := by omega
+    have hlaw := collatz_base3_halving_carry_law (3 * x.toNat + 1)
+    rw [h3x1_even] at hlaw
+    have hs3 : base3DigitSum (3 * x.toNat + 1) = 1 + base3DigitSum x.toNat :=
+      base3DigitSum_three_mul_add x.toNat 1 (by decide)
+    have hR3 : base3OddPrefixes (3 * x.toNat + 1) = x.toNat % 2 + base3OddPrefixes x.toNat :=
+      base3OddPrefixes_three_mul_add x.toNat 1 (by decide)
+    rw [hpb, htoNat]
+    simp only [↓reduceIte]
+    omega
+
+/-- **Exact Finite-Orbit Base-3 Telescoping Law (v0.11.0):**
+    Along any `d`-step nonnegative `3n+1` trajectory starting at `x ≥ 0`:
+    `∑_{i<d} s₃(T^i(x)) + 2·s₃(T^d(x)) = 2·s₃(x) + 3·o_d(x) + 2·∑_{i<d} R₃(T^i(x))`. -/
+public theorem collatz_base3_telescoping_law (d : Nat) (x : Int) (hx : 0 ≤ x) :
+    orbitSumNat base3DigitSum T d x + 2 * base3DigitSum (iter T d x).toNat =
+      2 * base3DigitSum x.toNat + 3 * oddCount T d x +
+        2 * orbitSumNat base3OddPrefixes T d x := by
+  induction d generalizing x with
+  | zero =>
+    simp [orbitSumNat, iter, oddCount, parityWord, wordOddCount]
+  | succ k ih =>
+    have hTx : 0 ≤ T x := collatz_T_nonneg x hx
+    have hstep := collatz_base3_single_step x hx
+    have hrec := ih (T x) hTx
+    have hodd_succ : oddCount T (k + 1) x = (if parityBit x then 1 else 0) + oddCount T k (T x) := rfl
+    simp only [orbitSumNat, iter, hodd_succ]
+    omega
+
+/-- **Base-3 Chiral Cycle Conservation Law for `3n + 1` (v0.11.0):**
+    On EVERY nonnegative `3n+1` cycle `T^d(x) = x`, the sum of base-3 digit sums satisfies
+    `∑_{i<d} s₃(T^i(x)) = 3·o + 2·∑_{i<d} R₃(T^i(x))` (average chiral potential `Φ₃ = 3o/d`). -/
+public theorem collatz_cycle_base3_conservation (d : Nat) (x : Int)
+    (hx : 0 ≤ x) (hcyc : iter T d x = x) :
+    orbitSumNat base3DigitSum T d x =
+      3 * oddCount T d x + 2 * orbitSumNat base3OddPrefixes T d x := by
+  have htel := collatz_base3_telescoping_law d x hx
+  rw [hcyc] at htel
+  omega
+
+theorem collatz_TMinus_pos (x : Int) (hx : 0 < x) : 0 < TMinus x := by
+  by_cases he : x % 2 = 0
+  · have hT : TMinus x = x / 2 := by unfold TMinus; simp [he]
+    rw [hT]; omega
+  · have hT : TMinus x = (3 * x - 1) / 2 := by
+      unfold TMinus
+      have hbeq : (x % 2 == 0) = false := by
+        cases h : (x % 2 == 0)
+        · rfl
+        · exfalso; exact he (eq_of_beq h)
+      simp [hbeq]
+    rw [hT]; omega
+
+theorem collatz_iter_TMinus_pos (d : Nat) (x : Int) (hx : 0 < x) : 0 < iter TMinus d x := by
+  induction d generalizing x with
+  | zero => exact hx
+  | succ k ih => exact ih (TMinus x) (collatz_TMinus_pos x hx)
+
+theorem collatz_TMinus_cycle_no_div3 (d : Nat) (x : Int)
+    (hd : 1 ≤ d) (hx : x ≠ 0) (hcyc : iter TMinus d x = x) :
+    x % 3 ≠ 0 := by
+  have hconj := (collatz_sign_conjugacy d x).1
+  rw [hcyc] at hconj
+  have hnd3 := collatz_cycle_no_div3 d (-x) hd (by omega) hconj
+  omega
+
+theorem collatz_iter_comm_step (f : Int → Int) (d : Nat) (x : Int) :
+    iter f d (f x) = f (iter f d x) := by
+  induction d generalizing x with
+  | zero => rfl
+  | succ k ih => exact ih (f x)
+
+theorem collatz_TMinus_cycle_shift (d : Nat) (x : Int) (hcyc : iter TMinus d x = x) :
+    iter TMinus d (TMinus x) = TMinus x := by
+  rw [collatz_iter_comm_step, hcyc]
+
+theorem collatz_minus_base3_single_step (x : Int) (hx : 0 < x) (hnd3 : x % 3 ≠ 0) :
+    2 * base3DigitSum (TMinus x).toNat =
+      base3DigitSum x.toNat + (if parityBit x then 1 else 0) + 2 * base3OddPrefixes x.toNat := by
+  by_cases he : x % 2 = 0
+  · have hpb : parityBit x = false := by unfold parityBit; simp [he]
+    have hTx : TMinus x = x / 2 := by unfold TMinus; simp [he]
+    have htoNat : (TMinus x).toNat = x.toNat / 2 := by rw [hTx]; omega
+    have hxm : x.toNat % 2 = 0 := by omega
+    have hlaw := collatz_base3_halving_carry_law x.toNat
+    rw [hpb, htoNat, hxm] at *
+    simp only [Bool.false_eq_true, ↓reduceIte]
+    omega
+  · have hpb : parityBit x = true := by
+      unfold parityBit; simp [he]
+    have hTx : TMinus x = (3 * x - 1) / 2 := by
+      unfold TMinus
+      have hbeq : (x % 2 == 0) = false := by
+        cases h : (x % 2 == 0)
+        · rfl
+        · exfalso; exact he (eq_of_beq h)
+      simp [hbeq]
+    have htoNat : (TMinus x).toNat = (3 * x.toNat - 1) / 2 := by rw [hTx]; omega
+    have hxm : x.toNat % 2 = 1 := by omega
+    have hx_ge1 : 1 ≤ x.toNat := by omega
+    have h3xm1_eq : 3 * x.toNat - 1 = 3 * (x.toNat - 1) + 2 := by omega
+    have h3xm1_even : (3 * x.toNat - 1) % 2 = 0 := by omega
+    have hlaw := collatz_base3_halving_carry_law (3 * x.toNat - 1)
+    rw [h3xm1_even, h3xm1_eq] at hlaw
+    have hs_step : base3DigitSum (3 * (x.toNat - 1) + 2) = 2 + base3DigitSum (x.toNat - 1) :=
+      base3DigitSum_three_mul_add (x.toNat - 1) 2 (by decide)
+    have hR_step : base3OddPrefixes (3 * (x.toNat - 1) + 2) =
+        (x.toNat - 1) % 2 + base3OddPrefixes (x.toNat - 1) :=
+      base3OddPrefixes_three_mul_add (x.toNat - 1) 2 (by decide)
+    -- Since 3 ∤ x, x.toNat % 3 ∈ {1, 2}, so subtracting 1 only decrements the units digit!
+    let q := x.toNat / 3
+    let r := x.toNat % 3
+    have hr_pos : 1 ≤ r := by dsimp only [r]; omega
+    have hr_lt : r < 3 := Nat.mod_lt x.toNat (by decide)
+    have hx_split : x.toNat = 3 * q + r := by dsimp only [q, r]; omega
+    have hxm1_split : x.toNat - 1 = 3 * q + (r - 1) := by omega
+    have hs_x : base3DigitSum x.toNat = r + base3DigitSum q := by
+      rw [hx_split]; exact base3DigitSum_three_mul_add q r hr_lt
+    have hs_xm1 : base3DigitSum (x.toNat - 1) = (r - 1) + base3DigitSum q := by
+      rw [hxm1_split]; exact base3DigitSum_three_mul_add q (r - 1) (by omega)
+    have hR_x : base3OddPrefixes x.toNat = q % 2 + base3OddPrefixes q := by
+      rw [hx_split]; exact base3OddPrefixes_three_mul_add q r hr_lt
+    have hR_xm1 : base3OddPrefixes (x.toNat - 1) = q % 2 + base3OddPrefixes q := by
+      rw [hxm1_split]; exact base3OddPrefixes_three_mul_add q (r - 1) (by omega)
+    have hxm1_even : (x.toNat - 1) % 2 = 0 := by omega
+    rw [hpb, htoNat]
+    simp only [↓reduceIte]
+    have hdiv_eq : (3 * x.toNat - 1) / 2 = (3 * (x.toNat - 1) + 2) / 2 := by rw [h3xm1_eq]
+    rw [hdiv_eq]
+    omega
+
+theorem collatz_minus_base3_telescoping_cycle (d k : Nat) (x : Int)
+    (hd : 1 ≤ d) (hx : 0 < x) (hcyc : iter TMinus d x = x) :
+    orbitSumNat base3DigitSum TMinus k x + 2 * base3DigitSum (iter TMinus k x).toNat =
+      2 * base3DigitSum x.toNat + oddCount TMinus k x +
+        2 * orbitSumNat base3OddPrefixes TMinus k x := by
+  induction k generalizing x with
+  | zero =>
+    simp [orbitSumNat, iter, oddCount, parityWord, wordOddCount]
+  | succ m ih =>
+    have hnd3 := collatz_TMinus_cycle_no_div3 d x hd (by omega) hcyc
+    have hstep := collatz_minus_base3_single_step x hx hnd3
+    have hTx_pos := collatz_TMinus_pos x hx
+    have hTx_cyc := collatz_TMinus_cycle_shift d x hcyc
+    have hrec := ih (TMinus x) hTx_pos hTx_cyc
+    have hodd_succ : oddCount TMinus (m + 1) x =
+        (if parityBit x then 1 else 0) + oddCount TMinus m (TMinus x) := rfl
+    simp only [orbitSumNat, iter, hodd_succ]
+    omega
+
+/-- **Exact 3:1 Chiral Base-3 Conservation Break for `3n - 1` (v0.11.0):**
+    On EVERY positive `3n - 1` cycle `TMinus^d(x) = x` (`d ≥ 1, x > 0`), `3 ∤ TMinus^i(x)`
+    holds automatically at every step and the base-3 digit-sum balance drops by a factor of 3:
+    `∑_{i<d} s₃(TMinus^i(x)) = 1·o + 2·∑_{i<d} R₃(TMinus^i(x))` (vs `3·o` for `3n + 1`). -/
+public theorem collatz_minus_cycle_base3_conservation (d : Nat) (x : Int)
+    (hd : 1 ≤ d) (hx : 0 < x) (hcyc : iter TMinus d x = x) :
+    orbitSumNat base3DigitSum TMinus d x =
+      oddCount TMinus d x + 2 * orbitSumNat base3OddPrefixes TMinus d x := by
+  have htel := collatz_minus_base3_telescoping_cycle d d x hd hx hcyc
+  rw [hcyc] at htel
+  omega
+
+-- Steiner (1977) Exact 1-Circuit Diophantine Lock
+
+theorem collatz_odd_run_identity (k : Nat) (x : Int)
+    (hodd : ∀ i : Nat, i < k → iter T i x % 2 ≠ 0) :
+    (2 : Int) ^ k * (iter T k x + 1) = (3 : Int) ^ k * (x + 1) := by
+  induction k generalizing x with
+  | zero => simp [iter]
+  | succ m ih =>
+    have hx_odd : x % 2 ≠ 0 := hodd 0 (by omega)
+    have hTx : T x = (3 * x + 1) / 2 := by
+      unfold T
+      have hbeq : (x % 2 == 0) = false := by
+        cases h : (x % 2 == 0)
+        · rfl
+        · exfalso; exact hx_odd (eq_of_beq h)
+      simp [hbeq]
+    have hstep : 2 * (T x + 1) = 3 * (x + 1) := by rw [hTx]; omega
+    have hrec := ih (T x) (fun i hi => hodd (i + 1) (by omega))
+    simp only [iter]
+    calc (2 : Int) ^ (m + 1) * (iter T m (T x) + 1)
+      _ = 2 * ((2 : Int) ^ m * (iter T m (T x) + 1)) := by
+          rw [Int.pow_succ, Int.mul_comm ((2 : Int) ^ m) 2, Int.mul_assoc]
+      _ = 2 * ((3 : Int) ^ m * (T x + 1)) := by rw [hrec]
+      _ = (3 : Int) ^ m * (2 * (T x + 1)) := by
+          rw [← Int.mul_assoc, Int.mul_comm 2 ((3 : Int) ^ m), Int.mul_assoc]
+      _ = (3 : Int) ^ m * (3 * (x + 1)) := by rw [hstep]
+      _ = (3 : Int) ^ (m + 1) * (x + 1) := by
+          rw [Int.pow_succ, Int.mul_assoc]
+
+theorem collatz_even_run_identity (k : Nat) (y : Int)
+    (heven : ∀ i : Nat, i < k → iter T i y % 2 = 0) :
+    (2 : Int) ^ k * iter T k y = y := by
+  induction k generalizing y with
+  | zero => simp [iter]
+  | succ m ih =>
+    have hy_even : y % 2 = 0 := heven 0 (by omega)
+    have hTy : T y = y / 2 := by unfold T; simp [hy_even]
+    have hstep : 2 * T y = y := by rw [hTy]; omega
+    have hrec := ih (T y) (fun i hi => heven (i + 1) (by omega))
+    simp only [iter]
+    calc (2 : Int) ^ (m + 1) * iter T m (T y)
+      _ = 2 * ((2 : Int) ^ m * iter T m (T y)) := by
+          rw [Int.pow_succ, Int.mul_comm ((2 : Int) ^ m) 2, Int.mul_assoc]
+      _ = 2 * T y := by rw [hrec]
+      _ = y := hstep
+
+theorem iter_add_collatz (f : Int → Int) (a b : Nat) (x : Int) :
+    iter f (a + b) x = iter f b (iter f a x) := by
+  induction a generalizing x with
+  | zero => simp [iter]
+  | succ m ih =>
+    have h : m + 1 + b = (m + b) + 1 := by omega
+    rw [h]
+    exact ih (f x)
+
+theorem pow2_lt_pow3_int (o : Nat) (ho : 1 ≤ o) : (2 : Int) ^ o < (3 : Int) ^ o := by
+  induction o with
+  | zero => omega
+  | succ m ih =>
+    by_cases hm0 : m = 0
+    · subst hm0; decide
+    · have hlt := ih (by omega)
+      have h2m_pos : (1 : Int) ≤ (2 : Int) ^ m := pow2_pos m
+      rw [Int.pow_succ, Int.pow_succ]
+      omega
+
+/-- **Steiner (1977) Exact 1-Circuit Diophantine Lock (v0.11.0):**
+    For EVERY positive 1-circuit of `T` consisting of `o ≥ 1` consecutive odd steps followed by
+    `d - o` consecutive even steps returning to `x > 0`:
+    1. `2^o ∣ (x + 1)`,
+    2. `x · (2^d - 3^o) = 3^o - 2^o`,
+    3. `2^d - 3^o ≤ 2^(d - o) - 1` (linking 1-circuits directly to convergents of `log₂ 3`),
+    4. `x = 1 ↔ o = 1 ∧ d = 2`. -/
+public theorem collatz_steiner_one_circuit_lock (o d : Nat) (x : Int)
+    (ho : 1 ≤ o) (hod : o ≤ d) (hx : 0 < x)
+    (hodd : ∀ i : Nat, i < o → iter T i x % 2 ≠ 0)
+    (heven : ∀ i : Nat, o ≤ i → i < d → iter T i x % 2 = 0)
+    (hcyc : iter T d x = x) :
+    (x + 1) % ((2 : Int) ^ o) = 0 ∧
+    x * ((2 : Int) ^ d - (3 : Int) ^ o) = (3 : Int) ^ o - (2 : Int) ^ o ∧
+    (2 : Int) ^ d - (3 : Int) ^ o ≤ (2 : Int) ^ (d - o) - 1 ∧
+    (x = 1 ↔ o = 1 ∧ d = 2) := by
+  have h1 := collatz_odd_run_identity o x hodd
+  have hdiv3 : ((3 : Int) ^ o * (x + 1)) % ((2 : Int) ^ o) = 0 :=
+    Int.emod_eq_zero_of_dvd ⟨iter T o x + 1, by rw [← h1]⟩
+  have h3odd : ((3 : Int) ^ o) % 2 ≠ 0 := by
+    have := pow3_odd o; omega
+  have h2o_dvd : (x + 1) % ((2 : Int) ^ o) = 0 :=
+    dvd_pow2_of_odd_mul o ((3 : Int) ^ o) h3odd (x + 1) hdiv3
+  have ⟨k, hk⟩ := Int.dvd_of_emod_eq_zero h2o_dvd
+  have h2o_pos : (0 : Int) < (2 : Int) ^ o := by
+    have := pow2_pos o; omega
+  have hk_pos : 1 ≤ k := by
+    by_cases hk0 : k ≤ 0
+    · have hnp : (2 : Int) ^ o * k ≤ 0 := Int.mul_nonpos_of_nonneg_of_nonpos (by omega) hk0
+      omega
+    · omega
+  have hTo_eq : iter T o x + 1 = (3 : Int) ^ o * k := by
+    have hmul : (2 : Int) ^ o * (iter T o x + 1) = (2 : Int) ^ o * ((3 : Int) ^ o * k) := by
+      rw [h1, hk, ← Int.mul_assoc, Int.mul_comm ((3 : Int) ^ o) ((2 : Int) ^ o), Int.mul_assoc]
+    exact Int.eq_of_mul_eq_mul_left (by omega) hmul
+  have hev_run : (2 : Int) ^ (d - o) * iter T (d - o) (iter T o x) = iter T o x := by
+    apply collatz_even_run_identity (d - o) (iter T o x)
+    intro i hi
+    rw [← iter_add_collatz T o i x]
+    exact heven (o + i) (by omega) (by omega)
+  have hd_split : o + (d - o) = d := by omega
+  rw [← iter_add_collatz T o (d - o) x, hd_split, hcyc] at hev_run
+  have h2d_eq : (2 : Int) ^ d = (2 : Int) ^ (d - o) * (2 : Int) ^ o := by
+    rw [← Int.pow_add, Nat.add_comm (d - o) o, hd_split]
+  -- (2^d - 3^o) * k = 2^(d - o) - 1
+  have hmain_k : ((2 : Int) ^ d - (3 : Int) ^ o) * k = (2 : Int) ^ (d - o) - 1 := by
+    have hx_val : x = (2 : Int) ^ o * k - 1 := by omega
+    have hTo_val : iter T o x = (3 : Int) ^ o * k - 1 := by omega
+    rw [hTo_val, hx_val] at hev_run
+    rw [Int.mul_sub, Int.mul_one, ← Int.mul_assoc, ← h2d_eq] at hev_run
+    rw [Int.sub_mul]
+    omega
+  -- Multiply by 2^o to obtain x * (2^d - 3^o) = 3^o - 2^o
+  have hcircuit : x * ((2 : Int) ^ d - (3 : Int) ^ o) = (3 : Int) ^ o - (2 : Int) ^ o := by
+    have hx_val : x = (2 : Int) ^ o * k - 1 := by omega
+    calc x * ((2 : Int) ^ d - (3 : Int) ^ o)
+      _ = ((2 : Int) ^ o * k - 1) * ((2 : Int) ^ d - (3 : Int) ^ o) := by rw [hx_val]
+      _ = (2 : Int) ^ o * (((2 : Int) ^ d - (3 : Int) ^ o) * k) -
+            ((2 : Int) ^ d - (3 : Int) ^ o) := by
+          rw [Int.sub_mul, Int.one_mul, Int.mul_assoc, Int.mul_comm k ((2 : Int) ^ d - (3 : Int) ^ o)]
+      _ = (2 : Int) ^ o * ((2 : Int) ^ (d - o) - 1) - ((2 : Int) ^ d - (3 : Int) ^ o) := by
+          rw [hmain_k]
+      _ = (2 : Int) ^ d - (2 : Int) ^ o - ((2 : Int) ^ d - (3 : Int) ^ o) := by
+          rw [Int.mul_sub, Int.mul_one, Int.mul_comm ((2 : Int) ^ o) ((2 : Int) ^ (d - o)), ← h2d_eq]
+      _ = (3 : Int) ^ o - (2 : Int) ^ o := by omega
+  have h3o_gt_2o : (2 : Int) ^ o < (3 : Int) ^ o := pow2_lt_pow3_int o ho
+  have hdiff_pos : 0 < (2 : Int) ^ d - (3 : Int) ^ o := by
+    by_cases hle : (2 : Int) ^ d - (3 : Int) ^ o ≤ 0
+    · have hnp : x * ((2 : Int) ^ d - (3 : Int) ^ o) ≤ 0 :=
+        Int.mul_nonpos_of_nonneg_of_nonpos (by omega) hle
+      omega
+    · omega
+  have hbound : (2 : Int) ^ d - (3 : Int) ^ o ≤ (2 : Int) ^ (d - o) - 1 := by
+    have hle : ((2 : Int) ^ d - (3 : Int) ^ o) * 1 ≤ ((2 : Int) ^ d - (3 : Int) ^ o) * k :=
+      Int.mul_le_mul_of_nonneg_left hk_pos (by omega)
+    rw [Int.mul_one] at hle
+    omega
+  refine ⟨h2o_dvd, hcircuit, hbound, ?_⟩
+  constructor
+  · intro hx1
+    have h2o_le2 : (2 : Int) ^ o ≤ 2 := by
+      have : (2 : Int) ^ o * 1 ≤ (2 : Int) ^ o * k := Int.mul_le_mul_of_nonneg_left hk_pos (by omega)
+      omega
+    have ho1 : o = 1 := by
+      by_cases ho2 : 2 ≤ o
+      · have hpow : 4 ≤ 2 ^ o := by
+          have := pow2_nat_mono_collatz ho2
+          have h22 : 2 ^ 2 = 4 := rfl
+          omega
+        have hcast : ((2 ^ o : Nat) : Int) = (2 : Int) ^ o := by simp
+        omega
+      · omega
+    subst ho1
+    have h31 : (3 : Int) ^ 1 = 3 := rfl
+    have h21 : (2 : Int) ^ 1 = 2 := rfl
+    rw [hx1, Int.one_mul, h31, h21] at hcircuit
+    have h2d4 : (2 : Int) ^ d = 4 := by omega
+    have hd2 : d = 2 := by
+      by_cases hd_lt : d < 2
+      · have hle : 2 ^ d ≤ 2 ^ 1 := pow2_nat_mono_collatz (by omega)
+        have hcast : ((2 ^ d : Nat) : Int) = (2 : Int) ^ d := by simp
+        omega
+      · by_cases hd_gt : 3 ≤ d
+        · have hge : 2 ^ 3 ≤ 2 ^ d := pow2_nat_mono_collatz hd_gt
+          have hcast : ((2 ^ d : Nat) : Int) = (2 : Int) ^ d := by simp
+          omega
+        · omega
+    exact ⟨rfl, hd2⟩
+  · intro ⟨ho1, hd2⟩
+    subst ho1; subst hd2
+    have h31 : (3 : Int) ^ 1 = 3 := rfl
+    have h21 : (2 : Int) ^ 1 = 2 := rfl
+    have h22 : (2 : Int) ^ 2 = 4 := rfl
+    rw [h31, h21, h22] at hcircuit
+    omega
+
 end FormalAtlas

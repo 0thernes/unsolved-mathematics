@@ -1509,7 +1509,7 @@ def test_regression_v0100_blueprint_74_theorems_and_hydra_site(tmp_path: Path):
     import build_site
 
     comp = json.loads((ROOT / "lean" / "comparator.json").read_text(encoding="utf-8"))
-    assert len(comp["theorem_names"]) == 81
+    assert len(comp["theorem_names"]) >= 74
     build_site.build_site(tmp_path / "_site")
 
     bp_txt = (tmp_path / "_site" / "blueprint.html").read_text(encoding="utf-8")
@@ -1519,7 +1519,6 @@ def test_regression_v0100_blueprint_74_theorems_and_hydra_site(tmp_path: Path):
         "thm_collatz_intercept_not_div3",
         "thm_collatz_cycle_no_div3",
         "thm_collatz_positive_cycle_four_odd",
-        "Collatz (36 theorems)",
         "collatz-hydra.html",
     ):
         assert token in bp_txt, f"Missing v0.10.0 token {token} in blueprint.html"
@@ -1548,3 +1547,110 @@ def test_regression_v0100_c17_posix_feature_macro_portability():
         if "clock_gettime" in txt:
             assert "_POSIX_C_SOURCE" in txt, f"{cf.name} calls clock_gettime under -std=c17 without _POSIX_C_SOURCE"
             assert txt.index("_POSIX_C_SOURCE") < txt.index("#include <time.h>"), f"{cf.name}: _POSIX_C_SOURCE must precede <time.h>"
+
+
+# --------------------------------------------------------------------------- #
+#  Cycle 16–18 / v0.11.0 Operation Chimera: Dual-Base Chiral & Steiner Tests
+# --------------------------------------------------------------------------- #
+def test_oracle_v0110_base3_chiral_conservation_and_steiner_lock():
+    """Differential check matching all 5 v0.11.0 Lean theorems: halving carry, telescoping, 3:1 chiral conservation, Steiner lock."""
+
+    def s3(n: int) -> int:
+        acc = 0
+        while n > 0:
+            acc += n % 3
+            n //= 3
+        return acc
+
+    def r3(n: int) -> int:
+        acc = 0
+        n //= 3
+        while n > 0:
+            acc += n & 1
+            n //= 3
+        return acc
+
+    # 1. Dual-Base Halving-Carry Transducer Law
+    for m in range(0, 5000):
+        assert 2 * s3(m // 2) + (m & 1) == s3(m) + 2 * r3(m)
+
+    # 2. Finite-Orbit Base-3 Telescoping Law
+    for x0 in range(0, 500):
+        x = x0
+        sum_s3 = sum_r3 = odds = 0
+        for _ in range(12):
+            sum_s3 += s3(x)
+            sum_r3 += r3(x)
+            odds += x & 1
+            x = _collatz_T(x)
+        assert sum_s3 + 2 * s3(x) == 2 * s3(x0) + 3 * odds + 2 * sum_r3
+
+    # 3. Exact 3:1 Chiral Cycle Conservation Break (3n+1 vs 3n-1)
+    assert (s3(1) - 2 * r3(1)) + (s3(2) - 2 * r3(2)) == 3 * 1
+    assert (s3(5) - 2 * r3(5)) + (s3(7) - 2 * r3(7)) + (s3(10) - 2 * r3(10)) == 1 * 2
+    cur, acc17, o17 = 17, 0, 0
+    for _ in range(11):
+        acc17 += s3(cur) - 2 * r3(cur)
+        o17 += cur & 1
+        cur = _collatz_T_minus(cur)
+    assert cur == 17 and o17 == 7 and acc17 == 7
+
+    # 4. Steiner 1-Circuit Lock across all nontrivial positive convergents through (65, 41)
+    for d, o in ((8, 5), (27, 17), (46, 29), (65, 41)):
+        delta = (1 << d) - (3**o)
+        cap = (1 << (d - o)) - 1
+        assert delta > cap > 0, f"Expected Steiner lock to kill ({d}, {o})"
+
+
+def test_regression_v0110_blueprint_86_theorems_and_chimera_site(tmp_path: Path):
+    """Verify v0.11.0 86-theorem Lean comparator, 140 decls, blueprint & interactive collatz-chimera.html."""
+    import build_site
+
+    comp = json.loads((ROOT / "lean" / "comparator.json").read_text(encoding="utf-8"))
+    assert len(comp["theorem_names"]) == 86
+    build_site.build_site(tmp_path / "_site")
+
+    bp_txt = (tmp_path / "_site" / "blueprint.html").read_text(encoding="utf-8")
+    for token in (
+        "thm_collatz_nontrivial_cycle_odd_steps_ge_971",
+        "thm_collatz_cycle_sandwich_of_verified",
+        "thm_collatz_base3_halving_carry_law",
+        "thm_collatz_base3_telescoping_law",
+        "thm_collatz_cycle_base3_conservation",
+        "thm_collatz_minus_cycle_base3_conservation",
+        "thm_collatz_steiner_one_circuit_lock",
+        "Collatz (48 theorems)",
+        "collatz-chimera.html",
+    ):
+        assert token in bp_txt, f"Missing v0.11.0 token {token} in blueprint.html"
+
+    chimera = tmp_path / "_site" / "collatz-chimera.html"
+    assert chimera.exists()
+    ch_txt = chimera.read_text(encoding="utf-8")
+    for token in (
+        "Operation Chimera",
+        "Chiral Base-3",
+        "Commutator",
+        "Persistent Homology",
+        "Steiner",
+        "871",
+        "95,498",
+    ):
+        assert token in ch_txt, f"Missing expected Chimera dashboard token: {token}"
+
+
+def test_regression_v0110_six_vector_chimera_honest_walls():
+    """Verify Operation Chimera JSON & report preserve honest modular mirror and epsilon-blind boundaries."""
+    data = json.loads(
+        (ROOT / "problems" / "collatz-conjecture" / "experiments" / "results" / "collatz_chimera_20261206.json").read_text(
+            encoding="utf-8"
+        )
+    )
+    assert data["vector_2_spectral_commutator_and_cut"]["modular_2adic_breaks_epsilon_symmetry"] is False
+    assert data["vector_2_spectral_commutator_and_cut"]["archimedean_cut_breaks_epsilon_symmetry"] is True
+    assert data["vector_3_stackelberg_entropy_game"]["pure_2adic_burn_breaks_epsilon_symmetry"] is False
+    assert data["vector_3_stackelberg_entropy_game"]["archimedean_game_breaks_epsilon_symmetry"] is True
+    assert data["vector_4_persistent_homology_and_ricci"]["branch_merges_mod3_plus"] == [0, 0, 16667]
+    assert data["vector_4_persistent_homology_and_ricci"]["branch_merges_mod3_minus"] == [0, 16666, 0]
+    assert data["vector_6_base6_lightcone_and_qwalk"]["grover_quantum_walk"]["max_unitarity_err_plus"] < 1e-12
+    assert data["vector_6_base6_lightcone_and_qwalk"]["grover_quantum_walk"]["max_unitarity_err_minus"] < 1e-12

@@ -4,6 +4,37 @@
 
 ---
 
+## Upgrading from `v0.10.0` to `v0.11.0`
+
+### 1. Structural & Additive Changes (Non-Breaking)
+
+- **Expanded Collatz Lean 4.35.0 Formal Core (`74 → 86` headline theorems, `118 → 140` audited declarations, `autoImplicit = false`):** All 74 `v0.10.0` comparator theorem names in `lean/Challenge.lean` are preserved verbatim; 12 new Collatz theorems (7 Eliahou-style $o \ge 971, d \ge 1539$ cycle-bound theorems in `FormalAtlas/CollatzCycleBounds.lean` + 5 dual-base 3:1 chiral conservation & Steiner 1-circuit lock theorems in `FormalAtlas/Collatz.lean` §IX), 5 new non-vacuity witnesses (`20 → 25`), and 5 new adversarial refutations (`24 → 29`) were added and replayed across all 6 independent kernels (`16` zero-axiom decls).
+- **6-Vector Operation Chimera Native Lab, Discovered Materials Annex & Interactive Dashboard (`problems/collatz-conjecture/native/`, `data/external/discovered-materials/`, `_site/collatz-chimera.html`):** Adds portable C17 (`collatz_chimera.c`, `0.188 s`), zero-`unsafe` Rust cross-oracle (`collatz_chimera_oracle.rs`), 250k ASan/UBSan fuzzer (`fuzz_collatz_chimera.c`, `750k` combined), interactive SVG dashboard (`_site/collatz-chimera.html`), unranked 5-challenge Discovered Materials annex + 3 Hodge–catalytic candidate bridges. `data/MANIFEST.sha256` expands from `52 → 58` tracked files.
+
+### 2. Upgrade Steps
+
+```bash
+git pull origin main
+python -m pip install -r requirements-lock.txt
+python scripts/generate.py --check
+python scripts/validate.py
+python scripts/check_dossiers.py --strict
+python scripts/check_papers.py
+python scripts/proof_claim_sweep.py
+python scripts/check_retractions.py --check
+python scripts/check_readme_axioms.py
+python scripts/sync_external_programs.py --check
+python scripts/build_site.py
+python scripts/build_data_manifest.py --check
+python scripts/timestamp_manifest.py --check
+python scripts/test_lean_negative.py
+python -m pytest -v tests/
+python tests/mutation_check.py
+cd lean && lake build Challenge Solution NonVacuity Adversarial && lake env lean VerifyAxioms.lean
+```
+
+---
+
 ## Upgrading from `v0.9.0` to `v0.10.0`
 
 ### 1. Structural & Additive Changes (Non-Breaking)

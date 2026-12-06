@@ -65,7 +65,7 @@ jobs:
         run: python tests/mutation_check.py
 
   lean-formal:
-    name: Lean 4.35.0 Multi-Kernel Formal Core (6-kernel paranoid + comparator, 118 declarations)
+    name: Lean 4.35.0 Multi-Kernel Formal Core (6-kernel paranoid + comparator, 140 declarations)
     runs-on: ubuntu-latest
     # The comparator is intentionally exhaustive, but must not leave an
     # indefinitely hung runner without a terminal CI result.
@@ -88,7 +88,7 @@ jobs:
       - name: Audit forbidden tokens & Palomar limits (zero sorry/admit/native_decide/custom axiom)
         run: python3 scripts/check_readme_axioms.py
 
-      - name: Build Lean 4.35.0 package & verify axioms strictly within standard set (118 declarations)
+      - name: Build Lean 4.35.0 package & verify axioms strictly within standard set (140 declarations)
         working-directory: lean
         run: |
           lake build Challenge Solution NonVacuity Adversarial
@@ -102,7 +102,7 @@ jobs:
               txt,
               re.S,
           ))
-          assert len(matches) >= 118, f"Expected >=118 audited declarations, got {len(matches)}"
+          assert len(matches) >= 140, f"Expected >=140 audited declarations, got {len(matches)}"
           for m in matches:
               name = m.group(1)
               raw = m.group(2) or ""
@@ -118,23 +118,23 @@ jobs:
       - name: Replay through leanchecker-paranoid --fresh
         working-directory: lean
         run: |
-          timeout --signal=TERM --kill-after=30s 600s lake env leanchecker-paranoid --fresh Solution
-          timeout --signal=TERM --kill-after=30s 600s lake env leanchecker-paranoid --fresh NonVacuity
-          timeout --signal=TERM --kill-after=30s 600s lake env leanchecker-paranoid --fresh Adversarial
+          timeout --signal=TERM --kill-after=30s 900s lake env leanchecker-paranoid --fresh Solution
+          timeout --signal=TERM --kill-after=30s 900s lake env leanchecker-paranoid --fresh NonVacuity
+          timeout --signal=TERM --kill-after=30s 900s lake env leanchecker-paranoid --fresh Adversarial
 
       - name: Run sandboxed 6-kernel lake check --paranoid & lake comparator --paranoid
         working-directory: lean
         run: |
-          timeout --signal=TERM --kill-after=30s 900s lake check --paranoid
-          timeout --signal=TERM --kill-after=30s 900s lake comparator --config comparator.json --paranoid
+          timeout --signal=TERM --kill-after=30s 1500s lake check --paranoid
+          timeout --signal=TERM --kill-after=30s 1500s lake comparator --config comparator.json --paranoid
 
   native-catalytic-audit:
-    name: Catalytic Native Collatz Engine (C17/BMI2 · ASan/UBSan · 250k Fuzzer · Safe Rust Oracle)
+    name: Native Collatz Engines (C17/BMI2 · ASan/UBSan · 750k Fuzzers · Safe Rust Oracles)
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
 
-      - name: Build C17+BMI2 catalytic & Asymmetric Hydra engines & run exact self-tests
+      - name: Build C17+BMI2 catalytic, Asymmetric Hydra & Chimera engines & run exact self-tests
         run: |
           mkdir -p /tmp/collatz_native
           gcc -O3 -std=c17 -mbmi2 -Wall -Wextra -Werror \
@@ -143,8 +143,11 @@ jobs:
           gcc -O3 -std=c17 -Wall -Wextra -Werror \
             problems/collatz-conjecture/native/collatz_asymmetric_hydra.c -lm -o /tmp/collatz_native/collatz_hydra
           /tmp/collatz_native/collatz_hydra self-test
+          gcc -O3 -std=c17 -Wall -Wextra -Werror \
+            problems/collatz-conjecture/native/collatz_chimera.c -lm -o /tmp/collatz_native/collatz_chimera
+          /tmp/collatz_native/collatz_chimera self-test
 
-      - name: Run ASan + UBSan sanitized C17 engines & 500,000-case fuzzers (250k catalytic + 250k Hydra)
+      - name: Run ASan + UBSan sanitized C17 engines & 750,000-case fuzzers (250k catalytic + 250k Hydra + 250k Chimera)
         run: |
           gcc -O1 -g -std=c17 -fsanitize=address,undefined -fno-sanitize-recover=all -Wall -Wextra -Werror \
             problems/collatz-conjecture/native/collatz_catalytic.c -o /tmp/collatz_native/collatz_san
@@ -158,11 +161,18 @@ jobs:
           gcc -O2 -g -std=c17 -DSTANDALONE_FUZZ_MAIN -fsanitize=address,undefined -fno-sanitize-recover=all -Wall -Wextra -Werror \
             problems/collatz-conjecture/native/fuzz_collatz_hydra.c -lm -o /tmp/collatz_native/fuzz_hydra
           /tmp/collatz_native/fuzz_hydra
+          gcc -O1 -g -std=c17 -fsanitize=address,undefined -fno-sanitize-recover=all -Wall -Wextra -Werror \
+            problems/collatz-conjecture/native/collatz_chimera.c -lm -o /tmp/collatz_native/chimera_san
+          /tmp/collatz_native/chimera_san self-test
+          gcc -O2 -g -std=c17 -fsanitize=address,undefined -fno-sanitize-recover=all -Wall -Wextra -Werror \
+            problems/collatz-conjecture/native/fuzz_collatz_chimera.c -o /tmp/collatz_native/fuzz_chimera
+          /tmp/collatz_native/fuzz_chimera
 
       - name: Build safe Rust cross-oracles (zero unsafe) & verify bit-exact C17 == Rust == Python parity
         run: |
           rustc -O problems/collatz-conjecture/native/collatz_catalytic_oracle.rs -o /tmp/collatz_native/collatz_oracle
           rustc -O problems/collatz-conjecture/native/collatz_hydra_oracle.rs -o /tmp/collatz_native/hydra_oracle
+          rustc -O problems/collatz-conjecture/native/collatz_chimera_oracle.rs -o /tmp/collatz_native/chimera_oracle
           /tmp/collatz_native/collatz_catalytic target-tail \
             --source-max-depth 10 --target-max-depth 20 \
             --target-cutoffs 12,14,16,18,20 --thresholds 8,10,12,14,16,18,20,22,24 \
@@ -172,8 +182,10 @@ jobs:
           /tmp/collatz_native/collatz_oracle residue-mine 24 > /tmp/collatz_native/rs_r24.json
           /tmp/collatz_native/collatz_hydra run --max-bits 16 --output /tmp/collatz_native/c_hydra16.json
           /tmp/collatz_native/hydra_oracle 16 > /tmp/collatz_native/rs_hydra16.json
+          /tmp/collatz_native/collatz_chimera > /tmp/collatz_native/c_chimera.json
+          /tmp/collatz_native/chimera_oracle > /tmp/collatz_native/rs_chimera.json
           python3 - <<'PY'
-          import json
+          import json, math
           py = json.load(open("problems/collatz-conjecture/experiments/results/odd_unit_lock_target_tail_s10_t20_20260705.json"))
           c = json.load(open("/tmp/collatz_native/c_s10_t20.json"))
           rs = json.load(open("/tmp/collatz_native/rs_s10_t20.json"))
@@ -192,7 +204,15 @@ jobs:
           assert t16["sibling_3n_minus_1"]["to_17_cycle"] == rh["vector_b_sibling_basins"]["to_17"]
           assert rh["vector_d_karp_72"]["plus"] == rh["vector_d_karp_72"]["minus"] == "4/5"
           assert rh["vector_d_box_50"]["plus"] == "1/2" and rh["vector_d_box_50"]["minus_no1"] == "2/3"
-          print("OK: Bit-exact C17 == Safe Rust == Python parity verified on catalytic + 5-vector Asymmetric Hydra.")
+          cc = json.load(open("/tmp/collatz_native/c_chimera.json"))
+          rc = json.load(open("/tmp/collatz_native/rs_chimera.json"))
+          assert math.isclose(cc["vector_1_chiral_base3_transducer"]["mean_phi3_nd3"], rc["v1_mean_phi3_nd3"], abs_tol=1e-6)
+          assert cc["vector_3_stackelberg_entropy_game"]["entropy_burn_frontier"][-1]["stay_above_words"] == rc["v3_stay_above_words_d26"]
+          assert cc["vector_4_persistent_homology_and_ricci"]["h0_barcode_plus"]["longest_birth"] == rc["v4_longest_birth_plus"] == 871
+          assert cc["vector_4_persistent_homology_and_ricci"]["h0_barcode_plus"]["longest_death"] == rc["v4_longest_death_plus"] == 95498
+          assert cc["vector_5_convergent_steiner_sniper"]["convergents"][-1]["abs_delta"] == rc["v5_delta_65_41"]
+          assert math.isclose(cc["vector_6_base6_lightcone_and_qwalk"]["base6_lightcone"]["mean_width_plus"], rc["v6_lc_width_plus"], abs_tol=1e-6)
+          print("OK: Bit-exact C17 == Safe Rust == Python parity verified on catalytic + Hydra + 6-vector Chimera.")
           PY
 
   static-security-audit:

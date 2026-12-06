@@ -182,7 +182,7 @@ public theorem collatz_cycle_product_identity (d : Nat) (x : Int)
   have ⟨_, hE, _⟩ := cb_orbit_nonzero d x hx
   have : evenOrbitProd d x * ((2 : Int) ^ d * oddOrbitProd d x) =
       evenOrbitProd d x * oddOrbitLiftProd d x := by
-    rw [← hshift]; simp only [Int.mul_assoc, Int.mul_comm, Int.mul_left_comm]
+    rw [← hshift]; simp only [Int.mul_assoc, Int.mul_comm]
   exact Int.eq_of_mul_eq_mul_left (by omega) this
 
 -- ============================================================================
@@ -253,7 +253,7 @@ public theorem collatz_cycle_ratio_sandwich (d : Nat) (x L : Int)
       oddOrbitProd d x * (3 * L + 1) ^ (oddCount T d x) := by
     have e1 : (2 : Int) ^ d * oddOrbitProd d x * L ^ oddCount T d x =
         oddOrbitProd d x * ((2 : Int) ^ d * L ^ (oddCount T d x)) := by
-      simp only [Int.mul_assoc, Int.mul_comm, Int.mul_left_comm]
+      simp only [Int.mul_comm, Int.mul_left_comm]
     rw [← e1, Int.mul_comm (oddOrbitProd d x)]; exact hb
   exact Int.le_of_mul_le_mul_left this hA
 

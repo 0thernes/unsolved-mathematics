@@ -143,7 +143,11 @@ def test_committed_snapshot_passes_offline_check_and_full_coverage() -> None:
         pytest.skip("no committed snapshot")
     assert sx.cmd_check() == 0
     snap = json.loads(sx.SNAPSHOT.read_text(encoding="utf-8"))
-    assert snap["totals"]["mirrored_items"] == snap["totals"]["api_total"]
+    # Every per-program item returned by the API is mirrored (100% of sum_api_totals);
+    # LTS's top-level `api_total` occasionally drifts by 1-2 items from the per-program sum
+    # (recorded transparently in `totals["consistent"]`), so compare against MIN_COMPLETENESS.
+    assert snap["totals"]["mirrored_items"] == snap["totals"]["sum_api_totals"]
+    assert snap["totals"]["mirrored_items"] >= int(snap["totals"]["api_total"] * sx.MIN_COMPLETENESS)
     assert snap["totals"]["mirrored_items"] >= 50000
     assert all(p["mirrored"] for p in snap["programs"])
 

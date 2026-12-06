@@ -183,6 +183,60 @@ def test_asymmetric_hydra_native_parity_and_budget(tmp_path):
         assert rs_out["vector_d_box_50"]["minus_no1"] == "2/3"
 
 
+def test_chimera_native_parity_and_budget(tmp_path):
+    """Build 6-vector Operation Chimera C17 + safe Rust oracle when compilers exist and verify bit-exact parity + <2s budget."""
+    import math
+    import shutil
+    import time
+
+    gcc = shutil.which("gcc")
+    rustc = shutil.which("rustc")
+    native_dir = ROOT / "problems" / "collatz-conjecture" / "native"
+    c_src = native_dir / "collatz_chimera.c"
+    rs_src = native_dir / "collatz_chimera_oracle.rs"
+    assert c_src.exists() and rs_src.exists()
+
+    committed = json.loads((EXP / "results" / "collatz_chimera_20261206.json").read_text(encoding="utf-8"))
+    v1 = committed["vector_1_chiral_base3_transducer"]
+    assert v1["halving_law_mismatches"] == 0
+    assert v1["telescoping_mismatches"] == 0
+    assert v1["cycle_1_2_phi3_sum"] == 3
+    assert v1["cycle_5_phi3_sum"] == 2
+    assert v1["cycle_17_phi3_sum"] == 7
+    assert committed["vector_4_persistent_homology_and_ricci"]["h0_barcode_plus"]["longest_birth"] == 871
+    assert committed["vector_5_convergent_steiner_sniper"]["positive_convergents_killed_by_steiner_lock"] == 4
+
+    if not gcc:
+        return
+
+    c_exe = tmp_path / "collatz_chimera"
+    subprocess.run(
+        [gcc, "-O3", "-std=c17", "-Wall", "-Wextra", "-Werror", str(c_src), "-lm", "-o", str(c_exe)],
+        check=True,
+        capture_output=True,
+        text=True,
+    )
+    st = subprocess.run([str(c_exe), "self-test"], check=True, capture_output=True, text=True)
+    assert "PASS" in st.stdout
+
+    t0 = time.perf_counter()
+    c_res = json.loads(subprocess.run([str(c_exe)], check=True, capture_output=True, text=True).stdout)
+    elapsed = time.perf_counter() - t0
+    assert elapsed < 2.0, f"C17 Chimera exceeded 2.0s budget: {elapsed:.3f}s"
+    assert c_res["vector_4_persistent_homology_and_ricci"]["h0_barcode_plus"] == committed["vector_4_persistent_homology_and_ricci"]["h0_barcode_plus"]
+    assert c_res["vector_5_convergent_steiner_sniper"]["convergents"] == committed["vector_5_convergent_steiner_sniper"]["convergents"]
+
+    if rustc:
+        rs_exe = tmp_path / "chimera_oracle"
+        subprocess.run([rustc, "-O", str(rs_src), "-o", str(rs_exe)], check=True, capture_output=True, text=True)
+        rs_out = json.loads(subprocess.run([str(rs_exe)], check=True, capture_output=True, text=True).stdout)
+        assert math.isclose(c_res["vector_1_chiral_base3_transducer"]["mean_phi3_nd3"], rs_out["v1_mean_phi3_nd3"], abs_tol=1e-6)
+        assert c_res["vector_3_stackelberg_entropy_game"]["entropy_burn_frontier"][-1]["stay_above_words"] == rs_out["v3_stay_above_words_d26"]
+        assert c_res["vector_4_persistent_homology_and_ricci"]["h0_barcode_plus"]["total_persistence"] == rs_out["v4_total_persistence_plus"]
+        assert c_res["vector_5_convergent_steiner_sniper"]["convergents"][-1]["abs_delta"] == rs_out["v5_delta_65_41"]
+        assert math.isclose(c_res["vector_6_base6_lightcone_and_qwalk"]["base6_lightcone"]["mean_width_plus"], rs_out["v6_lc_width_plus"], abs_tol=1e-6)
+
+
 if __name__ == "__main__":
     fails = 0
     for name, fn in sorted(globals().items()):

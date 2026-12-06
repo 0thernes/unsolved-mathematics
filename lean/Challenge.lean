@@ -4,9 +4,9 @@ module
 public import FormalAtlas.Defs
 
 /-!
-# Challenge — Isolated Statement Specification for `lake comparator` (`v0.10.0`)
+# Challenge — Isolated Statement Specification for `lake comparator` (`v0.11.0`)
 
-Contains ONLY the exact 74 headline theorem signatures across 8 open-problem domains
+Contains ONLY the exact 86 headline theorem signatures across 8 open-problem domains
 to be judged by `lake comparator --config comparator.json --paranoid` against `Solution.lean`.
 All proofs live exclusively in `FormalAtlas.*` and are exported via `Solution.lean`.
 -/
@@ -14,7 +14,7 @@ All proofs live exclusively in `FormalAtlas.*` and are exported via `Solution.le
 namespace FormalAtlas.Challenge
 
 -- ============================================================================
--- I. Collatz Conjecture & 3n-1 Sibling Control (43 theorems)
+-- I. Collatz Conjecture & 3n-1 Sibling Control (48 theorems)
 -- ============================================================================
 
 public theorem thm_collatz_cylinder_affine_law (d : Nat) (q r : Int) :
@@ -203,6 +203,33 @@ public theorem thm_collatz_cycle_sandwich_of_verified (B : Int) (hB : 0 ≤ B)
     (h1 : x ≠ 1) (h2 : x ≠ 2) :
     (3 : Int) ^ (oddCount T d x) < (2 : Int) ^ d ∧
     (2 : Int) ^ d * (B + 1) ^ (oddCount T d x) ≤ (3 * B + 4) ^ (oddCount T d x) := sorry
+public theorem thm_collatz_base3_halving_carry_law (m : Nat) :
+    2 * base3DigitSum (m / 2) + m % 2 = base3DigitSum m + 2 * base3OddPrefixes m := sorry
+
+public theorem thm_collatz_base3_telescoping_law (d : Nat) (x : Int) (hx : 0 ≤ x) :
+    orbitSumNat base3DigitSum T d x + 2 * base3DigitSum (iter T d x).toNat =
+      2 * base3DigitSum x.toNat + 3 * oddCount T d x +
+        2 * orbitSumNat base3OddPrefixes T d x := sorry
+
+public theorem thm_collatz_cycle_base3_conservation (d : Nat) (x : Int)
+    (hx : 0 ≤ x) (hcyc : iter T d x = x) :
+    orbitSumNat base3DigitSum T d x =
+      3 * oddCount T d x + 2 * orbitSumNat base3OddPrefixes T d x := sorry
+
+public theorem thm_collatz_minus_cycle_base3_conservation (d : Nat) (x : Int)
+    (hd : 1 ≤ d) (hx : 0 < x) (hcyc : iter TMinus d x = x) :
+    orbitSumNat base3DigitSum TMinus d x =
+      oddCount TMinus d x + 2 * orbitSumNat base3OddPrefixes TMinus d x := sorry
+
+public theorem thm_collatz_steiner_one_circuit_lock (o d : Nat) (x : Int)
+    (ho : 1 ≤ o) (hod : o ≤ d) (hx : 0 < x)
+    (hodd : ∀ i : Nat, i < o → iter T i x % 2 ≠ 0)
+    (heven : ∀ i : Nat, o ≤ i → i < d → iter T i x % 2 = 0)
+    (hcyc : iter T d x = x) :
+    (x + 1) % ((2 : Int) ^ o) = 0 ∧
+    x * ((2 : Int) ^ d - (3 : Int) ^ o) = (3 : Int) ^ o - (2 : Int) ^ o ∧
+    (2 : Int) ^ d - (3 : Int) ^ o ≤ (2 : Int) ^ (d - o) - 1 ∧
+    (x = 1 ↔ o = 1 ∧ d = 2) := sorry
 
 -- ============================================================================
 -- II. Erdős–Straus Conjecture (5 theorems)

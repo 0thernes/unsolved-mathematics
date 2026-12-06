@@ -4,9 +4,10 @@ module
 public import FormalAtlas
 
 /-!
-# Adversarial — Explicit Refutation of Weakened / False Variants (`v0.10.0`, Playbook #12)
+# Adversarial — Explicit Refutation of Weakened / False Variants (`v0.11.0`, Playbook #12)
 
 Tests all 8 formal domains adversarially by proving 27 deliberately false, overclaimed,
+Tests all 8 formal domains adversarially by proving 26 deliberately false, overclaimed,
 or degenerately weakened statements are PROVABLY FALSE under our definitions.
 -/
 
@@ -257,6 +258,29 @@ public theorem adv_collatz_odd_step_bound_fails_3nminus1 :
   intro h
   have := h 3 5 (by omega) (by omega) (by omega) (by omega) (by decide)
   have h1 : oddCount TMinus 3 5 = 2 := by decide
+  omega
+
+/-- 28. Positive `3n - 1` cycles do NOT obey the `3n + 1` `3·o` base-3 conservation law
+    (refuted by `d = 3, x = 5`: `8 ≠ 3·2 + 2·3 = 12`). -/
+public theorem adv_collatz_base3_3o_law_fails_for_3n_minus_1 :
+    ¬ (∀ d : Nat, ∀ x : Int, 1 ≤ d → 0 < x → iter TMinus d x = x →
+        orbitSumNat base3DigitSum TMinus d x =
+          3 * oddCount TMinus d x + 2 * orbitSumNat base3OddPrefixes TMinus d x) := by
+  intro hall
+  have h := hall 3 5 (by decide) (by decide) (by decide)
+  have hne : orbitSumNat base3DigitSum TMinus 3 5 ≠
+      3 * oddCount TMinus 3 5 + 2 * orbitSumNat base3OddPrefixes TMinus 3 5 := by decide
+  exact hne h
+
+/-- 29. No positive Steiner 1-circuit with `o ≥ 2` odd steps can pass through `x = 1`. -/
+public theorem adv_collatz_steiner_no_one_circuit_o_ge_2_at_1 :
+    ¬ (∃ o d : Nat, 2 ≤ o ∧ o ≤ d ∧
+        (∀ i : Nat, i < o → iter T i 1 % 2 ≠ 0) ∧
+        (∀ i : Nat, o ≤ i → i < d → iter T i 1 % 2 = 0) ∧
+        iter T d 1 = 1) := by
+  intro ⟨o, d, ho2, hod, hodd, heven, hcyc⟩
+  have ⟨_, _, _, hiff⟩ := collatz_steiner_one_circuit_lock o d 1 (by omega) hod (by decide) hodd heven hcyc
+  have ⟨ho1, _⟩ := hiff.mp rfl
   omega
 
 end FormalAtlas.Adversarial

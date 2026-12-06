@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "unsolved-mathematics-atlas"
-version = "0.10.0"
-description = "Reproducible ranked dossier of 120 open mathematical problems paired with a multi-kernel Lean 4.35.0 formal core (74 theorems / 118 decls), catalytic C17/BMI2 + safe Rust Collatz accelerator & 5-Vector Asymmetric Hydra suite, daily full Left to Solve mirror (26 programs / 62,790 targets), an unranked 5-challenge Discovered Materials annex, and deterministic RAG corpus."
+version = "0.11.0"
+description = "Reproducible ranked dossier of 120 open mathematical problems paired with a multi-kernel Lean 4.35.0 formal core (86 theorems / 140 decls), catalytic C17/BMI2 + safe Rust Collatz accelerator, 5-Vector Hydra & 6-Vector Chimera suite, daily full Left to Solve mirror (26 programs / 62,790 targets), an unranked 5-challenge Discovered Materials annex, and deterministic RAG corpus."
 readme = "README.md"
 license = { text = "MIT" }
 requires-python = ">=3.11"

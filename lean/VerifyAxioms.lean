@@ -6,10 +6,10 @@ import NonVacuity
 import Adversarial
 
 /-!
-# VerifyAxioms — Explicit `#print axioms` Audit for All 118 Audited Declarations (`v0.10.0`)
+# VerifyAxioms — Explicit `#print axioms` Audit for All 127 Audited Declarations (`v0.11.0`)
 
-74 headline theorems (`Solution.lean`) + 20 non-vacuity witnesses (`NonVacuity.lean`) +
-24 adversarial false-variant refutations (`Adversarial.lean`) = 118 declarations.
+79 headline theorems (`Solution.lean`) + 22 non-vacuity witnesses (`NonVacuity.lean`) +
+26 adversarial false-variant refutations (`Adversarial.lean`) = 127 declarations.
 Every declaration must depend strictly on a subset of `{propext, Classical.choice, Quot.sound}`.
 -/
 
@@ -56,6 +56,11 @@ Every declaration must depend strictly on a subset of `{propext, Classical.choic
 #print axioms FormalAtlas.Challenge.thm_collatz_nontrivial_cycle_odd_steps_ge_971
 #print axioms FormalAtlas.Challenge.thm_collatz_nontrivial_cycle_elements_gt_of_verified
 #print axioms FormalAtlas.Challenge.thm_collatz_cycle_sandwich_of_verified
+#print axioms FormalAtlas.Challenge.thm_collatz_base3_halving_carry_law
+#print axioms FormalAtlas.Challenge.thm_collatz_base3_telescoping_law
+#print axioms FormalAtlas.Challenge.thm_collatz_cycle_base3_conservation
+#print axioms FormalAtlas.Challenge.thm_collatz_minus_cycle_base3_conservation
+#print axioms FormalAtlas.Challenge.thm_collatz_steiner_one_circuit_lock
 #print axioms FormalAtlas.Challenge.thm_erdos_straus_mordell_840
 #print axioms FormalAtlas.Challenge.thm_erdos_straus_multiplicative_closure
 #print axioms FormalAtlas.Challenge.thm_erdos_straus_mordell_exceptions_small
@@ -117,6 +122,8 @@ Every declaration must depend strictly on a subset of `{propext, Classical.choic
 #print axioms FormalAtlas.NonVacuity.witness_collatz_product_identity_trivial
 #print axioms FormalAtlas.NonVacuity.witness_collatz_verified_hypothesis_B8
 #print axioms FormalAtlas.NonVacuity.witness_collatz_5x1_short_cycle
+#print axioms FormalAtlas.NonVacuity.witness_collatz_base3_chiral_conservation_break
+#print axioms FormalAtlas.NonVacuity.witness_collatz_steiner_one_circuit_trivial
 #print axioms FormalAtlas.Adversarial.adv_erdos_straus_zero_denom_blocked
 #print axioms FormalAtlas.Adversarial.adv_erdos_straus_wrong_witness_refuted
 #print axioms FormalAtlas.Adversarial.adv_collatz_no_universal_descent_d1
@@ -144,3 +151,5 @@ Every declaration must depend strictly on a subset of `{propext, Classical.choic
 #print axioms FormalAtlas.Adversarial.adv_collatz_cycle_bound_needs_nontrivial
 #print axioms FormalAtlas.Adversarial.adv_collatz_odd_step_bound_needs_positivity
 #print axioms FormalAtlas.Adversarial.adv_collatz_odd_step_bound_fails_3nminus1
+#print axioms FormalAtlas.Adversarial.adv_collatz_base3_3o_law_fails_for_3n_minus_1
+#print axioms FormalAtlas.Adversarial.adv_collatz_steiner_no_one_circuit_o_ge_2_at_1

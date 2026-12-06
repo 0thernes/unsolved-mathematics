@@ -6,7 +6,7 @@ module
 # FormalAtlas.Defs — Minimal Trusted Definitions
 
 Pure Lean 4 definitions (no Mathlib dependency) for the eight open-problem
-structural cores formalized in The Unsolved Mathematics Atlas (`v0.10.0`):
+structural cores formalized in The Unsolved Mathematics Atlas (`v0.11.0`):
   1. Collatz Conjecture & 3n-1 Sibling Control
   2. Erdős–Straus Conjecture (4/n = 1/x + 1/y + 1/z)
   3. Lonely Runner Conjecture (exact rational circular distance)
@@ -125,6 +125,29 @@ namespace FormalAtlas
   let c3 := c2 - iter T d r
   let c4 := c3 - (3 : Int) ^ (oddCount T d r) * q
   (acc2, c4)
+
+/-- Structurally recursive fuel-bounded base-3 digit sum helper. -/
+@[expose] public def base3DigitSumAux : Nat → Nat → Nat
+  | 0, _ => 0
+  | fuel + 1, n => if n == 0 then 0 else n % 3 + base3DigitSumAux fuel (n / 3)
+
+/-- Exact base-3 digit sum `s₃(n) = ∑_k (⌊n / 3^k⌋ mod 3)`. -/
+@[expose] public def base3DigitSum (n : Nat) : Nat :=
+  base3DigitSumAux n n
+
+/-- Structurally recursive fuel-bounded sum of base-3 prefix parities `∑_{k ≥ 0} (⌊n / 3^k⌋ mod 2)`. -/
+@[expose] public def base3PrefixParitiesAux : Nat → Nat → Nat
+  | 0, _ => 0
+  | fuel + 1, n => if n == 0 then 0 else n % 2 + base3PrefixParitiesAux fuel (n / 3)
+
+/-- Exact base-3 halving-carry transducer weight `R₃(n) = ∑_{k ≥ 1} (⌊n / 3^k⌋ mod 2)`. -/
+@[expose] public def base3OddPrefixes (n : Nat) : Nat :=
+  base3PrefixParitiesAux n (n / 3)
+
+/-- Sum of a natural observable `g : Nat → Nat` along the first `d` iterates of `f : Int → Int`. -/
+@[expose] public def orbitSumNat (g : Nat → Nat) (f : Int → Int) : Nat → Int → Nat
+  | 0, _ => 0
+  | d + 1, x => g x.toNat + orbitSumNat g f d (f x)
 
 -- ============================================================================
 -- 2. Erdős–Straus Conjecture (exact denominator-cleared form)

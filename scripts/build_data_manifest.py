@@ -73,6 +73,11 @@ TRACKED_FILES = [
     "problems/collatz-conjecture/native/fuzz_collatz_hydra.c",
     "problems/collatz-conjecture/experiments/COLLATZ-ASYMMETRIC-HYDRA-2026-11-27.md",
     "problems/collatz-conjecture/experiments/results/collatz_asymmetric_hydra_20261127.json",
+    "problems/collatz-conjecture/native/collatz_chimera.c",
+    "problems/collatz-conjecture/native/collatz_chimera_oracle.rs",
+    "problems/collatz-conjecture/native/fuzz_collatz_chimera.c",
+    "problems/collatz-conjecture/experiments/COLLATZ-CHIMERA-2026-12-06.md",
+    "problems/collatz-conjecture/experiments/results/collatz_chimera_20261206.json",
 ]
 
 
