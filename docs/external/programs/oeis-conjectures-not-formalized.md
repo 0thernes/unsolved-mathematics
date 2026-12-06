@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/OEIS%20conjectures%20%28not%20formalized%29) · Conjectures stated in the On-Line Encyclopedia of Integer Sequences that are not marked proved or refuted. Often testable by computation first.
 
-Targets 18,417 · open 7,617 · solved by kind (site claim): `open: 2348, known: 4259` · kinds open/known/warmup/unformalized/other = 13783/4302/0/332/0 · snapshot `8dfec189d6b90dfa` (`2026-12-05T07:46:11Z`).
+Targets 18,417 · open 7,586 · solved by kind (site claim): `open: 2713, known: 4370` · kinds open/known/warmup/unformalized/other = 13694/4408/0/315/0 · snapshot `e96e89aec0266290` (`2026-12-06T07:44:32Z`).
 
 Back to [all programs](../PROGRAMS.md).
 

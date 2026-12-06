@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/arXiv%20abstracts%20%28not%20formalized%29) · Open problems stated in research papers and books.
 
-Targets 3,367 · open 2,381 · solved by kind (site claim): `open: 26, known: 400` · kinds open/known/warmup/unformalized/other = 2237/417/0/713/0 · snapshot `8dfec189d6b90dfa` (`2026-12-05T07:46:11Z`).
+Targets 3,367 · open 2,280 · solved by kind (site claim): `open: 28, known: 408` · kinds open/known/warmup/unformalized/other = 2242/418/0/707/0 · snapshot `e96e89aec0266290` (`2026-12-06T07:44:32Z`).
 
 Back to [all programs](../PROGRAMS.md).
 

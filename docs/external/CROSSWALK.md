@@ -12,7 +12,7 @@
 > never misread as solved open conjectures. This Atlas has **not** verified external claims, and nothing in this mirror
 > modifies `data/problems.yaml`. Not affiliated with Left to Solve.
 
-Snapshot `8dfec189d6b90dfa` (last content change `2026-12-05T07:46:11Z`). 110/120 Atlas problems matched (102 with a primary statement, 186 item links); 8 carry review signals.
+Snapshot `e96e89aec0266290` (last content change `2026-12-06T07:44:32Z`). 110/120 Atlas problems matched (102 with a primary statement, 186 item links); 10 carry review signals.
 
 **Matching rule.** Across the 22 formal/curated programs (excluding raw Q&A/comment streams), an external item matches an Atlas problem when the NFKD-folded, lower-cased, punctuation-free item base title (text before ' — ') equals the Atlas title, optionally after stripping trailing generic words (conjecture/problem/hypothesis/theorem/question); data/external/crosswalk-overrides.yaml adds reviewed ids (optionally fixing their relation) or removes false positives. Default relation=primary iff the id has no '.variants.' segment and the title has no ' — ' suffix; 'related' links never raise status signals.
 
@@ -20,8 +20,12 @@ Snapshot `8dfec189d6b90dfa` (last content change `2026-12-05T07:46:11Z`). 110/12
 
 - **Crouzeix's Conjecture** (`crouzeix-conjecture`, Atlas status `active-progress`)
   - wpc-crouzeix-conjecture: formal-conjectures lists the primary statement as `known` while the Atlas status is `active-progress`
+- **The Unique Games Conjecture** (`unique-games-conjecture`, Atlas status `active-progress`)
+  - wp-unique-games-conjecture: formal-conjectures lists the primary statement as `known` while the Atlas status is `active-progress`
 - **The Sunflower Conjecture** (`sunflower-conjecture`, Atlas status `active-progress`)
   - wp-sunflower-conjecture: formal-conjectures lists the primary statement as `known` while the Atlas status is `active-progress`
+- **The Falconer Distance Conjecture** (`falconer-distance-conjecture`, Atlas status `active-progress`)
+  - wp-falconer-s-conjecture: formal-conjectures lists the primary statement as `known` while the Atlas status is `active-progress`
 - **The Eilenberg–Ganea Conjecture** (`eilenberg-ganea-conjecture`, Atlas status `open`)
   - wp-eilenberg-ganea-conjecture: formal-conjectures lists the primary statement as `known` while the Atlas status is `open`
 - **Seymour's Second Neighborhood Conjecture** (`seymour-second-neighborhood-conjecture`, Atlas status `open`)
@@ -86,7 +90,7 @@ Snapshot `8dfec189d6b90dfa` (last content change `2026-12-05T07:46:11Z`). 110/12
 | [The Inverse Galois Problem](../../problems/inverse-galois-problem/README.md) | `active-progress` | `InverseGalois.inverse_galois_problem` · primary · open · [Wikipedia](programs/wikipedia.md)<br>`InverseGalois.inverse_galois_problem.variants.abelian` · variant · known · site-solved flag · [Wikipedia](programs/wikipedia.md)<br>`InverseGalois.inverse_galois_problem.variants.complex_function_field` · variant · known · site-solved flag · [Wikipedia](programs/wikipedia.md)<br>`InverseGalois.inverse_galois_problem.variants.complex_rational_functions` · variant · known · site-solved flag · [Wikipedia](programs/wikipedia.md)<br>`InverseGalois.inverse_galois_problem.variants.cyclic` · variant · known · site-solved flag · [Wikipedia](programs/wikipedia.md) |
 | [The Novikov Conjecture](../../problems/novikov-conjecture/README.md) | `active-progress` | `wp-novikov-conjecture` · primary · open · [Wikipedia list (not formalized)](programs/wikipedia-list-not-formalized.md) |
 | [The Baum–Connes Conjecture](../../problems/baum-connes-conjecture/README.md) | `active-progress` | `wp-baum-connes-conjecture` · primary · unformalized · [Wikipedia list (not formalized)](programs/wikipedia-list-not-formalized.md) |
-| [The Unique Games Conjecture](../../problems/unique-games-conjecture/README.md) | `active-progress` | `wp-unique-games-conjecture` · primary · open · [Wikipedia list (not formalized)](programs/wikipedia-list-not-formalized.md) |
+| [The Unique Games Conjecture](../../problems/unique-games-conjecture/README.md) | `active-progress` | `wp-unique-games-conjecture` · primary · known · [Wikipedia list (not formalized)](programs/wikipedia-list-not-formalized.md) |
 | [The Whitehead Asphericity Conjecture](../../problems/whitehead-asphericity-conjecture/README.md) | `open` | `wp-whitehead-conjecture` · primary · open · [Wikipedia list (not formalized)](programs/wikipedia-list-not-formalized.md) |
 | [The Hilbert–Smith Conjecture](../../problems/hilbert-smith-conjecture/README.md) | `active-progress` | `Hilbert5.hilbert_smith_conjecture` · primary · open · [Hilbert's Problems](programs/hilbert-s-problems.md) |
 | [The Sunflower Conjecture](../../problems/sunflower-conjecture/README.md) | `active-progress` | `Erdos20.erdos_20` · primary · open · [Erdős Problems](programs/erdos-problems.md)<br>`wp-sunflower-conjecture` · primary · known · [Wikipedia list (not formalized)](programs/wikipedia-list-not-formalized.md) |
@@ -96,7 +100,7 @@ Snapshot `8dfec189d6b90dfa` (last content change `2026-12-05T07:46:11Z`). 110/12
 | [The Caccetta–Häggkvist Conjecture](../../problems/caccetta-haggkvist-conjecture/README.md) | `open` | `opg-caccetta-haggkvist-conjecture` · primary · open · [Open Problem Garden](programs/open-problem-garden.md) |
 | [The Moving Sofa Problem](../../problems/moving-sofa-problem/README.md) | `active-progress` | `MovingSofa.romiksSofa_area_le_ambidextrousSofaConstant` · variant · known · site-solved flag · [Wikipedia](programs/wikipedia.md) |
 | [The Erdős Unit Distance Problem (Disproved 2026)](../../problems/unit-distance-problem/README.md) | `recently-resolved` | `Erdos90.erdos_90` · primary · known · site-solved flag · [Erdős Problems](programs/erdos-problems.md)<br>`Erdos90.erdos_90.variants.sawin_explicit` · variant · known · site-solved flag · [Erdős Problems](programs/erdos-problems.md)<br>`Erdos90.sawin_lattice_reduction` · related · known · site-solved flag · [Erdős Problems](programs/erdos-problems.md) |
-| [The Falconer Distance Conjecture](../../problems/falconer-distance-conjecture/README.md) | `active-progress` | `wp-falconer-s-conjecture` · primary · open · [Wikipedia list (not formalized)](programs/wikipedia-list-not-formalized.md) |
+| [The Falconer Distance Conjecture](../../problems/falconer-distance-conjecture/README.md) | `active-progress` | `wp-falconer-s-conjecture` · primary · known · [Wikipedia list (not formalized)](programs/wikipedia-list-not-formalized.md) |
 | [Artin's Primitive Root Conjecture](../../problems/artin-primitive-root-conjecture/README.md) | `active-progress` | `ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.i` · primary · open · [Wikipedia](programs/wikipedia.md)<br>`ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.ii` · variant · open · [Wikipedia](programs/wikipedia.md)<br>`ArtinPrimitiveRootsConjecture.conditional_artin_primitive_roots.parts.i` · related · known · site-solved flag · [Wikipedia](programs/wikipedia.md) |
 | [Lehmer's Mahler Measure Conjecture](../../problems/lehmer-mahler-measure-conjecture/README.md) | `open` | `LehmerMahlerMeasureProblem.lehmer_mahler_measure_problem` · primary · open · [Wikipedia](programs/wikipedia.md)<br>`LehmerMahlerMeasureProblem.lehmer_mahler_measure_problem.variants.best` · variant · open · [Wikipedia](programs/wikipedia.md)<br>`LehmerMahlerMeasureProblem.lehmer_mahler_measure_problem.variants.not_reciprocal` · variant · known · site-solved flag · [Wikipedia](programs/wikipedia.md)<br>`LehmerMahlerMeasureProblem.lehmer_mahler_measure_problem.variants.odd` · variant · known · site-solved flag · [Wikipedia](programs/wikipedia.md) |
 | [The Four Exponentials Conjecture](../../problems/four-exponentials-conjecture/README.md) | `open` | `Exponentials.four_exponentials_conjecture` · primary · open · [Wikipedia](programs/wikipedia.md) |

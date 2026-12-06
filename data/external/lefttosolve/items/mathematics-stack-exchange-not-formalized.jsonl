@@ -88,7 +88,7 @@
 {"fields": ["Number Theory"], "id": "mse-2270159", "kind": "known", "prize": null, "solved": true, "title": "Set conjectures concerning the asymptotic behaviour of erratic arithmetic functions, related to the Möbius function and the Liouville function"}
 {"fields": ["Number Theory"], "id": "mse-2271294", "kind": "known", "prize": null, "solved": false, "title": "Is the Traveling Salesman Problem with Precedence Constraints NP-hard?"}
 {"fields": ["Number Theory"], "id": "mse-2279379", "kind": "unformalized", "prize": null, "solved": false, "title": "What is the latest verified research on the 3x+1 Problem?"}
-{"fields": ["Game Theory & Economics"], "id": "mse-2280024", "kind": "unformalized", "prize": null, "solved": false, "title": "Is there a known optimal strategy for Go Fish?"}
+{"fields": ["Game Theory & Economics"], "id": "mse-2280024", "kind": "open", "prize": null, "solved": false, "title": "Is there a known optimal strategy for Go Fish?"}
 {"fields": ["Logic & Foundations", "Number Theory"], "id": "mse-2285471", "kind": "open", "prize": null, "solved": false, "title": "Does Chaitin's constant have infinitely many prime prefixes?"}
 {"fields": ["Number Theory"], "id": "mse-229733", "kind": "unformalized", "prize": null, "solved": false, "title": "Which side has winning strategy in Go?"}
 {"fields": ["Algebraic Geometry"], "id": "mse-2302051", "kind": "unformalized", "prize": null, "solved": false, "title": "The Classifying Topos of Local Rings and Algebraic Geometry"}

@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Wikipedia%20list%20%28not%20formalized%29) · Wikipedia's list of unsolved problems and list of conjectures: everything not yet stated in Lean. Step one is a faithful statement.
 
-Targets 323 · open 292 · solved by kind (site claim): `known: 22` · kinds open/known/warmup/unformalized/other = 275/30/0/18/0 · snapshot `8dfec189d6b90dfa` (`2026-12-05T07:46:11Z`).
+Targets 323 · open 291 · solved by kind (site claim): `known: 22` · kinds open/known/warmup/unformalized/other = 274/32/0/17/0 · snapshot `e96e89aec0266290` (`2026-12-06T07:44:32Z`).
 
 Back to [all programs](../PROGRAMS.md).
 
@@ -70,7 +70,7 @@ Back to [all programs](../PROGRAMS.md).
 | 48 | [`wp-bombieri-lang-conjecture`](https://lefttosolve.com/p/wp-bombieri-lang-conjecture) | Bombieri–Lang conjecture | open | Number Theory |  |  |
 | 49 | [`wp-borel-conjecture`](https://lefttosolve.com/p/wp-borel-conjecture) | Borel conjecture | open | General Topology |  |  |
 | 50 | [`wp-borromean-rings`](https://lefttosolve.com/p/wp-borromean-rings) | Borromean rings | open | Geometry |  |  |
-| 51 | [`wp-bost-conjecture`](https://lefttosolve.com/p/wp-bost-conjecture) | Bost conjecture | unformalized | General Algebra |  |  |
+| 51 | [`wp-bost-conjecture`](https://lefttosolve.com/p/wp-bost-conjecture) | Bost conjecture | open | General Algebra |  |  |
 | 52 | [`wp-brouwer-s-conjecture`](https://lefttosolve.com/p/wp-brouwer-s-conjecture) | Brouwer's conjecture | open | Combinatorics |  |  |
 | 53 | [`wp-brumer-stark-conjecture`](https://lefttosolve.com/p/wp-brumer-stark-conjecture) | Brumer–Stark conjecture | open | Number Theory |  |  |
 | 54 | [`wp-can-a-discrete-logarithm-be-computed-in-polynomial-time`](https://lefttosolve.com/p/wp-can-a-discrete-logarithm-be-computed-in-polynomial-time) | Can a discrete logarithm be computed in polynomial time? | open | Number Theory |  |  |
@@ -134,7 +134,7 @@ Back to [all programs](../PROGRAMS.md).
 | 112 | [`wp-every-bridgeless-graph-has-a-nowhere-zero-5-flow`](https://lefttosolve.com/p/wp-every-bridgeless-graph-has-a-nowhere-zero-5-flow) | Every bridgeless graph has a nowhere-zero 5-flow | open | Combinatorics |  |  |
 | 113 | [`wp-existence-of-perfect-cuboids-and-associated-cuboid-conjectures`](https://lefttosolve.com/p/wp-existence-of-perfect-cuboids-and-associated-cuboid-conjectures) | Existence of a perfect cuboid | open | General Algebra |  |  |
 | 114 | [`wp-exponent-pair-conjecture`](https://lefttosolve.com/p/wp-exponent-pair-conjecture) | Exponent pair conjecture | open | Number Theory |  |  |
-| 115 | [`wp-falconer-s-conjecture`](https://lefttosolve.com/p/wp-falconer-s-conjecture) | Falconer's conjecture | open | Geometry |  |  |
+| 115 | [`wp-falconer-s-conjecture`](https://lefttosolve.com/p/wp-falconer-s-conjecture) | Falconer's conjecture | known | Geometry |  |  |
 | 116 | [`wp-farrell-jones-conjecture-on-whether-certain-assembly-maps-are-isomorphisms`](https://lefttosolve.com/p/wp-farrell-jones-conjecture-on-whether-certain-assembly-maps-are-isomorphisms) | Farrell–Jones conjecture on whether certain assembly maps are isomorphisms. | open | General Algebra |  |  |
 | 117 | [`wp-fatou-conjecture`](https://lefttosolve.com/p/wp-fatou-conjecture) | Fatou conjecture | open | Dynamical Systems |  |  |
 | 118 | [`wp-feit-thompson-conjecture`](https://lefttosolve.com/p/wp-feit-thompson-conjecture) | Feit–Thompson conjecture | open | Number Theory |  |  |
@@ -307,7 +307,7 @@ Back to [all programs](../PROGRAMS.md).
 | 285 | [`wp-ulam-s-packing-conjecture-about-the-identity-of-the-worst-packing-convex-solid`](https://lefttosolve.com/p/wp-ulam-s-packing-conjecture-about-the-identity-of-the-worst-packing-convex-solid) | Ulam's packing conjecture about the identity of the worst-packing convex solid | open | Convex & Discrete Geometry |  |  |
 | 286 | [`wp-unfriendly-partition-conjecture`](https://lefttosolve.com/p/wp-unfriendly-partition-conjecture) | Unfriendly partition conjecture | open | Combinatorics |  |  |
 | 287 | [`wp-uniform-boundedness-conjecture-for-rational-points`](https://lefttosolve.com/p/wp-uniform-boundedness-conjecture-for-rational-points) | Uniform boundedness conjecture for rational points | open | General Algebra |  |  |
-| 288 | [`wp-unique-games-conjecture`](https://lefttosolve.com/p/wp-unique-games-conjecture) | Unique games conjecture | open | Computational Complexity |  |  |
+| 288 | [`wp-unique-games-conjecture`](https://lefttosolve.com/p/wp-unique-games-conjecture) | Unique games conjecture | known | Computational Complexity |  |  |
 | 289 | [`wp-uniqueness-conjecture-for-markov-numbers`](https://lefttosolve.com/p/wp-uniqueness-conjecture-for-markov-numbers) | Uniqueness conjecture for Markov numbers | open | Number Theory |  |  |
 | 290 | [`wp-universal-point-sets-of-subquadratic-size-for-planar-graphs`](https://lefttosolve.com/p/wp-universal-point-sets-of-subquadratic-size-for-planar-graphs) | Universal point sets of subquadratic size for planar graphs | open | Combinatorics |  |  |
 | 291 | [`wp-unknotting-problem`](https://lefttosolve.com/p/wp-unknotting-problem) | Unknotting problem | open | General Topology |  |  |

@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Erd%C5%91s%20Problems) · Paul Erdős's problems, many with cash prizes, as catalogued on erdosproblems.com by Thomas Bloom.
 
-Targets 2,068 · open 712 · solved by kind (site claim): `open: 11, known: 1246, warmup: 14` · kinds open/known/warmup/unformalized/other = 729/1325/14/0/0 · snapshot `8dfec189d6b90dfa` (`2026-12-05T07:46:11Z`).
+Targets 2,068 · open 712 · solved by kind (site claim): `open: 11, known: 1247, warmup: 14` · kinds open/known/warmup/unformalized/other = 729/1325/14/0/0 · snapshot `e96e89aec0266290` (`2026-12-06T07:44:32Z`).
 
 Back to [all programs](../PROGRAMS.md).
 
@@ -1914,7 +1914,7 @@ Back to [all programs](../PROGRAMS.md).
 | 1892 | [`Erdos918.erdos_918.variants.all_subgraphs.parts.i`](https://lefttosolve.com/p/Erdos918.erdos_918.variants.all_subgraphs.parts.i) | Erdős Problem 918 — i | open | Combinatorics |  |  |
 | 1893 | [`Erdos918.erdos_918.variants.all_subgraphs.parts.ii`](https://lefttosolve.com/p/Erdos918.erdos_918.variants.all_subgraphs.parts.ii) | Erdős Problem 918 — ii | open | Combinatorics |  |  |
 | 1894 | [`Erdos92.erdos_92.variants.strong`](https://lefttosolve.com/p/Erdos92.erdos_92.variants.strong) | Erdős Problem 92 — strong | known | Convex & Discrete Geometry | $500 | yes |
-| 1895 | [`Erdos92.erdos_92.variants.weak`](https://lefttosolve.com/p/Erdos92.erdos_92.variants.weak) | Erdős Problem 92 — weak | known | Convex & Discrete Geometry | $500 |  |
+| 1895 | [`Erdos92.erdos_92.variants.weak`](https://lefttosolve.com/p/Erdos92.erdos_92.variants.weak) | Erdős Problem 92 — weak | known | Convex & Discrete Geometry | $500 | yes |
 | 1896 | [`Erdos920.erdos_920.variants.k_eq_3`](https://lefttosolve.com/p/Erdos920.erdos_920.variants.k_eq_3) | Erdős Problem 920 — k eq 3 | known | Combinatorics |  | yes |
 | 1897 | [`Erdos920.erdos_920.variants.lower_bound_k_eq_4`](https://lefttosolve.com/p/Erdos920.erdos_920.variants.lower_bound_k_eq_4) | Erdős Problem 920 — lower bound k eq 4 | known | Combinatorics |  | yes |
 | 1898 | [`Erdos920.erdos_920.variants.lower_bound_k_ge_5`](https://lefttosolve.com/p/Erdos920.erdos_920.variants.lower_bound_k_ge_5) | Erdős Problem 920 — lower bound k ge 5 | known | Combinatorics |  | yes |

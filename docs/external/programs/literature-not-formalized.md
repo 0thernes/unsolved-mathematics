@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Literature%20%28not%20formalized%29) · Open problems stated in research papers and books.
 
-Targets 14 · open 14 · solved by kind (site claim): `0` · kinds open/known/warmup/unformalized/other = 11/0/0/3/0 · snapshot `8dfec189d6b90dfa` (`2026-12-05T07:46:11Z`).
+Targets 14 · open 14 · solved by kind (site claim): `0` · kinds open/known/warmup/unformalized/other = 12/0/0/2/0 · snapshot `e96e89aec0266290` (`2026-12-06T07:44:32Z`).
 
 Back to [all programs](../PROGRAMS.md).
 
@@ -24,7 +24,7 @@ Back to [all programs](../PROGRAMS.md).
 | 2 | [`bondy-small-cycle-double-cover`](https://lefttosolve.com/p/bondy-small-cycle-double-cover) | Bondy's small cycle double cover conjecture | open | Combinatorics |  |  |
 | 3 | [`flatness-constant-dimension-three`](https://lefttosolve.com/p/flatness-constant-dimension-three) | Flatness constant in dimension 3: is every hollow convex body of lattice width at most 2 + √2? | open | Convex Geometry, Geometry of Numbers |  |  |
 | 4 | [`graham-haggkvist-conjecture`](https://lefttosolve.com/p/graham-haggkvist-conjecture) | Graham–Häggkvist conjecture: 2m-regular graphs decompose into copies of any tree with m edges | unformalized | Combinatorics |  |  |
-| 5 | [`hartsfield-ringel-antimagic-conjecture`](https://lefttosolve.com/p/hartsfield-ringel-antimagic-conjecture) | Hartsfield–Ringel antimagic graph conjecture | unformalized | Combinatorics |  |  |
+| 5 | [`hartsfield-ringel-antimagic-conjecture`](https://lefttosolve.com/p/hartsfield-ringel-antimagic-conjecture) | Hartsfield–Ringel antimagic graph conjecture | open | Combinatorics |  |  |
 | 6 | [`higman-porc-conjecture`](https://lefttosolve.com/p/higman-porc-conjecture) | Higman's PORC conjecture on the number of groups of order pⁿ | open | Group Theory |  |  |
 | 7 | [`hippchen-longest-paths-conjecture`](https://lefttosolve.com/p/hippchen-longest-paths-conjecture) | Hippchen's conjecture: two longest paths in a k-connected graph share k vertices | open | Combinatorics |  |  |
 | 8 | [`isometric-immersion-hyperbolic-plane-r4`](https://lefttosolve.com/p/isometric-immersion-hyperbolic-plane-r4) | Isometric immersion of the hyperbolic plane into R⁴ | open | Differential Geometry |  |  |

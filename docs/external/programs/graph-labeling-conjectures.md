@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Graph%20labeling%20conjectures) · Open problems stated in research papers and books.
 
-Targets 1 · open 1 · solved by kind (site claim): `0` · kinds open/known/warmup/unformalized/other = 1/0/0/0/0 · snapshot `8dfec189d6b90dfa` (`2026-12-05T07:46:11Z`).
+Targets 1 · open 1 · solved by kind (site claim): `0` · kinds open/known/warmup/unformalized/other = 1/0/0/0/0 · snapshot `e96e89aec0266290` (`2026-12-06T07:44:32Z`).
 
 Back to [all programs](../PROGRAMS.md).
 

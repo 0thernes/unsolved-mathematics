@@ -2,7 +2,7 @@
 {"fields": ["Combinatorics"], "id": "bondy-small-cycle-double-cover", "kind": "open", "prize": null, "solved": false, "title": "Bondy's small cycle double cover conjecture"}
 {"fields": ["Convex Geometry", "Geometry of Numbers"], "id": "flatness-constant-dimension-three", "kind": "open", "prize": null, "solved": false, "title": "Flatness constant in dimension 3: is every hollow convex body of lattice width at most 2 + √2?"}
 {"fields": ["Combinatorics"], "id": "graham-haggkvist-conjecture", "kind": "unformalized", "prize": null, "solved": false, "title": "Graham–Häggkvist conjecture: 2m-regular graphs decompose into copies of any tree with m edges"}
-{"fields": ["Combinatorics"], "id": "hartsfield-ringel-antimagic-conjecture", "kind": "unformalized", "prize": null, "solved": false, "title": "Hartsfield–Ringel antimagic graph conjecture"}
+{"fields": ["Combinatorics"], "id": "hartsfield-ringel-antimagic-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Hartsfield–Ringel antimagic graph conjecture"}
 {"fields": ["Group Theory"], "id": "higman-porc-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Higman's PORC conjecture on the number of groups of order pⁿ"}
 {"fields": ["Combinatorics"], "id": "hippchen-longest-paths-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Hippchen's conjecture: two longest paths in a k-connected graph share k vertices"}
 {"fields": ["Differential Geometry"], "id": "isometric-immersion-hyperbolic-plane-r4", "kind": "open", "prize": null, "solved": false, "title": "Isometric immersion of the hyperbolic plane into R⁴"}

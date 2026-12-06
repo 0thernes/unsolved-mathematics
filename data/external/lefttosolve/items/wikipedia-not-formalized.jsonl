@@ -9,7 +9,7 @@
 {"fields": ["Computational Complexity"], "id": "wpc-evasiveness-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Evasiveness (Aanderaa–Karp–Rosenberg) conjecture"}
 {"fields": ["Logic & Foundations"], "id": "wpc-exponential-closedness", "kind": "open", "prize": null, "solved": false, "title": "Zilber's exponential-algebraic closedness conjecture"}
 {"fields": ["Computational Complexity"], "id": "wpc-factoring-in-p", "kind": "open", "prize": null, "solved": false, "title": "Can integers be factored in polynomial time on a classical computer?"}
-{"fields": ["Differential Geometry"], "id": "wpc-final-state-conjecture", "kind": "unformalized", "prize": null, "solved": false, "title": "Final state conjecture for black holes"}
+{"fields": ["Differential Geometry"], "id": "wpc-final-state-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Final state conjecture for black holes"}
 {"fields": ["Number Theory"], "id": "wpc-four-prime-squares", "kind": "open", "prize": null, "solved": false, "title": "Sums of four squares of primes (Waring–Goldbach)"}
 {"fields": ["Combinatorics"], "id": "wpc-frame-stewart-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Frame–Stewart conjecture for five or more pegs"}
 {"fields": ["Number Theory"], "id": "wpc-generalized-ramanujan", "kind": "open", "prize": null, "solved": false, "title": "Generalized Ramanujan conjecture for GL(n)"}

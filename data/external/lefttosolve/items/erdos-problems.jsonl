@@ -1892,7 +1892,7 @@
 {"fields": ["Combinatorics"], "id": "Erdos918.erdos_918.variants.all_subgraphs.parts.i", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 918 — i"}
 {"fields": ["Combinatorics"], "id": "Erdos918.erdos_918.variants.all_subgraphs.parts.ii", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 918 — ii"}
 {"fields": ["Convex & Discrete Geometry"], "id": "Erdos92.erdos_92.variants.strong", "kind": "known", "prize": "$500", "solved": true, "title": "Erdős Problem 92 — strong"}
-{"fields": ["Convex & Discrete Geometry"], "id": "Erdos92.erdos_92.variants.weak", "kind": "known", "prize": "$500", "solved": false, "title": "Erdős Problem 92 — weak"}
+{"fields": ["Convex & Discrete Geometry"], "id": "Erdos92.erdos_92.variants.weak", "kind": "known", "prize": "$500", "solved": true, "title": "Erdős Problem 92 — weak"}
 {"fields": ["Combinatorics"], "id": "Erdos920.erdos_920.variants.k_eq_3", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 920 — k eq 3"}
 {"fields": ["Combinatorics"], "id": "Erdos920.erdos_920.variants.lower_bound_k_eq_4", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 920 — lower bound k eq 4"}
 {"fields": ["Combinatorics"], "id": "Erdos920.erdos_920.variants.lower_bound_k_ge_5", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 920 — lower bound k ge 5"}

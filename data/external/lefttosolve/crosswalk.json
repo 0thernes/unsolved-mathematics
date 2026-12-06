@@ -1,13 +1,13 @@
 {
   "schema_version": 2,
-  "snapshot_content_sha256": "8dfec189d6b90dfae4eec5743a4e63963c803c414157971f3c102f84e1a73c3a",
+  "snapshot_content_sha256": "e96e89aec0266290928818bc558398106a5a730f082e513d38554424918a7fab",
   "rule": "Across the 22 formal/curated programs (excluding raw Q&A/comment streams), an external item matches an Atlas problem when the NFKD-folded, lower-cased, punctuation-free item base title (text before ' — ') equals the Atlas title, optionally after stripping trailing generic words (conjecture/problem/hypothesis/theorem/question); data/external/crosswalk-overrides.yaml adds reviewed ids (optionally fixing their relation) or removes false positives. Default relation=primary iff the id has no '.variants.' segment and the title has no ' — ' suffix; 'related' links never raise status signals.",
   "summary": {
     "atlas_problems": 120,
     "problems_with_matches": 110,
     "problems_with_primary_match": 102,
     "total_matches": 186,
-    "problems_with_signals": 8
+    "problems_with_signals": 10
   },
   "problems": [
     {
@@ -1167,13 +1167,15 @@
           "program": "Wikipedia list (not formalized)",
           "program_slug": "wikipedia-list-not-formalized",
           "title": "Unique games conjecture",
-          "kind": "open",
+          "kind": "known",
           "site_solved_flag": false,
           "relation": "primary",
           "via": "normalized-title"
         }
       ],
-      "signals": []
+      "signals": [
+        "wp-unique-games-conjecture: formal-conjectures lists the primary statement as `known` while the Atlas status is `active-progress`"
+      ]
     },
     {
       "slug": "whitehead-asphericity-conjecture",
@@ -1379,13 +1381,15 @@
           "program": "Wikipedia list (not formalized)",
           "program_slug": "wikipedia-list-not-formalized",
           "title": "Falconer's conjecture",
-          "kind": "open",
+          "kind": "known",
           "site_solved_flag": false,
           "relation": "primary",
           "via": "curated-override"
         }
       ],
-      "signals": []
+      "signals": [
+        "wp-falconer-s-conjecture: formal-conjectures lists the primary statement as `known` while the Atlas status is `active-progress`"
+      ]
     },
     {
       "slug": "artin-primitive-root-conjecture",

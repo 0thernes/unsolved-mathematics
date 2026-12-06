@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Mathematics%20Stack%20Exchange%20%28not%20formalized%29) · Open questions from Mathematics Stack Exchange, still without an accepted answer.
 
-Targets 392 · open 272 · solved by kind (site claim): `open: 18, known: 78` · kinds open/known/warmup/unformalized/other = 251/86/0/55/0 · snapshot `8dfec189d6b90dfa` (`2026-12-05T07:46:11Z`).
+Targets 392 · open 269 · solved by kind (site claim): `open: 18, known: 78` · kinds open/known/warmup/unformalized/other = 252/86/0/54/0 · snapshot `e96e89aec0266290` (`2026-12-06T07:44:32Z`).
 
 Back to [all programs](../PROGRAMS.md).
 
@@ -110,7 +110,7 @@ Back to [all programs](../PROGRAMS.md).
 | 88 | [`mse-2270159`](https://lefttosolve.com/p/mse-2270159) | Set conjectures concerning the asymptotic behaviour of erratic arithmetic functions, related to the Möbius function and the Liouville function | known | Number Theory |  | yes |
 | 89 | [`mse-2271294`](https://lefttosolve.com/p/mse-2271294) | Is the Traveling Salesman Problem with Precedence Constraints NP-hard? | known | Number Theory |  |  |
 | 90 | [`mse-2279379`](https://lefttosolve.com/p/mse-2279379) | What is the latest verified research on the 3x+1 Problem? | unformalized | Number Theory |  |  |
-| 91 | [`mse-2280024`](https://lefttosolve.com/p/mse-2280024) | Is there a known optimal strategy for Go Fish? | unformalized | Game Theory & Economics |  |  |
+| 91 | [`mse-2280024`](https://lefttosolve.com/p/mse-2280024) | Is there a known optimal strategy for Go Fish? | open | Game Theory & Economics |  |  |
 | 92 | [`mse-2285471`](https://lefttosolve.com/p/mse-2285471) | Does Chaitin's constant have infinitely many prime prefixes? | open | Logic & Foundations, Number Theory |  |  |
 | 93 | [`mse-229733`](https://lefttosolve.com/p/mse-229733) | Which side has winning strategy in Go? | unformalized | Number Theory |  |  |
 | 94 | [`mse-2302051`](https://lefttosolve.com/p/mse-2302051) | The Classifying Topos of Local Rings and Algebraic Geometry | unformalized | Algebraic Geometry |  |  |

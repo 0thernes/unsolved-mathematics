@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Wikipedia%20%28not%20formalized%29) · Open problems stated in research papers and books.
 
-Targets 60 · open 49 · solved by kind (site claim): `known: 7` · kinds open/known/warmup/unformalized/other = 42/9/0/9/0 · snapshot `8dfec189d6b90dfa` (`2026-12-05T07:46:11Z`).
+Targets 60 · open 49 · solved by kind (site claim): `known: 7` · kinds open/known/warmup/unformalized/other = 43/9/0/8/0 · snapshot `e96e89aec0266290` (`2026-12-06T07:44:32Z`).
 
 Back to [all programs](../PROGRAMS.md).
 
@@ -31,7 +31,7 @@ Back to [all programs](../PROGRAMS.md).
 | 9 | [`wpc-evasiveness-conjecture`](https://lefttosolve.com/p/wpc-evasiveness-conjecture) | Evasiveness (Aanderaa–Karp–Rosenberg) conjecture | open | Computational Complexity |  |  |
 | 10 | [`wpc-exponential-closedness`](https://lefttosolve.com/p/wpc-exponential-closedness) | Zilber's exponential-algebraic closedness conjecture | open | Logic & Foundations |  |  |
 | 11 | [`wpc-factoring-in-p`](https://lefttosolve.com/p/wpc-factoring-in-p) | Can integers be factored in polynomial time on a classical computer? | open | Computational Complexity |  |  |
-| 12 | [`wpc-final-state-conjecture`](https://lefttosolve.com/p/wpc-final-state-conjecture) | Final state conjecture for black holes | unformalized | Differential Geometry |  |  |
+| 12 | [`wpc-final-state-conjecture`](https://lefttosolve.com/p/wpc-final-state-conjecture) | Final state conjecture for black holes | open | Differential Geometry |  |  |
 | 13 | [`wpc-four-prime-squares`](https://lefttosolve.com/p/wpc-four-prime-squares) | Sums of four squares of primes (Waring–Goldbach) | open | Number Theory |  |  |
 | 14 | [`wpc-frame-stewart-conjecture`](https://lefttosolve.com/p/wpc-frame-stewart-conjecture) | Frame–Stewart conjecture for five or more pegs | open | Combinatorics |  |  |
 | 15 | [`wpc-generalized-ramanujan`](https://lefttosolve.com/p/wpc-generalized-ramanujan) | Generalized Ramanujan conjecture for GL(n) | open | Number Theory |  |  |
