@@ -749,7 +749,7 @@ static vec5_result_t run_vector5_countermodels(void) {
 }
 
 int main(int argc, char **argv) {
-    bool self_test = (argc > 1 && strcmp(argv[1], "self-test") == 0);
+    bool self_test = (argc > 1 && (strcmp(argv[1], "self-test") == 0 || strcmp(argv[1], "--self-test") == 0));
     double t_start = wall_seconds();
 
     vec1_result_t v1 = run_vector1_brackets();
