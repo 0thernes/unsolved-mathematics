@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Open%20problems%20in%20information%20theory%20%28gokhanmergen%29) · Open problems stated in research papers and books.
 
-Targets 6 · open 4 · solved by kind (site claim): `known: 1` · kinds open/known/warmup/unformalized/other = 5/1/0/0/0 · snapshot `e96e89aec0266290` (`2026-12-06T07:44:32Z`).
+Targets 6 · open 4 · solved by kind (site claim): `known: 1` · kinds open/known/warmup/unformalized/other = 5/1/0/0/0 · snapshot `8eee89f227ce8721` (`2026-12-07T07:46:36Z`).
 
 Back to [all programs](../PROGRAMS.md).
 

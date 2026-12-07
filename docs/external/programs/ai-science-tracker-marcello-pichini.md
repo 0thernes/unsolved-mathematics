@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/AI%20Science%20Tracker%20%28Marcello%20Pichini%29) · Open problems stated in research papers and books.
 
-Targets 23 · open 19 · solved by kind (site claim): `known: 1` · kinds open/known/warmup/unformalized/other = 22/1/0/0/0 · snapshot `e96e89aec0266290` (`2026-12-06T07:44:32Z`).
+Targets 23 · open 19 · solved by kind (site claim): `known: 1` · kinds open/known/warmup/unformalized/other = 22/1/0/0/0 · snapshot `8eee89f227ce8721` (`2026-12-07T07:46:36Z`).
 
 Back to [all programs](../PROGRAMS.md).
 

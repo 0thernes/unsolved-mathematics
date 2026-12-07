@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Erd%C5%91s%20Problems) · Paul Erdős's problems, many with cash prizes, as catalogued on erdosproblems.com by Thomas Bloom.
 
-Targets 2,068 · open 712 · solved by kind (site claim): `open: 11, known: 1247, warmup: 14` · kinds open/known/warmup/unformalized/other = 729/1325/14/0/0 · snapshot `e96e89aec0266290` (`2026-12-06T07:44:32Z`).
+Targets 2,068 · open 710 · solved by kind (site claim): `open: 11, known: 1248, warmup: 14` · kinds open/known/warmup/unformalized/other = 729/1325/14/0/0 · snapshot `8eee89f227ce8721` (`2026-12-07T07:46:36Z`).
 
 Back to [all programs](../PROGRAMS.md).
 
@@ -1065,7 +1065,7 @@ Back to [all programs](../PROGRAMS.md).
 | 1043 | [`Erdos456.erdos_456.parts.i`](https://lefttosolve.com/p/Erdos456.erdos_456.parts.i) | Erdős Problem 456 — i | open | Number Theory |  |  |
 | 1044 | [`Erdos456.erdos_456.parts.ii`](https://lefttosolve.com/p/Erdos456.erdos_456.parts.ii) | Erdős Problem 456 — ii | open | Number Theory |  |  |
 | 1045 | [`Erdos456.erdos_456.parts.iii`](https://lefttosolve.com/p/Erdos456.erdos_456.parts.iii) | Erdős Problem 456 — iii | open | Number Theory |  |  |
-| 1046 | [`Erdos456.erdos_456.variants.linniks_theorem`](https://lefttosolve.com/p/Erdos456.erdos_456.variants.linniks_theorem) | Erdős Problem 456 — linniks theorem | known | Number Theory |  |  |
+| 1046 | [`Erdos456.erdos_456.variants.linniks_theorem`](https://lefttosolve.com/p/Erdos456.erdos_456.variants.linniks_theorem) | Erdős Problem 456 — linniks theorem | known | Number Theory |  | yes |
 | 1047 | [`Erdos456.erdos_456.variants.m_div_n`](https://lefttosolve.com/p/Erdos456.erdos_456.variants.m_div_n) | Erdős Problem 456 — m div n | known | Number Theory |  | yes |
 | 1048 | [`Erdos457.erdos_457.variants.one_sub`](https://lefttosolve.com/p/Erdos457.erdos_457.variants.one_sub) | Erdős Problem 457 — one sub | open | Number Theory |  |  |
 | 1049 | [`Erdos458.erdos_458`](https://lefttosolve.com/p/Erdos458.erdos_458) | Erdős Problem 458 | open | Number Theory |  |  |

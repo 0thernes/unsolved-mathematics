@@ -14,11 +14,11 @@
 
 [Program page](https://lefttosolve.com/programs/MathOverflow%20%28not%20formalized%29) · Open questions asked by research mathematicians on MathOverflow, still without an accepted answer.
 
-Targets 35,751 · open 28,175 · solved by kind (site claim): `open: 286, known: 1217` · kinds open/known/warmup/unformalized/other = 15564/1244/0/18943/0 · snapshot `e96e89aec0266290` (`2026-12-06T07:44:32Z`).
+Targets 35,752 · open 23,599 · solved by kind (site claim): `open: 286, known: 1311` · kinds open/known/warmup/unformalized/other = 16641/1334/0/17777/0 · snapshot `8eee89f227ce8721` (`2026-12-07T07:46:36Z`).
 
 Back to [all programs](../PROGRAMS.md).
 
-This program contains **35,751** mirrored items stored across **2** JSONL shard(s) under `data/external/lefttosolve/items/` (each strictly < 5 MB). Search all items locally with `python scripts/search_all_problems.py --program "MathOverflow (not formalized)" --query "<term>"`.
+This program contains **35,752** mirrored items stored across **2** JSONL shard(s) under `data/external/lefttosolve/items/` (each strictly < 5 MB). Search all items locally with `python scripts/search_all_problems.py --program "MathOverflow (not formalized)" --query "<term>"`.
 
 ## JSONL Shards
 
@@ -34,13 +34,13 @@ This program contains **35,751** mirrored items stored across **2** JSONL shard(
 | Number Theory | 4,662 |
 | General Topology | 4,245 |
 | Combinatorics | 3,444 |
-| Operator Theory | 2,907 |
+| Operator Theory | 2,908 |
 | Logic & Foundations | 2,764 |
 | Differential Geometry | 2,718 |
 | Probability | 2,550 |
 | Harmonic Analysis | 2,437 |
 | Uncategorised | 2,312 |
-| Group Theory | 1,905 |
+| Group Theory | 1,906 |
 | Convex & Discrete Geometry | 1,616 |
 | Real Functions | 1,392 |
 | Dynamical Systems | 631 |
@@ -51,7 +51,7 @@ This program contains **35,751** mirrored items stored across **2** JSONL shard(
 
 | # | Item id | Title | Kind | Fields |
 |---:|---|---|---|---|
-| 1 | [`mo-100026`](https://lefttosolve.com/p/mo-100026) | Are all the smooth fibers in a fibration always homeomorphic? | unformalized | Uncategorised |
+| 1 | [`mo-100026`](https://lefttosolve.com/p/mo-100026) | Are all the smooth fibers in a fibration always homeomorphic? | open | Uncategorised |
 | 2 | [`mo-100029`](https://lefttosolve.com/p/mo-100029) | What is known about the Yang-Mills stratification over 3-manifolds? | unformalized | Differential Geometry, Operator Theory |
 | 3 | [`mo-100099`](https://lefttosolve.com/p/mo-100099) | How does the distribution of Erdős number evolve over time ? How to build a model to fit the real data ? | open | Combinatorics, Probability |
 | 4 | [`mo-100119`](https://lefttosolve.com/p/mo-100119) | smooth families of analytic functions | open | Harmonic Analysis |
@@ -59,13 +59,13 @@ This program contains **35,751** mirrored items stored across **2** JSONL shard(
 | 6 | [`mo-100131`](https://lefttosolve.com/p/mo-100131) | Bound for the Picard number of a Fano 3-fold | unformalized | Algebraic Geometry |
 | 7 | [`mo-100140`](https://lefttosolve.com/p/mo-100140) | Topological index and Dirac operator with a non compact group | unformalized | Differential Geometry |
 | 8 | [`mo-100146`](https://lefttosolve.com/p/mo-100146) | When is the cohomology cross product square nonzero? | unformalized | General Topology |
-| 9 | [`mo-100152`](https://lefttosolve.com/p/mo-100152) | Generating stationary, ergodic random fields on a homogeneous space | unformalized | Dynamical Systems, Probability |
+| 9 | [`mo-100152`](https://lefttosolve.com/p/mo-100152) | Generating stationary, ergodic random fields on a homogeneous space | open | Dynamical Systems, Probability |
 | 10 | [`mo-100223`](https://lefttosolve.com/p/mo-100223) | Loop space: various manifold structure. | unformalized | Differential Geometry |
 | 11 | [`mo-100254`](https://lefttosolve.com/p/mo-100254) | Positive estimator | open | Probability |
 | 12 | [`mo-100261`](https://lefttosolve.com/p/mo-100261) | Convexity and probability | unformalized | Convex & Discrete Geometry, Probability |
 | 13 | [`mo-10031`](https://lefttosolve.com/p/mo-10031) | Collapsing the medial axis of a polytope | unformalized | Convex & Discrete Geometry, General Topology |
 | 14 | [`mo-100350`](https://lefttosolve.com/p/mo-100350) | Consistency of a system of linear equations | open | General Algebra |
-| 15 | [`mo-100354`](https://lefttosolve.com/p/mo-100354) | Extreme eigenvalues of real symmetric matrix with main diagonal variance twice non-diagonal | unformalized | Uncategorised |
+| 15 | [`mo-100354`](https://lefttosolve.com/p/mo-100354) | Extreme eigenvalues of real symmetric matrix with main diagonal variance twice non-diagonal | open | Uncategorised |
 | 16 | [`mo-100361`](https://lefttosolve.com/p/mo-100361) | A question about automorphisms of II₁ factors | unformalized | Operator Theory |
 | 17 | [`mo-100387`](https://lefttosolve.com/p/mo-100387) | Is the solution of this linear system always positive definite? | known | General Algebra |
 | 18 | [`mo-100397`](https://lefttosolve.com/p/mo-100397) | local deformation rings and Hecke algebras | unformalized | General Algebra, Number Theory |

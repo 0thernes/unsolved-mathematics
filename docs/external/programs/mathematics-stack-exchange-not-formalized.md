@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Mathematics%20Stack%20Exchange%20%28not%20formalized%29) · Open questions from Mathematics Stack Exchange, still without an accepted answer.
 
-Targets 392 · open 269 · solved by kind (site claim): `open: 18, known: 78` · kinds open/known/warmup/unformalized/other = 252/86/0/54/0 · snapshot `e96e89aec0266290` (`2026-12-06T07:44:32Z`).
+Targets 392 · open 262 · solved by kind (site claim): `open: 18, known: 78` · kinds open/known/warmup/unformalized/other = 253/87/0/52/0 · snapshot `8eee89f227ce8721` (`2026-12-07T07:46:36Z`).
 
 Back to [all programs](../PROGRAMS.md).
 
@@ -245,7 +245,7 @@ Back to [all programs](../PROGRAMS.md).
 | 223 | [`mse-383606`](https://lefttosolve.com/p/mse-383606) | A Problem on Time Complexity of Algorithms | open | Number Theory |  |  |
 | 224 | [`mse-3839696`](https://lefttosolve.com/p/mse-3839696) | Van der Pol's identity for the sum of divisors and a quartic polynomial equation for odd perfect numbers | open | Number Theory |  |  |
 | 225 | [`mse-384902`](https://lefttosolve.com/p/mse-384902) | Classification of local Artin (commutative) rings which are finite over an algebraically closed field | open | Algebraic Geometry, Commutative Algebra |  |  |
-| 226 | [`mse-3867716`](https://lefttosolve.com/p/mse-3867716) | Open problems that can be stated in Presburger arithmetic | unformalized | Logic & Foundations, Number Theory |  |  |
+| 226 | [`mse-3867716`](https://lefttosolve.com/p/mse-3867716) | Open problems that can be stated in Presburger arithmetic | open | Logic & Foundations, Number Theory |  |  |
 | 227 | [`mse-3880570`](https://lefttosolve.com/p/mse-3880570) | Open questions in algebraic geometry that need insights from computations | unformalized | Number Theory |  |  |
 | 228 | [`mse-3897185`](https://lefttosolve.com/p/mse-3897185) | Is X = (n-1)ⁿ + n always composite for n ≥ 4 ∈ Bbb Z? | open | Number Theory |  |  |
 | 229 | [`mse-391917`](https://lefttosolve.com/p/mse-391917) | Is there a general algorithm to find a primitive element of a given finite extension (with a finite number of intermediate fields)?) | unformalized | Commutative Algebra, Group Theory |  |  |
@@ -260,7 +260,7 @@ Back to [all programs](../PROGRAMS.md).
 | 238 | [`mse-4157573`](https://lefttosolve.com/p/mse-4157573) | On odd perfect numbers pᵏ m² with special prime p, satisfying m² - pᵏ = 2^r t | open | Number Theory |  |  |
 | 239 | [`mse-4170595`](https://lefttosolve.com/p/mse-4170595) | On odd perfect numbers pᵏ m² with special prime p satisfying m² - pᵏ = 2^r t - Part II | open | Number Theory |  |  |
 | 240 | [`mse-4173323`](https://lefttosolve.com/p/mse-4173323) | Is there an ellipse with rational major and minor axes which has a "simple" closed form perimeter? | open | Geometry |  |  |
-| 241 | [`mse-4185558`](https://lefttosolve.com/p/mse-4185558) | Is there any "nice" representation for algebraic numbers of degree 3 (or higher)? | unformalized | Number Theory, Sequences & Series |  |  |
+| 241 | [`mse-4185558`](https://lefttosolve.com/p/mse-4185558) | Is there any "nice" representation for algebraic numbers of degree 3 (or higher)? | open | Number Theory, Sequences & Series |  |  |
 | 242 | [`mse-419004`](https://lefttosolve.com/p/mse-419004) | Are there infinitely many semi primes of the form x² + 2x for integral x? | open | Number Theory |  |  |
 | 243 | [`mse-4190405`](https://lefttosolve.com/p/mse-4190405) | Asymptotic behavior of recurrence xₙ₊₁=mbox Stdev(x₁,…,xₙ) | open | Probability, Sequences & Series |  | yes |
 | 244 | [`mse-4191460`](https://lefttosolve.com/p/mse-4191460) | Does this "improvement" to I(m) < 2, if pᵏ m² is an odd perfect number with special prime p, work? | open | Number Theory |  |  |
@@ -351,7 +351,7 @@ Back to [all programs](../PROGRAMS.md).
 | 329 | [`mse-5011183`](https://lefttosolve.com/p/mse-5011183) | Is there a ring whose unit group is the p-Prüfer group? | known | Commutative Algebra, Group Theory |  | yes |
 | 330 | [`mse-5025318`](https://lefttosolve.com/p/mse-5025318) | Is there a surjective polynomial function ℕ²→ℤ²? | open | Commutative Algebra, Real Functions |  | yes |
 | 331 | [`mse-5038841`](https://lefttosolve.com/p/mse-5038841) | Is this "easier" Collatz conjecture (in particular, it is the Collatz conjecture with an additional rule) provable by elementary means? | open | Number Theory |  |  |
-| 332 | [`mse-5042058`](https://lefttosolve.com/p/mse-5042058) | Are there infinitely many primes of the form p + q + 1 where p and q are (not necessarily distinct) primes? | open | Number Theory |  |  |
+| 332 | [`mse-5042058`](https://lefttosolve.com/p/mse-5042058) | Are there infinitely many primes of the form p + q + 1 where p and q are (not necessarily distinct) primes? | known | Number Theory |  |  |
 | 333 | [`mse-5042704`](https://lefttosolve.com/p/mse-5042704) | Is there a standard algorithm to recover a representation of U(n) from its character? | unformalized | Group Theory, Linear Algebra |  |  |
 | 334 | [`mse-5049175`](https://lefttosolve.com/p/mse-5049175) | Conjecture about gcd of Faulhaber's Polynomials. | open | General Algebra |  |  |
 | 335 | [`mse-5079681`](https://lefttosolve.com/p/mse-5079681) | Is the leading digit of the decimal expansion of the prime zeta function at n equal to the first digit of 5ⁿ, for all integers n ≥ 10? | open | Number Theory |  | yes |

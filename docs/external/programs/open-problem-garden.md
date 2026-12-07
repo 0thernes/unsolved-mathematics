@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Open%20Problem%20Garden) · Problems from the Open Problem Garden wiki (graph theory, combinatorics, number theory…), not yet stated in Lean.
 
-Targets 316 · open 217 · solved by kind (site claim): `open: 9, known: 73` · kinds open/known/warmup/unformalized/other = 229/83/0/4/0 · snapshot `e96e89aec0266290` (`2026-12-06T07:44:32Z`).
+Targets 316 · open 213 · solved by kind (site claim): `open: 9, known: 73` · kinds open/known/warmup/unformalized/other = 229/83/0/4/0 · snapshot `8eee89f227ce8721` (`2026-12-07T07:46:36Z`).
 
 Back to [all programs](../PROGRAMS.md).
 

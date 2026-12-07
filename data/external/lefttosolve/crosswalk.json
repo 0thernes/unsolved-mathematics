@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "snapshot_content_sha256": "e96e89aec0266290928818bc558398106a5a730f082e513d38554424918a7fab",
+  "snapshot_content_sha256": "8eee89f227ce8721d5b0d278bcc7b9668885b24c50bf7cace35762c794415c61",
   "rule": "Across the 22 formal/curated programs (excluding raw Q&A/comment streams), an external item matches an Atlas problem when the NFKD-folded, lower-cased, punctuation-free item base title (text before ' — ') equals the Atlas title, optionally after stripping trailing generic words (conjecture/problem/hypothesis/theorem/question); data/external/crosswalk-overrides.yaml adds reviewed ids (optionally fixing their relation) or removes false positives. Default relation=primary iff the id has no '.variants.' segment and the title has no ' — ' suffix; 'related' links never raise status signals.",
   "summary": {
     "atlas_problems": 120,

@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Wikipedia%20%28not%20formalized%29) · Open problems stated in research papers and books.
 
-Targets 60 · open 49 · solved by kind (site claim): `known: 7` · kinds open/known/warmup/unformalized/other = 43/9/0/8/0 · snapshot `e96e89aec0266290` (`2026-12-06T07:44:32Z`).
+Targets 60 · open 48 · solved by kind (site claim): `known: 7` · kinds open/known/warmup/unformalized/other = 43/9/0/8/0 · snapshot `8eee89f227ce8721` (`2026-12-07T07:46:36Z`).
 
 Back to [all programs](../PROGRAMS.md).
 

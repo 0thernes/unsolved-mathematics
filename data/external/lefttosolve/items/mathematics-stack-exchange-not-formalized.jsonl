@@ -223,7 +223,7 @@
 {"fields": ["Number Theory"], "id": "mse-383606", "kind": "open", "prize": null, "solved": false, "title": "A Problem on Time Complexity of Algorithms"}
 {"fields": ["Number Theory"], "id": "mse-3839696", "kind": "open", "prize": null, "solved": false, "title": "Van der Pol's identity for the sum of divisors and a quartic polynomial equation for odd perfect numbers"}
 {"fields": ["Algebraic Geometry", "Commutative Algebra"], "id": "mse-384902", "kind": "open", "prize": null, "solved": false, "title": "Classification of local Artin (commutative) rings which are finite over an algebraically closed field"}
-{"fields": ["Logic & Foundations", "Number Theory"], "id": "mse-3867716", "kind": "unformalized", "prize": null, "solved": false, "title": "Open problems that can be stated in Presburger arithmetic"}
+{"fields": ["Logic & Foundations", "Number Theory"], "id": "mse-3867716", "kind": "open", "prize": null, "solved": false, "title": "Open problems that can be stated in Presburger arithmetic"}
 {"fields": ["Number Theory"], "id": "mse-3880570", "kind": "unformalized", "prize": null, "solved": false, "title": "Open questions in algebraic geometry that need insights from computations"}
 {"fields": ["Number Theory"], "id": "mse-3897185", "kind": "open", "prize": null, "solved": false, "title": "Is X = (n-1)ⁿ + n always composite for n ≥ 4 ∈ Bbb Z?"}
 {"fields": ["Commutative Algebra", "Group Theory"], "id": "mse-391917", "kind": "unformalized", "prize": null, "solved": false, "title": "Is there a general algorithm to find a primitive element of a given finite extension (with a finite number of intermediate fields)?)"}
@@ -238,7 +238,7 @@
 {"fields": ["Number Theory"], "id": "mse-4157573", "kind": "open", "prize": null, "solved": false, "title": "On odd perfect numbers pᵏ m² with special prime p, satisfying m² - pᵏ = 2^r t"}
 {"fields": ["Number Theory"], "id": "mse-4170595", "kind": "open", "prize": null, "solved": false, "title": "On odd perfect numbers pᵏ m² with special prime p satisfying m² - pᵏ = 2^r t - Part II"}
 {"fields": ["Geometry"], "id": "mse-4173323", "kind": "open", "prize": null, "solved": false, "title": "Is there an ellipse with rational major and minor axes which has a \"simple\" closed form perimeter?"}
-{"fields": ["Number Theory", "Sequences & Series"], "id": "mse-4185558", "kind": "unformalized", "prize": null, "solved": false, "title": "Is there any \"nice\" representation for algebraic numbers of degree 3 (or higher)?"}
+{"fields": ["Number Theory", "Sequences & Series"], "id": "mse-4185558", "kind": "open", "prize": null, "solved": false, "title": "Is there any \"nice\" representation for algebraic numbers of degree 3 (or higher)?"}
 {"fields": ["Number Theory"], "id": "mse-419004", "kind": "open", "prize": null, "solved": false, "title": "Are there infinitely many semi primes of the form x² + 2x for integral x?"}
 {"fields": ["Probability", "Sequences & Series"], "id": "mse-4190405", "kind": "open", "prize": null, "solved": true, "title": "Asymptotic behavior of recurrence xₙ₊₁=mbox Stdev(x₁,…,xₙ)"}
 {"fields": ["Number Theory"], "id": "mse-4191460", "kind": "open", "prize": null, "solved": false, "title": "Does this \"improvement\" to I(m) < 2, if pᵏ m² is an odd perfect number with special prime p, work?"}
@@ -329,7 +329,7 @@
 {"fields": ["Commutative Algebra", "Group Theory"], "id": "mse-5011183", "kind": "known", "prize": null, "solved": true, "title": "Is there a ring whose unit group is the p-Prüfer group?"}
 {"fields": ["Commutative Algebra", "Real Functions"], "id": "mse-5025318", "kind": "open", "prize": null, "solved": true, "title": "Is there a surjective polynomial function ℕ²→ℤ²?"}
 {"fields": ["Number Theory"], "id": "mse-5038841", "kind": "open", "prize": null, "solved": false, "title": "Is this \"easier\" Collatz conjecture (in particular, it is the Collatz conjecture with an additional rule) provable by elementary means?"}
-{"fields": ["Number Theory"], "id": "mse-5042058", "kind": "open", "prize": null, "solved": false, "title": "Are there infinitely many primes of the form p + q + 1 where p and q are (not necessarily distinct) primes?"}
+{"fields": ["Number Theory"], "id": "mse-5042058", "kind": "known", "prize": null, "solved": false, "title": "Are there infinitely many primes of the form p + q + 1 where p and q are (not necessarily distinct) primes?"}
 {"fields": ["Group Theory", "Linear Algebra"], "id": "mse-5042704", "kind": "unformalized", "prize": null, "solved": false, "title": "Is there a standard algorithm to recover a representation of U(n) from its character?"}
 {"fields": ["General Algebra"], "id": "mse-5049175", "kind": "open", "prize": null, "solved": false, "title": "Conjecture about gcd of Faulhaber's Polynomials."}
 {"fields": ["Number Theory"], "id": "mse-5079681", "kind": "open", "prize": null, "solved": true, "title": "Is the leading digit of the decimal expansion of the prime zeta function at n equal to the first digit of 5ⁿ, for all integers n ≥ 10?"}

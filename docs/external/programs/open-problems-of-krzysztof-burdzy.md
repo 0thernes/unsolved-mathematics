@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Open%20problems%20of%20Krzysztof%20Burdzy) · Open problems stated in research papers and books.
 
-Targets 11 · open 10 · solved by kind (site claim): `open: 1` · kinds open/known/warmup/unformalized/other = 10/0/0/1/0 · snapshot `e96e89aec0266290` (`2026-12-06T07:44:32Z`).
+Targets 11 · open 10 · solved by kind (site claim): `open: 1` · kinds open/known/warmup/unformalized/other = 10/0/0/1/0 · snapshot `8eee89f227ce8721` (`2026-12-07T07:46:36Z`).
 
 Back to [all programs](../PROGRAMS.md).
 

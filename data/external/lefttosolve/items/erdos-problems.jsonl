@@ -1043,7 +1043,7 @@
 {"fields": ["Number Theory"], "id": "Erdos456.erdos_456.parts.i", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 456 — i"}
 {"fields": ["Number Theory"], "id": "Erdos456.erdos_456.parts.ii", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 456 — ii"}
 {"fields": ["Number Theory"], "id": "Erdos456.erdos_456.parts.iii", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 456 — iii"}
-{"fields": ["Number Theory"], "id": "Erdos456.erdos_456.variants.linniks_theorem", "kind": "known", "prize": null, "solved": false, "title": "Erdős Problem 456 — linniks theorem"}
+{"fields": ["Number Theory"], "id": "Erdos456.erdos_456.variants.linniks_theorem", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 456 — linniks theorem"}
 {"fields": ["Number Theory"], "id": "Erdos456.erdos_456.variants.m_div_n", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 456 — m div n"}
 {"fields": ["Number Theory"], "id": "Erdos457.erdos_457.variants.one_sub", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 457 — one sub"}
 {"fields": ["Number Theory"], "id": "Erdos458.erdos_458", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 458"}
