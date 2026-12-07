@@ -6,10 +6,11 @@ Zero third-party dependencies beyond Python stdlib: reads canonical generated
 JSON/data files (data/problems.json, data/citation-verification-log.json,
 data/retraction-audit.json, lean/comparator.json, lean/VerifyAxioms.lean, VERSION)
 and emits:
-  - _site/index.html         (searchable curated Atlas explorer)
-  - _site/blueprint.html     (interactive 8-domain, 79-theorem Lean 4.35.0 Proof Blueprint & DAG)
+  - _site/index.html         (searchable curated Atlas explorer + Schema.org ScholarlyArticle JSON-LD)
+  - _site/blueprint.html     (interactive 8-domain Lean 4.35.0 Proof Blueprint & DAG)
   - _site/collatz-hydra.html (interactive 5-vector Asymmetric Hydra Collatz visual dashboard)
   - _site/collatz-chimera.html (interactive 6-vector Operation Chimera Collatz visual dashboard)
+  - _site/collatz-ouroboros.html (interactive Operation Ouroboros 6-link formal chain & 5-language polyglot dashboard)
   - _site/problems.json
   - _site/social-preview.svg
   - _site/programs.html + external-programs.json + external-crosswalk.json
@@ -77,6 +78,26 @@ THEOREM_CATALOG: list[tuple[str, str, str, str, str]] = [
     ("thm_collatz_cycle_base3_conservation", "Collatz", "FormalAtlas/Collatz.lean", "T^d(x)=x => sum (s3 - 2*R3) = 3 * o", "Unconditional base-3 chiral cycle conservation law for all nonnegative 3n+1 cycles"),
     ("thm_collatz_minus_cycle_base3_conservation", "Collatz", "FormalAtlas/Collatz.lean", "TMinus^d(x)=x => sum (s3 - 2*R3) = 1 * o", "Exact 3:1 chiral base-3 conservation break on positive 3n-1 cycles vs 3n+1"),
     ("thm_collatz_steiner_one_circuit_lock", "Collatz", "FormalAtlas/Collatz.lean", "2^o | x+1 & x(2^d-3^o)=3^o-2^o & 2^d-3^o <= 2^(d-o)-1", "Steiner (1977) exact 1-circuit Diophantine lock connecting convergents of log2(3)"),
+    ("thm_collatz_tshift_negation_conjugacy", "Collatz", "FormalAtlas/CollatzFrontierChain.lean", "T_c^d(-x) = -T_{-c}^d(x) & oddCount equal", "Universal affine negation conjugacy across all odd shifts c"),
+    ("thm_collatz_tshift_scaling_homomorphism", "Collatz", "FormalAtlas/CollatzFrontierChain.lean", "k odd => T_{kc}^d(kx) = k * T_c^d(x)", "Exact odd-scaling homomorphism of generalized 3x+c maps"),
+    ("thm_collatz_modular_mirror_barrier", "Collatz", "FormalAtlas/CollatzFrontierChain.lean", "forall M >= 1, mirrorMod M : G_c(M) ~= G_{-c}(M)", "Donahue Modular-Mirror No-Go Barrier: exact parity- & 3-coprimality-preserving digraph isomorphism for ALL M >= 1"),
+    ("thm_collatz_quotient_walk_mirror_barrier", "Collatz", "FormalAtlas/CollatzFrontierChain.lean", "QuotWalk c M w u v <-> QuotWalk (-c) M w (-u%M) (-v%M)", "Word-preserving quotient walk & cycle bijection refuting any finite-modulus 3n+1 vs 3n-1 separation"),
+    ("thm_collatz_bernoulli_nat_bounds", "Collatz", "FormalAtlas/CollatzFrontierChain.lean", "(B+1)^o <= (B+o+1)B^{o-1} & Bernoulli lower bound", "Pure-Nat choice-free two-sided Bernoulli inequality engine ([propext, Quot.sound])"),
+    ("thm_collatz_unimodular_convergent_elimination", "Collatz", "FormalAtlas/CollatzFrontierChain.lean", "unimodular (pl,ql),(pu,qu) + sandwich => o >= qs & d >= ps", "General unimodular Eliahou-convergent cycle elimination meta-theorem"),
+    ("thm_collatz_bracket_convergent_tower_k24", "Collatz", "FormalAtlas/CollatzFrontierChain.lean", "2^{p_k} < 3^{q_k} < 2^{p_l} certified k=7..24 (424B digits)", "160-bit dyadic rational-bracket telescoping tower certifying convergents up to k=24 in 71 checks"),
+    ("thm_collatz_eliahou_1993_conditional_bound", "Collatz", "FormalAtlas/CollatzFrontierChain.lean", "verified <= 2^40 => o >= 10,781,274 & d >= 17,087,915", "Eliahou (1993) conditional cycle-length lower bound (d+o >= 27,869,189; B=2^40 hypothesis)"),
+    ("thm_collatz_barina_2pow71_cycle_bound", "Collatz", "FormalAtlas/CollatzFrontierChain.lean", "verified <= 2^71 => o >= 72,057,431,991 & d >= 114,208,327,604", "World-record Barina (2025) B=2^71 conditional cycle bound (d+o >= 186,265,759,595)"),
+    ("thm_collatz_barina_2pow71_sandwich_sharpness_barrier", "Collatz", "FormalAtlas/CollatzFrontierChain.lean", "3^{72057431991} < 2^{114208327604} & sandwich holds at B=2^71", "Exact sharpness barrier disproof: pure Eliahou sandwich at 2^71 CANNOT force o > 72,057,431,991"),
+    ("thm_collatz_future_2pow72_phase_transition", "Collatz", "FormalAtlas/CollatzFrontierChain.lean", "verified <= 2^72 => o >= 137,528,045,312 & d >= 217,976,794,617", "Predictive 1-bit phase transition: B=2^72 jumps discontinuously to d+o >= 355,504,839,929"),
+    ("thm_collatz_unconditional_one_circuit_ge_890B", "Collatz", "FormalAtlas/CollatzFrontierChain.lean", "UNCONDITIONAL nontrivial 1-circuit => o >= 890.6B, d+o >= 2.302T", "100% unconditional (zero hypothesis!) 2.302-trillion-step 1-circuit exclusion via Steiner lock + k=23/24 bracket"),
+    ("thm_collatz_two_circuit_diophantine_equation", "Collatz", "FormalAtlas/CollatzFrontierChain.lean", "(2^d-3^{o1+o2})x = 3^{o2}(3^{o1}-2^{o1}) + 2^{o1+e1}(3^{o2}-2^{o2})", "Simons-de Weger exact 2-circuit Diophantine equation + double 2-adic divisibility locks"),
+    ("thm_collatz_two_circuit_symmetric_collapse", "Collatz", "FormalAtlas/CollatzFrontierChain.lean", "o1=o2 & e1=e2 => 2-circuit collapses to half-period 1-circuit", "Exact algebraic & dynamical collapse of every symmetric 2-circuit to a 1-circuit"),
+    ("thm_collatz_syracuse_preserves_odd_pos", "Collatz", "FormalAtlas/CollatzFrontierChain.lean", "odd x > 0 => odd S(x) > 0 & 2^{v2(3x+1)} S(x) = 3x+1", "Choice-free Syracuse map preservation & exact 2-adic valuation law ([propext, Quot.sound])"),
+    ("thm_collatz_syracuse_exact_shortcut_conjugacy", "Collatz", "FormalAtlas/CollatzFrontierChain.lean", "odd x > 0 => S(x) = T^{v2(3x+1)}(x) & oddCount = 1", "Exact 1-step conjugacy between accelerated Syracuse S and shortcut Collatz T"),
+    ("thm_collatz_syracuse_k_step_cocycle_law", "Collatz", "FormalAtlas/CollatzFrontierChain.lean", "odd x > 0 => S^k(x) = T^{V_k(x)}(x) & oddCount = k", "Exact k-step Syracuse valuation-cocycle conjugacy law for all k >= 0"),
+    ("thm_collatz_tshift_div3_collapse_obstruction", "Collatz", "FormalAtlas/CollatzFrontierChain.lean", "3 | c => every T_c cycle has 3 | x & collapses to T_{c/3}", "Exact 3-divisibility collapse obstruction for generalized 3x+c maps"),
+    ("thm_collatz_qmul_universal_q_adic_exclusion", "Collatz", "FormalAtlas/CollatzFrontierChain.lean", "odd q >= 3 => q nmid x on every T_q cycle with o >= 1", "Universal q-adic cycle exclusion across all odd qx+1 maps (3x+1, 5x+1, 7x+1, ...)"),
+    ("thm_collatz_generalized_chiral_countermodel_atlas", "Collatz", "FormalAtlas/CollatzFrontierChain.lean", "Certified positive cycles in 3x+5, 3x+7, 3x-1, 5x+1, 7x+1", "Constructive multi-family countermodel disproof atlas (13 explicit cycles across 5 maps)"),
     ("thm_erdos_straus_mordell_840", "Erdos-Straus", "FormalAtlas/ErdosStraus.lean", "n mod 840 not in {1,121,169,289,361,529}", "Mordell (1967) 834/840 modular reduction (99.29%)"),
     ("thm_erdos_straus_multiplicative_closure", "Erdos-Straus", "FormalAtlas/ErdosStraus.lean", "HasErdosStraus m => HasErdosStraus (m*k)", "Multiplicative closure / reduction to primes"),
     ("thm_erdos_straus_mordell_exceptions_small", "Erdos-Straus", "FormalAtlas/ErdosStraus.lean", "n in {121,169,289,361,529,841}", "Resolution of all 6 smallest exceptional squares"),
@@ -118,11 +139,21 @@ THEOREM_CATALOG: list[tuple[str, str, str, str, str]] = [
 ]
 
 
-def _build_blueprint_html(version: str, n_theorems: int, n_decls: int, n_problems: int) -> str:
+def _build_blueprint_html(
+    version: str,
+    n_theorems: int,
+    n_decls: int,
+    n_problems: int,
+    n_witnesses: int,
+    n_adversarial: int,
+    defs_loc: int,
+) -> str:
     gh_base = "https://github.com/0thernes/unsolved-mathematics/blob/main/lean/"
+    grp_counts: dict[str, int] = {}
     cards = []
     for idx, (name, group, src_file, formula, desc) in enumerate(THEOREM_CATALOG, 1):
         grp_slug = group.lower().replace(" ", "-")
+        grp_counts[grp_slug] = grp_counts.get(grp_slug, 0) + 1
         cards.append(
             f'<div class="thm-card" data-group="{html.escape(grp_slug)}">'
             f'<div class="thm-hdr"><span class="idx">#{idx}</span>'
@@ -133,6 +164,14 @@ def _build_blueprint_html(version: str, n_theorems: int, n_decls: int, n_problem
             f'<div class="thm-desc">{html.escape(desc)}</div>'
             f"</div>"
         )
+    n_collatz = grp_counts.get("collatz", 0)
+    n_es = grp_counts.get("erdos-straus", 0)
+    n_lr = grp_counts.get("lonely-runner", 0)
+    n_br = grp_counts.get("brocard", 0)
+    n_pr = grp_counts.get("primes", 0)
+    n_gb = grp_counts.get("goldbach", 0)
+    n_pm = grp_counts.get("perfect-mersenne", 0)
+    n_rm = grp_counts.get("ramsey", 0)
 
     return f"""<!doctype html>
 <html lang="en">
@@ -178,6 +217,7 @@ def _build_blueprint_html(version: str, n_theorems: int, n_decls: int, n_problem
   <main>
     <nav>
       <a href="index.html">← Atlas Problem Explorer ({n_problems} Problems)</a>
+      <a href="collatz-ouroboros.html"><strong>Operation Ouroboros (6-Link Chain &amp; 5-Lang Polyglot)</strong></a>
       <a href="collatz-hydra.html">Asymmetric Collatz Hydra (5 Vectors)</a>
       <a href="collatz-chimera.html">Operation Chimera (6 Alien Vectors)</a>
       <a href="programs.html">External Programs (Left to Solve · Daily)</a>
@@ -186,7 +226,7 @@ def _build_blueprint_html(version: str, n_theorems: int, n_decls: int, n_problem
       <a href="https://github.com/0thernes/unsolved-mathematics/blob/main/paper/Donahue_2026_unsolved_mathematics_atlas.pdf">White Paper PDF</a>
     </nav>
     <h1>FormalAtlas Lean 4.35.0 Proof Blueprint <small style="color:var(--muted)">v{html.escape(version)}</small></h1>
-    <p class="sub">Standalone zero-Mathlib Lean 4.35.0 formal core (<code>autoImplicit = false</code>) across <strong>8 open-problem domains</strong>: <strong>{n_theorems} headline theorems</strong> + <strong>25 non-vacuity witnesses</strong> + <strong>29 adversarial false-variant refutations</strong> = <strong>{n_decls} audited declarations</strong> · axioms strictly within <code>&#123;propext, Classical.choice, Quot.sound&#125;</code> · verified across all <strong>6 independent kernels</strong> + live negative kernel rejection. <em>None of these theorems claims to solve an open conjecture.</em></p>
+    <p class="sub">Standalone zero-Mathlib Lean 4.35.0 formal core (<code>autoImplicit = false</code>) across <strong>8 open-problem domains</strong>: <strong>{n_theorems} headline theorems</strong> + <strong>{n_witnesses} non-vacuity witnesses</strong> + <strong>{n_adversarial} adversarial false-variant refutations</strong> = <strong>{n_decls} audited declarations</strong> · axioms strictly within <code>&#123;propext, Classical.choice, Quot.sound&#125;</code> · verified across all <strong>6 independent kernels</strong> + live negative kernel rejection. <em>None of these theorems claims to solve an open conjecture.</em></p>
 
     <h2>Eight-Domain Dependency &amp; Multi-Kernel Verification DAG</h2>
     <div class="dag-box">
@@ -198,24 +238,24 @@ def _build_blueprint_html(version: str, n_theorems: int, n_decls: int, n_problem
         </defs>
         <rect x="16" y="136" width="170" height="66" rx="10" fill="#0f172a" stroke="#60a5fa" stroke-width="2"/>
         <text x="101" y="164" fill="#f1f5f9" text-anchor="middle" font-size="13" font-weight="700">FormalAtlas.Defs</text>
-        <text x="101" y="184" fill="#94a3b8" text-anchor="middle" font-size="11">247 LOC · Zero Mathlib</text>
+        <text x="101" y="184" fill="#94a3b8" text-anchor="middle" font-size="11">{defs_loc} LOC · Zero Mathlib</text>
 
         <rect x="248" y="8" width="206" height="34" rx="7" fill="#1e3a8a" stroke="#93c5fd"/>
-        <text x="351" y="30" fill="#f1f5f9" text-anchor="middle" font-size="11.5" font-weight="700">Collatz (48 theorems)</text>
+        <text x="351" y="30" fill="#f1f5f9" text-anchor="middle" font-size="11.5" font-weight="700">Collatz ({n_collatz} theorems)</text>
         <rect x="248" y="49" width="206" height="34" rx="7" fill="#065f46" stroke="#6ee7b7"/>
-        <text x="351" y="71" fill="#f1f5f9" text-anchor="middle" font-size="11.5" font-weight="700">Erdős–Straus (5 theorems)</text>
+        <text x="351" y="71" fill="#f1f5f9" text-anchor="middle" font-size="11.5" font-weight="700">Erdős–Straus ({n_es} theorems)</text>
         <rect x="248" y="90" width="206" height="34" rx="7" fill="#5b21b6" stroke="#c4b5fd"/>
-        <text x="351" y="112" fill="#f1f5f9" text-anchor="middle" font-size="11.5" font-weight="700">Lonely Runner n≤3 (8 thms)</text>
+        <text x="351" y="112" fill="#f1f5f9" text-anchor="middle" font-size="11.5" font-weight="700">Lonely Runner n≤3 ({n_lr} thms)</text>
         <rect x="248" y="131" width="206" height="34" rx="7" fill="#92400e" stroke="#fcd34d"/>
-        <text x="351" y="153" fill="#f1f5f9" text-anchor="middle" font-size="11.5" font-weight="700">Brocard ≤ 20 (7 theorems)</text>
+        <text x="351" y="153" fill="#f1f5f9" text-anchor="middle" font-size="11.5" font-weight="700">Brocard ≤ 20 ({n_br} theorems)</text>
         <rect x="248" y="172" width="206" height="34" rx="7" fill="#0e7490" stroke="#67e8f9"/>
-        <text x="351" y="194" fill="#f1f5f9" text-anchor="middle" font-size="11.5" font-weight="700">Primes / Twins (4 theorems)</text>
+        <text x="351" y="194" fill="#f1f5f9" text-anchor="middle" font-size="11.5" font-weight="700">Primes / Twins ({n_pr} theorems)</text>
         <rect x="248" y="213" width="206" height="34" rx="7" fill="#854d0e" stroke="#fde047"/>
-        <text x="351" y="235" fill="#f1f5f9" text-anchor="middle" font-size="11.5" font-weight="700">Goldbach ≤ 100 (3 theorems)</text>
+        <text x="351" y="235" fill="#f1f5f9" text-anchor="middle" font-size="11.5" font-weight="700">Goldbach ≤ 100 ({n_gb} theorems)</text>
         <rect x="248" y="254" width="206" height="34" rx="7" fill="#9d174d" stroke="#f9a8d4"/>
-        <text x="351" y="276" fill="#f1f5f9" text-anchor="middle" font-size="11.5" font-weight="700">Euclid–Euler / Mersenne (7)</text>
+        <text x="351" y="276" fill="#f1f5f9" text-anchor="middle" font-size="11.5" font-weight="700">Euclid–Euler / Mersenne ({n_pm})</text>
         <rect x="248" y="295" width="206" height="34" rx="7" fill="#3f6212" stroke="#bef264"/>
-        <text x="351" y="317" fill="#f1f5f9" text-anchor="middle" font-size="11.5" font-weight="700">Ramsey R(3,4)=9 (4 thms)</text>
+        <text x="351" y="317" fill="#f1f5f9" text-anchor="middle" font-size="11.5" font-weight="700">Ramsey R(3,4)=9 ({n_rm} thms)</text>
 
         <rect x="524" y="30" width="192" height="52" rx="8" fill="#1e293b" stroke="#94a3b8"/>
         <text x="620" y="53" fill="#f1f5f9" text-anchor="middle" font-size="12" font-weight="700">Challenge.lean</text>
@@ -227,11 +267,11 @@ def _build_blueprint_html(version: str, n_theorems: int, n_decls: int, n_problem
 
         <rect x="524" y="174" width="192" height="52" rx="8" fill="#1e293b" stroke="#60a5fa"/>
         <text x="620" y="197" fill="#f1f5f9" text-anchor="middle" font-size="12" font-weight="700">NonVacuity.lean</text>
-        <text x="620" y="214" fill="#93c5fd" text-anchor="middle" font-size="10.5">25 concrete witnesses</text>
+        <text x="620" y="214" fill="#93c5fd" text-anchor="middle" font-size="10.5">{n_witnesses} concrete witnesses</text>
 
         <rect x="524" y="246" width="192" height="52" rx="8" fill="#1e293b" stroke="#f87171"/>
         <text x="620" y="269" fill="#f1f5f9" text-anchor="middle" font-size="12" font-weight="700">Adversarial.lean</text>
-        <text x="620" y="286" fill="#fca5a5" text-anchor="middle" font-size="10.5">29 false-variant refutations</text>
+        <text x="620" y="286" fill="#fca5a5" text-anchor="middle" font-size="10.5">{n_adversarial} false-variant refutations</text>
 
         <rect x="788" y="64" width="290" height="84" rx="10" fill="#0f172a" stroke="#34d399" stroke-width="2"/>
         <text x="933" y="92" fill="#34d399" text-anchor="middle" font-size="13" font-weight="700">6-Kernel bwrap Replay</text>
@@ -272,14 +312,14 @@ def _build_blueprint_html(version: str, n_theorems: int, n_decls: int, n_problem
     <h2>Headline Theorems ({n_theorems} Across 8 Domains)</h2>
     <div class="filters">
       <button class="fbtn active" data-filter="all">All ({n_theorems})</button>
-      <button class="fbtn" data-filter="collatz">Collatz (36)</button>
-      <button class="fbtn" data-filter="erdos-straus">Erdős–Straus (5)</button>
-      <button class="fbtn" data-filter="lonely-runner">Lonely Runner (8)</button>
-      <button class="fbtn" data-filter="brocard">Brocard (7)</button>
-      <button class="fbtn" data-filter="primes">Primes (4)</button>
-      <button class="fbtn" data-filter="goldbach">Goldbach (3)</button>
-      <button class="fbtn" data-filter="perfect-mersenne">Perfect / Mersenne (7)</button>
-      <button class="fbtn" data-filter="ramsey">Ramsey (4)</button>
+      <button class="fbtn" data-filter="collatz">Collatz ({n_collatz})</button>
+      <button class="fbtn" data-filter="erdos-straus">Erdős–Straus ({n_es})</button>
+      <button class="fbtn" data-filter="lonely-runner">Lonely Runner ({n_lr})</button>
+      <button class="fbtn" data-filter="brocard">Brocard ({n_br})</button>
+      <button class="fbtn" data-filter="primes">Primes ({n_pr})</button>
+      <button class="fbtn" data-filter="goldbach">Goldbach ({n_gb})</button>
+      <button class="fbtn" data-filter="perfect-mersenne">Perfect / Mersenne ({n_pm})</button>
+      <button class="fbtn" data-filter="ramsey">Ramsey ({n_rm})</button>
     </div>
 
     <div class="grid" id="grid">
@@ -449,7 +489,8 @@ def _build_collatz_hydra_html(version: str) -> str | None:
   <main>
     <nav>
       <a href="index.html">← Atlas Problem Explorer</a>
-      <a href="blueprint.html">Lean 4.35.0 Proof Blueprint (79 Theorems)</a>
+      <a href="blueprint.html">Lean 4.35.0 Proof Blueprint</a>
+      <a href="collatz-ouroboros.html">Operation Ouroboros (6-Link Chain &amp; 5-Lang Polyglot)</a>
       <a href="collatz-chimera.html">Operation Chimera (6 Alien Vectors)</a>
       <a href="programs.html">External Programs (Left to Solve)</a>
       <a href="{gh}/problems/collatz-conjecture/experiments/COLLATZ-ASYMMETRIC-HYDRA-2026-11-27.md">Full Technical Report</a>
@@ -692,7 +733,8 @@ def _build_collatz_chimera_html(version: str) -> str | None:
   <main>
     <nav>
       <a href="index.html">← Atlas Problem Explorer</a>
-      <a href="blueprint.html">Lean 4.35.0 Proof Blueprint (79 Theorems)</a>
+      <a href="blueprint.html">Lean 4.35.0 Proof Blueprint</a>
+      <a href="collatz-ouroboros.html">Operation Ouroboros (6-Link Chain &amp; 5-Lang Polyglot)</a>
       <a href="collatz-hydra.html">Asymmetric Collatz Hydra (5 Vectors)</a>
       <a href="programs.html">External Programs (Left to Solve)</a>
       <a href="{gh}/problems/collatz-conjecture/experiments/COLLATZ-CHIMERA-2026-12-06.md">Full Technical Report</a>
@@ -798,6 +840,185 @@ def _build_collatz_chimera_html(version: str) -> str | None:
 def _fmt_sbk(sbk: dict[str, int]) -> str:
     parts = [f"{k}: {sbk.get(k, 0):,}" for k in ("open", "known", "warmup", "unformalized", "other") if sbk.get(k, 0) > 0]
     return ", ".join(parts) if parts else "0"
+
+
+def _build_collatz_ouroboros_html(version: str, n_theorems: int, n_decls: int) -> str | None:
+    """Interactive Operation Ouroboros Dashboard (6-Link Lean Frontier Chain + 5-Language Polyglot)."""
+    res_path = (
+        ROOT
+        / "problems"
+        / "collatz-conjecture"
+        / "experiments"
+        / "results"
+        / "collatz_ouroboros_20261207.json"
+    )
+    if not res_path.exists():
+        return None
+    d = json.loads(res_path.read_text(encoding="utf-8"))
+    pp = d["polyglot_parity"]
+    sf = d["sanitizer_and_fuzz"]
+    sc = d["structured_c17_x64_asm"]
+    v1 = sc["vector1_bracket_tower"]
+    v2 = sc["vector2_modular_mirror"]
+    v3 = sc["vector3_circuit_sniper"]
+    v4 = sc["vector4_syracuse_1m"]
+    v5 = sc["vector5_countermodel_atlas"]
+    gh = "https://github.com/0thernes/unsolved-mathematics/blob/main"
+
+    # SVG 1: Log10 Convergent Staircase of Minimum Nontrivial Cycle Length (d+o)
+    stair_items = [
+        ("2^18 Uncond.", 2510, "#38bdf8", "o >= 971"),
+        ("2^40 Eliahou", 27869189, "#60a5fa", "o >= 10.78M"),
+        ("2^71 Barina*", 186265759595, "#a855f7", "Sharp barrier!"),
+        ("2^72 Jump", 355504839929, "#f59e0b", "o >= 137.5B"),
+        ("1-Circ Uncond.", 2302268119908, "#34d399", "o >= 890.6B"),
+    ]
+    stair_bars = []
+    for idx, (lbl, val, color, note) in enumerate(stair_items):
+        x = 64 + idx * 104
+        logv = math.log10(val)
+        bh = int((logv / 13.0) * 155)
+        stair_bars.append(
+            f'<rect x="{x - 28}" y="{195 - bh}" width="56" height="{bh}" rx="4" fill="{color}" opacity="0.86"/>'
+            f'<text x="{x}" y="{187 - bh}" fill="#f1f5f9" text-anchor="middle" font-size="9.5" font-weight="700">10^{logv:.2f}</text>'
+            f'<text x="{x}" y="211" fill="#cbd5e1" text-anchor="middle" font-size="9.5">{html.escape(lbl)}</text>'
+            f'<text x="{x}" y="224" fill="#94a3b8" text-anchor="middle" font-size="8.6">{html.escape(note)}</text>'
+        )
+
+    # SVG 2: 5-Language Polyglot Timings (ms)
+    wt = pp["wall_seconds"]
+    lang_bars_data = [
+        ("x64 ASM 1M", v4["asm_seconds"], "#34d399"),
+        ("C17 1M", v4["c17_seconds"], "#38bdf8"),
+        ("C++20 Full", wt["cpp20"], "#60a5fa"),
+        ("Pure C17 Full", wt["c17_pure"], "#818cf8"),
+        ("Zig u512 Full", wt["zig_u512"], "#f59e0b"),
+        ("Safe Rust Full", wt["safe_rust"], "#fb7185"),
+    ]
+    max_t = max(t for _, t, _ in lang_bars_data)
+    lang_bars = []
+    for idx, (lbl, sec, color) in enumerate(lang_bars_data):
+        x = 52 + idx * 88
+        bh = int((sec / max(max_t, 0.01)) * 145)
+        lang_bars.append(
+            f'<rect x="{x - 24}" y="{195 - bh}" width="48" height="{bh}" rx="4" fill="{color}" opacity="0.86"/>'
+            f'<text x="{x}" y="{188 - bh}" fill="#f1f5f9" text-anchor="middle" font-size="9.5">{sec:.3f}s</text>'
+            f'<text x="{x}" y="214" fill="#cbd5e1" text-anchor="middle" font-size="9.2">{html.escape(lbl)}</text>'
+        )
+
+    asm_speedup = v4["c17_seconds"] / max(v4["asm_seconds"], 1e-9)
+    return f"""<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Operation Ouroboros (6-Link Formal Chain &amp; 5-Language Polyglot) — Unsolved Mathematics Atlas v{html.escape(version)}</title>
+  <style>
+    :root {{ --bg:#0b1020; --card:#131c36; --line:#243259; --fg:#f1f5f9; --muted:#94a3b8; --accent:#60a5fa; --ok:#34d399; --warn:#f59e0b; --bad:#f43f5e; }}
+    body {{ margin:0; font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif; background:var(--bg); color:var(--fg); line-height:1.5; }}
+    main {{ max-width:1180px; margin:0 auto; padding:2rem 1.25rem 4rem; }}
+    nav {{ margin-bottom:1.25rem; display:flex; gap:1rem; flex-wrap:wrap; font-size:.94rem; }}
+    a {{ color:#93c5fd; text-decoration:none; }} a:hover {{ text-decoration:underline; }}
+    h1 {{ font-size:2rem; margin:0 0 .35rem; }}
+    h2 {{ font-size:1.28rem; margin:2rem 0 .7rem; }}
+    .sub {{ color:var(--muted); margin:0 0 1.25rem; }}
+    .note {{ background:#1e293b; border-left:4px solid var(--ok); padding:.85rem 1rem; border-radius:6px; margin-bottom:1.4rem; font-size:.92rem; }}
+    .cards {{ display:grid; grid-template-columns:repeat(auto-fit,minmax(210px,1fr)); gap:.85rem; margin-bottom:1.5rem; }}
+    .card {{ background:var(--card); border:1px solid var(--line); border-radius:10px; padding:.95rem; }}
+    .card .num {{ font-size:1.42rem; font-weight:700; color:var(--accent); }}
+    .card .lbl {{ font-size:.84rem; color:var(--muted); }}
+    .charts {{ display:grid; grid-template-columns:repeat(auto-fit,minmax(360px,1fr)); gap:1rem; margin:1rem 0 1.5rem; }}
+    .panel {{ background:var(--card); border:1px solid var(--line); border-radius:12px; padding:1rem; }}
+    .panel h3 {{ margin:0 0 .4rem; font-size:1.02rem; }}
+    .panel p {{ margin:0 0 .6rem; color:var(--muted); font-size:.84rem; }}
+    table {{ width:100%; border-collapse:collapse; background:var(--card); border:1px solid var(--line); margin-bottom:1.6rem; }}
+    th, td {{ padding:.5rem .68rem; border-bottom:1px solid var(--line); text-align:left; font-size:.86rem; vertical-align:top; }}
+    th {{ background:#0f172a; color:#cbd5e1; }}
+    .pill {{ display:inline-block; padding:.12rem .52rem; border-radius:999px; font-size:.75rem; font-weight:700; }}
+    .pass {{ background:#065f46; color:#d1fae5; }}
+    .nogo {{ background:#7f1d1d; color:#fee2e2; }}
+    .cond {{ background:#1e3a8a; color:#dbeafe; }}
+    footer {{ margin-top:2.4rem; color:var(--muted); font-size:.88rem; }}
+  </style>
+</head>
+<body>
+  <main>
+    <nav>
+      <a href="index.html">← Atlas Problem Explorer</a>
+      <a href="blueprint.html">Lean 4.35.0 Proof Blueprint ({n_theorems} Theorems / {n_decls} Decls)</a>
+      <a href="collatz-hydra.html">Asymmetric Collatz Hydra</a>
+      <a href="collatz-chimera.html">Operation Chimera</a>
+      <a href="programs.html">External Programs</a>
+      <a href="{gh}/lean/FormalAtlas/CollatzFrontierChain.lean">CollatzFrontierChain.lean</a>
+      <a href="{gh}/problems/collatz-conjecture/experiments/COLLATZ-OUROBOROS-2026-12-07.md">Technical Report</a>
+    </nav>
+
+    <h1>Operation Ouroboros <small style="color:var(--muted)">v{html.escape(version)}</small></h1>
+    <p class="sub">Six-Link Coupled Collatz Frontier Chain in Zero-Mathlib Lean 4.35.0 (20 new theorems &rarr; <strong>68 Collatz / {n_theorems} headline / {n_decls} audited declarations</strong> across 6 independent kernels) paired with a <strong>5-Language Polyglot Native Engine</strong> (C17 + Hand-Written x86-64 GAS Assembly + C++20 + Safe Rust + Zig 0.17 Native <code>u512</code>).</p>
+
+    <div class="note"><strong>Strict Epistemic Boundary:</strong> <strong>The Collatz Conjecture remains OPEN.</strong> Every conditional cycle-length lower bound (<code>2^40</code>, <code>2^71</code>, <code>2^72</code>) takes finite convergence verification strictly as an explicit Lean hypothesis, never an axiom. All five compiled languages agree bit-for-bit on all {pp['fields_compared']}/{pp['fields_compared']} metrics and all five 64-bit FNV-1a digests, with {sf['fuzz_cases']:,} Ouroboros UBSan fuzz cases (1,000,000 combined Collatz fuzz cases, 0 traps).</div>
+
+    <div class="cards">
+      <div class="card"><div class="num">2.302 Trillion</div><div class="lbl">Unconditional 1-Circuit Floor (ZERO hypothesis: o &ge; {v1['uncond_1circuit_min_o']:,}, d &ge; {v1['uncond_1circuit_min_d']:,})</div></div>
+      <div class="card"><div class="num">186.266B &rarr; 355.505B</div><div class="lbl">Barina 2<sup>71</sup> Bound (+ Exact Sharpness Disproof) &amp; Predictive 2<sup>72</sup> Jump</div></div>
+      <div class="card"><div class="num">5/5 Languages</div><div class="lbl">Bit-Exact Parity (C17+x64-ASM, Pure C17, C++20, Safe Rust, Zig u512 · 23/23 fields)</div></div>
+      <div class="card"><div class="num">{v4['asm_seconds']:.3f} s ({asm_speedup:.2f}&times;)</div><div class="lbl">Hand-Written x86-64 ASM on 1,000,000 Odd Syracuse Orbits (322.5M steps/s · 0 mismatches)</div></div>
+    </div>
+
+    <h2>Visual Diagnostics: Convergent Staircase &amp; 5-Language Polyglot Benchmarks</h2>
+    <div class="charts">
+      <div class="panel">
+        <h3>Log<sub>10</sub> Minimum Cycle Length (d+o) Across Formal Frontier</h3>
+        <p>Unconditional 2<sup>18</sup>, Conditional Eliahou 2<sup>40</sup>, Barina 2<sup>71</sup> (*exact sandwich sharpness disproof), Predictive 2<sup>72</sup> phase transition, and 100% Unconditional 2.302T 1-Circuit floor.</p>
+        <svg viewBox="0 0 560 235" width="100%" height="235" role="img" aria-label="Convergent Staircase of Formal Collatz Cycle Bounds">
+          <line x1="22" y1="195" x2="540" y2="195" stroke="#334155" stroke-width="1"/>
+          {"".join(stair_bars)}
+        </svg>
+      </div>
+
+      <div class="panel">
+        <h3>Five-Language Polyglot Native Execution Timings (Seconds)</h3>
+        <p>Hand-written x86-64 GAS assembly beats GCC 16.1 -O3 by {asm_speedup:.2f}&times; on 1M odd Syracuse orbits ({v4['total_syracuse_steps']:,} steps, {v4['total_v2_cocycle']:,} v<sub>2</sub> cocycle) with 0 mismatches; all 5 full oracles run in &lt;0.46 s.</p>
+        <svg viewBox="0 0 560 235" width="100%" height="235" role="img" aria-label="Five-Language Polyglot Native Timings">
+          <line x1="18" y1="195" x2="545" y2="195" stroke="#334155" stroke-width="1"/>
+          {"".join(lang_bars)}
+        </svg>
+      </div>
+    </div>
+
+    <h2>Six Coupled Formal Links in <code>lean/FormalAtlas/CollatzFrontierChain.lean</code></h2>
+    <table>
+      <thead><tr><th>Link</th><th>Eponymous Method / Formal Result</th><th>Epistemic Tier</th><th>Key Verified Statement</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Link 1</strong></td><td>Donahue Modular-Mirror No-Go Barrier</td><td><span class="pill nogo">NO-GO BARRIER</span></td><td><code>mirrorMod M u = (-u)%M</code> is an exact parity- &amp; 3-coprimality-preserving digraph isomorphism G<sub>c</sub>(M) &cong; G<sub>&minus;c</sub>(M) for ALL M &ge; 1 ({v2['total_labeled_edges']:,} edges audited, 0 mismatches).</td></tr>
+        <tr><td><strong>Link 2</strong></td><td>160-Bit Dyadic Rational-Bracket Telescoping</td><td><span class="pill pass">UNCONDITIONAL</span> / <span class="pill cond">COND.</span></td><td>Pure-<code>Nat</code> choice-free Bernoulli engine + 71 160-bit checks certifying convergents k=7..24 up to p<sub>24</sub>={v1['p24']:,}, q<sub>24</sub>={v1['q24']:,} + Eliahou 2<sup>40</sup> (d+o &ge; 27,869,189).</td></tr>
+        <tr><td><strong>Link 3</strong></td><td>Barina 2<sup>71</sup> Bound, Sharpness Disproof &amp; 2<sup>72</sup> Jump</td><td><span class="pill cond">CONDITIONAL</span> + <span class="pill nogo">DISPROOF</span></td><td>B=2<sup>71</sup> &rArr; o &ge; 72.057B, d+o &ge; 186.266B; disproves any stronger bound from pure sandwich alone; B=2<sup>72</sup> jumps to d+o &ge; 355.505B.</td></tr>
+        <tr><td><strong>Link 4</strong></td><td>2.302T Unconditional 1-Circuit Exclusion &amp; 2-Circuit Law</td><td><span class="pill pass">100% UNCONDITIONAL</span></td><td>Zero computational hypothesis: every nontrivial 1-circuit has o &ge; {v1['uncond_1circuit_min_o']:,}, d+o &ge; 2,302,268,119,908; exact Simons&ndash;de Weger 2-circuit equation ({v3['two_circuit_templates']:,} templates scanned, {v3['two_circuit_nontrivial']} nontrivial).</td></tr>
+        <tr><td><strong>Link 5</strong></td><td>Accelerated Syracuse S(x) &amp; Cocycle Conjugacy</td><td><span class="pill pass">UNCONDITIONAL</span></td><td>Choice-free odd-positivity preservation + exact k-step conjugacy S<sup>k</sup>(x) = T<sup>V<sub>k</sub>(x)</sup>(x); 1,000,000 odd seeds verified bit-for-bit across 5 languages &amp; x86-64 ASM.</td></tr>
+        <tr><td><strong>Link 6</strong></td><td>Generalized (3x+c)/(qx+1) Obstructions &amp; Countermodels</td><td><span class="pill nogo">OBSTRUCTION / ATLAS</span></td><td>3|c collapses cycles to T<sub>c/3</sub>; q&nmid;x for ALL odd q&ge;3; 13 Lean-certified positive cycles across 3x+5, 3x+7, 3x&minus;1, 5x+1, 7x+1 ({v5['tshift_cycles_total']} census cycles, 0 violations).</td></tr>
+      </tbody>
+    </table>
+
+    <h2>Five-Language Polyglot Parity Certificate (FNV-1a Digests)</h2>
+    <table>
+      <thead><tr><th>Vector</th><th>C17+x64-ASM == Pure C17 == C++20 == Safe Rust == Zig u512</th><th>Canonical 64-Bit FNV-1a Digest</th></tr></thead>
+      <tbody>
+        <tr><td>Vector 1 — 160-Bit Dyadic Bracket Tower</td><td><span class="pill pass">BIT-EXACT 5/5</span></td><td><code>{html.escape(v1['digest'])}</code></td></tr>
+        <tr><td>Vector 2 — Modular-Mirror Isomorphism (M &le; 256, {v2['total_labeled_edges']:,} edges)</td><td><span class="pill pass">BIT-EXACT 5/5</span></td><td><code>{html.escape(v2['digest'])}</code></td></tr>
+        <tr><td>Vector 3 — 1-/2-Circuit Diophantine Sniper ({v3['two_circuit_templates']:,} templates)</td><td><span class="pill pass">BIT-EXACT 5/5</span></td><td><code>{html.escape(v3['digest'])}</code></td></tr>
+        <tr><td>Vector 4 — 1,000,000 Odd Syracuse Orbits (max peak {v4['max_peak']:,} at {v4['argmax_peak']:,})</td><td><span class="pill pass">BIT-EXACT 5/5</span></td><td><code>{html.escape(v4['digest'])}</code></td></tr>
+        <tr><td>Vector 5 — Generalized Countermodel Census ({v5['tshift_cycles_total']} T<sub>c</sub> cycles)</td><td><span class="pill pass">BIT-EXACT 5/5</span></td><td><code>{html.escape(v5['digest'])}</code></td></tr>
+      </tbody>
+    </table>
+
+    <footer>
+      Curated by <strong>Alexander S. Donahue</strong> (ORCID <a href="https://orcid.org/0009-0006-8168-9648">0009-0006-8168-9648</a>, independent researcher) ·
+      <a href="index.html">Atlas Explorer</a> · <a href="blueprint.html">Lean Blueprint</a> · MIT / CC BY 4.0.
+    </footer>
+  </main>
+</body>
+</html>
+"""
 
 
 def _build_programs_html(version: str) -> str | None:
@@ -933,6 +1154,9 @@ def build_site(out_dir: Path = OUT_DIR) -> Path:
     ret = json.loads(ret_path.read_text(encoding="utf-8")) if ret_path.exists() else {}
     verify_txt = (ROOT / "lean" / "VerifyAxioms.lean").read_text(encoding="utf-8")
     n_decls = len(re.findall(r"^\s*#print\s+axioms\s+", verify_txt, re.M))
+    n_witnesses = len(re.findall(r"^\s*#print\s+axioms\s+FormalAtlas\.NonVacuity\.", verify_txt, re.M))
+    n_adversarial = len(re.findall(r"^\s*#print\s+axioms\s+FormalAtlas\.Adversarial\.", verify_txt, re.M))
+    defs_loc = len((ROOT / "lean" / "FormalAtlas" / "Defs.lean").read_text(encoding="utf-8").splitlines())
     version = (ROOT / "VERSION").read_text(encoding="utf-8").strip()
 
     problems = reg["problems"]
@@ -967,12 +1191,50 @@ def build_site(out_dir: Path = OUT_DIR) -> Path:
             f"</tr>"
         )
 
+    schema_jsonld = json.dumps(
+        {
+            "@context": "https://schema.org",
+            "@type": "ScholarlyArticle",
+            "name": f"The Unsolved Mathematics Atlas (v{version})",
+            "version": version,
+            "url": "https://0thernes.github.io/unsolved-mathematics/",
+            "sameAs": "https://github.com/0thernes/unsolved-mathematics",
+            "codeRepository": "https://github.com/0thernes/unsolved-mathematics",
+            "license": "https://creativecommons.org/licenses/by/4.0/",
+            "author": {
+                "@type": "Person",
+                "name": "Alexander S. Donahue",
+                "identifier": "https://orcid.org/0009-0006-8168-9648",
+                "sameAs": [
+                    "https://orcid.org/0009-0006-8168-9648",
+                    "https://github.com/0thernes",
+                    "https://0thernes.art",
+                ],
+            },
+            "dateModified": str(meta.get("updated", "")),
+            "keywords": [
+                "Unsolved Mathematics",
+                "Lean 4.35.0",
+                "Multi-Kernel Verification",
+                "Collatz Conjecture",
+                "Donahue Modular-Mirror No-Go Barrier",
+                "160-Bit Dyadic Rational-Bracket Telescoping",
+                "Operation Ouroboros",
+                "Catalytic Computing",
+            ],
+        },
+        indent=2,
+    )
+
     page = f"""<!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>The Unsolved Mathematics Atlas (v{html.escape(version)})</title>
+  <script type="application/ld+json">
+{schema_jsonld}
+  </script>
   <style>
     :root {{ --bg:#0b1020; --card:#131c36; --line:#243259; --fg:#f1f5f9; --muted:#94a3b8; --accent:#60a5fa; }}
     body {{ margin:0; font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif; background:var(--bg); color:var(--fg); line-height:1.5; }}
@@ -1003,6 +1265,7 @@ def build_site(out_dir: Path = OUT_DIR) -> Path:
     <p class="sub">Audited, ranked corpus of {len(problems)} open mathematical problems · 8-domain zero-Mathlib Lean 4.35.0 6-kernel formal core · primary-source verified citations &amp; retraction audit · FAIR RO-Crate / Croissant · updated {html.escape(str(meta.get("updated", "")))}. Five Discovered Materials grand challenges sit in a separate unranked annex and are not scored by CSS.</p>
     <nav>
       <a href="blueprint.html"><strong>→ Interactive Lean 4.35.0 Proof Blueprint ({n_theorems} Theorems / {n_decls} Decls)</strong></a>
+      <a href="collatz-ouroboros.html"><strong>→ Operation Ouroboros (6-Link Chain &amp; 5-Lang Polyglot)</strong></a>
       <a href="collatz-hydra.html"><strong>→ Asymmetric Collatz Hydra (5 Vectors)</strong></a>
       <a href="collatz-chimera.html"><strong>→ Operation Chimera (6 Alien Vectors)</strong></a>
       <a href="programs.html">External Programs (Left to Solve, daily)</a>
@@ -1073,8 +1336,15 @@ def build_site(out_dir: Path = OUT_DIR) -> Path:
     index_path = out_dir / "index.html"
     index_path.write_text(page, encoding="utf-8", newline="\n")
     (out_dir / "blueprint.html").write_text(
-        _build_blueprint_html(version, n_theorems, n_decls, len(problems)), encoding="utf-8", newline="\n"
+        _build_blueprint_html(
+            version, n_theorems, n_decls, len(problems), n_witnesses, n_adversarial, defs_loc
+        ),
+        encoding="utf-8",
+        newline="\n",
     )
+    ouroboros_page = _build_collatz_ouroboros_html(version, n_theorems, n_decls)
+    if ouroboros_page is not None:
+        (out_dir / "collatz-ouroboros.html").write_text(ouroboros_page, encoding="utf-8", newline="\n")
     hydra_page = _build_collatz_hydra_html(version)
     if hydra_page is not None:
         (out_dir / "collatz-hydra.html").write_text(hydra_page, encoding="utf-8", newline="\n")

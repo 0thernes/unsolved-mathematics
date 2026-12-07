@@ -115,6 +115,13 @@ def check_version_parity() -> list[str]:
         cr_ver = str(cr_data.get("version", ""))
         if cr_ver != ver:
             issues.append(f"croissant.json version ({cr_ver}) != VERSION ({ver})")
+
+    codemeta = ROOT / "codemeta.json"
+    if codemeta.exists():
+        cm_data = json.loads(codemeta.read_text(encoding="utf-8"))
+        cm_ver = str(cm_data.get("version", ""))
+        if cm_ver != ver:
+            issues.append(f"codemeta.json version ({cm_ver}) != VERSION ({ver})")
     return issues
 
 

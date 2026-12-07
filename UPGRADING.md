@@ -4,6 +4,30 @@
 
 ---
 
+## Upgrading from `v0.11.0` to `v0.12.0`
+
+### 1. Structural & Additive Changes (Non-Breaking)
+
+- **Operation Ouroboros 6-Link Collatz Frontier Chain (`86 → 106` headline theorems, `140 → 173` audited declarations, `autoImplicit = false`):** All 86 `v0.11.0` comparator theorem names in `lean/Challenge.lean` are preserved verbatim; 20 new interlocking Collatz theorems (`FormalAtlas/CollatzFrontierChain.lean`: Donahue Modular-Mirror No-Go Barrier $G_c(M) \cong G_{-c}(M)$, 160-bit dyadic rational-bracket telescoping tower through $k=24$, Eliahou $2^{40}$, Bařina $2^{71}$ cycle bound + exact sharpness barrier disproof + predictive $2^{72}$ jump, 100% unconditional $2.302\text{T}$ 1-circuit exclusion, Simons–de Weger 2-circuit architecture, Syracuse cocycle conjugacy, and generalized $(3x+c)/(qx+1)$ obstructions & 13-cycle countermodel atlas), 6 new non-vacuity witnesses (`25 → 31`), and 7 new adversarial refutations (`29 → 36`) were added and replayed across all 6 independent kernels (`18` zero-axiom, `58` choice-free).
+- **5-Language Polyglot Native Collatz Engine, 1,000,000-Case Fuzz Suite & 16-Layer Provenance Stack:** Adds `collatz_ouroboros.c` (opt-in `-DCOLLATZ_USE_X64_ASM`), dual-ABI x86-64 GAS assembly `collatz_syracuse_x64.S`, C++20 `collatz_ouroboros.cpp`, Safe Rust `collatz_ouroboros_oracle.rs`, Zig 0.17 `u512` `collatz_ouroboros_oracle.zig`, 250k `fuzz_collatz_ouroboros.c` (`1,000,000` combined ASan/UBSan fuzz cases), interactive `_site/collatz-ouroboros.html`, root `NOTICE`, `codemeta.json` (enforced by `scripts/validate.py`), Schema.org `ScholarlyArticle` JSON-LD, and running ORCID white paper footers. `data/MANIFEST.sha256` expands from `58 → 69` tracked files.
+
+### 2. Upgrade Steps
+
+```bash
+git pull origin main
+python -m pip install -r requirements-lock.txt
+python scripts/generate.py --check && python scripts/validate.py
+python scripts/check_dossiers.py --strict && python scripts/check_papers.py
+python scripts/proof_claim_sweep.py && python scripts/check_retractions.py --check
+python scripts/check_readme_axioms.py && python scripts/sync_external_programs.py --check
+python scripts/build_site.py && python scripts/build_data_manifest.py --check
+python scripts/timestamp_manifest.py --check && python scripts/test_lean_negative.py
+python -m pytest -v tests/ && python tests/mutation_check.py
+cd lean && lake build Challenge Solution NonVacuity Adversarial && lake env lean VerifyAxioms.lean
+```
+
+---
+
 ## Upgrading from `v0.10.0` to `v0.11.0`
 
 ### 1. Structural & Additive Changes (Non-Breaking)

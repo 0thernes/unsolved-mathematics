@@ -6,10 +6,10 @@ import NonVacuity
 import Adversarial
 
 /-!
-# VerifyAxioms — Explicit `#print axioms` Audit for All 127 Audited Declarations (`v0.11.0`)
+# VerifyAxioms — Explicit `#print axioms` Audit for All 173 Audited Declarations (`v0.12.0`)
 
-79 headline theorems (`Solution.lean`) + 22 non-vacuity witnesses (`NonVacuity.lean`) +
-26 adversarial false-variant refutations (`Adversarial.lean`) = 127 declarations.
+106 headline theorems (`Solution.lean`) + 31 non-vacuity witnesses (`NonVacuity.lean`) +
+36 adversarial false-variant refutations (`Adversarial.lean`) = 173 declarations.
 Every declaration must depend strictly on a subset of `{propext, Classical.choice, Quot.sound}`.
 -/
 
@@ -61,6 +61,26 @@ Every declaration must depend strictly on a subset of `{propext, Classical.choic
 #print axioms FormalAtlas.Challenge.thm_collatz_cycle_base3_conservation
 #print axioms FormalAtlas.Challenge.thm_collatz_minus_cycle_base3_conservation
 #print axioms FormalAtlas.Challenge.thm_collatz_steiner_one_circuit_lock
+#print axioms FormalAtlas.Challenge.thm_collatz_tshift_negation_conjugacy
+#print axioms FormalAtlas.Challenge.thm_collatz_tshift_scaling_homomorphism
+#print axioms FormalAtlas.Challenge.thm_collatz_modular_mirror_barrier
+#print axioms FormalAtlas.Challenge.thm_collatz_quotient_walk_mirror_barrier
+#print axioms FormalAtlas.Challenge.thm_collatz_bernoulli_nat_bounds
+#print axioms FormalAtlas.Challenge.thm_collatz_unimodular_convergent_elimination
+#print axioms FormalAtlas.Challenge.thm_collatz_bracket_convergent_tower_k24
+#print axioms FormalAtlas.Challenge.thm_collatz_eliahou_1993_conditional_bound
+#print axioms FormalAtlas.Challenge.thm_collatz_barina_2pow71_cycle_bound
+#print axioms FormalAtlas.Challenge.thm_collatz_barina_2pow71_sandwich_sharpness_barrier
+#print axioms FormalAtlas.Challenge.thm_collatz_future_2pow72_phase_transition
+#print axioms FormalAtlas.Challenge.thm_collatz_unconditional_one_circuit_ge_890B
+#print axioms FormalAtlas.Challenge.thm_collatz_two_circuit_diophantine_equation
+#print axioms FormalAtlas.Challenge.thm_collatz_two_circuit_symmetric_collapse
+#print axioms FormalAtlas.Challenge.thm_collatz_syracuse_preserves_odd_pos
+#print axioms FormalAtlas.Challenge.thm_collatz_syracuse_exact_shortcut_conjugacy
+#print axioms FormalAtlas.Challenge.thm_collatz_syracuse_k_step_cocycle_law
+#print axioms FormalAtlas.Challenge.thm_collatz_tshift_div3_collapse_obstruction
+#print axioms FormalAtlas.Challenge.thm_collatz_qmul_universal_q_adic_exclusion
+#print axioms FormalAtlas.Challenge.thm_collatz_generalized_chiral_countermodel_atlas
 #print axioms FormalAtlas.Challenge.thm_erdos_straus_mordell_840
 #print axioms FormalAtlas.Challenge.thm_erdos_straus_multiplicative_closure
 #print axioms FormalAtlas.Challenge.thm_erdos_straus_mordell_exceptions_small
@@ -124,6 +144,12 @@ Every declaration must depend strictly on a subset of `{propext, Classical.choic
 #print axioms FormalAtlas.NonVacuity.witness_collatz_5x1_short_cycle
 #print axioms FormalAtlas.NonVacuity.witness_collatz_base3_chiral_conservation_break
 #print axioms FormalAtlas.NonVacuity.witness_collatz_steiner_one_circuit_trivial
+#print axioms FormalAtlas.NonVacuity.witness_collatz_modular_mirror_m6
+#print axioms FormalAtlas.NonVacuity.witness_collatz_bracket_k3
+#print axioms FormalAtlas.NonVacuity.witness_collatz_two_circuit_trivial_doubled
+#print axioms FormalAtlas.NonVacuity.witness_collatz_syracuse_cocycle_7
+#print axioms FormalAtlas.NonVacuity.witness_collatz_tshift_div3_collapse_c3
+#print axioms FormalAtlas.NonVacuity.witness_collatz_qmul_5x1_13_cycle
 #print axioms FormalAtlas.Adversarial.adv_erdos_straus_zero_denom_blocked
 #print axioms FormalAtlas.Adversarial.adv_erdos_straus_wrong_witness_refuted
 #print axioms FormalAtlas.Adversarial.adv_collatz_no_universal_descent_d1
@@ -153,3 +179,10 @@ Every declaration must depend strictly on a subset of `{propext, Classical.choic
 #print axioms FormalAtlas.Adversarial.adv_collatz_odd_step_bound_fails_3nminus1
 #print axioms FormalAtlas.Adversarial.adv_collatz_base3_3o_law_fails_for_3n_minus_1
 #print axioms FormalAtlas.Adversarial.adv_collatz_steiner_no_one_circuit_o_ge_2_at_1
+#print axioms FormalAtlas.Adversarial.adv_collatz_modular_mirror_fails_without_negation
+#print axioms FormalAtlas.Adversarial.adv_collatz_tshift_scaling_fails_even_k
+#print axioms FormalAtlas.Adversarial.adv_collatz_barina_2pow71_sandwich_cannot_beat_72B
+#print axioms FormalAtlas.Adversarial.adv_collatz_two_circuit_asymmetric_no_half_match
+#print axioms FormalAtlas.Adversarial.adv_collatz_div3_exclusion_fails_when_3_div_c
+#print axioms FormalAtlas.Adversarial.adv_collatz_5x1_no_unique_positive_cycle
+#print axioms FormalAtlas.Adversarial.adv_collatz_3x5_no_unique_positive_cycle

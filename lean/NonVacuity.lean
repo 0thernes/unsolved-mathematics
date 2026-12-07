@@ -185,4 +185,52 @@ public theorem witness_collatz_steiner_one_circuit_trivial :
     (1 : Int) * ((2 : Int) ^ 2 - (3 : Int) ^ 1) = (3 : Int) ^ 1 - (2 : Int) ^ 1 := by
   exact ⟨by decide, by decide, by decide, by decide, by decide⟩
 
+/-- Witness 26: Concrete Modular-Mirror isomorphism edge in `G_{+1}(6) ≅ G_{-1}(6)`:
+    `1 →_odd 2` in `G_{+1}(6)` mirrors via `mirrorMod 6` identically to `5 →_odd 4` in `G_{-1}(6)`. -/
+public theorem witness_collatz_modular_mirror_m6 :
+    QuotEdge 1 6 true 1 2 ∧
+    QuotEdge (-1) 6 true (mirrorMod 6 1) (mirrorMod 6 2) ∧
+    mirrorMod 6 1 = 5 ∧ mirrorMod 6 2 = 4 := by
+  refine ⟨⟨by decide, by decide, by decide, by decide, 1, by decide, by decide, by decide⟩,
+    ⟨by decide, by decide, by decide, by decide, -1, by decide, by decide, by decide⟩,
+    by decide, by decide⟩
+
+/-- Witness 27: Concrete 160-bit Dyadic Rational Bracket at convergent `(p₃, q₃) = (8, 5)`. -/
+public theorem witness_collatz_bracket_k3 :
+    HasLog23Bracket 8 5 1539688967723091140165198836112627378732175847741
+      1539688967723091140165198836112627378732175847750 := by
+  unfold HasLog23Bracket bracketScale; constructor <;> decide
+
+/-- Witness 28: Concrete Simons–de Weger 2-circuit `(1, 1, 1, 1)` at `x = 1`, verifying exact
+    2-circuit Diophantine equation, double divisibility locks, and symmetric half-period collapse. -/
+public theorem witness_collatz_two_circuit_trivial_doubled :
+    iter T (1 + 1 + 1 + 1) 1 = 1 ∧
+    parityWord T (1 + 1 + 1 + 1) 1 = twoCircuitWord 1 1 1 1 ∧
+    ((2 : Int) ^ 4 - (3 : Int) ^ 2) * 1 =
+      (3 : Int) ^ 1 * ((3 : Int) ^ 1 - (2 : Int) ^ 1) +
+      (2 : Int) ^ 2 * ((3 : Int) ^ 1 - (2 : Int) ^ 1) := by
+  exact ⟨by decide, by decide, by decide⟩
+
+/-- Witness 29: Concrete accelerated Syracuse valuation cocycle on the classic `x = 7` orbit:
+    `5` Syracuse odd steps (`7 → 11 → 17 → 13 → 5 → 1`) and `V₅(7) = 11` shortcut `T`-steps
+    (`16` standard `3n+1` steps), matching `iter T 11 7 = 1` and `oddCount T 11 7 = 5`. -/
+public theorem witness_collatz_syracuse_cocycle_7 :
+    syracuseIter 5 7 = 1 ∧
+    syracuseCocycle 5 7 = 11 ∧
+    iter T 11 7 = 1 ∧
+    oddCount T 11 7 = 5 := by
+  exact ⟨by decide, by decide, by decide, by decide⟩
+
+/-- Witness 30: Concrete `3 ∣ c` 3-adic cycle collapse for `TShift 3` (`{3, 6} → {1, 2}`). -/
+public theorem witness_collatz_tshift_div3_collapse_c3 :
+    iter (TShift 3) 2 3 = 3 ∧ oddCount (TShift 3) 2 3 = 1 ∧
+    (3 : Int) % 3 = 0 ∧ iter (TShift 1) 2 1 = 1 := by
+  exact ⟨by decide, by decide, by decide, by decide⟩
+
+/-- Witness 31: Concrete nontrivial positive cycle `{13, 33, 83, 208, 104, 52, 26}` of `TMul 5`
+    (`5x + 1`), confirming `5 ∤ 13` per universal `q`-adic cycle exclusion. -/
+public theorem witness_collatz_qmul_5x1_13_cycle :
+    iter (TMul 5) 7 13 = 13 ∧ oddCount (TMul 5) 7 13 = 3 ∧ (13 : Int) % 5 ≠ 0 := by
+  exact ⟨by decide, by decide, by decide⟩
+
 end FormalAtlas.NonVacuity

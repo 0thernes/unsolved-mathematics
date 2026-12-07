@@ -283,4 +283,73 @@ public theorem adv_collatz_steiner_no_one_circuit_o_ge_2_at_1 :
   have ⟨ho1, _⟩ := hiff.mp rfl
   omega
 
+/-- 30. The negation involution `mirrorMod` is strictly necessary for the Modular-Mirror Barrier:
+    the identity map fails at `M = 6` (`QuotEdge 1 6 true 1 2` holds, `QuotEdge (-1) 6 true 1 2` is false). -/
+public theorem adv_collatz_modular_mirror_fails_without_negation :
+    QuotEdge 1 6 true 1 2 ∧ ¬ QuotEdge (-1) 6 true 1 2 := by
+  refine ⟨⟨by decide, by decide, by decide, by decide, 1, by decide, by decide, by decide⟩, ?_⟩
+  rintro ⟨_, _, _, _, x, hx6, hxb, hTx⟩
+  have hodd : x % 2 ≠ 0 := by unfold parityBit at hxb; simpa [bne] using hxb
+  have hT : TShift (-1) x = (3 * x - 1) / 2 := by
+    unfold TShift
+    have hb : (x % 2 == 0) = false := by
+      cases hbeq : (x % 2 == 0)
+      · rfl
+      · exfalso; exact hodd (beq_iff_eq.mp hbeq)
+    simp [hb]; omega
+  rw [hT] at hTx
+  omega
+
+/-- 31. Oddness of the scaling factor `k` cannot be dropped in `thm_collatz_tshift_scaling_homomorphism`:
+    at `k = 2, c = 1, x = 1`, `TShift 2 2 = 1 ≠ 2 * TShift 1 1 = 4`. -/
+public theorem adv_collatz_tshift_scaling_fails_even_k :
+    ¬ (∀ k c x : Int, TShift (k * c) (k * x) = k * TShift c x) := by
+  intro hall
+  have h := hall 2 1 1
+  have hne : TShift (2 * 1) (2 * 1) ≠ 2 * TShift 1 1 := by decide
+  exact hne h
+
+/-- 32. Formal sharpness refutation: the pure Eliahou ratio sandwich at `B = 2^71` CANNOT prove
+    `o ≥ 72,057,431,992` (explicitly refuted by semiconvergent `(72,057,431,991, 114,208,327,604)`). -/
+public theorem adv_collatz_barina_2pow71_sandwich_cannot_beat_72B :
+    ¬ (∀ o d : Nat, 3 ^ o < 2 ^ d →
+        2 ^ d * (2 ^ 71 + 1) ^ o ≤ (3 * 2 ^ 71 + 4) ^ o → 72057431992 ≤ o) := by
+  intro hall
+  have ⟨h1, h2⟩ := collatz_barina_2pow71_sandwich_sharpness_barrier
+  have hge := hall 72057431991 114208327604 h1 (Nat.le_of_lt h2)
+  exact absurd hge (by decide)
+
+/-- 33. Symmetry cannot be dropped in 2-circuit half-period collapse: the asymmetric 2-circuit word
+    `(1, 1, 2, 2)` does NOT have equal halves. -/
+public theorem adv_collatz_two_circuit_asymmetric_no_half_match :
+    twoCircuitWord 1 1 2 2 ≠
+      (List.replicate 1 true ++ List.replicate 1 false) ++
+      (List.replicate 1 true ++ List.replicate 1 false) := by
+  decide
+
+/-- 34. Coprimality `3 ∤ c` cannot be dropped for 3-adic cycle exclusion: `TShift 3` admits the
+    positive cycle `{3, 6}` consisting entirely of multiples of 3. -/
+public theorem adv_collatz_div3_exclusion_fails_when_3_div_c :
+    ¬ (∀ c x : Int, ∀ d : Nat, c % 2 ≠ 0 → 1 ≤ d → 0 < x → iter (TShift c) d x = x → x % 3 ≠ 0) := by
+  intro hall
+  have h := hall 3 3 2 (by decide) (by decide) (by decide) (by decide)
+  exact h (by decide)
+
+/-- 35. Constructive disproof of `5x + 1` positive cycle uniqueness: `x = 13` lies on a distinct
+    positive cycle of period `7` outside `{1, 2, 3, 4, 8}`. -/
+public theorem adv_collatz_5x1_no_unique_positive_cycle :
+    ¬ (∀ d : Nat, ∀ x : Int, 1 ≤ d → 0 < x → iter (TMul 5) d x = x →
+        x = 1 ∨ x = 2 ∨ x = 3 ∨ x = 4 ∨ x = 8) := by
+  intro hall
+  have h := hall 7 13 (by decide) (by decide) (by decide)
+  omega
+
+/-- 36. Constructive disproof of `3x + 5` positive cycle uniqueness: `x = 1` (`d = 3`) and `x = 19`
+    (`d = 5`) lie on primitive positive cycles outside the scaled trivial cycle `{5, 10}`. -/
+public theorem adv_collatz_3x5_no_unique_positive_cycle :
+    ¬ (∀ d : Nat, ∀ x : Int, 1 ≤ d → 0 < x → iter (TShift 5) d x = x → x = 5 ∨ x = 10) := by
+  intro hall
+  have h := hall 5 19 (by decide) (by decide) (by decide)
+  omega
+
 end FormalAtlas.Adversarial

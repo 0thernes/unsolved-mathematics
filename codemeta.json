@@ -1,0 +1,71 @@
+{
+  "@context": "https://doi.org/10.5063/schema/codemeta-2.0",
+  "@type": "SoftwareSourceCode",
+  "name": "The Unsolved Mathematics Atlas",
+  "version": "0.12.0",
+  "dateCreated": "2026-07-01",
+  "dateModified": "2026-12-07",
+  "datePublished": "2026-12-07",
+  "description": "Reproducible, ranked, research-grade atlas of 120 open mathematical problems across 38 fields paired with a standalone zero-Mathlib multi-kernel Lean 4.35.0 formal verification core (106 comparator theorems, 31 non-vacuity witnesses, 36 adversarial refutations = 173 audited declarations across 6 independent kernels), 5-language bit-exact polyglot Collatz verification oracles (C17, x86-64 ASM, C++20, Safe Rust, Zig u512) with 1,000,000 combined ASan/UBSan fuzz cases, primary-source citation & retraction auditing, deterministic BM25/dense RAG corpus, and compiled AMS-LaTeX white paper.",
+  "identifier": "https://github.com/0thernes/unsolved-mathematics",
+  "codeRepository": "https://github.com/0thernes/unsolved-mathematics",
+  "issueTracker": "https://github.com/0thernes/unsolved-mathematics/issues",
+  "license": [
+    "https://spdx.org/licenses/MIT",
+    "https://spdx.org/licenses/CC-BY-4.0"
+  ],
+  "author": [
+    {
+      "@type": "Person",
+      "@id": "https://orcid.org/0009-0006-8168-9648",
+      "givenName": "Alexander S.",
+      "familyName": "Donahue",
+      "email": "0_0@0thernes.art",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "Independent Researcher, Spokane, WA, USA"
+      }
+    }
+  ],
+  "programmingLanguage": [
+    "Lean 4.35.0",
+    "Python 3.11+",
+    "C17",
+    "C++20",
+    "Rust",
+    "Zig 0.17.0",
+    "x86-64 Assembly",
+    "AMS-LaTeX"
+  ],
+  "operatingSystem": [
+    "Linux",
+    "Windows",
+    "macOS"
+  ],
+  "keywords": [
+    "unsolved mathematics",
+    "Collatz conjecture",
+    "Lean 4",
+    "multi-kernel formal verification",
+    "Modular-Mirror Isomorphism Barrier",
+    "continued fractions",
+    "Eliahou cycle bounds",
+    "Simons-de Weger 2-circuits",
+    "Syracuse valuation cocycle",
+    "Erdos-Straus conjecture",
+    "Lonely Runner conjecture",
+    "Brocard problem",
+    "Euclid-Euler theorem",
+    "Ramsey theory",
+    "FAIR research software",
+    "reproducible research"
+  ],
+  "developmentStatus": "active",
+  "softwareRequirements": [
+    "Python >= 3.11",
+    "Lean 4.35.0 (standalone, zero Mathlib)",
+    "GCC / Clang (C17/C++20 + x86-64 GAS)",
+    "rustc (Safe Rust)",
+    "Zig >= 0.17.0"
+  ]
+}

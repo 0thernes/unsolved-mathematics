@@ -21,8 +21,10 @@ MANIFEST_PATH = ROOT / "data" / "MANIFEST.sha256"
 
 TRACKED_FILES = [
     "VERSION",
+    "NOTICE",
     "CITATION.cff",
     ".zenodo.json",
+    "codemeta.json",
     "ERRATA.md",
     "HARDENING_INDEX.md",
     "ro-crate-metadata.json",
@@ -50,6 +52,7 @@ TRACKED_FILES = [
     "lean/FormalAtlas/Defs.lean",
     "lean/FormalAtlas/Collatz.lean",
     "lean/FormalAtlas/CollatzCycleBounds.lean",
+    "lean/FormalAtlas/CollatzFrontierChain.lean",
     "lean/FormalAtlas/ErdosStraus.lean",
     "lean/FormalAtlas/LonelyRunner.lean",
     "lean/FormalAtlas/Brocard.lean",
@@ -78,6 +81,14 @@ TRACKED_FILES = [
     "problems/collatz-conjecture/native/fuzz_collatz_chimera.c",
     "problems/collatz-conjecture/experiments/COLLATZ-CHIMERA-2026-12-06.md",
     "problems/collatz-conjecture/experiments/results/collatz_chimera_20261206.json",
+    "problems/collatz-conjecture/native/collatz_ouroboros.c",
+    "problems/collatz-conjecture/native/collatz_syracuse_x64.S",
+    "problems/collatz-conjecture/native/collatz_ouroboros.cpp",
+    "problems/collatz-conjecture/native/collatz_ouroboros_oracle.rs",
+    "problems/collatz-conjecture/native/collatz_ouroboros_oracle.zig",
+    "problems/collatz-conjecture/native/fuzz_collatz_ouroboros.c",
+    "problems/collatz-conjecture/experiments/COLLATZ-OUROBOROS-2026-12-07.md",
+    "problems/collatz-conjecture/experiments/results/collatz_ouroboros_20261207.json",
 ]
 
 

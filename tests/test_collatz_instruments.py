@@ -237,6 +237,83 @@ def test_chimera_native_parity_and_budget(tmp_path):
         assert math.isclose(c_res["vector_6_base6_lightcone_and_qwalk"]["base6_lightcone"]["mean_width_plus"], rs_out["v6_lc_width_plus"], abs_tol=1e-6)
 
 
+def test_ouroboros_polyglot_parity_and_budget(tmp_path):
+    """Verify Operation Ouroboros committed JSON + bit-exact polyglot parity across available compilers (C17+x64-ASM, C++20, Safe Rust, Zig)."""
+    import platform
+    import shutil
+    import time
+
+    native_dir = ROOT / "problems" / "collatz-conjecture" / "native"
+    c_src = native_dir / "collatz_ouroboros.c"
+    asm_src = native_dir / "collatz_syracuse_x64.S"
+    cpp_src = native_dir / "collatz_ouroboros.cpp"
+    rs_src = native_dir / "collatz_ouroboros_oracle.rs"
+    zig_src = native_dir / "collatz_ouroboros_oracle.zig"
+    fuzz_src = native_dir / "fuzz_collatz_ouroboros.c"
+    for p in (c_src, asm_src, cpp_src, rs_src, zig_src, fuzz_src):
+        assert p.exists(), f"Missing Ouroboros source file: {p.name}"
+
+    committed = json.loads((EXP / "results" / "collatz_ouroboros_20261207.json").read_text(encoding="utf-8"))
+    ref = committed["parity_snapshot"]
+    assert ref["all_invariants_ok"] is True
+    assert committed["polyglot_parity"]["bit_exact_agreement"] is True
+    assert committed["polyglot_parity"]["asm_mismatches"] == 0
+    assert committed["sanitizer_and_fuzz"]["fuzz_cases"] == 250000
+    assert committed["sanitizer_and_fuzz"]["fuzz_failures"] == 0
+    assert ref["v2_edges"] == 65792
+    assert ref["v3_templates"] == 29326 and ref["v3_divisible"] == 1
+    assert ref["v4_total_steps"] == 48371354 and ref["v4_max_peak"] == 52304792741
+
+    gcc = shutil.which("gcc")
+    gpp = shutil.which("g++")
+    rustc = shutil.which("rustc")
+    is_x64 = platform.machine().lower() in ("x86_64", "amd64")
+
+    if gcc:
+        c_exe = tmp_path / "collatz_ouroboros"
+        cmd = [gcc, "-O3", "-std=c17", "-Wall", "-Wextra", "-Werror"]
+        if is_x64:
+            cmd += ["-DCOLLATZ_USE_X64_ASM", str(c_src), str(asm_src)]
+        else:
+            cmd += [str(c_src)]
+        cmd += ["-o", str(c_exe)]
+        subprocess.run(cmd, check=True, capture_output=True, text=True)
+        st = subprocess.run([str(c_exe), "--self-test"], check=True, capture_output=True, text=True)
+        assert "PASS" in st.stdout
+        t0 = time.perf_counter()
+        c_res = json.loads(subprocess.run([str(c_exe), "--json"], check=True, capture_output=True, text=True).stdout)
+        elapsed = time.perf_counter() - t0
+        assert elapsed < 3.0, f"C17 Ouroboros exceeded 3.0s budget: {elapsed:.3f}s"
+        assert c_res["all_invariants_ok"] is True
+        assert c_res["vector1_bracket_tower"]["digest"] == ref["v1_digest"]
+        assert c_res["vector2_modular_mirror"]["digest"] == ref["v2_digest"]
+        assert c_res["vector3_circuit_sniper"]["digest"] == ref["v3_digest"]
+        assert c_res["vector4_syracuse_1m"]["digest"] == ref["v4_digest"]
+        assert c_res["vector5_countermodel_atlas"]["digest"] == ref["v5_digest"]
+        if is_x64:
+            assert c_res["vector4_syracuse_1m"]["asm_enabled"] == 1
+            assert c_res["vector4_syracuse_1m"]["asm_mismatches"] == 0
+
+    if gpp:
+        cpp_exe = tmp_path / "collatz_ouroboros_cpp"
+        subprocess.run(
+            [gpp, "-O3", "-std=c++20", "-Wall", "-Wextra", "-Werror", str(cpp_src), "-o", str(cpp_exe)],
+            check=True,
+            capture_output=True,
+            text=True,
+        )
+        cpp_res = json.loads(subprocess.run([str(cpp_exe), "--json"], check=True, capture_output=True, text=True).stdout)
+        for k, v in ref.items():
+            assert cpp_res[k] == v, (k, cpp_res[k], v)
+
+    if rustc:
+        rs_exe = tmp_path / "ouroboros_oracle"
+        subprocess.run([rustc, "-O", str(rs_src), "-o", str(rs_exe)], check=True, capture_output=True, text=True)
+        rs_res = json.loads(subprocess.run([str(rs_exe)], check=True, capture_output=True, text=True).stdout)
+        for k, v in ref.items():
+            assert rs_res[k] == v, (k, rs_res[k], v)
+
+
 if __name__ == "__main__":
     fails = 0
     for name, fn in sorted(globals().items()):

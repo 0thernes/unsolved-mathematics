@@ -1,8 +1,8 @@
-# Statement Fidelity Audit — `FormalAtlas` (Lean 4.35.0, `v0.11.0`)
+# Statement Fidelity Audit — `FormalAtlas` (Lean 4.35.0, `v0.12.0`)
 
 > **Purpose:** Machine-checked Lean proofs fail in the real world not because the kernel is wrong, but because a formal definition silently diverges from the mathematical literature (**representational mismatch**). This table maps every definition, headline theorem, non-vacuity witness, and adversarial refutation in [`FormalAtlas/Defs.lean`](FormalAtlas/Defs.lean), [`Challenge.lean`](Challenge.lean), [`NonVacuity.lean`](NonVacuity.lean), and [`Adversarial.lean`](Adversarial.lean) line-by-line to its primary mathematical source and exact epistemic boundary. Package compilation enforces `autoImplicit = false` in [`lakefile.toml`](lakefile.toml) on Lean 4.35.0 commit `eb6cafb7290e8bd5f2937522d8d804f58f02bafc`.
 
-## 1. Trusted Definition Audit (`FormalAtlas/Defs.lean`, 247 LOC, Zero Mathlib)
+## 1. Trusted Definition Audit (`FormalAtlas/Defs.lean`, 319 LOC, Zero Mathlib)
 
 | Lean Declaration | Informal Mathematical Object | Literature Anchor | Exactness / Fidelity Notes |
 |---|---|---|---|
@@ -13,6 +13,9 @@
 | `periodicBit`, `periodicPrefixFrom`, `periodicPrefix`, `spineDenom` | Infinite periodic word $w^\infty$ prefix of length $k$ and odd spine denominator $D(w) = 2^{|w|} - 3^{o(w)}$ | Fine–Wilf (1965); Bernstein–Lagarias (1996) | Exact cleared-denominator arithmetic for 2-adic periodic spine congruences and Odd-Unit-Lock valuation isometry. |
 | `catCollatzStep` | Zero-workspace reversible catalytic register update computing $T^d(2^d q + r)$ | Buhrman–Cleve–Koucký–Loff–Speelman (2014) | Borrows arbitrary pre-filled `cat : Int`, adds $T^d(2^d q + r)$ into `acc`, and restores `cat` identically. |
 | `base3DigitSum`, `base3OddPrefixes`, `orbitSumNat` | Base-3 digit sum $s_3(n) = \sum_k (\lfloor n/3^k\rfloor \bmod 3)$, base-3 halving-carry weight $R_3(n) = \sum_{k \ge 1} (\lfloor n/3^k\rfloor \bmod 2)$, and finite orbit sum $\sum_{i < d} g(f^i(x))$ | Dual-base carry transducer (`v0.11.0` Operation Chimera) | Purely structurally recursive fuel-bounded definitions proved unconditionally equivalent to standard unfolding (`base3DigitSum_unfold`, `base3OddPrefixes_unfold`). |
+| `TShift c x`, `TMul q x`, `wordInterceptMul` | Generalized shortcut maps $(3x+c)/2$ and $(qx+1)/2$ + affine intercept | Lagarias (1985); Operation Ouroboros (`v0.12.0`) | Exact Euclidean arithmetic over $\mathbb{Z}$ for arbitrary odd shifts $c$ and odd multipliers $q \ge 3$. |
+| `mirrorMod M u`, `QuotEdge`, `QuotWalk` | Modular negation involution $\mu_M(u) = (-u)\bmod M$ and labeled quotient digraph $G_c(M)$ | Donahue Modular-Mirror No-Go Barrier (`v0.12.0`) | Exact parity- and 3-coprimality-preserving involutive digraph/walk isomorphism $G_c(M) \cong G_{-c}(M)$ for all $M \ge 1$. |
+| `bracketScale`, `HasLog23Bracket`, `twoCircuitWord`, `v2Nat`, `syracuseStep`, `syracuseIter`, `syracuseCocycle` | Fixed-point $2^{160}$ dyadic $\log_2 3$ bracket, 2-circuit word $O^{o_1}E^{e_1}O^{o_2}E^{e_2}$, accelerated Syracuse $S(x) = (3x+1)/2^{v_2(3x+1)}$ & cocycle $V_k(x)$ | Steiner (1977), Eliahou (1993), Simons–de Weger (2005), Bařina (2025) | Pure `Nat`/`Int` definitions with zero floating point and zero Mathlib real analysis. |
 | `IsErdosStrausSol n x y z` | Positive integers $x,y,z > 0$ solving $\frac{4}{n} = \frac{1}{x} + \frac{1}{y} + \frac{1}{z}$ | Erdős (1950); Mordell (1967) | Exact denominator-cleared integer equation $4xyz = n(yz + xz + xy)$ with $x,y,z > 0$; equivalent over $\mathbb{Q}$ since $n,x,y,z > 0$. |
 | `FarEnough m p q v` / `WithinDist m p q v` | Circular distance $\|(p/q)\cdot v\| \ge 1/m$ (resp. $\le 1/m$) on $\mathbb{R}/\mathbb{Z}$ | Wills (1967), Betke–Wills (1972), Cusick (1973) | Exact integer arithmetic via $r = (pv) \bmod q \in [0,q)$: $\min(r, q-r)/q \ge 1/m \iff q \le m r \land q \le m(q-r)$. Zero floating-point error. |
 | `IsBrocardSol n m` | $n! + 1 = m^2$ over $\mathbb{N}$ | Brocard (1876), Ramanujan (1913) | Exact `Nat` equality `fact n + 1 = m * m`. |
@@ -20,7 +23,7 @@
 | `isqrt n`, `divSum n`, `IsPerfect n` | Exact floor square root $\lfloor\sqrt{n}\rfloor$, divisor sum $\sigma(n) = \sum_{d \mid n} d$, and $\sigma(n) = 2n$ ($n > 0$) | Euclid (*Elements* IX.36), Euler (1747) | `isqrt` binary search with fuel `n` is **proved unconditionally exact** for all $n \in \mathbb{N}$ (`isqrt_spec`), and `divSum n` is proved equal to direct linear divisor sum `divSumLin n n` for ALL $n \in \mathbb{N}$ (`divSum_eq_divSumLin` in `PerfectNumbers.lean`). |
 | `HasMonoTriangle c`, `HasColorTriangle c col`, `HasColorK4 c col` | Monochromatic $K_3$, color-`col` $K_3$, and color-`col` $K_4$ in a 2-coloring of $K_k$ | Ramsey (1930); Greenwood–Gleason (1955) | Strict ascending vertex tuples (`a < b < d` or `a < b < d < e` in `Fin k`) with all pairwise edges equal to `col`. |
 
-## 2. Headline Theorem Fidelity & Non-Vacuity Audit (`Challenge.lean` ↔ `Solution.lean`, 86 Theorems across 8 Domains)
+## 2. Headline Theorem Fidelity & Non-Vacuity Audit (`Challenge.lean` ↔ `Solution.lean`, 106 Theorems across 8 Domains)
 
 ### Domain I: Collatz Conjecture, Fine–Wilf 2-Adic Valuation Ceilings, Dual-Base Chiral Conservation, Steiner 1-Circuit Lock & Cycle Obstructions (`FormalAtlas/Collatz.lean`, 41 Theorems)
 
@@ -81,6 +84,31 @@ Definitions added to `FormalAtlas/Defs.lean`: `oddOrbitProd d x = ∏_{i<d, T^i 
 | 79 | `thm_collatz_nontrivial_cycle_odd_steps_ge_971` | $d \ge 1, x > 0, x \notin \{1,2\}$, cycle $\implies o \ge 971 \land d \ge 1539$ | Eliahou (1993) method with $X_0 = 2^{18}$ (much weaker than published bounds) | `adv_collatz_odd_step_bound_needs_positivity` ($-1,-5,-17$ cycles); `adv_collatz_odd_step_bound_fails_3nminus1`; `witness_collatz_5x1_short_cycle` | **Exact match** |
 | 80 | `thm_collatz_nontrivial_cycle_elements_gt_of_verified` | (hyp.: $\forall 1 \le n \le B,\ \exists k,\ T^k(n) = 1$) $\implies$ nontrivial positive cycle elements $> B$ | Transfer of any verification bound (e.g. Barina 2025, $B = 2^{71}$, supplied as an explicit hypothesis, NOT proved here) | `witness_collatz_verified_hypothesis_B8` (hypothesis satisfiable) | **Exact match (conditional)** |
 | 81 | `thm_collatz_cycle_sandwich_of_verified` | same hyp., $B \ge 0 \implies 3^o < 2^d \land 2^d (B+1)^o \le (3B+4)^o$ | Eliahou (1993) reduction, parametric in $B$ | As for 80 | **Exact match (conditional)** |
+
+#### Domain I(c): Operation Ouroboros — 6-Link Collatz Frontier Chain (`FormalAtlas/CollatzFrontierChain.lean`, `v0.12.0`, 20 Theorems)
+
+| # | Challenge Theorem | Mathematical Claim | Literature Anchor | Non-Vacuity / Adversarial Guard | Status |
+|---|---|---|---|---|---|
+| 87 | `thm_collatz_tshift_negation_conjugacy` | $\forall c, d, x,\ T_c^d(-x) = -T_{-c}^d(x) \land o(T_c, d, -x) = o(T_{-c}, d, x)$ | Universal affine chiral conjugacy | Unconditional ($\forall c, d, x$) | **Exact match** |
+| 88 | `thm_collatz_tshift_scaling_homomorphism` | Odd $k \implies T_{kc}^d(kx) = k\cdot T_c^d(x)$ | Odd-scaling homomorphism | `adv_collatz_tshift_scaling_fails_even_k` | **Exact match** |
+| 89 | `thm_collatz_modular_mirror_barrier` | $\forall M \ge 1, c,\ \mu_M(u) = (-u)\bmod M$ is an involutive parity- & 3-coprimality-preserving digraph isomorphism $G_c(M) \cong G_{-c}(M)$ | **Donahue Modular-Mirror No-Go Barrier** (`v0.12.0`) | `witness_collatz_modular_mirror_m6`; `adv_collatz_modular_mirror_fails_without_negation` | **Exact match (unconditional $\forall M \ge 1$)** |
+| 90 | `thm_collatz_quotient_walk_mirror_barrier` | $\mathrm{QuotWalk}\ c\ M\ w\ u\ v \iff \mathrm{QuotWalk}\ (-c)\ M\ w\ (\mu_M u)\ (\mu_M v)$ | Word-preserving quotient walk & cycle bijection | Formal no-go barrier against finite-modulus $3n\pm 1$ proofs | **Exact match (unconditional $\forall M \ge 1$)** |
+| 91 | `thm_collatz_bernoulli_nat_bounds` | Pure-`Nat` two-sided Bernoulli inequalities for $(B+1)^o$ | Choice-free Bernoulli engine | Axioms strictly `[propext, Quot.sound]` | **Exact match (choice-free)** |
+| 92 | `thm_collatz_unimodular_convergent_elimination` | Unimodular convergents $(p_l,q_l),(p_u,q_u)$ + Eliahou sandwich $\implies o \ge q_s \land d \ge p_s$ | Eliahou (1993) unimodular convergent elimination | Instantiated across $B \in \{2^{40}, 2^{71}, 2^{72}, 2^{80}-1\}$ | **Exact match** |
+| 93 | `thm_collatz_bracket_convergent_tower_k24` | 160-bit dyadic rational-bracket certification of $\log_2 3$ convergents $k = 7\dots 24$ (up to $2^{1{,}411{,}629{,}234{,}715}$ vs $3^{890{,}638{,}885{,}193}$) | 160-bit Dyadic Rational-Bracket Telescoping (`v0.12.0`) | `witness_collatz_bracket_k3` (zero axioms!) | **Exact match (71 checks, zero real analysis)** |
+| 94 | `thm_collatz_eliahou_1993_conditional_bound` | Verified $\le 2^{40} \implies o \ge 10{,}781{,}274 \land d \ge 17{,}087{,}915 \land d+o \ge 27{,}869{,}189$ | Eliahou (1993) | Explicit verification hypothesis (never an axiom) | **Exact match (conditional)** |
+| 95 | `thm_collatz_barina_2pow71_cycle_bound` | Verified $\le 2^{71} \implies o \ge 72{,}057{,}431{,}991 \land d \ge 114{,}208{,}327{,}604 \land d+o \ge 186{,}265{,}759{,}595$ | Bařina (2025) + Eliahou (1993) | Explicit verification hypothesis (never an axiom) | **Exact match (conditional)** |
+| 96 | `thm_collatz_barina_2pow71_sandwich_sharpness_barrier` | $(72{,}057{,}431{,}991,\, 114{,}208{,}327{,}604)$ satisfies the pure Eliahou sandwich at $B = 2^{71}$ | Exact sharpness barrier disproof (`v0.12.0`) | `adv_collatz_barina_2pow71_sandwich_cannot_beat_72B` | **Exact match (unconditional disproof)** |
+| 97 | `thm_collatz_future_2pow72_phase_transition` | Verified $\le 2^{72} \implies o \ge 137{,}528{,}045{,}312 \land d \ge 217{,}976{,}794{,}617 \land d+o \ge 355{,}504{,}839{,}929$ | Predictive next-frontier jump (`v0.12.0`) | Explicit verification hypothesis | **Exact match (conditional)** |
+| 98 | `thm_collatz_unconditional_one_circuit_ge_890B` | **ZERO hypothesis:** nontrivial positive 1-circuit $\implies o \ge 890{,}638{,}885{,}193 \land d \ge 1{,}411{,}629{,}234{,}715 \land d+o \ge 2{,}302{,}268{,}119{,}908$ | Steiner (1977) + `decide +kernel` ($2 \le o \le 80$) + $k=23/24$ dyadic bracket | 100% unconditional (zero computational hypothesis!) | **Exact match (unconditional)** |
+| 99 | `thm_collatz_two_circuit_diophantine_equation` | Exact closed-form 2-circuit equation + double 2-adic divisibility locks $2^{o_1} \mid (x+1)$ and $2^{o_2} \mid (T^{o_1+e_1}(x)+1)$ | Simons–de Weger (2005) | `witness_collatz_two_circuit_trivial_doubled` | **Exact match** |
+| 100 | `thm_collatz_two_circuit_symmetric_collapse` | Symmetric 2-circuit ($o_1=o_2, e_1=e_2$) collapses algebraically and dynamically to half-period 1-circuit | Simons–de Weger (2005) | `adv_collatz_two_circuit_asymmetric_no_half_match` | **Exact match** |
+| 101 | `thm_collatz_syracuse_preserves_odd_pos` | Odd $x > 0 \implies$ odd $S(x) > 0 \land 2^{v_2(3x+1)} S(x) = 3x+1$ | Accelerated Syracuse map $S(x)$ | Axioms strictly `[propext, Quot.sound]` | **Exact match (choice-free)** |
+| 102 | `thm_collatz_syracuse_exact_shortcut_conjugacy` | Odd $x > 0 \implies S(x) = T^{v_2(3x+1)}(x) \land o = 1$ | Syracuse–Terras 1-step conjugacy | Unconditional ($\forall$ odd $x > 0$) | **Exact match** |
+| 103 | `thm_collatz_syracuse_k_step_cocycle_law` | Odd $x > 0 \implies S^k(x) = T^{V_k(x)}(x) \land o(T, V_k(x), x) = k$ | Exact $k$-step valuation cocycle | `witness_collatz_syracuse_cocycle_7` | **Exact match** |
+| 104 | `thm_collatz_tshift_div3_collapse_obstruction` | $3 \mid c \implies$ every $T_c$-cycle element satisfies $3 \mid x$ and collapses to $T_{c/3}$ | Generalized $3x+c$ divisibility obstruction | `witness_collatz_tshift_div3_collapse_c3`; `adv_collatz_div3_exclusion_fails_when_3_div_c` | **Exact match** |
+| 105 | `thm_collatz_qmul_universal_q_adic_exclusion` | $\forall$ odd $q \ge 3$, every $T_q$-cycle with $o \ge 1$ satisfies $q \nmid x$ | Universal $q$-adic cycle exclusion | `witness_collatz_qmul_5x1_13_cycle` | **Exact match ($\forall$ odd $q \ge 3$)** |
+| 106 | `thm_collatz_generalized_chiral_countermodel_atlas` | 13 certified positive cycles across $3x+5$ (`1,5,19,23`), $3x+7$ (`5,7`), $3x-1$ (`1,5,17`), $5x+1$ (`1,13,17`), $7x+1$ (`1`) | Constructive countermodel disproof atlas | `adv_collatz_5x1_no_unique_positive_cycle`; `adv_collatz_3x5_no_unique_positive_cycle` | **Exact match (constructive)** |
 
 ### Domain II: Erdős–Straus Conjecture (`FormalAtlas/ErdosStraus.lean`, 5 Theorems)
 
@@ -157,7 +185,7 @@ Definitions added to `FormalAtlas/Defs.lean`: `oddOrbitProd d x = ∏_{i<d, T^i 
 
 ## 3. Explicitly NOT Proved (Hard Epistemic Boundary)
 
-- **Collatz Conjecture (`OPEN`):** Proved NO convergence, NO divergence exclusion, and NO general nontrivial positive-cycle exclusion for $o \ge 5, d \ge 9$ (only $o \in \{1, 2, 3, 4\}$ for all $d \ge 1$, $1 \le d \le 7$, $3 \nmid x$ for all nonzero cycles, all supercritical $2^d \le 3^o$ words, and the global Eliahou–Steiner amplitude ceiling $(2^d - 3^o)x \le 2^{d-o}(3^o - 2^o)$ are proved here).
+- **Collatz Conjecture (`OPEN`):** Proved NO convergence, NO divergence exclusion, and NO general nontrivial positive $m$-cycle exclusion for $m \ge 2$ above the unconditional $o \ge 971, d \ge 1539$ bound. Finite convergence verification bounds $B \in \{2^{40}, 2^{71}, 2^{72}\}$ are NOT proved in Lean — they enter strictly as explicit hypotheses on the conditional cycle-length theorems. The unconditional $2.302\text{-trillion-step}$ lower bound (`thm_collatz_unconditional_one_circuit_ge_890B`) applies strictly to 1-circuits ($m = 1$).
 - **Erdős–Straus Conjecture (`OPEN` / `active-progress`):** The six quadratic-residue classes $\{1, 121, 169, 289, 361, 529\} \pmod{840}$ remain uncovered for general primes; the full conjecture is NOT proved.
 - **Lonely Runner Conjecture (`active-progress`):** Complete proofs through $n \le 3$ (2, 3, and 4 runners — classical: Betke–Wills 1972; Cusick 1973), global sharpness (all $n$), and the symmetry group are formalized here; not formalized here for $n \ge 4$; proved in the literature for up to 13 runners in recent preprints (`arXiv:2509.14111`, `arXiv:2511.22427`, `arXiv:2604.23906`); open in general.
 - **Brocard's Problem (`OPEN`):** Only $n \le 20$ and mod-3/4/10 constraints are proved here; finiteness for all $n$ remains OPEN.
@@ -168,7 +196,7 @@ Definitions added to `FormalAtlas/Defs.lean`: `oddOrbitProd d x = ∏_{i<d, T^i 
 
 ## 4. Exact Verbatim `#print axioms` Output (`VerifyAxioms.lean`, Lean 4.35.0)
 
-Every one of the **140 audited declarations** (86 headline theorems, 25 non-vacuity witnesses, 29 adversarial false-variant refutations) depends strictly on subsets of `{propext, Classical.choice, Quot.sound}` (**16 declarations require zero axioms**):
+Every one of the **173 audited declarations** (106 headline theorems, 31 non-vacuity witnesses, 36 adversarial false-variant refutations) depends strictly on subsets of `{propext, Classical.choice, Quot.sound}` (**18 declarations require zero axioms; 58 are choice-free**):
 
 ```text
 'FormalAtlas.Challenge.thm_collatz_cylinder_affine_law' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -219,6 +247,26 @@ Every one of the **140 audited declarations** (86 headline theorems, 25 non-vacu
 'FormalAtlas.Challenge.thm_collatz_cycle_base3_conservation' depends on axioms: [propext, Classical.choice, Quot.sound]
 'FormalAtlas.Challenge.thm_collatz_minus_cycle_base3_conservation' depends on axioms: [propext, Classical.choice, Quot.sound]
 'FormalAtlas.Challenge.thm_collatz_steiner_one_circuit_lock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FormalAtlas.Challenge.thm_collatz_tshift_negation_conjugacy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FormalAtlas.Challenge.thm_collatz_tshift_scaling_homomorphism' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FormalAtlas.Challenge.thm_collatz_modular_mirror_barrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FormalAtlas.Challenge.thm_collatz_quotient_walk_mirror_barrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FormalAtlas.Challenge.thm_collatz_bernoulli_nat_bounds' depends on axioms: [propext, Quot.sound]
+'FormalAtlas.Challenge.thm_collatz_unimodular_convergent_elimination' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FormalAtlas.Challenge.thm_collatz_bracket_convergent_tower_k24' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FormalAtlas.Challenge.thm_collatz_eliahou_1993_conditional_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FormalAtlas.Challenge.thm_collatz_barina_2pow71_cycle_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FormalAtlas.Challenge.thm_collatz_barina_2pow71_sandwich_sharpness_barrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FormalAtlas.Challenge.thm_collatz_future_2pow72_phase_transition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FormalAtlas.Challenge.thm_collatz_unconditional_one_circuit_ge_890B' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FormalAtlas.Challenge.thm_collatz_two_circuit_diophantine_equation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FormalAtlas.Challenge.thm_collatz_two_circuit_symmetric_collapse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FormalAtlas.Challenge.thm_collatz_syracuse_preserves_odd_pos' depends on axioms: [propext, Quot.sound]
+'FormalAtlas.Challenge.thm_collatz_syracuse_exact_shortcut_conjugacy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FormalAtlas.Challenge.thm_collatz_syracuse_k_step_cocycle_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FormalAtlas.Challenge.thm_collatz_tshift_div3_collapse_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FormalAtlas.Challenge.thm_collatz_qmul_universal_q_adic_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FormalAtlas.Challenge.thm_collatz_generalized_chiral_countermodel_atlas' depends on axioms: [propext, Classical.choice, Quot.sound]
 'FormalAtlas.Challenge.thm_erdos_straus_mordell_840' depends on axioms: [propext, Quot.sound]
 'FormalAtlas.Challenge.thm_erdos_straus_multiplicative_closure' depends on axioms: [propext]
 'FormalAtlas.Challenge.thm_erdos_straus_mordell_exceptions_small' depends on axioms: [propext, Quot.sound]
@@ -282,6 +330,12 @@ Every one of the **140 audited declarations** (86 headline theorems, 25 non-vacu
 'FormalAtlas.NonVacuity.witness_collatz_5x1_short_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
 'FormalAtlas.NonVacuity.witness_collatz_base3_chiral_conservation_break' depends on axioms: [propext, Classical.choice, Quot.sound]
 'FormalAtlas.NonVacuity.witness_collatz_steiner_one_circuit_trivial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FormalAtlas.NonVacuity.witness_collatz_modular_mirror_m6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FormalAtlas.NonVacuity.witness_collatz_bracket_k3' does not depend on any axioms
+'FormalAtlas.NonVacuity.witness_collatz_two_circuit_trivial_doubled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FormalAtlas.NonVacuity.witness_collatz_syracuse_cocycle_7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FormalAtlas.NonVacuity.witness_collatz_tshift_div3_collapse_c3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FormalAtlas.NonVacuity.witness_collatz_qmul_5x1_13_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
 'FormalAtlas.Adversarial.adv_erdos_straus_zero_denom_blocked' depends on axioms: [propext, Quot.sound]
 'FormalAtlas.Adversarial.adv_erdos_straus_wrong_witness_refuted' does not depend on any axioms
 'FormalAtlas.Adversarial.adv_collatz_no_universal_descent_d1' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -311,15 +365,22 @@ Every one of the **140 audited declarations** (86 headline theorems, 25 non-vacu
 'FormalAtlas.Adversarial.adv_collatz_odd_step_bound_fails_3nminus1' depends on axioms: [propext, Classical.choice, Quot.sound]
 'FormalAtlas.Adversarial.adv_collatz_base3_3o_law_fails_for_3n_minus_1' depends on axioms: [propext, Classical.choice, Quot.sound]
 'FormalAtlas.Adversarial.adv_collatz_steiner_no_one_circuit_o_ge_2_at_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FormalAtlas.Adversarial.adv_collatz_modular_mirror_fails_without_negation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FormalAtlas.Adversarial.adv_collatz_tshift_scaling_fails_even_k' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FormalAtlas.Adversarial.adv_collatz_barina_2pow71_sandwich_cannot_beat_72B' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FormalAtlas.Adversarial.adv_collatz_two_circuit_asymmetric_no_half_match' does not depend on any axioms
+'FormalAtlas.Adversarial.adv_collatz_div3_exclusion_fails_when_3_div_c' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FormalAtlas.Adversarial.adv_collatz_5x1_no_unique_positive_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FormalAtlas.Adversarial.adv_collatz_3x5_no_unique_positive_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
 ```
 
 ## 5. Multi-Kernel Replay Verdict (6/6 Independent Kernels + Live Negative Rejection)
 
-All 86 challenge/solution theorem signatures, 25 non-vacuity witnesses, and 29 adversarial refutations (**140 declarations total**) pass all six independent Lean 4.35.0 kernels (full replay log in [`six_kernel_audit.txt`](six_kernel_audit.txt), plus `bubblewrap`-sandboxed `lake check --paranoid`, `lake comparator --config comparator.json --paranoid`, and live negative kernel rejection via `scripts/test_lean_negative.py` in Ubuntu GitHub Actions CI):
+All 106 challenge/solution theorem signatures, 31 non-vacuity witnesses, and 36 adversarial refutations (**173 declarations total**) pass all six independent Lean 4.35.0 kernels (full replay log in [`six_kernel_audit.txt`](six_kernel_audit.txt), plus `bubblewrap`-sandboxed `lake check --paranoid`, `lake comparator --config comparator.json --paranoid`, and live negative kernel rejection via `scripts/test_lean_negative.py` in Ubuntu GitHub Actions CI):
 1. `lean` (C++ reference kernel, `autoImplicit = false`, commit `eb6cafb7`) — **ACCEPT (0 proof-module warnings)**
 2. `leanchecker-paranoid --fresh` — **ACCEPT**
-3. `lean4lean --import` (Lean-in-Lean verified kernel; `4,372 / 2,058 / 3,091` cone declarations) — **ACCEPT**
+3. `lean4lean --import` (Lean-in-Lean verified kernel; `4,809 / 2,106 / 3,228` cone declarations) — **ACCEPT**
 4. `nanoda_bin` (Rust independent kernel, strict `{propext, Classical.choice, Quot.sound}` whitelist; zero `sorryAx` even declared in minimal proof cones) — **ACCEPT**
-5. `con-leche --verified` (verified Lean kernel; `4,375 / 2,061 / 3,094` cone declarations) — **ACCEPT**
-6. `con-ron --verified` (Rust arena checker; `4,375 / 2,061 / 3,094` cone declarations) — **ACCEPT**
+5. `con-leche --verified` (verified Lean kernel; `4,812 / 2,109 / 3,231` cone declarations) — **ACCEPT**
+6. `con-ron --verified` (Rust arena checker; `4,812 / 2,109 / 3,231` cone declarations) — **ACCEPT**
 7. `scripts/test_lean_negative.py` (live negative kernel & axiom-gate test) — **PASS (3/3)**: actively rejects false Brocard `6!+1 = 27^2`, false Lonely Runner `1/9 >= 1/3`, and `sorry`-tampered `sorryAx` probes.

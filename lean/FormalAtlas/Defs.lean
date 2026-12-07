@@ -6,7 +6,7 @@ module
 # FormalAtlas.Defs — Minimal Trusted Definitions
 
 Pure Lean 4 definitions (no Mathlib dependency) for the eight open-problem
-structural cores formalized in The Unsolved Mathematics Atlas (`v0.11.0`):
+structural cores formalized in The Unsolved Mathematics Atlas (`v0.12.0`):
   1. Collatz Conjecture & 3n-1 Sibling Control
   2. Erdős–Straus Conjecture (4/n = 1/x + 1/y + 1/z)
   3. Lonely Runner Conjecture (exact rational circular distance)
@@ -148,6 +148,77 @@ namespace FormalAtlas
 @[expose] public def orbitSumNat (g : Nat → Nat) (f : Int → Int) : Nat → Int → Nat
   | 0, _ => 0
   | d + 1, x => g x.toNat + orbitSumNat g f d (f x)
+
+/-! ### Collatz Frontier Chain definitions (v0.12.0, Operation Ouroboros) -/
+
+/-- Generalized `3x + c` shortcut map on `Int`: `x / 2` if even, `(3x + c) / 2` if odd.
+    Recovers `T` at `c = 1` and `TMinus` at `c = -1`. -/
+@[expose] public def TShift (c x : Int) : Int :=
+  if x % 2 == 0 then x / 2 else (3 * x + c) / 2
+
+/-- Generalized `qx + 1` shortcut map on `Int`: `x / 2` if even, `(q * x + 1) / 2` if odd.
+    Recovers `T` at `q = 3`. -/
+@[expose] public def TMul (q x : Int) : Int :=
+  if x % 2 == 0 then x / 2 else (q * x + 1) / 2
+
+/-- Exact affine intercept `c_q(w)` for a parity word `w` under `TMul q`:
+    satisfies `2^|w| · (TMul q)^|w|(x) = q^(wordOddCount w) · x + wordInterceptMul q w`. -/
+@[expose] public def wordInterceptMul (q : Int) : List Bool → Int
+  | [] => 0
+  | false :: ws => 2 * wordInterceptMul q ws
+  | true :: ws => q ^ (wordOddCount ws) + 2 * wordInterceptMul q ws
+
+/-- Negation involution on residues modulo `M`: `u ↦ (-u) mod M`. -/
+@[expose] public def mirrorMod (M u : Int) : Int :=
+  (-u) % M
+
+/-- Exact parity-labeled directed transition edge in the quotient automaton `G_c(M)` on `ℤ/Mℤ`:
+    there exists an integer witness `x ≡ u (mod M)` with parity bit `b` whose `TShift c` image
+    satisfies `TShift c x ≡ v (mod M)`. -/
+@[expose] public def QuotEdge (c M : Int) (b : Bool) (u v : Int) : Prop :=
+  0 ≤ u ∧ u < M ∧ 0 ≤ v ∧ v < M ∧
+  ∃ x : Int, x % M = u ∧ parityBit x = b ∧ TShift c x % M = v
+
+/-- Parity-labeled directed walk in the quotient automaton `G_c(M)` from `u` to `v`. -/
+@[expose] public def QuotWalk (c M : Int) : List Bool → Int → Int → Prop
+  | [], u, v => 0 ≤ u ∧ u < M ∧ u = v
+  | b :: bs, u, v => ∃ w : Int, QuotEdge c M b u w ∧ QuotWalk c M bs w v
+
+/-- Fixed-point dyadic scale `S = 2^160` for exact rational-bracket certification of `2^p / 3^q`. -/
+@[expose] public def bracketScale : Nat :=
+  1461501637330902918203684832716283019655932542976
+
+/-- Cleared-denominator 160-bit rational bracket `L / 2^160 < 2^p / 3^q < U / 2^160`. -/
+@[expose] public def HasLog23Bracket (p q L U : Nat) : Prop :=
+  L * 3 ^ q < bracketScale * 2 ^ p ∧ bracketScale * 2 ^ p < U * 3 ^ q
+
+/-- Explicit 2-circuit parity word `1^{o1} 0^{e1} 1^{o2} 0^{e2}` (Simons–de Weger 2005). -/
+@[expose] public def twoCircuitWord (o1 e1 o2 e2 : Nat) : List Bool :=
+  List.replicate o1 true ++ List.replicate e1 false ++
+  List.replicate o2 true ++ List.replicate e2 false
+
+/-- Structurally recursive fuel-bounded 2-adic valuation helper for `n : Nat`. -/
+@[expose] public def v2Aux : Nat → Nat → Nat
+  | 0, _ => 0
+  | fuel + 1, n => if n == 0 || n % 2 != 0 then 0 else 1 + v2Aux fuel (n / 2)
+
+/-- Exact 2-adic valuation `v₂(n)` for positive `n : Nat` (0 when `n = 0`). -/
+@[expose] public def v2Nat (n : Nat) : Nat :=
+  v2Aux n n
+
+/-- Accelerated Syracuse map on odd positive integers: `S(x) = (3x + 1) / 2^{v₂(3x + 1)}`. -/
+@[expose] public def syracuseStep (x : Nat) : Nat :=
+  (3 * x + 1) / (2 ^ v2Nat (3 * x + 1))
+
+/-- `k`-fold iteration of the accelerated Syracuse map `S`. -/
+@[expose] public def syracuseIter : Nat → Nat → Nat
+  | 0, x => x
+  | k + 1, x => syracuseIter k (syracuseStep x)
+
+/-- Cumulative 2-adic valuation cocycle `V_k(x) = ∑_{j < k} v₂(3 S^j(x) + 1)`. -/
+@[expose] public def syracuseCocycle : Nat → Nat → Nat
+  | 0, _ => 0
+  | k + 1, x => v2Nat (3 * x + 1) + syracuseCocycle k (syracuseStep x)
 
 -- ============================================================================
 -- 2. Erdős–Straus Conjecture (exact denominator-cleared form)

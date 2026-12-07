@@ -1,0 +1,120 @@
+{
+  "schema_version": "1.0",
+  "experiment": "operation-ouroboros-collatz-polyglot-v0.12.0",
+  "date": "2026-12-07",
+  "author": "Alexander S. Donahue",
+  "orcid": "0009-0006-8168-9648",
+  "epistemic_boundary": "Bounded native certificates + formal Lean 4.35.0 no-go/barrier/bound theorems. The overarching Collatz Conjecture remains OPEN.",
+  "polyglot_parity": {
+    "languages": [
+      "C17+x86-64-ASM",
+      "Pure-C17",
+      "C++20",
+      "Safe-Rust",
+      "Zig-0.17-u512"
+    ],
+    "fields_compared": 23,
+    "bit_exact_agreement": true,
+    "asm_enabled": 1,
+    "asm_mismatches": 0,
+    "c17_syracuse_1m_seconds": 0.185508,
+    "x64_asm_syracuse_1m_seconds": 0.14998,
+    "wall_seconds": {
+      "c17_x64_asm": 0.4576,
+      "c17_pure": 0.3592,
+      "cpp20": 0.3575,
+      "safe_rust": 0.447,
+      "zig_u512": 0.428
+    }
+  },
+  "sanitizer_and_fuzz": {
+    "ubsan_self_test_passed": true,
+    "fuzz_cases": 250000,
+    "fuzz_failures": 0,
+    "fuzz_time_sec": 0.3003,
+    "linux_lp64_sysv_asm_cross_compile_ok": true
+  },
+  "structured_c17_x64_asm": {
+    "vector1_bracket_tower": {
+      "all_brackets_ok": true,
+      "eliahou_2pow40_ok": true,
+      "barina_2pow71_ok": true,
+      "barina_2pow71_sharp_ok": true,
+      "future_2pow72_jump_ok": true,
+      "one_circuit_uncond_ok": true,
+      "p24": 1193652440098,
+      "q24": 753110839881,
+      "uncond_1circuit_min_d": 1411629234715,
+      "uncond_1circuit_min_o": 890638885193,
+      "digest": "edda6b82ca237e89"
+    },
+    "vector2_modular_mirror": {
+      "moduli_checked": 256,
+      "total_vertices": 32896,
+      "total_labeled_edges": 65792,
+      "mismatches": 0,
+      "digest": "3b8670892dfa5984"
+    },
+    "vector3_circuit_sniper": {
+      "one_circuit_checked": 79,
+      "one_circuit_hits": 0,
+      "two_circuit_templates": 29326,
+      "two_circuit_divisible": 1,
+      "two_circuit_nontrivial": 0,
+      "digest": "9fbdbd7fe987f597"
+    },
+    "vector4_syracuse_1m": {
+      "odd_seeds": 1000000,
+      "total_syracuse_steps": 48371354,
+      "total_v2_cocycle": 96376445,
+      "max_steps": 207,
+      "argmax_steps": 1723519,
+      "max_v2": 349,
+      "argmax_v2": 1723519,
+      "max_peak": 52304792741,
+      "argmax_peak": 1988859,
+      "asm_enabled": 1,
+      "asm_mismatches": 0,
+      "c17_seconds": 0.185508,
+      "asm_seconds": 0.14998,
+      "digest": "5d13a3297b80442e"
+    },
+    "vector5_countermodel_atlas": {
+      "tshift_cycles_total": 33,
+      "tshift_c5_cycles": 6,
+      "tshift_c7_cycles": 2,
+      "tshift_cm1_cycles": 3,
+      "tmul_q5_cycles": 3,
+      "tmul_q7_cycles": 1,
+      "div3_collapse_violations": 0,
+      "div3_exclusion_violations": 0,
+      "q_adic_violations": 0,
+      "digest": "fbe0b15a19dc4c64"
+    }
+  },
+  "parity_snapshot": {
+    "all_invariants_ok": true,
+    "v1_digest": "edda6b82ca237e89",
+    "v2_edges": 65792,
+    "v2_digest": "3b8670892dfa5984",
+    "v3_templates": 29326,
+    "v3_divisible": 1,
+    "v3_digest": "9fbdbd7fe987f597",
+    "v4_total_steps": 48371354,
+    "v4_total_v2": 96376445,
+    "v4_max_steps": 207,
+    "v4_argmax_steps": 1723519,
+    "v4_max_v2": 349,
+    "v4_argmax_v2": 1723519,
+    "v4_max_peak": 52304792741,
+    "v4_argmax_peak": 1988859,
+    "v4_digest": "5d13a3297b80442e",
+    "v5_tshift_total": 33,
+    "v5_c5": 6,
+    "v5_c7": 2,
+    "v5_cm1": 3,
+    "v5_q5": 3,
+    "v5_q7": 1,
+    "v5_digest": "fbe0b15a19dc4c64"
+  }
+}

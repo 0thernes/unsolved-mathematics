@@ -1,0 +1,38 @@
+The Unsolved Mathematics Atlas (0thernes/unsolved-mathematics)
+Copyright (c) 2026 Alexander S. Donahue
+ORCID: https://orcid.org/0009-0006-8168-9648
+Repository: https://github.com/0thernes/unsolved-mathematics
+
+Attribution & Licensing Notice (Dual-License Carry-Forward):
+- Source code, Lean 4.35.0 formal core (`lean/`), native polyglot engines
+  (`problems/collatz-conjecture/native/`), build/validation scripts (`scripts/`),
+  RAG pipeline (`rag/`), and test suites (`tests/`) are licensed under the MIT
+  License (see `LICENSE-CODE`).
+- Curated mathematical dossiers (`problems/`), registry data (`data/problems.yaml`,
+  `data/problems.json`), technical white paper (`paper/`), and documentation
+  (`docs/`, `CLAIMS.md`, `LIMITATIONS.md`) are licensed under Creative Commons
+  Attribution 4.0 International (CC BY 4.0). Downstream redistribution or
+  adaptation must retain attribution to Alexander S. Donahue (ORCID
+  0009-0006-8168-9648) and link to the canonical repository.
+- Explicit Third-Party Carve-Out: `data/external/lefttosolve/` mirrors upstream
+  metadata and back-links only (zero excerpts) and is carved out of this
+  repository's CC BY 4.0 data license; upstream titles remain under their
+  respective source licenses (see `THIRD_PARTY_NOTICES.md`).
+
+Coined Eponymous Methods & Theorems (Attribution Anchors):
+- Donahue Modular-Mirror No-Go Barrier (`thm_collatz_modular_mirror_barrier`,
+  `thm_collatz_quotient_walk_mirror_barrier`): universal parity- and
+  3-coprimality-preserving quotient-automaton isomorphism `G_c(M) ~= G_{-c}(M)`
+  across all moduli `M >= 1`.
+- 160-Bit Dyadic Rational-Bracket Telescoping Certificator
+  (`thm_collatz_bracket_convergent_tower_k24`, `thm_collatz_unimodular_convergent_elimination`):
+  zero-Mathlib, zero-real-analysis integer bracket certification of continued-fraction
+  convergents of `log_2(3)` up to `k = 24` (`1.41e12`-bit exponents).
+- Odd-Unit-Lock Exact Periodic-Echo Valuation Isometry & Fine–Wilf Spine Ceiling
+  (`thm_collatz_odd_unit_lock_valuation_isometry`, `thm_collatz_fine_wilf_spine_ceiling`).
+- Operation Ouroboros, Operation Chimera, and Operation Hydra Collatz Verification Suites.
+
+Epistemic Notice:
+No overarching open conjecture (including the Collatz Conjecture) is claimed
+solved. Conditional cycle bounds take finite convergence verification up to `B`
+as an explicit hypothesis, never an axiom. Not peer-reviewed.

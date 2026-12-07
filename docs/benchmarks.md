@@ -13,9 +13,9 @@
 | CPU | Intel Core Ultra 9 275HX (24 logical processors, x86-64 with BMI2) |
 | RAM | 47.4 GiB physical RAM |
 | OS | Windows 11 (x86-64) |
-| C17 Compiler | GCC 16.1.0 (MinGW-W64 POSIX UCRT), flags `-O3 -std=c17 -mbmi2 -Wall -Wextra -Werror` |
+| `C17 / C++20 / GAS` | GCC / G++ 16.1.0 (MinGW-W64 POSIX UCRT), flags `-O3 -std=c17` / `-std=c++20 -Wall -Wextra -Werror` + hand-written x86-64 GAS `collatz_syracuse_x64.S` (dual MS x64 & System V AMD64 ABI) |
 | Rust Compiler | `rustc 1.94.1`, flags `-O` (100% safe Rust, `#![forbid(unsafe_code)]`-clean, zero `unsafe` blocks) |
-| Sanitizer & Fuzz Compiler | Zig `0.17.0` (`zig cc -O1 -g -std=c17 -fsanitize=undefined -fno-sanitize-recover=all -Wall -Wextra -Werror`; Linux CI adds `-fsanitize=address,undefined`) |
+| Zig Compiler & Sanitizer | Zig `0.17.0` (native `u512` oracle `-OReleaseSafe` + `zig cc -O2 -std=c17 -fsanitize=undefined -fno-sanitize-recover=all -Wall -Wextra -Werror`; Linux CI adds `-fsanitize=address,undefined`) |
 | Python Interpreter | CPython `3.12.10` (`.venv`, pinned `requirements-lock.txt`) |
 | Hardware BMI2 Verification (`objdump -d`) | Verified native emission in `collatz_catalytic`: `tzcnt` (2), `bswap` (4), `shlx` (16), `shrx` (6), `mulx` (2), `bsr` (3) — zero hand-written assembly needed |
 
@@ -33,6 +33,7 @@ To prevent heavy experiments from freezing or starving a laptop, native Collatz 
 | Catalytic DFS Residue Miner (`d = 34`, 174.4M leaves) | Single-threaded C17 / Rust | `< 5.00 s` | **`4,096 B`** fixed DFS stack (zero heap) | 1 core |
 | 5-Vector Asymmetric Hydra (`B <= 22`, 2.097M starts + Karp + Adelic) | Single-threaded C17 / Rust | `< 2.00 s` | `< 4 MiB` transient DP | 1 core (`1.12 s` measured) |
 | 6-Vector Operation Chimera ($3^{12}$ hypercube, $[1,10^5]$ PH, Grover Q-walk) | Single-threaded C17 / Rust | `< 2.00 s` | `< 4 MiB` flat arrays | 1 core (`0.188 s` measured) |
+| 5-Vector Operation Ouroboros (`1M` odd Syracuse + 160-bit bracket tower + mirror + 2-circuits + countermodels) | Single-threaded C17+x64-ASM / C++20 / Safe Rust / Zig `u512` | `< 1.00 s` | `< 1 MiB` flat buffers | 1 core (`0.358 s–0.458 s` measured; x64 ASM `0.150 s` on `1M` Syracuse = `322.5M` steps/s) |
 | Python `odd_unit_lock_target_tail_lab.py` (fixed `V90-BUG-01`) | Single-threaded Python | Reference oracle | $O(1)$ valuation-summary space (removed `e_values` list) | 1 core |
 
 ---
@@ -90,5 +91,5 @@ gcc -O2 -g -std=c17 -DSTANDALONE_FUZZ_MAIN -fsanitize=address,undefined -fno-san
 rustc -O problems/collatz-conjecture/native/collatz_catalytic_oracle.rs -o collatz_catalytic_oracle
 ```
 
-- **Performance regression gate (`B27`):** `tests/test_collatz_instruments.py` verifies exact differential parity between C17, Safe Rust, and Python on deterministic workloads and checks that `s10_t20`, 5-Vector Asymmetric Hydra (`B=16`), and 6-Vector Operation Chimera (`0.188 s`) all complete well under their `2.0 s` CI wall-time ceiling when native toolchains are installed.
-- **Sanitizer & fuzz status (`v0.11.0`):** `0` compiler warnings (`-Wall -Wextra -Werror` across Windows GCC 16.1 + Linux LP64 `zig cc -target x86_64-linux-gnu`), `0` UBSan traps across `15,876`-pair catalytic `self-test`, Hydra `self-test`, Chimera `self-test`, and **`750,000` combined deterministic fuzz cases** (`250,000` catalytic + `250,000` Asymmetric Hydra + `250,000` Operation Chimera under `zig cc -fsanitize=undefined -fno-sanitize-recover=all`), and `100%` bit-for-bit parity across C17, Safe Rust, and Python `Fraction`. Fixed `V100-BUG-01` (`_POSIX_C_SOURCE 200809L` for strict `-std=c17` glibc `clock_gettime`).
+- **Performance regression gate (`B27`):** `tests/test_collatz_instruments.py` verifies exact differential parity across C17, x86-64 ASM, C++20, Safe Rust, Zig `u512`, and Python on deterministic workloads and checks that `s10_t20`, 5-Vector Asymmetric Hydra (`B=16`), 6-Vector Operation Chimera (`0.188 s`), and 5-Vector Operation Ouroboros (`0.358 s–0.458 s`) all complete well under their `2.0 s` CI wall-time ceiling when native toolchains are installed.
+- **Sanitizer & fuzz status (`v0.12.0`):** `0` compiler warnings (`-Wall -Wextra -Werror` across Windows GCC/G++ 16.1 + Linux LP64 `zig cc -target x86_64-linux-gnu` including System V AMD64 assembly), `0` UBSan traps across `15,876`-pair catalytic `self-test`, Hydra `self-test`, Chimera `self-test`, Ouroboros `self-test`, and **`1,000,000` combined deterministic fuzz cases** (`250,000` catalytic + `250,000` Asymmetric Hydra + `250,000` Operation Chimera + `250,000` Operation Ouroboros under `zig cc -fsanitize=undefined -fno-sanitize-recover=all`), and `100%` bit-for-bit parity across all 5 compiled languages (C17+x86-64 ASM, Pure C17, C++20, Safe Rust, Zig `u512`) and Python `Fraction`. Fixed `V100-BUG-01` (`_POSIX_C_SOURCE 200809L`) and `V120-BUG-01` (opt-in `-DCOLLATZ_USE_X64_ASM` for standalone pure-C17 compilation).

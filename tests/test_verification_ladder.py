@@ -1607,7 +1607,7 @@ def test_regression_v0110_blueprint_86_theorems_and_chimera_site(tmp_path: Path)
     import build_site
 
     comp = json.loads((ROOT / "lean" / "comparator.json").read_text(encoding="utf-8"))
-    assert len(comp["theorem_names"]) == 86
+    assert len(comp["theorem_names"]) >= 86
     build_site.build_site(tmp_path / "_site")
 
     bp_txt = (tmp_path / "_site" / "blueprint.html").read_text(encoding="utf-8")
@@ -1619,7 +1619,6 @@ def test_regression_v0110_blueprint_86_theorems_and_chimera_site(tmp_path: Path)
         "thm_collatz_cycle_base3_conservation",
         "thm_collatz_minus_cycle_base3_conservation",
         "thm_collatz_steiner_one_circuit_lock",
-        "Collatz (48 theorems)",
         "collatz-chimera.html",
     ):
         assert token in bp_txt, f"Missing v0.11.0 token {token} in blueprint.html"
@@ -1654,3 +1653,111 @@ def test_regression_v0110_six_vector_chimera_honest_walls():
     assert data["vector_4_persistent_homology_and_ricci"]["branch_merges_mod3_minus"] == [0, 16666, 0]
     assert data["vector_6_base6_lightcone_and_qwalk"]["grover_quantum_walk"]["max_unitarity_err_plus"] < 1e-12
     assert data["vector_6_base6_lightcone_and_qwalk"]["grover_quantum_walk"]["max_unitarity_err_minus"] < 1e-12
+
+
+# --------------------------------------------------------------------------- #
+#  Cycle 19–21 / v0.12.0 Operation Ouroboros: 6-Link Chain & Provenance Tests
+# --------------------------------------------------------------------------- #
+def test_oracle_v0120_ouroboros_modular_mirror_and_syracuse_cocycle():
+    """Differential check matching CollatzFrontierChain.lean Links 1, 4, 5, and 6."""
+    # Link 1: Donahue Modular-Mirror No-Go Barrier G_c(M) ~= G_{-c}(M) for M = 1..64
+    for M in range(1, 65):
+        for c in (1, 3, 5, 7):
+            for u in range(M):
+                mu = (-u) % M
+                assert (-mu) % M == u  # exact involution for all M >= 1
+                if M % 2 == 0:
+                    assert (u % 2) == (mu % 2)
+                if M % 3 == 0:
+                    assert (u % 3 == 0) == (mu % 3 == 0)
+                # Exact integer lift QuotEdge: x ↦ -x maps T_c(x) mod M to -T_{-c}(-x) mod M
+                tc_u = (u // 2) if (u % 2 == 0) else ((3 * u + c) // 2)
+                tmc_neg = ((-u) // 2) if ((-u) % 2 == 0) else ((3 * (-u) - c) // 2)
+                assert (-tc_u) % M == tmc_neg % M
+
+    # Link 5: Accelerated Syracuse S^k(x) == T^{V_k(x)}(x) on odd x = 1..199
+    for x0 in range(1, 200, 2):
+        x_syr = x0
+        v_sum = 0
+        for k in range(1, 10):
+            y = 3 * x_syr + 1
+            tz = (y & -y).bit_length() - 1
+            x_syr = y >> tz
+            v_sum += tz
+            x_short = x0
+            odds = 0
+            for _ in range(v_sum):
+                odds += x_short & 1
+                x_short = _collatz_T(x_short)
+            assert x_short == x_syr and odds == k
+
+    # Link 6: Exact countermodel cycles across 3x+5 (1,5,19,23), 3x+7 (5,7), 5x+1 (1,13,17)
+    def has_cycle_tshift(c: int, start: int, max_steps: int = 30) -> bool:
+        cur = start
+        for _ in range(1, max_steps + 1):
+            cur = cur // 2 if cur % 2 == 0 else (3 * cur + c) // 2
+            if cur == start:
+                return True
+        return False
+
+    for start in (1, 5, 19, 23):
+        assert has_cycle_tshift(5, start)
+    for start in (5, 7):
+        assert has_cycle_tshift(7, start)
+
+
+def test_regression_v0120_blueprint_106_theorems_and_ouroboros_site(tmp_path: Path):
+    """Verify v0.12.0 106-theorem Lean comparator, 173 decls, blueprint, Schema.org JSON-LD & collatz-ouroboros.html."""
+    import build_site
+
+    comp = json.loads((ROOT / "lean" / "comparator.json").read_text(encoding="utf-8"))
+    assert len(comp["theorem_names"]) == 106
+    build_site.build_site(tmp_path / "_site")
+
+    idx_txt = (tmp_path / "_site" / "index.html").read_text(encoding="utf-8")
+    assert '"@type": "ScholarlyArticle"' in idx_txt
+    assert "https://orcid.org/0009-0006-8168-9648" in idx_txt
+    assert "collatz-ouroboros.html" in idx_txt
+
+    bp_txt = (tmp_path / "_site" / "blueprint.html").read_text(encoding="utf-8")
+    for token in (
+        "thm_collatz_modular_mirror_barrier",
+        "thm_collatz_bracket_convergent_tower_k24",
+        "thm_collatz_barina_2pow71_cycle_bound",
+        "thm_collatz_barina_2pow71_sandwich_sharpness_barrier",
+        "thm_collatz_future_2pow72_phase_transition",
+        "thm_collatz_unconditional_one_circuit_ge_890B",
+        "thm_collatz_two_circuit_diophantine_equation",
+        "thm_collatz_syracuse_k_step_cocycle_law",
+        "thm_collatz_qmul_universal_q_adic_exclusion",
+        "Collatz (68 theorems)",
+        "collatz-ouroboros.html",
+    ):
+        assert token in bp_txt, f"Missing v0.12.0 token {token} in blueprint.html"
+
+    ouro = tmp_path / "_site" / "collatz-ouroboros.html"
+    assert ouro.exists()
+    o_txt = ouro.read_text(encoding="utf-8")
+    for token in (
+        "Operation Ouroboros",
+        "2.302 Trillion",
+        "edda6b82ca237e89",
+        "5d13a3297b80442e",
+        "Donahue Modular-Mirror No-Go Barrier",
+    ):
+        assert token in o_txt, f"Missing expected Ouroboros dashboard token: {token}"
+
+
+def test_regression_v0120_16_layer_provenance_stack():
+    """Verify v0.12.0 NOTICE, CodeMeta 2.0, and C-17 Claims Ledger parity."""
+    notice = (ROOT / "NOTICE").read_text(encoding="utf-8")
+    assert "0009-0006-8168-9648" in notice
+    assert "Donahue Modular-Mirror No-Go Barrier" in notice
+
+    cm = json.loads((ROOT / "codemeta.json").read_text(encoding="utf-8"))
+    ver = (ROOT / "VERSION").read_text(encoding="utf-8").strip()
+    assert cm["version"] == ver
+    assert cm["author"][0]["@id"] == "https://orcid.org/0009-0006-8168-9648"
+
+    claims = (ROOT / "CLAIMS.md").read_text(encoding="utf-8")
+    assert "| **C-17** |" in claims

@@ -23,6 +23,12 @@ By combining our **Lean-proved Terras 2-adic valuation isometry** ($v_2(\rho_w -
 | `collatz_chimera.c` | C17 (`-lm`, LP64/LLP64 portable) | Six-Vector Operation Chimera engine (`0.188 s`): Chiral Base-3 $\Phi_3$ Transducer, Non-Normal Commutator $[P_k^+,P_k^-]$ & Archimedean Cut, Catalytic Stackelberg Entropy Game, Sublevel Persistent Homology ($H_0/H_1$) & Forman–Ricci Curvature, Continued-Fraction Steiner Sniper, Base-6 CA Lightcone & Unitary Grover Quantum Walk |
 | `collatz_chimera_oracle.rs` | Safe Rust (`#![forbid(unsafe_code)]`) | Independent second-language bit-exact cross-verifier across all 6 Chimera vectors (`B11`, `B12`, `B16`) |
 | `fuzz_collatz_chimera.c` | C17 (`libFuzzer` + standalone corpus) | 250,000-case deterministic & libFuzzer invariant fuzzer verifying Dual-Base Halving-Carry Law, Finite-Orbit Base-3 Telescoping Law, $3n-1$ Base-3 Step Law & Steiner Odd-Run Algebra (`B15`, `B16`) |
+| `collatz_ouroboros.c` | C17 (exact `u512`, LP64/LLP64) | Five-Vector **Operation Ouroboros** engine (`v0.12.0`): 160-bit dyadic convergent tower ($k \le 24$, Bařina $2^{71}$ sharpness barrier & unconditional $2.302\text{T}$ 1-circuit check), Modular-Mirror isomorphism audit ($M \le 256$), 1-/2-circuit Diophantine sniper (`29,326` templates), `1,000,000`-seed Syracuse cocycle scanner, and $(3x+c)/(qx+1)$ countermodel census |
+| `collatz_syracuse_x64.S` | Hand-written x86-64 GAS Assembly | Dual-ABI (Microsoft x64 & System V AMD64) overflow-guarded, branchless-`cmova` Syracuse cocycle kernel (`0.150 s` for `1M` odd seeds / `322.5M` steps/s, **1.24×** over GCC 16.1 `-O3`, `0` mismatches) |
+| `collatz_ouroboros.cpp` | C++20 (`std::bit`, `-Wall -Wextra -Werror`) | Independent third-language polyglot oracle achieving 23/23 bit-exact parity (`0.358 s`) |
+| `collatz_ouroboros_oracle.rs` | Safe Rust (`#![forbid(unsafe_code)]`) | Independent fourth-language zero-`unsafe` polyglot oracle achieving 23/23 bit-exact parity (`0.447 s`) |
+| `collatz_ouroboros_oracle.zig` | Zig 0.17 Native `u512` (`-OReleaseSafe`) | Independent fifth-language polyglot oracle with native `u512` & runtime safety checks achieving 23/23 bit-exact parity (`0.428 s`) |
+| `fuzz_collatz_ouroboros.c` | C17 (`libFuzzer` + standalone corpus) | 250,000-case deterministic invariant fuzzer covering all 6 Operation Ouroboros links (raises total repo Collatz fuzzing to **1,000,000 cases**) |
 
 ## Build, Sanitize, Fuzz & Verify
 
@@ -36,6 +42,14 @@ gcc -O3 -std=c17 -Wall -Wextra -Werror collatz_asymmetric_hydra.c -lm -o collatz
 gcc -O3 -std=c17 -Wall -Wextra -Werror collatz_chimera.c -lm -o collatz_chimera
 ./collatz_chimera self-test
 ./collatz_chimera > ../experiments/results/collatz_chimera_20261206.json
+# Operation Ouroboros 5-Language Polyglot Suite (C17+x64-ASM, C++20, Safe Rust, Zig u512)
+gcc -O3 -std=c17 -Wall -Wextra -Werror -DCOLLATZ_USE_X64_ASM collatz_ouroboros.c collatz_syracuse_x64.S -o collatz_ouroboros
+./collatz_ouroboros --self-test
+./collatz_ouroboros --json
+g++ -O3 -std=c++20 -Wall -Wextra -Werror collatz_ouroboros.cpp -o collatz_ouroboros_cpp
+./collatz_ouroboros_cpp --json
+rustc -O collatz_ouroboros_oracle.rs -o collatz_ouroboros_rs && ./collatz_ouroboros_rs
+zig build-exe -OReleaseSafe -lc collatz_ouroboros_oracle.zig && ./collatz_ouroboros_oracle
 
 # Sanitizer verification (Linux GCC/Clang ASan+UBSan, or Windows `zig cc -fsanitize=undefined`)
 gcc -O1 -g -std=c17 -fsanitize=address,undefined -fno-sanitize-recover=all -Wall -Wextra -Werror collatz_catalytic.c -o collatz_catalytic_san
@@ -45,13 +59,15 @@ gcc -O1 -g -std=c17 -fsanitize=address,undefined -fno-sanitize-recover=all -Wall
 gcc -O1 -g -std=c17 -fsanitize=address,undefined -fno-sanitize-recover=all -Wall -Wextra -Werror collatz_chimera.c -lm -o collatz_chimera_san
 ./collatz_chimera_san self-test
 
-# Fuzz harnesses (750,000 combined deterministic cases under ASan + UBSan)
+# Fuzz harnesses (1,000,000 combined deterministic cases under ASan + UBSan)
 gcc -O2 -std=c17 -DSTANDALONE_FUZZ_MAIN -fsanitize=address,undefined -fno-sanitize-recover=all -Wall -Wextra -Werror fuzz_collatz_catalytic.c -o fuzz_collatz
 ./fuzz_collatz
 gcc -O2 -std=c17 -DSTANDALONE_FUZZ_MAIN -fsanitize=address,undefined -fno-sanitize-recover=all -Wall -Wextra -Werror fuzz_collatz_hydra.c -lm -o fuzz_hydra
 ./fuzz_hydra
 gcc -O2 -std=c17 -fsanitize=address,undefined -fno-sanitize-recover=all -Wall -Wextra -Werror fuzz_collatz_chimera.c -o fuzz_chimera
 ./fuzz_chimera
+gcc -O2 -std=c17 -fsanitize=address,undefined -fno-sanitize-recover=all -Wall -Wextra -Werror fuzz_collatz_ouroboros.c -o fuzz_ouroboros
+./fuzz_ouroboros
 
 # Independent safe-Rust cross-oracles (zero unsafe)
 rustc -O collatz_catalytic_oracle.rs -o collatz_catalytic_oracle

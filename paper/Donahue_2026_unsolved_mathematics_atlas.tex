@@ -16,7 +16,15 @@
 \Urlmuskip=0mu plus 1.0mu
 \usepackage{tikz}
 \usetikzlibrary{arrows.meta,positioning}
-\usepackage[colorlinks=true,linkcolor=blue!60!black,citecolor=teal!60!black,urlcolor=blue!60!black,pdftitle={The Unsolved Mathematics Atlas (v0.11.0): Six-Kernel Formal Core, Hydra, Chimera, and Audit},pdfauthor={Alexander S. Donahue}]{hyperref}
+\usepackage[colorlinks=true,linkcolor=blue!60!black,citecolor=teal!60!black,urlcolor=blue!60!black,pdftitle={The Unsolved Mathematics Atlas (v0.12.0): Six-Kernel Formal Core, Operation Ouroboros, Hydra, Chimera, and Audit},pdfauthor={Alexander S. Donahue (ORCID 0009-0006-8168-9648)},pdfsubject={Unsolved Mathematics, Lean 4.35.0 Multi-Kernel Verification, Collatz Conjecture, Operation Ouroboros},pdfkeywords={Lean 4, multi-kernel verification, Collatz conjecture, Donahue Modular-Mirror No-Go Barrier, 160-Bit Dyadic Rational-Bracket Telescoping, Operation Ouroboros, catalytic computing, ORCID 0009-0006-8168-9648}]{hyperref}
+
+\makeatletter
+\g@addto@macro\ps@headings{%
+  \def\@oddfoot{\hfil\scriptsize\color{black!55}Alexander S. Donahue $\cdot$ ORCID \href{https://orcid.org/0009-0006-8168-9648}{\texttt{0009-0006-8168-9648}} $\cdot$ The Unsolved Mathematics Atlas \texttt{v0.12.0}\hfil}%
+  \def\@evenfoot{\@oddfoot}%
+}
+\makeatother
+\pagestyle{headings}
 
 \emergencystretch=3em
 \tolerance=1500
@@ -38,10 +46,10 @@
 \newcommand{\code}[1]{{\upshape\nolinkurl{#1}}}
 \newcommand{\hashcode}[1]{{\upshape\def\UrlBreaks{\do\:\do 0\do 1\do 2\do 3\do 4\do 5\do 6\do 7\do 8\do 9\do a\do b\do c\do d\do e\do f\do h\do n\do p\do s\do w}\nolinkurl{#1}}}
 
-\title[The Unsolved Mathematics Atlas (Version 0.11.0): Six-Kernel Core, Hydra \& Chimera]{%
-  The Unsolved Mathematics Atlas (Version 0.11.0):\\
+\title[The Unsolved Mathematics Atlas (Version 0.12.0): Six-Kernel Core \& Operation Ouroboros]{%
+  The Unsolved Mathematics Atlas (Version 0.12.0):\\
   A Standalone Eight-Domain, Six-Kernel\\
-  Lean 4.35.0 Formal Core, Catalytic, Hydra \& Chimera Collatz Suite,\\
+  Lean 4.35.0 Formal Core, Operation Ouroboros Five-Language Collatz Suite,\\
   Citation Audit, and Epistemic Verification Framework}
 
 \author{Alexander S. Donahue}
@@ -49,12 +57,12 @@
 \email{0\_0@0thernes.art}
 \urladdr{https://github.com/0thernes/unsolved-mathematics}
 \thanks{ORCID: \href{https://orcid.org/0009-0006-8168-9648}{\texttt{0009-0006-8168-9648}}.
-Repository release \texttt{v0.11.0} (December 6, 2026; Archive ID \texttt{0TH-BUILD-004};
+Repository release \texttt{v0.12.0} (December 7, 2026; Archive ID \texttt{0TH-BUILD-004};
 Lean 4.35.0 commit \hashcode{eb6cafb7290e8bd5f2937522d8d804f58f02bafc}; Software Heritage prior
 snapshot \hashcode{swh:1:snp:c11ec8263dd64b986c52bb400b8c3a85a3e6a254}).
-All Lean 4.35.0 proofs, C17/Rust kernels, and Python tools are MIT-licensed; original prose, tables,
+All Lean 4.35.0 proofs, C17/x86-64~ASM/C++20/Rust/Zig kernels, and Python tools are MIT-licensed; original prose, tables,
 and datasets are CC BY 4.0 (with the third-party \code{data/external/lefttosolve/} mirror carved
-out per \code{LICENSE}). Transparent AI-assistance, export-control, and conflict-of-interest
+out per \code{LICENSE} and \code{NOTICE}). Transparent AI-assistance, export-control, and conflict-of-interest
 disclosures appear in Section~\ref{sec:governance}.}
 
 \subjclass[2020]{Primary 03B35, 11B83, 11A25, 11D68, 11D61; Secondary 05D10, 11A41, 11J71, 68V15, 68V20}
@@ -69,7 +77,7 @@ FAIR datasets, epistemic hygiene}
 Large language models can rapidly draft mathematical surveys, yet unverified AI-assisted
 corpora suffer systematically from fabricated bibliographic identifiers, unhedged proof claims,
 definitional drift, silent indexing collisions, and opaque provenance. We present
-\textbf{The Unsolved Mathematics Atlas} (\texttt{v0.11.0}), an open, reproducible, FAIR-indexed
+\textbf{The Unsolved Mathematics Atlas} (\texttt{v0.12.0}), an open, reproducible, FAIR-indexed
 catalog of 120 unsolved mathematical problems across 38 fields paired with an end-to-end
 epistemic verification stack. Our contributions are fourfold.
 First, live primary-source auditing across 646 identifier-bearing rows verified \textbf{537}
@@ -80,43 +88,41 @@ while purging \textbf{109 invalid identifiers (19.7\% initial corruption, peakin
 Dynamical Systems)}; Crossref/DataCite auditing of all \textbf{287} verified DOIs confirmed
 \textbf{0 retractions} and logged \textbf{3 publisher errata}.
 Second, we build a standalone, zero-Mathlib \textbf{Lean 4.35.0} formal core (\code{lean/},
-\code{autoImplicit = false}) certifying \textbf{86 headline theorems}, 25 non-vacuity witnesses,
-and 29 adversarial false-variant refutations (\textbf{140 audited declarations}, 16 zero-axiom)
-across eight domains: Collatz (48 theorems, adding in \texttt{v0.11.0} an Eliahou-style
-unconditional lower bound $o \ge 971, d \ge 1539$ for nontrivial positive cycles via kernel-checked
-$2^{18}$ descent + parametric verification transfer in \code{CollatzCycleBounds.lean}, the exact
-dual-base halving-carry transducer law $2s_3(\lfloor m/2\rfloor)+(m\bmod 2) = s_3(m)+2R_3(m)$,
-finite-orbit base-3 telescoping, the exact \textbf{3:1 chiral base-3 cycle conservation break}
-$\sum\Phi_3 = 3o$ on $3n+1$ vs.\ $1o$ on $3n-1$, and Steiner's exact 1-circuit Diophantine lock,
-alongside sign conjugacy, mod-3 chiral asymmetry, global $3 \nmid x$ cycle exclusion,
-unconditional 1-/2-/3-/4-odd-step and $d \le 7$ exclusion, sharp intercept and Eliahou--Steiner
-ceilings, Fine--Wilf 2-adic ceiling, and catalytic cylinder evaluation), Erd\H{o}s--Straus
-(Mordell's 834/840 classes), Lonely Runner (sharpness for all $n$ and the classical constructive
-proof for $n \le 3$), Brocard ($n \le 20$), Primes/Twins, Goldbach ($n \le 100$), Perfect/Mersenne
-(complete Euclid--Euler with proved $\mathrm{divSum}=\sigma$ and Euler's $2p \mid q-1$), and
-Ramsey ($R(3,3)=6$, $R(3,4)=9$). Proof modules use zero \code{sorry}/\code{native_decide}
-(\code{Challenge.lean} holds the 86 \code{sorry} specs), depend only on
-\texttt{\{propext, Classical.choice, Quot.sound\}}, and pass six Lean kernels plus
+\code{autoImplicit = false}) certifying \textbf{106 headline theorems}, 31 non-vacuity witnesses,
+and 36 adversarial false-variant refutations (\textbf{173 audited declarations}, 18 zero-axiom,
+58 choice-free) across eight domains: Collatz (\textbf{68 theorems}, adding in \texttt{v0.12.0}
+\textbf{Operation Ouroboros}'s six-link frontier chain in \code{CollatzFrontierChain.lean}:
+the \textbf{Donahue Modular-Mirror No-Go Barrier} proving $G_c(M) \cong G_{-c}(M)$ for every
+modulus $M \ge 1$, a pure-\code{Nat} choice-free Bernoulli engine and \textbf{160-bit dyadic
+rational-bracket telescoping tower} certifying convergents of $\log_2 3$ up to $k=24$
+($2^{1{,}411{,}629{,}234{,}715}$ vs.\ $3^{890{,}638{,}885{,}193}$) in 71 checks, conditional
+Eliahou $2^{40}$ and world-record Ba\v{r}ina $2^{71}$ cycle bounds ($o \ge 72.057\text{B}$,
+$d+o \ge 186.266\text{B}$) paired with an \textbf{unconditional exact sharpness barrier disproof}
+and \textbf{predictive $2^{72}$ jump} ($d+o \ge 355.505\text{B}$), a \textbf{100\% unconditional
+$2.302\text{-trillion-step}$ 1-circuit exclusion} with zero computational hypothesis, exact
+Simons--de~Weger 2-circuit Diophantine architecture, accelerated Syracuse $k$-step cocycle
+conjugacy, and generalized $(3x+c)/(qx+1)$ obstructions plus 13 certified countermodel cycles;
+alongside \code{CollatzCycleBounds.lean}'s $o \ge 971, d \ge 1539$ bound, 3:1 chiral base-3
+cycle conservation, Steiner's 1-circuit lock, global $3 \nmid x$ exclusion, Fine--Wilf 2-adic
+ceiling, and catalytic cylinder), Erd\H{o}s--Straus (834/840), Lonely Runner ($n \le 3$),
+Brocard ($n \le 20$), Primes/Twins, Goldbach ($n \le 100$), Perfect/Mersenne (complete
+Euclid--Euler + Euler $2p \mid q-1$), and Ramsey ($R(3,3)=6$, $R(3,4)=9$). Proof modules use
+zero \code{sorry}/\code{native_decide} (\code{Challenge.lean} holds the 106 \code{sorry} specs),
+depend only on \texttt{\{propext, Classical.choice, Quot.sound\}}, and pass six Lean kernels plus
 \code{lake comparator}. Third, we pair our zero-workspace \textbf{C17/BMI2 + safe Rust} catalytic
-accelerator and \textbf{Five-Vector Asymmetric Hydra} lab with \textbf{Operation Chimera}
-(six convergent cross-disciplinary vectors in $0.188$\,s; fuzzed across 750,000 combined
-ASan/UBSan cases, 0 traps, 100\% bit-exact C17/Rust/Python parity), achieving
-\textbf{1,683$\times$--7,137$\times$} speedups ($t \le 26$: \textbf{884.4M} pairs in $0.133$\,s;
-$d = 34$: \textbf{174.4M} DFS leaves in \textbf{4,096\,B}), isolating the exact \textbf{Tropical
-Modular Mirror Law} ($\mu^*(2^a 3^b) = (a+b-1)/(a+b) \to 1$), non-normal commutator norm
-$\|[P_k^+, P_k^-]\|_F = \sqrt{3\cdot 2^{k-3}}$ vs.\ Archimedean cut nilpotency, Stackelberg
-mod-64 traps ($71.875\%$), persistent homology ($\beta_1^+ \equiv 1$ vs.\ $\beta_1^- \to 3$;
-longest $H_0$ bar $871 \to 95{,}498$), unconditional Steiner kills on 4/4 positive convergents of
-$\log_2 3$ through $(65,41)$, and $3.84\times$ unitary Grover localization on $3n-1$ while
-honestly flagging $\varepsilon$-blind metrics ($\Phi_3$ mean $2.000 > 1.893$, global Forman--Ricci,
-and Base-6 Derrida lightcones).
+accelerator, \textbf{Asymmetric Hydra}, and \textbf{Operation Chimera} with a \textbf{five-language
+polyglot Operation Ouroboros suite} (C17 + hand-written dual-ABI x86-64 GAS assembly running
+$1{,}000{,}000$ odd Syracuse trajectories in $0.150$\,s / $322.5\text{M}$ steps/s, $1.24\times$
+faster than GCC~16.1 \texttt{-O3} with $0$ mismatches + C++20 + Safe Rust + Zig~0.17 native
+\code{u512}, achieving 23/23 bit-exact parity across all five languages and \textbf{1,000,000}
+combined ASan/UBSan fuzz cases, 0 traps).
 Fourth, Cross-Atlas auditing against \code{unsolved-problems-mega-atlas} (\texttt{v2.10.0},
 2,000 problems) affirms \textbf{0/2,000} retirements across 56 archive entries, a daily sharded
 mirror of all 26 Left to Solve programs (62,790 items) quarantines 4 unverified third-party
 agent-claim review signals, an unranked 5-challenge Discovered Materials annex + 3 Hodge--catalytic
-candidate bridges preserve rank stability, and multi-cycle ten-class hardening achieves 113 passing
-tests, 10/10 mutation kill, 22/22 zero-error \code{mypy}, FAIR RO-Crate/Croissant metadata, and
-dual RFC~3161 + Bitcoin OTS proofs over a 58-file SHA-256 manifest.
+candidate bridges preserve rank stability, and 21-cycle ten-class hardening achieves 117 passing
+tests, 10/10 mutation kill, 22/22 zero-error \code{mypy}, 16-layer FAIR/CodeMeta/Schema.org
+provenance, and dual RFC~3161 + Bitcoin OTS proofs over a 69-file SHA-256 manifest.
 \textbf{No open conjecture in the catalog is claimed to be solved by this work.}
 \end{abstract}
 
@@ -129,7 +135,7 @@ asymmetry: generating a fluent survey or plausible proof sketch requires seconds
 exposing a hallucinated DOI, an unstated Lean axiom, a hidden implicit variable, a vacuous
 hypothesis, or a sign-blind Collatz heuristic requires disciplined mechanical infrastructure.
 \emph{The Unsolved Mathematics Atlas} (\url{https://github.com/0thernes/unsolved-mathematics},
-release \texttt{v0.11.0}) treats epistemic honesty and machine-checked falsifiability as its
+release \texttt{v0.12.0}) treats epistemic honesty and machine-checked falsifiability as its
 primary engineering invariants.
 
 To eliminate any ambiguity for human referees, institutional evaluators, or automated indexing
@@ -137,28 +143,28 @@ pipelines, we place our hard non-claim boundary at the front of this report:
 \begin{quote}
 \textbf{Explicit Non-Claim.} This paper and its companion repository solve \emph{zero} open
 mathematical conjectures. Every formally verified theorem in \code{lean/} proves an exact
-structural identity, classical foundation, modular reduction, sharpness bound, finite
-exhaustion, or $3n-1$ sibling comparison (not a formal barrier theorem). Collatz (general
-subcritical positive cycles with $o \ge 971, d \ge 1539$ and divergent orbits), Erd\H{o}s--Straus
-(general primes in Mordell's six square classes mod 840), Lonely Runner in general (proved for
-up to 13 runners in recent preprints \cite{rosenfeld2025lonely8,trakulthongchai2025lonely910,
-sungkawichai2026lonely1113}; the $n \le 3$ cases formalized here are classical
-\cite{betkewills1972,cusick1973}), Brocard finiteness, Twin Primes, Goldbach's strong conjecture,
-Odd Perfect Numbers, Mersenne Infinitude, and higher Ramsey numbers ($R(5,5)$ and diagonal
-asymptotics) all remain \textbf{open}.
+structural identity, formal no-go barrier, sharpness disproof, classical foundation, modular
+reduction, finite exhaustion, or conditional cycle bound (taking finite verification up to $B$
+strictly as an explicit hypothesis, never an axiom). Collatz (general subcritical positive
+$m$-cycles for $m \ge 2$ and divergent orbits), Erd\H{o}s--Straus (general primes in Mordell's
+six square classes mod 840), Lonely Runner in general (proved for up to 13 runners in recent
+preprints \cite{rosenfeld2025lonely8,trakulthongchai2025lonely910,sungkawichai2026lonely1113};
+the $n \le 3$ cases formalized here are classical \cite{betkewills1972,cusick1973}), Brocard
+finiteness, Twin Primes, Goldbach's strong conjecture, Odd Perfect Numbers, Mersenne Infinitude,
+and higher Ramsey numbers ($R(5,5)$ and diagonal asymptotics) all remain \textbf{open}.
 \end{quote}
 
 Every substantive assertion in the repository is indexed in \code{CLAIMS.md} under six
 epistemic tags (\code{kernel-checked}, \code{machine-checked-ci}, \code{primary-source-verified},
 \code{computational-certificate}, \code{editorial-synthesis}, and \code{open-conjecture}), each
 paired with an explicit falsification trigger. Table~\ref{tab:claims} reproduces the 1-to-1
-numbered Claims Ledger (\code{C-01}--\code{C-16}) matching \code{CLAIMS.md}; post-release errors
+numbered Claims Ledger (\code{C-01}--\code{C-17}) matching \code{CLAIMS.md}; post-release errors
 and scope tightenings are logged append-only in \code{ERRATA.md} under a non-silent correction
 and withdrawal policy.
 
 \begin{table}[htbp]
 \centering
-\caption{Numbered Claims Ledger (1-to-1 Parity with \code{CLAIMS.md}, Release \texttt{v0.11.0}).}
+\caption{Numbered Claims Ledger (1-to-1 Parity with \code{CLAIMS.md}, Release \texttt{v0.12.0}).}
 \label{tab:claims}
 \scriptsize
 \setlength{\tabcolsep}{3.5pt}
@@ -167,21 +173,22 @@ and withdrawal policy.
 ID & Epistemic Tag & Headline Claim & Falsification Trigger \\
 \midrule
 \code{C-01} & \code{machine-checked-ci} & Zero open conjectures claimed solved across active prose (120 dossiers) & Unhedged victory claim or missed fixture in \code{proof_claim_sweep.py} \\
-\code{C-02} & \code{kernel-checked} & 86 theorems, 25 witnesses, 29 refutations (140 decls, 8 domains, \code{autoImplicit=false}) valid in 6 Lean 4.35.0 kernels + 3/3 neg rejection & Any kernel/comparator rejection, non-standard axiom, or failed negative probe \\
+\code{C-02} & \code{kernel-checked} & 106 theorems, 31 witnesses, 36 refutations (173 decls, 8 domains, \code{autoImplicit=false}) valid in 6 Lean 4.35.0 kernels + 3/3 neg rejection & Any kernel/comparator rejection, non-standard axiom, or failed negative probe \\
 \code{C-03} & \code{kernel-checked} & Collatz 41-thm core (\code{Collatz.lean}): dual-base halving-carry \& 3:1 chiral base-3 break, Steiner 1-circuit lock, sign conjugacy, mod-3 asymmetry, $3 \nmid x$, $o\le 4$/$d\le 7$ exclusion, intercept/amplitude \& Fine--Wilf ceilings, catalytic eval & Halving/conservation/Steiner violation, $3\mid x$ cycle, $o\le 4$/$d\le 7$ cycle $\notin\{1,2\}$, or ceiling violation \\
 \code{C-04} & \code{kernel-checked} & Erd\H{o}s--Straus Mordell 834/840, closure, symmetry, $2\le n\le 30$, 6 squares & Counterexample outside 6 classes or cleared-denominator mismatch \\
 \code{C-05} & \code{kernel-checked} & Lonely Runner $n\le 3$ + sharpness; Brocard $\le 20$; Primes/Twins; Goldbach $\le 100$; Complete Euclid--Euler \& $2p\mid(q-1)$; Ramsey $R(3,3)=6, R(3,4)=9$ & Arithmetic counterexample over $\Z/\Q$ or kernel rejection \\
-\code{C-06} & \code{computational-certificate} & Catalytic C17/BMI2 + 5-Vector Hydra + 6-Vector Chimera + 3 safe Rust oracles ($t\le 26$, $d\le 34$, $B\le 22$, $N\le 10^5$, ASan/UBSan + 750k fuzz cases) are bounded diagnostics only & Parity mismatch, sanitizer/fuzzer trap, or failure in \code{test_collatz_instruments.py} \\
+\code{C-06} & \code{computational-certificate} & Catalytic C17/BMI2, Hydra, Chimera \& 5-Language Polyglot Ouroboros (C17 + x86-64 ASM + C++20 + Safe Rust + Zig \code{u512}, 1,000,000 ASan/UBSan fuzz cases) are bounded diagnostics only & Parity mismatch, sanitizer/fuzzer trap, or failure in \code{test_collatz_instruments.py} \\
 \code{C-07} & \code{primary-source-verified} & 537 identifiers API-verified in 1-to-1 log bijection (646 audited); 109 bad IDs purged; 0/287 DOIs retracted (3 errata) & Re-query returning 404, mismatch, duplicate, or retraction on a \code{verified} row \\
 \code{C-08} & \code{primary-source-verified} & Statuses updated through 2026-11-27; 0/2,000 Mega-Atlas problems retired across 56 archive entries & Withdrawal of \code{2605.20695} or peer-reviewed settlement of an open entry \\
 \code{C-09} & \code{editorial-synthesis} & CSS rankings are deterministic editorial heuristics, not objective depth scores & Non-deterministic ordering or cross-file CSS/rank drift \\
 \code{C-10} & \code{machine-checked-ci} & 1/4 AI passes (Claude 2026-06-14, \code{claude-opus-4-8}) on initial 106; 14 \texttt{v0.8.0} pending; 0/120 human peer reviews & Any unlogged claim of independent multi-model or human peer sign-off \\
-\code{C-11} & \code{machine-checked-ci} & Derived views \& 3,985 RAG chunks (823,553 tokens) deterministic, LF-only, zero local paths & Non-empty \code{git diff} after rebuild, duplicate chunk ID, or local path leak \\
-\code{C-12} & \code{machine-checked-ci} & 113 passing tests (unit, neg, Hypothesis, oracle, metamorphic, external, annex, native) + 10/10 mutation kill & Any failing regression test or surviving mutant in \code{mutation_check.py} \\
-\code{C-13} & \code{machine-checked-ci} & 58-file SHA-256 manifest, DigiCert \code{.tsr} + Bitcoin \code{.ots}, SWHID, and SLSA release & Hash/imprint mismatch or invalid SLSA provenance attestation \\
+\code{C-11} & \code{machine-checked-ci} & Derived views \& 3,985 RAG chunks (823,624 tokens) deterministic, LF-only, zero local paths & Non-empty \code{git diff} after rebuild, duplicate chunk ID, or local path leak \\
+\code{C-12} & \code{machine-checked-ci} & 117 passing tests (unit, neg, Hypothesis, oracle, metamorphic, external, annex, 5-lang native) + 10/10 mutation kill & Any failing regression test or surviving mutant in \code{mutation_check.py} \\
+\code{C-13} & \code{machine-checked-ci} & 69-file SHA-256 manifest, DigiCert \code{.tsr} + Bitcoin \code{.ots}, \code{NOTICE}, \code{codemeta.json}, SWHID, and SLSA release & Hash/imprint mismatch or invalid SLSA provenance attestation \\
 \code{C-14} & \code{machine-checked-ci} & Daily full 26-program / 62,790+-item mirror (27 $<4$\,MB shards, agent-claim signals quarantined) never alters Atlas status & \code{--check} failure, shard $\ge 5$\,MB, excerpt leak, or mirror-driven status change \\
 \code{C-15} & \code{primary-source-verified} & Unranked 5-challenge Discovered Materials annex (\$1M pool, 30 live-verified citations, 0 retracted) preserves 120-problem CSS ranking & Annex slug entering \code{problems.yaml}, rank drift, or retracted annex DOI \\
 \code{C-16} & \code{kernel-checked} & \code{CollatzCycleBounds.lean} (7 thms): nontrivial positive cycles satisfy $x_i > 2^{18}$, $o \ge 971$, $d \ge 1539$, plus parametric-$B$ sandwich & Nontrivial positive cycle with $o < 971$ or disallowed Lean axiom \\
+\code{C-17} & \code{kernel-checked} & \code{CollatzFrontierChain.lean} (20 thms): Modular-Mirror No-Go $G_c(M)\cong G_{-c}(M)$, 160-bit bracket tower $k\le 24$, Ba\v{r}ina $2^{71}$ bound + sharpness disproof + $2^{72}$ jump, unconditional $2.302\text{T}$ 1-circuit floor, 2-circuit law, Syracuse cocycle, $(3x+c)/(qx+1)$ obstructions & Any kernel rejection, disallowed axiom, or counterexample to any link \\
 \bottomrule
 \end{tabularx}
 \end{table}
@@ -196,8 +203,8 @@ validated strictly against \code{schema/problem.schema.json} (JSON Schema Draft 
 derived artifacts---\code{data/problems.json}, \code{RANKING.md}, the master table in
 \code{README.md}, all 120 per-problem dossier headers, five cross-cutting indexes under
 \code{docs/indexes/}, the interactive web explorer, Proof Blueprint, and programs mirror
-(\code{_site/{index,blueprint,collatz-hydra,collatz-chimera,programs}.html}), and the offline BM25 retrieval corpus
-(\code{rag/corpus.jsonl}, 3,985 unique chunks across 823,553 deterministic tokens)---are
+(\code{_site/{index,blueprint,collatz-ouroboros,collatz-hydra,collatz-chimera,programs}.html}), and the offline BM25 retrieval corpus
+(\code{rag/corpus.jsonl}, 3,985 unique chunks across 823,624 deterministic tokens)---are
 generated reproducibly with zero-drift checks enforced on every CI push.
 
 \subsection{Composite Severity Score (Editorial Heuristic)}
@@ -217,7 +224,7 @@ verbatim from \code{data/problems.json}.
 
 \begin{table}[htbp]
 \centering
-\caption{Top 15 Ranked Problems in \code{data/problems.json} (\texttt{v0.11.0}, 120 Problems, Frozen Reference Year 2026).}
+\caption{Top 15 Ranked Problems in \code{data/problems.json} (\texttt{v0.12.0}, 120 Problems, Frozen Reference Year 2026).}
 \label{tab:top15}
 \footnotesize
 \setlength{\tabcolsep}{4pt}
@@ -250,11 +257,12 @@ Forensic auditing of pre-\texttt{v0.3.0} releases exposed a silent key-collision
 chunk IDs across roughly 80\% of multi-heading sections, silently overwriting vectors during
 dense indexing. Replacing that logic with a monotonic per-\code{(slug, section)} counter
 eliminated all duplicates (enforced by \code{scripts/validate.py} and regression-tested in
-\code{tests/}). Release \texttt{v0.11.0} ships machine-readable FAIR dataset descriptors
-conforming to \textbf{RO-Crate 1.1} (\code{ro-crate-metadata.json}) and \textbf{MLCommons
-Croissant 1.0} (\code{croissant.json})---now checked directly by \code{validate.py} for version
-parity against \code{VERSION}---plus dual third-party cryptographic timestamp proofs over
-\code{data/MANIFEST.sha256}: a DigiCert RFC~3161 Time-Stamp Authority reply
+\code{tests/}). Release \texttt{v0.12.0} ships machine-readable FAIR and software provenance
+descriptors conforming to \textbf{RO-Crate 1.1} (\code{ro-crate-metadata.json}), \textbf{MLCommons
+Croissant 1.0} (\code{croissant.json}), \textbf{CodeMeta 2.0} (\code{codemeta.json}), Schema.org
+\code{ScholarlyArticle} JSON-LD on GitHub Pages, and a dual-license carry-forward \code{NOTICE}---all
+checked directly by \code{validate.py} for version parity against \code{VERSION}---plus dual third-party
+cryptographic timestamp proofs over \code{data/MANIFEST.sha256}: a DigiCert RFC~3161 Time-Stamp Authority reply
 (\code{data/MANIFEST.sha256.tsr}) and a 3-calendar Bitcoin OpenTimestamps proof
 (\code{data/MANIFEST.sha256.ots}), both verified offline on every CI push and release tag via
 \code{scripts/timestamp_manifest.py --check}.
@@ -272,7 +280,7 @@ DataCite (\code{10.48550/*} arXiv DOIs).
 
 \begin{table}[htbp]
 \centering
-\caption{Aggregate live primary-source citation audit and Crossref/DataCite retraction audit (\texttt{v0.11.0}).}
+\caption{Aggregate live primary-source citation audit and Crossref/DataCite retraction audit (\texttt{v0.12.0}).}
 \label{tab:citations}
 \footnotesize
 \begin{tabular}{@{}lrr@{}}
@@ -382,8 +390,8 @@ To eliminate external dependency rot and enable sub-second clean builds plus six
 tracked \code{lean/lake-manifest.json}, zero \code{.lean} symlinks, and strict
 \code{autoImplicit = false} in \code{lean/lakefile.toml} (preventing silent unbound variable
 generalization). Every \code{.lean} file opens with \code{module} (Palomar isolation rule), and
-\code{lean/Challenge.lean} holds only the 86 isolated theorem signatures ($384$ lines,
-$18.3$\,KiB, well beneath Palomar's $1{,}000$-line / $100$\,KiB caps) judged by
+\code{lean/Challenge.lean} holds only the 106 isolated theorem signatures ($505$ lines,
+$25.1$\,KiB, well beneath Palomar's $1{,}000$-line / $100$\,KiB caps) judged by
 \code{lake comparator} against \code{lean/Solution.lean}.
 
 \begin{figure}[htbp]
@@ -391,12 +399,12 @@ $18.3$\,KiB, well beneath Palomar's $1{,}000$-line / $100$\,KiB caps) judged by
 \resizebox{\textwidth}{!}{%
 \begin{tikzpicture}[
   box/.style={draw, rounded corners=4pt, align=center, font=\footnotesize, inner sep=4.5pt, minimum width=2.95cm},
-  dom/.style={box, minimum width=4.65cm},
+  dom/.style={box, minimum width=4.85cm},
   arr/.style={-{Stealth[length=2.1mm]}, thick, draw=blue!55!black}
 ]
-  \node[box, fill=blue!8] (defs) {\textbf{FormalAtlas.Defs}\\247 LOC $\cdot$ 0 Mathlib\\\code{autoImplicit = false}};
+  \node[box, fill=blue!8] (defs) {\textbf{FormalAtlas.Defs}\\319 LOC $\cdot$ 0 Mathlib\\\code{autoImplicit = false}};
 
-  \node[dom, fill=blue!14, right=0.68cm of defs, yshift=2.45cm] (col) {\textbf{Collatz / Base-3 / Eliahou} (48)};
+  \node[dom, fill=blue!14, right=0.68cm of defs, yshift=2.45cm] (col) {\textbf{Collatz / Ouroboros Chain} (68)};
   \node[dom, fill=teal!12, right=0.68cm of defs, yshift=1.75cm] (es) {\textbf{Erd\H{o}s--Straus} (5)};
   \node[dom, fill=violet!12, right=0.68cm of defs, yshift=1.05cm] (lr) {\textbf{Lonely Runner $n\le 3$} (8)};
   \node[dom, fill=orange!14, right=0.68cm of defs, yshift=0.35cm] (bro) {\textbf{Brocard $\le 20$} (7)};
@@ -405,12 +413,12 @@ $18.3$\,KiB, well beneath Palomar's $1{,}000$-line / $100$\,KiB caps) judged by
   \node[dom, fill=pink!18, right=0.68cm of defs, yshift=-1.75cm] (pf) {\textbf{Euclid--Euler / Mersenne} (7)};
   \node[dom, fill=lime!16, right=0.68cm of defs, yshift=-2.45cm] (rm) {\textbf{Ramsey $R(3,4)=9$} (4)};
 
-  \node[box, fill=green!12, right=0.92cm of bro, yshift=1.05cm] (sol) {\textbf{Solution.lean}\\86 zero-sorry proofs};
-  \node[box, fill=gray!14, right=0.92cm of pr, yshift=0.0cm] (nv) {\textbf{NonVacuity.lean}\\25 concrete witnesses};
-  \node[box, fill=red!10, right=0.92cm of pf, yshift=-0.25cm] (adv) {\textbf{Adversarial.lean}\\29 false-variant refutations};
+  \node[box, fill=green!12, right=0.92cm of bro, yshift=1.05cm] (sol) {\textbf{Solution.lean}\\106 zero-sorry proofs};
+  \node[box, fill=gray!14, right=0.92cm of pr, yshift=0.0cm] (nv) {\textbf{NonVacuity.lean}\\31 concrete witnesses};
+  \node[box, fill=red!10, right=0.92cm of pf, yshift=-0.25cm] (adv) {\textbf{Adversarial.lean}\\36 false-variant refutations};
 
-  \node[box, fill=green!20, right=0.68cm of nv, yshift=0.35cm, minimum width=3.45cm] (kern)
-    {\textbf{6-Kernel \texttt{bwrap} + Neg Gate}\\140/140 decls accepted (16 zero-ax)\\\texttt{lean}, \texttt{leanchecker}, \texttt{lean4lean}\\\texttt{nanoda}, \texttt{con-leche}, \texttt{con-ron}};
+  \node[box, fill=green!20, right=0.68cm of nv, yshift=0.35cm, minimum width=3.55cm] (kern)
+    {\textbf{6-Kernel \texttt{bwrap} + Neg Gate}\\173/173 decls (18 zero-ax, 58 CF)\\\texttt{lean}, \texttt{leanchecker}, \texttt{lean4lean}\\\texttt{nanoda}, \texttt{con-leche}, \texttt{con-ron}};
 
   \coordinate (busTop) at ([xshift=0.38cm]col.east);
   \coordinate (busBot) at ([xshift=0.38cm]rm.east);
@@ -427,11 +435,11 @@ $18.3$\,KiB, well beneath Palomar's $1{,}000$-line / $100$\,KiB caps) judged by
   \draw[arr] (adv.east) -- (kern.west);
 \end{tikzpicture}%
 }
-\caption{Eight-domain, six-kernel architecture of \code{FormalAtlas} (\code{lean/}, \texttt{v0.11.0}, 140 audited declarations).}
+\caption{Eight-domain, six-kernel architecture of \code{FormalAtlas} (\code{lean/}, \texttt{v0.12.0}, 173 audited declarations).}
 \label{fig:lean-arch}
 \end{figure}
 
-\subsection{Domain I: Collatz Conjecture, Eliahou \texorpdfstring{$o \ge 971$}{o >= 971} Bounds, Dual-Base Chiral Conservation \& Steiner Lock (48 Theorems)}
+\subsection{Domain I: Collatz Conjecture, Operation Ouroboros Frontier Chain, Eliahou Bounds \& Dual-Base Chiral Conservation (68 Theorems)}
 Define the shortcut Collatz map $T : \Z \to \Z$ by $T(x) = x/2$ if $2 \mid x$ and $(3x+1)/2$
 otherwise, and its $\varepsilon=-1$ sibling $T_-(x) = x/2$ if $2 \mid x$ and $(3x-1)/2$
 otherwise \cite{terras1976,lagarias1985}. Let $w_d(f, x) \in \{0,1\}^d$ be the length-$d$ parity
@@ -440,9 +448,10 @@ word, $o(f,d,x)$ its odd-step count, $c(w) \in \Z_{\ge 0}$ its exact affine inte
 $s_3(n)$ the base-3 digit sum of $n \in \N$, and $R_3(n) = \sum_{k \ge 1}(\lfloor n/3^k\rfloor \bmod 2)$
 the base-3 odd-prefix carry counter with chiral potential $\Phi_3(n) = s_3(n) - 2R_3(n)$.
 
-\begin{theorem}[Collatz Structural, Eliahou, Dual-Base Chiral, Steiner \& Cycle-Exclusion Core]\label{thm:collatz}
-All forty-eight statements below are machine-checked in \code{FormalAtlas/Collatz.lean} (41 theorems)
-and \code{FormalAtlas/CollatzCycleBounds.lean} (7 theorems, Lean 4.35.0):
+\begin{theorem}[Collatz Structural, Eliahou, Dual-Base Chiral, Steiner \& Operation Ouroboros Frontier Chain]\label{thm:collatz}
+All sixty-eight statements below are machine-checked in \code{FormalAtlas/Collatz.lean} (41 theorems),
+\code{FormalAtlas/CollatzCycleBounds.lean} (7 theorems), and \code{FormalAtlas/CollatzFrontierChain.lean}
+(20 theorems, \texttt{v0.12.0}, Lean 4.35.0):
 \begin{enumerate}
   \item \emph{Affine, intercept \& Terras core (Thms.~1--14):}
     $T^d(2^d q + r) = 3^{o(T,d,r)} q + T^d(r)$;
@@ -496,7 +505,15 @@ and \code{FormalAtlas/CollatzCycleBounds.lean} (7 theorems, Lean 4.35.0):
     \begin{itemize}
       \item Exact cycle product identity $2^d \prod_{\text{odd}} x_i = \prod_{\text{odd}} (3x_i + 1)$ and cleared-denominator ratio sandwich $3^o < 2^d \land 2^d L^o \le (3L+1)^o$ whenever every odd cycle element satisfies $x_i \ge L \ge 1$.
       \item Kernel-checked stopping-time descent (\code{decide +kernel}, zero \code{native_decide}) for all $3 \le n \le 2^{18} = 262{,}144$, proving every element of any nontrivial positive cycle exceeds $2^{18}$ and unconditionally forcing \textbf{$o \ge 971$ odd steps and period $d \ge 1{,}539$} (semiconvergent $1539/971$ of $\log_2 3$; much weaker than published bounds \cite{eliahou1993,hercher2023}, but verified end-to-end across all six Lean kernels).
-      \item Parametric transfer theorems taking any finite verification bound $B$ (e.g.\ $B = 2^{71}$) as an explicit hypothesis: {\small\code{thm_collatz_nontrivial_cycle_elements_gt_of_verified}} and {\small\code{thm_collatz_cycle_sandwich_of_verified}}.
+      \item Parametric transfer theorems taking any finite verification bound $B$ (e.g.\ $B = 2^{71}$ \cite{barina2025}) as an explicit hypothesis: {\small\code{thm_collatz_nontrivial_cycle_elements_gt_of_verified}} and {\small\code{thm_collatz_cycle_sandwich_of_verified}}.
+    \end{itemize}
+  \item \emph{Operation Ouroboros: Six-Link Frontier Chain (Thms.~49--68, \code{CollatzFrontierChain.lean}, \texttt{v0.12.0}):}
+    \begin{itemize}\raggedright
+      \item \emph{Link~1 (Modular-Mirror No-Go Barrier):} via {\small\code{thm_collatz_modular_mirror_barrier}} and {\small\code{thm_collatz_quotient_walk_mirror_barrier}}, $\mu_M(u) = (-u)\bmod M$ is an involutive parity- and 3-coprimality-preserving digraph and walk isomorphism $G_c(M) \cong G_{-c}(M)$ for \emph{every} modulus $M \ge 1$ and odd shift $c \in \Z$, formally refuting any finite-modulus quotient separation between $3n+1$ and $3n-1$ (with universal negation conjugacy and odd-scaling homomorphism).
+      \item \emph{Link~2 (160-Bit Dyadic Bracket Tower \& Bernoulli Engine):} pure-\code{Nat} two-sided Bernoulli bounds ({\small\code{thm_collatz_bernoulli_nat_bounds}}, choice-free \texttt{[propext, Quot.sound]}), a general unimodular convergent-elimination lemma ({\small\code{thm_collatz_unimodular_convergent_elimination}}), a 71-check 160-bit dyadic rational-bracket tower certifying continued-fraction convergents of $\log_2 3$ through $k=24$ ($2^{1{,}411{,}629{,}234{,}715}$ vs.\ $3^{890{,}638{,}885{,}193}$, zero real analysis), and Eliahou's bound at $B = 2^{40}$ ($o \ge 10{,}781{,}274$, $d \ge 17{,}087{,}915$, $d+o \ge 27{,}869{,}189$).
+      \item \emph{Link~3 (Ba\v{r}ina $2^{71}$ Bound, Sharpness Disproof \& $2^{72}$ Jump):} given $B = 2^{71}$ \cite{barina2025}, {\small\code{thm_collatz_barina_2pow71_cycle_bound}} forces $o \ge 72{,}057{,}431{,}991$, $d \ge 114{,}208{,}327{,}604$, and $d+o \ge 186{,}265{,}759{,}595$; {\small\code{thm_collatz_barina_2pow71_sandwich_sharpness_barrier}} \emph{unconditionally disproves} any tighter bound from the pure sandwich at $2^{71}$ by verifying that $(72{,}057{,}431{,}991,\, 114{,}208{,}327{,}604)$ satisfies it; and {\small\code{thm_collatz_future_2pow72_phase_transition}} proves $B = 2^{72}$ jumps discontinuously to $o \ge 137{,}528{,}045{,}312$, $d \ge 217{,}976{,}794{,}617$, $d+o \ge 355{,}504{,}839{,}929$.
+      \item \emph{Link~4 (Unconditional 2.302T 1-Circuit Exclusion \& 2-Circuit Law):} with \emph{zero computational hypothesis}, {\small\code{thm_collatz_unconditional_one_circuit_ge_890B}} proves every nontrivial positive 1-circuit satisfies $o \ge 890{,}638{,}885{,}193$, $d \ge 1{,}411{,}629{,}234{,}715$, and $d+o \ge 2{,}302{,}268{,}119{,}908$ (via \code{decide +kernel} on $2 \le o \le 80$, Steiner's lock $x \ge 2^{80}-1$, and the $k=23/24$ dyadic bracket). {\small\code{thm_collatz_two_circuit_diophantine_equation}} and {\small\code{thm_collatz_two_circuit_symmetric_collapse}} formalize Simons--de~Weger's exact 2-circuit equation \cite{simonsdeweger2005}, double 2-adic locks, and half-period symmetric collapse.
+      \item \emph{Links~5--6 (Syracuse Cocycle \& Countermodel Atlas):} choice-free Syracuse odd-positivity ({\small\code{thm_collatz_syracuse_preserves_odd_pos}}, \texttt{[propext, Quot.sound]}), exact $k$-step cocycle conjugacy $S^k(x) = T^{V_k(x)}(x)$, $3 \mid c$ cycle collapse obstruction, universal $q \nmid x$ cycle exclusion across all odd $q \ge 3$, and 13 Lean-certified countermodel cycles across $3x+5, 3x+7, 3x-1, 5x+1, 7x+1$.
     \end{itemize}
 \end{enumerate}
 \end{theorem}
@@ -631,6 +648,7 @@ Residue-Mine DFS $d = 24$ & 367,700 leaves & 1.3432\,s & 0.0161\,s & 0.0141\,s &
 Residue-Mine DFS $d = 34$ (new) & 174,393,134 leaves & OOM BFS & 1.6468\,s & 1.6813\,s & 4,096\,B stack \\
 Asymmetric Hydra ($B\le 22$, 5 vecs) & 2,097,151 odd starts & --- & 1.1204\,s & bit-exact & 0 traps (250k) \\
 Operation Chimera (6 alien vecs) & 531k cube / 100k TDA & --- & 0.1884\,s & bit-exact & 0 traps (250k) \\
+Operation Ouroboros (5-lang) & 1M Syracuse / 65.8k & --- & \textbf{0.150\,s} ASM & 0.447\,s & 1.24$\times$ / 1M fuzz \\
 \bottomrule
 \end{tabular}
 \end{table}
@@ -710,25 +728,48 @@ Vector & $\varepsilon$-Control & Measured Result \& Honest Structural Diagnosis 
 \end{tabularx}
 \end{table}
 
+\subsection{Operation Ouroboros: Five-Language Polyglot Verification \& Hand-Written x86-64 Assembly}\label{sec:ouroboros}
+In \texttt{v0.12.0}, we pair all six formal links of \code{CollatzFrontierChain.lean} with an
+independent \textbf{five-language compiled polyglot verification suite}
+(\code{problems/collatz-conjecture/experiments/COLLATZ-OUROBOROS-2026-12-07.md}, interactive
+dashboard \code{_site/collatz-ouroboros.html}): portable C17 (\code{collatz_ouroboros.c}, exact
+\code{u512}, $0.3592$\,s), hand-written dual-ABI Microsoft~x64 / System~V AMD64 GAS assembly
+(\code{collatz_syracuse_x64.S}, executing all $1{,}000{,}000$ odd Syracuse trajectories /
+$48{,}371{,}354$ Syracuse steps / $96{,}376{,}445$ total $v_2$ cocycle in \textbf{$0.1500$\,s} =
+$322.5\text{M}$ steps/s vs.\ $0.1855$\,s for GCC~16.1 \texttt{-O3}, a measured \textbf{$1.24\times$}
+speedup with $0$ mismatches), C++20 (\code{collatz_ouroboros.cpp}, $0.3575$\,s), zero-\code{unsafe}
+Safe Rust (\code{collatz_ouroboros_oracle.rs}, $0.4470$\,s), and Zig~0.17 native \code{u512}
+(\code{collatz_ouroboros_oracle.zig} with \texttt{-OReleaseSafe} runtime overflow checks active,
+$0.4280$\,s). All five implementations agree bit-for-bit across all 23 output fields and all five
+64-bit FNV-1a digests (\code{edda6b82ca237e89}, \code{3b8670892dfa5984} over $65{,}792$ mirror
+edges, \code{9fbdbd7fe987f597} over $29{,}326$ 2-circuit templates with $0$ nontrivial hits,
+\code{5d13a3297b80442e} with max peak $52{,}304{,}792{,}741$ at $1{,}988{,}859$, and
+\code{fbe0b15a19dc4c64} over $33$ $T_c$ countermodel cycles with $0$ obstruction violations),
+while \code{fuzz_collatz_ouroboros.c} passes $250{,}000/250{,}000$ UBSan/ASan invariant cases
+(raising combined native Collatz fuzzing to \textbf{1,000,000 cases}, 0 traps) and
+\code{zig cc -target x86_64-linux-gnu} verifies Linux LP64 + System~V AMD64 assembly cleanly
+with zero warnings. We document honestly in \code{docs/COLLATZ-TOOLSTACK-AND-CATALYTIC-AUDIT.md}
+that \code{eshkol} is not installed locally and that classical quantum simulators (\code{Moonlab}),
+continuous geometric learning (\code{QGTL}), and non-deterministic \code{QRNG} remain rejected as
+non-applicable to deterministic number theory.
+
 \section{Statement Fidelity, Adversarial Defense, and Six-Kernel Replay}\label{sec:kernels}
 
 Formal proofs can still mislead if definitions deviate from textbooks, if hypotheses are vacuous,
 or if the checker harness itself is miswired. Table~\ref{tab:defs} maps all core definitions in
-\code{FormalAtlas/Defs.lean} (247 LOC) to standard mathematical objects; Table~\ref{tab:kernels}
-summarizes six-kernel independent replay across all 140 audited declarations (86 headline
-theorems, 25 concrete witnesses in \code{NonVacuity.lean}, and 29 explicit false-variant
-refutations $\neg P$ in \code{Adversarial.lean}---including refuting zero Erd\H{o}s--Straus
-denominators, false Mersenne converse $2^{11}-1 = 23 \times 89$, non-Mersenne even $8\cdot 15 = 120$,
-$R(3,3)\le 5$, $R(3,4)\le 8$, nonzero Collatz cycles divisible by $3$, positive Collatz
-1-/2-/3-/4-odd-step cycles outside $\{1,2\}$, necessity of nontriviality/positivity/$+1$ in the
-$o \ge 971$ bound, the $3o$ base-3 conservation law failing on $3n-1$,
-Steiner 1-circuits with $o \ge 2$ at $x = 1$, strict tightening of the sharp intercept ceiling,
-odd-period cycles $d \le 7$, and spines exceeding the Fine--Wilf ceiling) plus the live 3-case
-negative kernel rejection suite (\code{scripts/test_lean_negative.py}).
+\code{FormalAtlas/Defs.lean} (319 LOC) to standard mathematical objects; Table~\ref{tab:kernels}
+summarizes six-kernel independent replay across all 173 audited declarations (106 headline
+theorems, 31 concrete witnesses in \code{NonVacuity.lean}, and 36 explicit false-variant
+refutations $\neg P$ in \code{Adversarial.lean}---including refuting modular-mirror without
+negation, even scaling, beating $72{,}057{,}431{,}991$ from the pure $2^{71}$ Eliahou sandwich,
+asymmetric 2-circuit half-period collapse, $3 \nmid x$ when $3 \mid c$, and unique positive cycles
+on $5x+1$ / $3x+5$, alongside zero Erd\H{o}s--Straus denominators, false Mersenne converse,
+$R(3,3)\le 5$, $R(3,4)\le 8$, $3 \mid x$ Collatz cycles, and $o \le 4$ / $d \le 7$ nontrivial
+cycles) plus the live 3-case negative kernel rejection suite (\code{scripts/test_lean_negative.py}).
 
 \begin{table}[htbp]
 \centering
-\caption{Trusted Definition Statement-Fidelity Audit (\code{lean/FormalAtlas/Defs.lean}, 247 LOC).}
+\caption{Trusted Definition Statement-Fidelity Audit (\code{lean/FormalAtlas/Defs.lean}, 319 LOC).}
 \label{tab:defs}
 \scriptsize
 \setlength{\tabcolsep}{4pt}
@@ -736,7 +777,10 @@ negative kernel rejection suite (\code{scripts/test_lean_negative.py}).
 \toprule
 Lean Declaration & Mathematical Object & Exact Fidelity Notes \\
 \midrule
-\code{T}, \code{TMinus} & Shortcut $3x\pm 1$ on $\Z$ & Euclidean \code{\% 2} / \code{/ 2}; exact on $\Z$ \\
+\code{T}, \code{TMinus}, \code{TShift}, \code{TMul} & Shortcut $3x\pm 1$, $3x+c$, $qx+1$ on $\Z$ & Euclidean \code{\% 2} / \code{/ 2}; exact across all odd shifts $c$ and odd $q \ge 3$ \\
+\code{mirrorMod}, \code{QuotEdge}, \code{QuotWalk} & $\mu_M(u)=(-u)\bmod M$, quotient graph $G_c(M)$ & Parity- and 3-coprimality-preserving involution for all $M \ge 1$ \\
+\code{bracketScale}, \code{HasLog23Bracket} & Fixed-point $2^{160}$ bracket for $\log_2 3$ & Pure integer 160-bit dyadic rational bracketing; zero real analysis \\
+\code{twoCircuitWord}, \code{syracuseStep}, \code{syracuseCocycle} & 2-circuit word, $S(x)=(3x+1)/2^{v_2}$, $V_k(x)$ & Exact 2-circuit templates \& valuation-cocycle conjugacy $S^k=T^{V_k}$ \\
 \code{parityWord}, \code{wordIntercept} & Parity vector $w_d$, intercept $c(w)$ & Proved exact in $2^d T^d(x) = 3^o x + c(w)$ \\
 \code{periodicPrefix}, \code{spineDenom} & $\operatorname{pref}(w^\infty, k)$, $D(w) = 2^{|w|}-3^{o(w)}$ & Exact cleared-denominator 2-adic periodic spine arithmetic \\
 \code{oddOrbitProd}, \code{oddOrbitLiftProd} & $\prod_{\text{odd}} x_i$, $\prod_{\text{odd}} (3x_i + 1)$ & Cleared-denominator Eliahou product identity over odd steps \\
@@ -754,27 +798,27 @@ Lean Declaration & Mathematical Object & Exact Fidelity Notes \\
 
 \begin{table}[htbp]
 \centering
-\caption{Independent Six-Kernel Replay \& Live Negative Rejection Verdict Across All 140 Declarations (\texttt{v0.11.0}).}
+\caption{Independent Six-Kernel Replay \& Live Negative Rejection Verdict Across All 173 Declarations (\texttt{v0.12.0}).}
 \label{tab:kernels}
 \footnotesize
 \begin{tabularx}{\textwidth}{@{}lll>{\raggedright\arraybackslash}X@{}}
 \toprule
-\# & Independent Kernel / Gate & Implementation & Verdict (140 Decls, \code{autoImplicit = false}) \\
+\# & Independent Kernel / Gate & Implementation & Verdict (173 Decls, \code{autoImplicit = false}) \\
 \midrule
 1 & \code{lean} (\texttt{v4.35.0}, \code{eb6cafb7}) & Official C++ kernel & \textbf{ACCEPT} (0 \code{sorry} outside \code{Challenge}) \\
 2 & \code{leanchecker-paranoid --fresh} & Standalone C++ checker & \textbf{ACCEPT} (\code{Solution}, \code{NonVacuity}, \code{Adversarial}) \\
-3 & \code{lean4lean --import} & Lean-in-Lean kernel & \textbf{ACCEPT} (4,372 / 2,058 / 3,091 cone decls) \\
+3 & \code{lean4lean --import} & Lean-in-Lean kernel & \textbf{ACCEPT} (4,809 / 2,106 / 3,228 cone decls) \\
 4 & \code{nanoda_bin} & Rust kernel & \textbf{ACCEPT} (strict 3-axiom whitelist; 0 \code{sorryAx}) \\
-5 & \code{con-leche --verified} & Verified Lean checker & \textbf{ACCEPT} (4,375 / 2,061 / 3,094 cone decls) \\
-6 & \code{con-ron --verified} & Verified Rust checker & \textbf{ACCEPT} (4,375 / 2,061 / 3,094 cone decls) \\
--- & \code{lake comparator --paranoid} & Linux \code{bwrap} isolator & \textbf{ACCEPT} (86/86 exact match in Ubuntu CI) \\
+5 & \code{con-leche --verified} & Verified Lean checker & \textbf{ACCEPT} (4,812 / 2,109 / 3,231 cone decls) \\
+6 & \code{con-ron --verified} & Verified Rust checker & \textbf{ACCEPT} (4,812 / 2,109 / 3,231 cone decls) \\
+-- & \code{lake comparator --paranoid} & Linux \code{bwrap} isolator & \textbf{ACCEPT} (106/106 exact match in Ubuntu CI) \\
 -- & \code{scripts/test_lean_negative.py} & Live negative rejection & \textbf{PASS (3/3)} (rejects $6!+1=27^2$, $1/9 \ge 1/3$, \code{sorryAx}) \\
 \bottomrule
 \end{tabularx}
 \end{table}
 
 Every declaration depends strictly on a subset of \texttt{\{propext, Classical.choice, Quot.sound\}}
-(16 declarations use \textbf{zero axioms}), and \code{scripts/check_readme_axioms.py} enforces
+(18 declarations use \textbf{zero axioms}, 58 are \textbf{choice-free}), and \code{scripts/check_readme_axioms.py} enforces
 verbatim \texttt{\#print axioms} parity between \code{VerifyAxioms.lean}, \code{STATEMENT_FIDELITY.md},
 and \code{README.md} plus extended Playbook \texttt{v1.3} forbidden-token, \code{lake-manifest.json},
 and zero-symlink guards on every CI run.
@@ -782,7 +826,7 @@ and zero-symlink guards on every CI run.
 \section{Cross-Atlas Resolution Audit (2,000 Macro Problems)}\label{sec:crossatlas}
 
 To guarantee strict consistency across sibling repositories, \code{docs/CROSS_ATLAS_AUDIT_2026-11-25.md}
-reconciles \code{unsolved-mathematics} (\texttt{v0.11.0}, Archive ID \code{0TH-BUILD-004}, 120 problems)
+reconciles \code{unsolved-mathematics} (\texttt{v0.12.0}, Archive ID \code{0TH-BUILD-004}, 120 problems)
 and all companion \code{0thernes-research-archive} entries (56 public entries: 27 Tier~I papers,
 17 Tier~II builds, 12 Tier~III discoveries) against \code{unsolved-problems-mega-atlas}
 (live \texttt{v2.10.0} commit \texttt{9c543fc}: \textbf{2,000} deduplicated problems with a
@@ -811,7 +855,7 @@ Archive ID & Parent Mega-Atlas ID(s) & Narrowly Scoped Result (Lean 4.35.0, 6/6 
 \code{0TH-2026-013} & \code{CS-001}, \code{CS-005}, \code{CS-010/12} & 14 unconditional complexity-barrier theorems + 4 heuristic refutations & \textbf{OPEN} \\
 \code{0TH-2026-014..016} & \code{CM-018}, \code{ALG-035}, \code{CS-049}+ & 150 decls across non-Hermitian knots, fracton codes \& odd-cycle capacity & \textbf{OPEN} \\
 \code{0TH-2026-007/8} & \code{NEURO-001}, \code{NEURO-019} & 24 biophysical invariants; refuted $40$\,Hz ATP ($f_{\mathrm{crit}}=29.5625$\,Hz) & \textbf{OPEN} \\
-\code{0TH-BUILD-004} & \code{NT-005}, \code{NT-066}, \code{NT-078}+ & \textbf{This Atlas (\texttt{v0.11.0}):} 120 dossiers + 86 Lean thms (140 decls, 8 domains) & \textbf{OPEN} \\
+\code{0TH-BUILD-004} & \code{NT-005}, \code{NT-066}, \code{NT-078}+ & \textbf{This Atlas (\texttt{v0.12.0}):} 120 dossiers + 106 Lean thms (173 decls, 8 domains) & \textbf{OPEN} \\
 \code{0TH-BUILD-001..012} & \code{SUB-032}, \code{CS-053}, \code{BIO-001}+ & Companion formal builds ($p$-adic AdS/CFT, RS MDS, A-Life Omega, HW) & \textbf{OPEN} \\
 \bottomrule
 \end{tabularx}
@@ -884,40 +928,38 @@ audited kernel and contains no \code{sorry}.
 
 \section{Multi-Cycle, Ten-Class Hardening Audit and Verification Ladder}\label{sec:hardening}
 
-Releases \texttt{v0.4.0}--\texttt{v0.11.0} underwent full multi-cycle forensic hardening across
-all $2{,}015+$ tracked files indexed across 10 subsystems in \code{HARDENING_INDEX.md}, classifying
+Releases \texttt{v0.4.0}--\texttt{v0.12.0} underwent full multi-cycle forensic hardening across
+all $2{,}025+$ tracked files indexed across 10 subsystems in \code{HARDENING_INDEX.md}, classifying
 every finding strictly into the ten classes of Build Standard \texttt{v1.2.0} (\code{bug},
 \code{error}, \code{issue}, \code{problem}, \code{concern}, \code{dilemma}, \code{conflict},
-\code{gap}, \code{hole}, \code{blindspot}; complete ledgers in
-\code{docs/reviews/2026-11-25-three-cycle-hardening-audit.md},
-\code{docs/reviews/2026-11-27-v090-three-cycle-collatz-hardening-audit.md},
-\code{docs/reviews/2026-11-27-v0100-three-cycle-asymmetric-hydra-audit.md}, and
-\code{docs/reviews/2026-12-06-v0110-three-cycle-operation-chimera-audit.md}). Table~\ref{tab:hardening}
-records representative resolved defects across all ten classes through \texttt{v0.11.0} (including
-resolving the Ubuntu glibc \texttt{-std=c17} \code{_POSIX_C_SOURCE} portability defect
-\code{V100-BUG-01}, Zig UBSan signed-shift UB \code{V100-BUG-02}, the $O(\text{pairs})$
-\code{e_values} RAM blowup, Chimera $\beta_1^-$ $N=20$ vs.\ $1000$ phase-transition self-test
-calibration, and expanding native ASan/UBSan fuzzing to 750,000 combined cases).
+\code{gap}, \code{hole}, \code{blindspot}; complete ledgers through
+\code{docs/reviews/2026-12-07-v0120-three-cycle-operation-ouroboros-audit.md}). Table~\ref{tab:hardening}
+records representative resolved defects across all ten classes through \texttt{v0.12.0} (including
+resolving the Lean~4.35.0 billion-exponent \code{omega} panic, Zig~0.17 variadic C-string cast,
+opt-in \code{-DCOLLATZ_USE_X64_ASM} standalone C17 portability, stale count hardcodings in
+\code{build_site.py}/\code{README.md}/\code{ro-crate-metadata.json}/\code{repo.yaml}, Ubuntu
+\code{lean-formal} 30-min timeout cliff, and expanding native ASan/UBSan fuzzing to \textbf{1,000,000}
+combined cases).
 
 \begin{table}[htbp]
 \centering
-\caption{Representative Hardening Findings Across All Ten Build Standard \texttt{v1.2.0} Classes (\texttt{v0.4.0}--\texttt{v0.11.0}).}
+\caption{Representative Hardening Findings Across All Ten Build Standard \texttt{v1.2.0} Classes (\texttt{v0.4.0}--\texttt{v0.12.0}).}
 \label{tab:hardening}
 \scriptsize
 \begin{tabularx}{\textwidth}{@{}l>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X@{}}
 \toprule
 Class & Defect Detected & Resolution \& Guard \\
 \midrule
-\code{bug} & Python 3.11 f-string escape \& missing \code{import math} in \code{build_site.py} (\code{V110-BUG-01/02}); Ubuntu glibc \code{_POSIX_C_SOURCE}; UBSan neg shift; RAM blowup & Python 3.11 clean f-strings + \code{import math}; \code{_POSIX_C_SOURCE} + \code{zig cc} Linux check; UB-free arithmetic; \code{check_dossiers --strict}, M7--M10 \\
-\code{error} & Chimera $\beta_1^-(20)=2$ vs.\ $\beta_1^-(1000)=3$ threshold ($17$-cycle peaks at $136$); stale $58$\,MB footprint; 4 dup / 3 bare citations; \code{lean4} enum & Calibrated self-test to exact $t=136$ topological transition; 537/537 bijection (287/287 DOIs 0 retracted); \code{mypy} 22/22 clean \\
-\code{issue} & Unused \code{mask} in \code{collatz_chimera.c}; 2 unused \code{simp} args in \code{CollatzCycleBounds.lean}; 89 CRLF files; Node 20 deprecation & Zero C \& Lean proof-module warnings; enforced LF everywhere; upgraded workflows to Node 24 \code{@v7}/\code{@v5}/\code{@v4} \\
-\code{problem} & Modular tropical ($G_+\cong G_-$) \& 2-adic spectral mirrors ($\|P_+^t-P_-^t\|=0$) resist pure modular proofs; slow Python; Windows lacks \code{bwrap} & Documented exact Modular Mirror Laws + Archimedean cut breaks; catalytic C17/BMI2 + Rust (7,137$\times$, 4\,KiB DFS); local 6-kernel + Ubuntu \code{bwrap} CI \\
-\code{concern} & Chimera $\mathbb{E}[\Phi_3\mid 3\nmid n] = 2.000 > 1.893$, global Forman--Ricci, Base-6 CA \& Hydra $\Delta H$ are $\varepsilon$-blind or non-excluding; 9 local path leaks & Disclosed every wall openly in Tables~\ref{tab:hydra}--\ref{tab:chimera}; added historical retraction banners; sanitized paths + pytest guards \\
-\code{dilemma} & Migrating \code{formal/} $\to$ \code{lean/}; preserving git history for \code{A23}; C17/Rust vs.\ hand assembly & \code{git mv} + stub; switched future sync commits off bot; verified GCC \code{-mbmi2} emits \code{tzcnt}/\code{bswap}/\code{mulx} cleanly \\
+\code{bug} & Standalone C17 link error without \code{.S} (\code{V120-BUG-01}); Lean \code{omega} billion-exponent panic; Zig~0.17 variadic cast; \code{V110-BUG-01/02}; \code{_POSIX_C_SOURCE} & Opt-in \code{-DCOLLATZ_USE_X64_ASM}; \code{decide} + explicit $(p_s, q_s)$; \code{@as([*:0]const u8, ...)}; \code{check_dossiers --strict}, M7--M10 \\
+\code{error} & Stale counts in \code{build_site.py} (\code{Collatz (36)}), \code{README.md}, \code{ro-crate}, \code{repo.yaml}; Chimera $\beta_1^-$ threshold; 4 dup citations & Dynamic count computation in \code{build_site.py}; 106/173 synced everywhere; 537/537 bijection (0 retracted); \code{mypy} 22/22 clean \\
+\code{issue} & Lean \code{leanexport} stdout flag syntax; unused \code{mask} \& \code{simp} args; 89 CRLF files; Node 20 deprecation & Fixed \code{leanexport} stdout pipe; zero C/C++/Rust/Zig/Lean proof warnings; LF everywhere; Node 24 \code{@v7}/\code{@v5}/\code{@v4} \\
+\code{problem} & Modular mirror $G_c(M)\cong G_{-c}(M)$ blocks all finite-modulus $3n\pm 1$ proofs; slow Python; Windows lacks \code{bwrap} & Formalized Donahue Modular-Mirror No-Go Barrier ($\forall M\ge 1$); 5-lang polyglot + x64 ASM ($0.150$\,s); local 6-kernel + Ubuntu CI \\
+\code{concern} & Pure $2^{71}$ Eliahou sandwich cannot beat $72.057\text{B}$; $\mathbb{E}[\Phi_3]=2.000 > 1.893$; unavailable \code{eshkol}; local path leaks & Proved exact $2^{71}$ sharpness disproof; disclosed \code{eshkol}/QRNG/Moonlab limits openly; sanitized paths + pytest guards \\
+\code{dilemma} & Pure C17 portability vs.\ hand-written x86-64 ASM speedup; preserving git history for \code{A23} & Opt-in \code{-DCOLLATZ_USE_X64_ASM} ($1.24\times$ speedup, dual MS/SysV ABI) while pure C17 stays portable; \code{A23} disclosed \\
 \code{conflict} & \code{sync-external.yml} bot committer vs.\ \code{A23}; CI R1 report-only; \code{faq.md} session label & Switched committer to verified author + pytest guard; report-only CI linters; reconciled \code{claude-opus-4-8} \\
-\code{gap} & Missing 6-vector Chimera lab, SVG dashboard, 750k fuzzers (\code{B15/B16}), 6-kernel replay on \code{CollatzCycleBounds.lean}, \code{HARDENING_INDEX.md} & Added \code{native/} C17+Rust+750k fuzzers, \code{_site/collatz-{hydra,chimera}.html}, 140-decl 6-kernel audit, 113 tests, 10/10 mutants \\
-\code{hole} & Local Windows checks missed Ubuntu LP64 \texttt{-std=c17} headers; tight CI Lean timeout; \code{check_dossiers --strict} & Added Linux LP64 cross-compile + 3-engine CI job, extended Lean CI timeout, expanded SHA-256 manifest to 58 files, Playbook \texttt{v1.3} \S1 audit \\
-\code{blindspot} & Unformalized Eliahou $o\ge 971$, dual-base $\Phi_3$ 3:1 conservation, Steiner lock, $o=4$ \& $3\nmid x$ exclusions; retraction audit; live neg Lean check & Proved 17 new Collatz Lean theorems across \texttt{v0.10.0}--\texttt{v0.11.0} (6/6 kernels); \code{check_retractions.py} (287/287), \code{test_lean_negative.py} (3/3) \\
+\code{gap} & Missing 16-layer provenance (\code{NOTICE}, \code{codemeta.json}, Schema.org JSON-LD, ORCID PDF footers), 5-lang polyglot & Added full 16-layer provenance stack, C17+x64 ASM+C++20+Rust+Zig \code{u512}, 1M fuzz cases, 117 tests, 10/10 mutants \\
+\code{hole} & \code{lean-formal} CI 30-min timeout cliff on 3$\times$ \code{leanchecker-paranoid}; \code{validate.py} skipped \code{codemeta.json} & Raised \code{lean-formal} timeout to 60\,min; added \code{codemeta.json} parity in \code{validate.py}; 69-file SHA-256 manifest \\
+\code{blindspot} & Unformalized Ba\v{r}ina $2^{71}$ bound/sharpness, predictive $2^{72}$ jump, unconditional $2.302\text{T}$ 1-circuit floor, 2-circuit & Proved 20-thm 6-link \code{CollatzFrontierChain.lean} (6/6 kernels); \code{check_retractions.py} (287/287), \code{test_lean_negative.py} (3/3) \\
 \bottomrule
 \end{tabularx}
 \end{table}
@@ -927,10 +969,10 @@ structure and completion compliance (activating \code{native: true} and \code{pe
 \code{A37}, \code{B15}, \code{B16}, \code{B26}, and \code{B27} to \code{done}; the sole flag is
 \code{A23} triggered by historical \code{github-actions[bot]} commit \code{8bce1ba} in git history,
 while \code{sync-external.yml} uses verified author identity for all future runs) on both Windows
-and Linux Ubuntu, \textbf{113} passing pytest, Hypothesis, oracle, metamorphic, external-mirror,
-annex, and native-parity tests, \textbf{100.0\% (10/10)} targeted mutation kill rate, zero \code{ruff} and
+and Linux Ubuntu, \textbf{117} passing pytest, Hypothesis, oracle, metamorphic, external-mirror,
+annex, and 5-language native-parity tests, \textbf{100.0\% (10/10)} targeted mutation kill rate, zero \code{ruff} and
 zero \code{mypy --check-untyped-defs} errors across all 22/22 core Python modules, zero
-\code{repo-standard.schema.json} errors, a 58-file SHA-256 manifest (\code{data/MANIFEST.sha256})
+\code{repo-standard.schema.json} errors, a 69-file SHA-256 manifest (\code{data/MANIFEST.sha256})
 bound by DigiCert RFC~3161 (\code{.tsr}) and Bitcoin OpenTimestamps (\code{.ots}) cryptographic
 proofs, SHA-256-verified \code{gitleaks} and \code{osv-scanner} CI audits, and GitHub SLSA build
 provenance.
@@ -956,13 +998,13 @@ provenance.
 \end{enumerate}
 
 \subsection{Data \& Code Availability, Literature Audit, and Export-Control Self-Screen}
-All code, Lean 4.35.0 proofs, JSON/YAML datasets, RAG corpora, FAIR descriptors
-(\code{ro-crate-metadata.json}, \code{croissant.json}), cryptographic timestamp proofs
+All code, Lean 4.35.0 proofs, JSON/YAML datasets, RAG corpora, FAIR/provenance descriptors
+(\code{ro-crate-metadata.json}, \code{croissant.json}, \code{codemeta.json}, \code{NOTICE}), cryptographic timestamp proofs
 (\code{data/MANIFEST.sha256.{tsr,ots}}), the daily external-program mirror
 (\code{data/external/}), and LaTeX/BibTeX sources are archived publicly at
 \url{https://github.com/0thernes/unsolved-mathematics}, preserved in Software Heritage
 (verified \texttt{v0.6.0} full snapshot
-\hashcode{swh:1:snp:c11ec8263dd64b986c52bb400b8c3a85a3e6a254}, with \texttt{v0.11.0} queued upon tag),
+\hashcode{swh:1:snp:c11ec8263dd64b986c52bb400b8c3a85a3e6a254}, with \texttt{v0.12.0} queued upon tag),
 and registered under Archive ID \code{0TH-BUILD-004} in
 \url{https://github.com/0thernes/0thernes-research-archive}.
 A structured primary-literature search audit log and a fundamental-research export-control
@@ -982,7 +1024,7 @@ deterministic test suites. The author declares no competing financial interests 
 institutional or corporate LLC affiliation.
 
 \subsection{Clean-Clone Replication Protocol}
-From a clean clone of tag \texttt{v0.11.0}:
+From a clean clone of tag \texttt{v0.12.0}:
 {\small
 \begin{verbatim}
 python -m pip install -r requirements-lock.txt

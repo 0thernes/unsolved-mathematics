@@ -276,6 +276,147 @@ public theorem thm_collatz_steiner_one_circuit_lock (o d : Nat) (x : Int)
     (x = 1 ↔ o = 1 ∧ d = 2) :=
   collatz_steiner_one_circuit_lock o d x ho hod hx hodd heven hcyc
 
+-- I(c). Operation Ouroboros — 6-Link Collatz Frontier Chain (20 theorems, v0.12.0)
+
+public theorem thm_collatz_tshift_negation_conjugacy (c : Int) (hc : c % 2 ≠ 0) (d : Nat) (x : Int) :
+    iter (TShift (-c)) d (-x) = -(iter (TShift c) d x) ∧
+    parityWord (TShift (-c)) d (-x) = parityWord (TShift c) d x :=
+  collatz_tshift_negation_conjugacy c hc d x
+
+public theorem thm_collatz_tshift_scaling_homomorphism (k c : Int) (hk : k % 2 ≠ 0) (hc : c % 2 ≠ 0)
+    (d : Nat) (x : Int) :
+    iter (TShift (k * c)) d (k * x) = k * iter (TShift c) d x ∧
+    parityWord (TShift (k * c)) d (k * x) = parityWord (TShift c) d x :=
+  collatz_tshift_scaling_homomorphism k c hk hc d x
+
+public theorem thm_collatz_modular_mirror_barrier (c M : Int) (hc : c % 2 ≠ 0) (hM : 1 ≤ M)
+    (b : Bool) (u v : Int) (hu0 : 0 ≤ u) (huM : u < M) (hv0 : 0 ≤ v) (hvM : v < M) :
+    mirrorMod M (mirrorMod M u) = u ∧
+    (QuotEdge c M b u v ↔ QuotEdge (-c) M b (mirrorMod M u) (mirrorMod M v)) ∧
+    (M % 3 = 0 → (u % 3 = 0 ↔ mirrorMod M u % 3 = 0)) :=
+  collatz_modular_mirror_barrier c M hc hM b u v hu0 huM hv0 hvM
+
+public theorem thm_collatz_quotient_walk_mirror_barrier (c M : Int) (hc : c % 2 ≠ 0) (hM : 1 ≤ M)
+    (w : List Bool) (u v : Int) (hu0 : 0 ≤ u) (huM : u < M) (hv0 : 0 ≤ v) (hvM : v < M) :
+    QuotWalk c M w u v ↔ QuotWalk (-c) M w (mirrorMod M u) (mirrorMod M v) :=
+  collatz_quotient_walk_mirror_barrier c M hc hM w u v hu0 huM hv0 hvM
+
+public theorem thm_collatz_bernoulli_nat_bounds (M n : Nat) (hM : 1 ≤ M) :
+    (n ≤ M → (M + 1 - n) * (M + 1) ^ n ≤ (M + 1) * M ^ n) ∧
+    (M + n) * M ^ n ≤ M * (M + 1) ^ n :=
+  collatz_bernoulli_nat_bounds M n hM
+
+public theorem thm_collatz_unimodular_convergent_elimination
+    (pu qu pl ql ps qs L : Nat) (hqu : 1 ≤ qu) (hql : 1 ≤ ql) (hL : 1 ≤ L)
+    (hdet : pu * ql = pl * qu + 1)
+    (hlow : 2 ^ pl < 3 ^ ql)
+    (hquL : qu ≤ 3 * L)
+    (hgap : (3 * L + 1) * 3 ^ qu < (3 * L + 1 - qu) * 2 ^ pu)
+    (hps : pl + pu = ps + 1)
+    (hqs : ql + qu = qs)
+    (hsumlow : 2 ^ ps < 3 ^ qs)
+    (d : Nat) (x : Int) (hd : 1 ≤ d) (hx : 0 < x) (hcyc : iter T d x = x)
+    (hodd : ∀ i, i < d → parityBit (iter T i x) = true → (L : Int) ≤ iter T i x) :
+    ql + qu ≤ oddCount T d x ∧ pl + pu ≤ d :=
+  collatz_unimodular_convergent_elimination pu qu pl ql ps qs L hqu hql hL hdet hlow hquL hgap hps hqs hsumlow d x hd hx hcyc hodd
+
+public theorem thm_collatz_bracket_convergent_tower_k24 :
+    (3 ^ 306 < 2 ^ 485 ∧ 2 ^ 1054 < 3 ^ 665 ∧ 3 ^ 971 < 2 ^ 1539 ∧ 2 ^ 1538 < 3 ^ 971) ∧
+    (3 ^ 190537 < 2 ^ 301994 ∧ 2 ^ 16785921 < 3 ^ 10590737 ∧
+      3 ^ 10781274 < 2 ^ 17087915 ∧ 2 ^ 17087914 < 3 ^ 10781274) ∧
+    (3 ^ 6586818670 < 2 ^ 10439860591 ∧ 2 ^ 103768467013 < 3 ^ 65470613321 ∧
+      3 ^ 72057431991 < 2 ^ 114208327604 ∧ 2 ^ 114208327603 < 3 ^ 72057431991) ∧
+    (3 ^ 137528045312 < 2 ^ 217976794617 ∧ 2 ^ 1193652440098 < 3 ^ 753110839881 ∧
+      3 ^ 890638885193 < 2 ^ 1411629234715 ∧ 2 ^ 1411629234714 < 3 ^ 890638885193) :=
+  collatz_bracket_convergent_tower_k24
+
+public theorem thm_collatz_eliahou_1993_conditional_bound
+    (hver : ∀ n : Int, 1 ≤ n → n ≤ (2 : Int) ^ 40 → ∃ k : Nat, iter T k n = 1)
+    (d : Nat) (x : Int) (hd : 1 ≤ d) (hx : 0 < x) (hcyc : iter T d x = x)
+    (h1 : x ≠ 1) (h2 : x ≠ 2) :
+    10781274 ≤ oddCount T d x ∧ 17087915 ≤ d ∧ 27869189 ≤ d + oddCount T d x :=
+  collatz_eliahou_1993_conditional_bound hver d x hd hx hcyc h1 h2
+
+public theorem thm_collatz_barina_2pow71_cycle_bound
+    (hver : ∀ n : Int, 1 ≤ n → n ≤ (2 : Int) ^ 71 → ∃ k : Nat, iter T k n = 1)
+    (d : Nat) (x : Int) (hd : 1 ≤ d) (hx : 0 < x) (hcyc : iter T d x = x)
+    (h1 : x ≠ 1) (h2 : x ≠ 2) :
+    72057431991 ≤ oddCount T d x ∧ 114208327604 ≤ d ∧ 186265759595 ≤ d + oddCount T d x :=
+  collatz_barina_2pow71_cycle_bound hver d x hd hx hcyc h1 h2
+
+public theorem thm_collatz_barina_2pow71_sandwich_sharpness_barrier :
+    3 ^ 72057431991 < 2 ^ 114208327604 ∧
+    2 ^ 114208327604 * (2 ^ 71 + 1) ^ 72057431991 < (3 * 2 ^ 71 + 4) ^ 72057431991 :=
+  collatz_barina_2pow71_sandwich_sharpness_barrier
+
+public theorem thm_collatz_future_2pow72_phase_transition
+    (hver : ∀ n : Int, 1 ≤ n → n ≤ (2 : Int) ^ 72 → ∃ k : Nat, iter T k n = 1)
+    (d : Nat) (x : Int) (hd : 1 ≤ d) (hx : 0 < x) (hcyc : iter T d x = x)
+    (h1 : x ≠ 1) (h2 : x ≠ 2) :
+    137528045312 ≤ oddCount T d x ∧ 217976794617 ≤ d ∧ 355504839929 ≤ d + oddCount T d x :=
+  collatz_future_2pow72_phase_transition hver d x hd hx hcyc h1 h2
+
+public theorem thm_collatz_unconditional_one_circuit_ge_890B (o d : Nat) (x : Int)
+    (ho : 1 ≤ o) (hod : o < d) (hx : 0 < x) (hne1 : x ≠ 1)
+    (hcyc : iter T d x = x)
+    (hword : parityWord T d x = List.replicate o true ++ List.replicate (d - o) false) :
+    890638885193 ≤ o ∧ 1411629234715 ≤ d ∧ 2302268119908 ≤ d + o :=
+  collatz_unconditional_one_circuit_ge_890B o d x ho hod hx hne1 hcyc hword
+
+public theorem thm_collatz_two_circuit_diophantine_equation (o1 e1 o2 e2 : Nat) (x : Int)
+    (hcyc : iter T (o1 + e1 + o2 + e2) x = x)
+    (hword : parityWord T (o1 + e1 + o2 + e2) x = twoCircuitWord o1 e1 o2 e2) :
+    ((2 : Int) ^ (o1 + e1 + o2 + e2) - (3 : Int) ^ (o1 + o2)) * x =
+      (3 : Int) ^ o2 * ((3 : Int) ^ o1 - (2 : Int) ^ o1) +
+      (2 : Int) ^ (o1 + e1) * ((3 : Int) ^ o2 - (2 : Int) ^ o2) ∧
+    (x + 1) % ((2 : Int) ^ o1) = 0 ∧
+    (iter T (o1 + e1) x + 1) % ((2 : Int) ^ o2) = 0 :=
+  collatz_two_circuit_diophantine_equation o1 e1 o2 e2 x hcyc hword
+
+public theorem thm_collatz_two_circuit_symmetric_collapse (m e : Nat) (x : Int)
+    (hcyc : iter T (m + e + m + e) x = x)
+    (hword : parityWord T (m + e + m + e) x = twoCircuitWord m e m e) :
+    ((2 : Int) ^ (m + e) - (3 : Int) ^ m) * x = (3 : Int) ^ m - (2 : Int) ^ m ∧
+    iter T (m + e) x = x :=
+  collatz_two_circuit_symmetric_collapse m e x hcyc hword
+
+public theorem thm_collatz_syracuse_preserves_odd_pos (x : Nat) (hx : 1 ≤ x) (hodd : x % 2 = 1) :
+    1 ≤ v2Nat (3 * x + 1) ∧
+    1 ≤ syracuseStep x ∧
+    syracuseStep x % 2 = 1 ∧
+    2 ^ (v2Nat (3 * x + 1)) * syracuseStep x = 3 * x + 1 :=
+  collatz_syracuse_preserves_odd_pos x hx hodd
+
+public theorem thm_collatz_syracuse_exact_shortcut_conjugacy (x : Nat) (hx : 1 ≤ x) (hodd : x % 2 = 1) :
+    iter T (v2Nat (3 * x + 1)) (x : Int) = (syracuseStep x : Int) ∧
+    oddCount T (v2Nat (3 * x + 1)) (x : Int) = 1 :=
+  collatz_syracuse_exact_shortcut_conjugacy x hx hodd
+
+public theorem thm_collatz_syracuse_k_step_cocycle_law (k x : Nat) (hx : 1 ≤ x) (hodd : x % 2 = 1) :
+    iter T (syracuseCocycle k x) (x : Int) = (syracuseIter k x : Int) ∧
+    oddCount T (syracuseCocycle k x) (x : Int) = k :=
+  collatz_syracuse_k_step_cocycle_law k x hx hodd
+
+public theorem thm_collatz_tshift_div3_collapse_obstruction (c : Int) (hc : c % 2 ≠ 0) (hc3 : c % 3 = 0)
+    (d : Nat) (x : Int) (hcyc : iter (TShift c) d x = x) (ho : 1 ≤ oddCount (TShift c) d x) :
+    (∀ i : Nat, iter (TShift c) i x % 3 = 0) ∧
+    iter (TShift (c / 3)) d (x / 3) = x / 3 :=
+  collatz_tshift_div3_collapse_obstruction c hc hc3 d x hcyc ho
+
+public theorem thm_collatz_qmul_universal_q_adic_exclusion (q : Int) (hq3 : 3 ≤ q) (hq : q % 2 ≠ 0)
+    (d : Nat) (x : Int) (hcyc : iter (TMul q) d x = x) (ho : 1 ≤ oddCount (TMul q) d x) :
+    x % q ≠ 0 :=
+  collatz_qmul_universal_q_adic_exclusion q hq3 hq d x hcyc ho
+
+public theorem thm_collatz_generalized_chiral_countermodel_atlas :
+    (iter (TShift 5) 3 1 = 1 ∧ iter (TShift 5) 2 5 = 5 ∧
+      iter (TShift 5) 5 19 = 19 ∧ iter (TShift 5) 5 23 = 23) ∧
+    (iter (TShift 7) 4 5 = 5 ∧ iter (TShift 7) 2 7 = 7) ∧
+    (iter (TShift (-1)) 1 1 = 1 ∧ iter (TShift (-1)) 3 5 = 5 ∧ iter (TShift (-1)) 11 17 = 17) ∧
+    (iter (TMul 5) 5 1 = 1 ∧ iter (TMul 5) 7 13 = 13 ∧ iter (TMul 5) 7 17 = 17) ∧
+    (iter (TMul 7) 3 1 = 1) :=
+  collatz_generalized_chiral_countermodel_atlas
+
 -- II. Erdős–Straus (5)
 public theorem thm_erdos_straus_mordell_840 (n : Nat) (hn : 2 ≤ n)
     (h1 : n % 840 ≠ 1) (h2 : n % 840 ≠ 121) (h3 : n % 840 ≠ 169)

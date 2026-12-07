@@ -1,37 +1,37 @@
-# Six-Kernel Independent Verification Audit (Lean 4.35.0, v0.11.0)
+# Six-Kernel Independent Verification Audit (Lean 4.35.0, v0.12.0)
 # Options: autoImplicit = false, zero Mathlib, zero native_decide, zero sorry outside Challenge.lean
 # Lean 4.35.0 commit: eb6cafb7290e8bd5f2937522d8d804f58f02bafc
-# Targets: Solution (86 headline theorems), NonVacuity (25 witnesses), Adversarial (29 refutations) — 140 audited declarations
+# Targets: Solution (106 headline theorems), NonVacuity (31 witnesses), Adversarial (36 refutations) — 173 audited declarations
 # Strict permitted axiom whitelist: [propext, Classical.choice, Quot.sound] (NO sorryAx even declared in cones)
 
 [PASS] 1/6 lean (lake build Challenge Solution NonVacuity Adversarial)
 [PASS] 2/6 leanchecker-paranoid --fresh Solution
 [PASS] 2/6 leanchecker-paranoid --fresh NonVacuity
 [PASS] 2/6 leanchecker-paranoid --fresh Adversarial
-[PASS] export Solution minimal transitive cone (86 decls)
-  wrote Solution_cone.ndjson (38952262 bytes)
-[PASS] export NonVacuity minimal transitive cone (25 decls)
-  wrote NonVacuity_cone.ndjson (8196185 bytes)
-[PASS] export Adversarial minimal transitive cone (29 decls)
-  wrote Adversarial_cone.ndjson (21319425 bytes)
+[PASS] export Solution minimal transitive cone (106 decls)
+  wrote Solution_cone.ndjson (43672006 bytes)
+[PASS] export NonVacuity minimal transitive cone (31 decls)
+  wrote NonVacuity_cone.ndjson (8330258 bytes)
+[PASS] export Adversarial minimal transitive cone (36 decls)
+  wrote Adversarial_cone.ndjson (22308050 bytes)
 [PASS] 3/6 lean4lean --import Solution_cone.ndjson
-  checked 4372 declarations
+  [anonymous]:thmDecl FormalAtlas.ramsey_R34_lower: lean4lean took 1473 | [anonymous]:thmDecl _private.FormalAtlas.Ramsey.0.FormalAtlas.handshaking_fin9_even._proof_1_3: lean4lean took 2832 | [anonymous]:thmDecl _private.FormalAtlas.CollatzCycleBounds.0.FormalAtlas.cb_chunk2._proof_1_1: lean4lean took 77006 | [anonymous]:thmDecl _private.FormalAtlas.CollatzCycleBounds.0.FormalAtlas.cb_chunk3._proof_1_1: lean4lean took 63245 | [anonymous]:thmDecl _private.FormalAtlas.CollatzCycleBounds.0.FormalAtlas.cb_chunk0._proof_1_1: lean4lean took 61811 | [anonymous]:thmDecl _private.FormalAtlas.CollatzCycleBounds.0.FormalAtlas.cb_chunk1._proof_1_1: lean4lean took 56695 | [anonymous]:thmDecl _private.FormalAtlas.CollatzCycleBounds.0.FormalAtlas.cb_window_971._proof_1_1: lean4lean took 33672 | checked 4809 declarations
 [PASS] 3/6 lean4lean --import NonVacuity_cone.ndjson
-  checked 2058 declarations
+  checked 2106 declarations
 [PASS] 3/6 lean4lean --import Adversarial_cone.ndjson
-  checked 3091 declarations
+  [anonymous]:thmDecl FormalAtlas.ramsey_R34_lower: lean4lean took 2062 | checked 3228 declarations
 [PASS] 4/6 nanoda_bin (strict 3-axiom whitelist) Solution_cone.ndjson
 [PASS] 4/6 nanoda_bin (strict 3-axiom whitelist) NonVacuity_cone.ndjson
 [PASS] 4/6 nanoda_bin (strict 3-axiom whitelist) Adversarial_cone.ndjson
 [PASS] 5/6 con-leche --verified Solution_cone.ndjson
-  con-leche: accepted 4375 declarations (--verified) | con-leche: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul
+  con-leche: accepted 4812 declarations (--verified) | con-leche: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul
 [PASS] 5/6 con-leche --verified NonVacuity_cone.ndjson
-  con-leche: accepted 2061 declarations (--verified)
+  con-leche: accepted 2109 declarations (--verified)
 [PASS] 5/6 con-leche --verified Adversarial_cone.ndjson
-  con-leche: accepted 3094 declarations (--verified)
+  con-leche: accepted 3231 declarations (--verified)
 [PASS] 6/6 con-ron --verified Solution_cone.ndjson
-  con-ron: accepted 4375 declarations (--verified) | con-ron: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul
+  con-ron: accepted 4812 declarations (--verified) | con-ron: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul
 [PASS] 6/6 con-ron --verified NonVacuity_cone.ndjson
-  con-ron: accepted 2061 declarations (--verified)
+  con-ron: accepted 2109 declarations (--verified)
 [PASS] 6/6 con-ron --verified Adversarial_cone.ndjson
-  con-ron: accepted 3094 declarations (--verified)
+  con-ron: accepted 3231 declarations (--verified)

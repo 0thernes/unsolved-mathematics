@@ -2,7 +2,7 @@
 
 Step-by-step instructions to reproduce every build artifact, RAG corpus,
 static proof blueprint, daily external-program mirror verification, catalytic native Collatz accelerator, AMS-LaTeX white paper, dual cryptographic timestamps, test result, and 6-kernel
-Lean 4.35.0 proof from a clean clone (`v0.11.0`).
+Lean 4.35.0 proof from a clean clone (`v0.12.0`).
 
 ## 1. Prerequisites
 
@@ -10,7 +10,7 @@ Lean 4.35.0 proof from a clean clone (`v0.11.0`).
 - **Python** 3.11 or 3.12 (`pip install -r requirements-lock.txt`)
 - **Lean 4.35.0** via [elan](https://github.com/leanprover/elan) (pinned in `lean/lean-toolchain`; zero Mathlib downloads needed)
 - **Linux only (for sandboxed comparator):** `bubblewrap` (`sudo apt-get install -y bubblewrap`)
-- **Optional (catalytic native Collatz engine & cross-oracle):** GCC/Clang (`-std=c17 -mbmi2`) or Zig `zig cc`, plus `rustc` (1.80+)
+- **Optional (5-language polyglot native Collatz engines & cross-oracles):** GCC/G++ (`-std=c17 -mbmi2`, `-std=c++20`, GAS x86-64), `rustc` (1.80+), and Zig `0.17+` (`zig build-exe` & `zig cc`)
 - **Optional (white paper PDF recompilation):** `tectonic` 0.15+ (or TeX Live `pdflatex` + `bibtex`)
 
 ## 2. Clean-Clone Reproduction Commands
@@ -56,17 +56,22 @@ lake env leanchecker-paranoid --fresh Adversarial
 lake check --paranoid
 lake comparator --config comparator.json --paranoid
 
-# 5. Build & verify catalytic, Asymmetric Hydra & Operation Chimera native Collatz engines, 750k ASan/UBSan fuzzers & safe Rust oracles (optional)
+# 5. Build & verify catalytic, Hydra, Chimera & 5-language Operation Ouroboros engines, 1,000,000 ASan/UBSan fuzz cases & polyglot oracles (optional)
 cd ..
 gcc -O3 -std=c17 -mbmi2 -Wall -Wextra -Werror problems/collatz-conjecture/native/collatz_catalytic.c -o /tmp/collatz_catalytic && /tmp/collatz_catalytic self-test
 gcc -O3 -std=c17 -Wall -Wextra -Werror problems/collatz-conjecture/native/collatz_asymmetric_hydra.c -lm -o /tmp/collatz_hydra && /tmp/collatz_hydra self-test
 gcc -O3 -std=c17 -Wall -Wextra -Werror problems/collatz-conjecture/native/collatz_chimera.c -lm -o /tmp/collatz_chimera && /tmp/collatz_chimera self-test
+gcc -O3 -std=c17 -Wall -Wextra -Werror -DCOLLATZ_USE_X64_ASM problems/collatz-conjecture/native/collatz_ouroboros.c problems/collatz-conjecture/native/collatz_syracuse_x64.S -o /tmp/collatz_ouroboros && /tmp/collatz_ouroboros --self-test
+g++ -O3 -std=c++20 -Wall -Wextra -Werror problems/collatz-conjecture/native/collatz_ouroboros.cpp -o /tmp/collatz_ouroboros_cpp && /tmp/collatz_ouroboros_cpp --json > /dev/null
 gcc -O2 -g -std=c17 -DSTANDALONE_FUZZ_MAIN -fsanitize=address,undefined -fno-sanitize-recover=all -Wall -Wextra -Werror problems/collatz-conjecture/native/fuzz_collatz_catalytic.c -o /tmp/fuzz_collatz && /tmp/fuzz_collatz
 gcc -O2 -g -std=c17 -DSTANDALONE_FUZZ_MAIN -fsanitize=address,undefined -fno-sanitize-recover=all -Wall -Wextra -Werror problems/collatz-conjecture/native/fuzz_collatz_hydra.c -lm -o /tmp/fuzz_hydra && /tmp/fuzz_hydra
 gcc -O2 -g -std=c17 -fsanitize=address,undefined -fno-sanitize-recover=all -Wall -Wextra -Werror problems/collatz-conjecture/native/fuzz_collatz_chimera.c -o /tmp/fuzz_chimera && /tmp/fuzz_chimera
+gcc -O2 -g -std=c17 -fsanitize=address,undefined -fno-sanitize-recover=all -Wall -Wextra -Werror problems/collatz-conjecture/native/fuzz_collatz_ouroboros.c -o /tmp/fuzz_ouroboros && /tmp/fuzz_ouroboros
 rustc -O problems/collatz-conjecture/native/collatz_catalytic_oracle.rs -o /tmp/collatz_oracle && /tmp/collatz_oracle residue-mine 24
 rustc -O problems/collatz-conjecture/native/collatz_hydra_oracle.rs -o /tmp/hydra_oracle && /tmp/hydra_oracle 16
 rustc -O problems/collatz-conjecture/native/collatz_chimera_oracle.rs -o /tmp/chimera_oracle && /tmp/chimera_oracle
+rustc -O problems/collatz-conjecture/native/collatz_ouroboros_oracle.rs -o /tmp/ouroboros_oracle && /tmp/ouroboros_oracle > /dev/null
+zig build-exe -OReleaseSafe -lc problems/collatz-conjecture/native/collatz_ouroboros_oracle.zig -femit-bin=/tmp/ouroboros_zig && /tmp/ouroboros_zig > /dev/null
 
 # 6. Recompile AMS-LaTeX white paper (optional, requires tectonic)
 cd paper && tectonic -X compile Donahue_2026_unsolved_mathematics_atlas.tex
