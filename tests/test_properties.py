@@ -8,7 +8,7 @@ import sys
 from fractions import Fraction
 from pathlib import Path
 
-from hypothesis import given, settings
+from hypothesis import example, given, settings
 from hypothesis import strategies as st
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -78,35 +78,38 @@ def test_property_collatz_exact_affine_identity(x: int, d: int):
 
 
 @given(
-    v1=st.integers(min_value=1, max_value=80),
-    delta=st.integers(min_value=1, max_value=80),
+    v1=st.integers(min_value=1, max_value=10000),
+    delta=st.integers(min_value=1, max_value=10000),
 )
-@settings(max_examples=100, deadline=None)
+@example(v1=1, delta=68)
+@example(v1=1, delta=71)
+@settings(max_examples=200, deadline=None)
 def test_property_lonely_runner_n2_exact_rational_witness(v1: int, delta: int):
-    """Exact rational Lonely Runner property for n=2: any v1 < v2 admits t with min ||t*v_i|| >= 1/3."""
+    """Exact rational Lonely Runner property for n=2 matching FormalAtlas.lonely_runner_n2."""
     v2 = v1 + delta
 
     def cdist(val: Fraction) -> Fraction:
         f = val - math.floor(val)
         return min(f, 1 - f)
 
-    # Check constructive rational candidates from the n=2 proof.  The half-turn
-    # witness is essential when both speeds are odd (for example (1, 69)); the
-    # previous candidate set omitted it and produced a false property failure.
-    candidates = [
-        Fraction(1, 2),
-        Fraction(1, 3 * v1),
-        Fraction(2, 3 * v1),
-        Fraction(1, 3 * v2),
-        Fraction(2, 3 * v2),
-    ]
-    for k in range(1, min(2 * v2, 60)):
-        candidates.append(Fraction(k, 3 * v2))
-        candidates.append(Fraction(k, 3 * v1))
-    assert any(
-        cdist(t * v1) >= Fraction(1, 3) and cdist(t * v2) >= Fraction(1, 3)
-        for t in candidates
-    ), f"Failed Lonely Runner n=2 for ({v1}, {v2})"
+    # Exact closed-form O(1) constructive witness proved in Lean 4.35.0
+    # (`FormalAtlas/LonelyRunner.lean:lonely_runner_n2`) for ALL 0 < v1 < v2.
+    # Fixes the previous capped candidate loop (k < 60), which missed valid
+    # witnesses such as (1, 72) where t = 73 / (3 * 72).
+    if v2 <= 2 * v1:
+        t = Fraction(1, v1 + v2)
+    else:
+        q, r = divmod(v2, 3 * v1)
+        if v1 <= r <= 2 * v1:
+            t = Fraction(1, 3 * v1)
+        elif r < v1:
+            t = Fraction(3 * q + 1, 3 * v2)
+        else:
+            t = Fraction(3 * q + 4, 3 * v2)
+
+    assert cdist(t * v1) >= Fraction(1, 3) and cdist(t * v2) >= Fraction(1, 3), (
+        f"Failed Lonely Runner n=2 for ({v1}, {v2}) at witness t={t}"
+    )
 
 
 @given(
