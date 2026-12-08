@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Erd%C5%91s%20Problems%20%28not%20formalized%29) · Open Erdős problems that nobody has stated in Lean yet.
 
-Targets 116 · open 72 · solved by kind (site claim): `known: 39` · kinds open/known/warmup/unformalized/other = 73/39/0/4/0 · snapshot `8eee89f227ce8721` (`2026-12-07T07:46:36Z`).
+Targets 116 · open 71 · solved by kind (site claim): `known: 39` · kinds open/known/warmup/unformalized/other = 74/39/0/3/0 · snapshot `7fda05bb913c045a` (`2026-12-08T07:44:41Z`).
 
 Back to [all programs](../PROGRAMS.md).
 
@@ -74,7 +74,7 @@ Back to [all programs](../PROGRAMS.md).
 | 52 | [`erdos-306`](https://lefttosolve.com/p/erdos-306) | Erdős Problem 306 | known | Number Theory |  | yes |
 | 53 | [`erdos-327`](https://lefttosolve.com/p/erdos-327) | Erdős Problem 327 | open | Number Theory |  |  |
 | 54 | [`erdos-334`](https://lefttosolve.com/p/erdos-334) | Erdős Problem 334 | open | Number Theory |  |  |
-| 55 | [`erdos-335`](https://lefttosolve.com/p/erdos-335) | Erdős Problem 335 | unformalized | Combinatorics, Number Theory |  |  |
+| 55 | [`erdos-335`](https://lefttosolve.com/p/erdos-335) | Erdős Problem 335 | open | Combinatorics, Number Theory |  |  |
 | 56 | [`erdos-336`](https://lefttosolve.com/p/erdos-336) | Erdős Problem 336 | open | Number Theory |  |  |
 | 57 | [`erdos-341`](https://lefttosolve.com/p/erdos-341) | Erdős Problem 341 | known | Number Theory |  | yes |
 | 58 | [`erdos-371`](https://lefttosolve.com/p/erdos-371) | Erdős Problem 371 | open | Number Theory |  |  |

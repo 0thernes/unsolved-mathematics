@@ -28,7 +28,7 @@
 {"fields": ["Number Theory"], "id": "wpc-lang-trotter-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Lang–Trotter conjecture (fixed trace)"}
 {"fields": ["Number Theory"], "id": "wpc-langlands-functoriality", "kind": "unformalized", "prize": null, "solved": false, "title": "Langlands functoriality conjecture"}
 {"fields": ["Combinatorics"], "id": "wpc-list-edge-colouring-conjecture", "kind": "open", "prize": null, "solved": false, "title": "List edge-colouring conjecture"}
-{"fields": ["Number Theory"], "id": "wpc-local-langlands", "kind": "unformalized", "prize": null, "solved": false, "title": "Local Langlands conjecture for general reductive groups"}
+{"fields": ["Number Theory"], "id": "wpc-local-langlands", "kind": "open", "prize": null, "solved": false, "title": "Local Langlands conjecture for general reductive groups"}
 {"fields": ["Harmonic Analysis"], "id": "wpc-local-smoothing-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Sogge's local smoothing conjecture"}
 {"fields": ["Computational Complexity"], "id": "wpc-log-rank-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Log-rank conjecture"}
 {"fields": ["Combinatorics"], "id": "wpc-lovasz-woodall-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Lovász–Woodall conjecture"}

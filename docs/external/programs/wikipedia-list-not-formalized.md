@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Wikipedia%20list%20%28not%20formalized%29) · Wikipedia's list of unsolved problems and list of conjectures: everything not yet stated in Lean. Step one is a faithful statement.
 
-Targets 323 · open 286 · solved by kind (site claim): `known: 22` · kinds open/known/warmup/unformalized/other = 274/32/0/17/0 · snapshot `8eee89f227ce8721` (`2026-12-07T07:46:36Z`).
+Targets 323 · open 283 · solved by kind (site claim): `known: 22` · kinds open/known/warmup/unformalized/other = 274/32/0/17/0 · snapshot `7fda05bb913c045a` (`2026-12-08T07:44:41Z`).
 
 Back to [all programs](../PROGRAMS.md).
 

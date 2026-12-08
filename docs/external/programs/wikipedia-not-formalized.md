@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Wikipedia%20%28not%20formalized%29) · Open problems stated in research papers and books.
 
-Targets 60 · open 48 · solved by kind (site claim): `known: 7` · kinds open/known/warmup/unformalized/other = 43/9/0/8/0 · snapshot `8eee89f227ce8721` (`2026-12-07T07:46:36Z`).
+Targets 60 · open 47 · solved by kind (site claim): `known: 7` · kinds open/known/warmup/unformalized/other = 44/9/0/7/0 · snapshot `7fda05bb913c045a` (`2026-12-08T07:44:41Z`).
 
 Back to [all programs](../PROGRAMS.md).
 
@@ -50,7 +50,7 @@ Back to [all programs](../PROGRAMS.md).
 | 28 | [`wpc-lang-trotter-conjecture`](https://lefttosolve.com/p/wpc-lang-trotter-conjecture) | Lang–Trotter conjecture (fixed trace) | open | Number Theory |  |  |
 | 29 | [`wpc-langlands-functoriality`](https://lefttosolve.com/p/wpc-langlands-functoriality) | Langlands functoriality conjecture | unformalized | Number Theory |  |  |
 | 30 | [`wpc-list-edge-colouring-conjecture`](https://lefttosolve.com/p/wpc-list-edge-colouring-conjecture) | List edge-colouring conjecture | open | Combinatorics |  |  |
-| 31 | [`wpc-local-langlands`](https://lefttosolve.com/p/wpc-local-langlands) | Local Langlands conjecture for general reductive groups | unformalized | Number Theory |  |  |
+| 31 | [`wpc-local-langlands`](https://lefttosolve.com/p/wpc-local-langlands) | Local Langlands conjecture for general reductive groups | open | Number Theory |  |  |
 | 32 | [`wpc-local-smoothing-conjecture`](https://lefttosolve.com/p/wpc-local-smoothing-conjecture) | Sogge's local smoothing conjecture | open | Harmonic Analysis |  |  |
 | 33 | [`wpc-log-rank-conjecture`](https://lefttosolve.com/p/wpc-log-rank-conjecture) | Log-rank conjecture | open | Computational Complexity |  |  |
 | 34 | [`wpc-lovasz-woodall-conjecture`](https://lefttosolve.com/p/wpc-lovasz-woodall-conjecture) | Lovász–Woodall conjecture | open | Combinatorics |  |  |

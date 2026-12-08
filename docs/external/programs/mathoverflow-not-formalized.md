@@ -14,11 +14,11 @@
 
 [Program page](https://lefttosolve.com/programs/MathOverflow%20%28not%20formalized%29) · Open questions asked by research mathematicians on MathOverflow, still without an accepted answer.
 
-Targets 35,752 · open 23,599 · solved by kind (site claim): `open: 286, known: 1311` · kinds open/known/warmup/unformalized/other = 16641/1334/0/17777/0 · snapshot `8eee89f227ce8721` (`2026-12-07T07:46:36Z`).
+Targets 35,753 · open 22,615 · solved by kind (site claim): `open: 286, known: 1427` · kinds open/known/warmup/unformalized/other = 16986/1455/0/17312/0 · snapshot `7fda05bb913c045a` (`2026-12-08T07:44:41Z`).
 
 Back to [all programs](../PROGRAMS.md).
 
-This program contains **35,752** mirrored items stored across **2** JSONL shard(s) under `data/external/lefttosolve/items/` (each strictly < 5 MB). Search all items locally with `python scripts/search_all_problems.py --program "MathOverflow (not formalized)" --query "<term>"`.
+This program contains **35,753** mirrored items stored across **2** JSONL shard(s) under `data/external/lefttosolve/items/` (each strictly < 5 MB). Search all items locally with `python scripts/search_all_problems.py --program "MathOverflow (not formalized)" --query "<term>"`.
 
 ## JSONL Shards
 
@@ -29,11 +29,11 @@ This program contains **35,752** mirrored items stored across **2** JSONL shard(
 
 | Field | Items |
 |---|---:|
-| General Algebra | 8,808 |
+| General Algebra | 8,809 |
 | Algebraic Geometry | 6,138 |
 | Number Theory | 4,662 |
 | General Topology | 4,245 |
-| Combinatorics | 3,444 |
+| Combinatorics | 3,445 |
 | Operator Theory | 2,908 |
 | Logic & Foundations | 2,764 |
 | Differential Geometry | 2,718 |
@@ -99,5 +99,5 @@ This program contains **35,752** mirrored items stored across **2** JSONL shard(
 | 46 | [`mo-100941`](https://lefttosolve.com/p/mo-100941) | Bonnesen's inequality for non-simple curves | open | Uncategorised |
 | 47 | [`mo-100962`](https://lefttosolve.com/p/mo-100962) | Actions of the discrete Heisenberg group by formal power series of two variables | open | Dynamical Systems, Group Theory |
 | 48 | [`mo-100972`](https://lefttosolve.com/p/mo-100972) | Cohomologies of polyvector fields of a toric variety. | unformalized | Algebraic Geometry |
-| 49 | [`mo-100975`](https://lefttosolve.com/p/mo-100975) | What relates to measure spaces as topological spaces relate to metric spaces ? | unformalized | General Topology |
+| 49 | [`mo-100975`](https://lefttosolve.com/p/mo-100975) | What relates to measure spaces as topological spaces relate to metric spaces ? | open | General Topology |
 | 50 | [`mo-100977`](https://lefttosolve.com/p/mo-100977) | How does one understand geometric CFT in terms of modularity? | unformalized | Algebraic Geometry, Number Theory |

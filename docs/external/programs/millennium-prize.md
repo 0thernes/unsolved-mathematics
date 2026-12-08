@@ -12,32 +12,17 @@
 > never misread as solved open conjectures. This Atlas has **not** verified external claims, and nothing in this mirror
 > modifies `data/problems.yaml`. Not affiliated with Left to Solve.
 
-[Program page](https://lefttosolve.com/programs/Millennium%20Prize) · The Clay Millennium Prize problems that can be stated in Lean today, with nearby conjectures.
+[Program page](https://lefttosolve.com/programs/Millennium%20Prize) · The Clay Millennium Prize problems that can be stated in Lean today.
 
-Targets 21 · open 12 · solved by kind (site claim): `warmup: 2` · kinds open/known/warmup/unformalized/other = 12/7/2/0/0 · snapshot `8eee89f227ce8721` (`2026-12-07T07:46:36Z`).
+Targets 6 · open 5 · solved by kind (site claim): `0` · kinds open/known/warmup/unformalized/other = 5/1/0/0/0 · snapshot `7fda05bb913c045a` (`2026-12-08T07:44:41Z`).
 
 Back to [all programs](../PROGRAMS.md).
 
 | # | Item id | Title | Kind | Fields | Prize | Site-solved flag |
 |---:|---|---|---|---|---|---|
-| 1 | [`ComplexityTheory.NP_ne_coNP`](https://lefttosolve.com/p/ComplexityTheory.NP_ne_coNP) | NP ≠ coNP | open | Computer Science |  |  |
-| 2 | [`ComplexityTheory.P_eq_BPP`](https://lefttosolve.com/p/ComplexityTheory.P_eq_BPP) | P = BPP | open | Computer Science |  |  |
-| 3 | [`ComplexityTheory.P_ne_NP`](https://lefttosolve.com/p/ComplexityTheory.P_ne_NP) | P ≠ NP | open | Computer Science |  |  |
-| 4 | [`ComplexityTheory.P_subset_BPP`](https://lefttosolve.com/p/ComplexityTheory.P_subset_BPP) | Conjectures in Complexity Theory — P subset BPP | warmup | Computer Science |  | yes |
-| 5 | [`ComplexityTheory.coP_eq_P`](https://lefttosolve.com/p/ComplexityTheory.coP_eq_P) | Conjectures in Complexity Theory — coP eq P | warmup | Computer Science |  | yes |
-| 6 | [`ERH.extended_riemann_hypothesis`](https://lefttosolve.com/p/ERH.extended_riemann_hypothesis) | Extended Riemann Hypothesis (Dedekind zeta functions) | open | Number Theory |  |  |
-| 7 | [`NavierStokes.navier_stokes_existence_and_smoothness_R3`](https://lefttosolve.com/p/NavierStokes.navier_stokes_existence_and_smoothness_R3) | Existence And Smoothness Of The Navier–Stokes Equation — navier stokes existence and smoothness R3 | open | PDEs |  |  |
-| 8 | [`NavierStokes.navier_stokes_existence_and_smoothness_periodic`](https://lefttosolve.com/p/NavierStokes.navier_stokes_existence_and_smoothness_periodic) | Existence And Smoothness Of The Navier–Stokes Equation — navier stokes existence and smoothness periodic | open | PDEs |  |  |
-| 9 | [`PoincareConjecture.poincare_conjecture`](https://lefttosolve.com/p/PoincareConjecture.poincare_conjecture) | PoincareConjecture | known | General Topology, Manifolds |  |  |
-| 10 | [`PoincareConjecture.poincare_conjecture.variants.dimension_four`](https://lefttosolve.com/p/PoincareConjecture.poincare_conjecture.variants.dimension_four) | PoincareConjecture — dimension four | known | General Topology, Manifolds |  |  |
-| 11 | [`PoincareConjecture.poincare_conjecture.variants.dimension_ge_five`](https://lefttosolve.com/p/PoincareConjecture.poincare_conjecture.variants.dimension_ge_five) | PoincareConjecture — dimension ge five | known | General Topology, Manifolds |  |  |
-| 12 | [`PoincareConjecture.poincare_conjecture.variants.dimension_two`](https://lefttosolve.com/p/PoincareConjecture.poincare_conjecture.variants.dimension_two) | PoincareConjecture — dimension two | known | General Topology, Manifolds |  |  |
-| 13 | [`PoincareConjecture.poincare_conjecture.variants.smooth_dimension_four`](https://lefttosolve.com/p/PoincareConjecture.poincare_conjecture.variants.smooth_dimension_four) | PoincareConjecture — smooth dimension four | open | General Topology, Manifolds |  |  |
-| 14 | [`PoincareConjecture.poincare_conjecture.variants.smooth_for_three`](https://lefttosolve.com/p/PoincareConjecture.poincare_conjecture.variants.smooth_for_three) | PoincareConjecture — smooth for three | known | General Topology, Manifolds |  |  |
-| 15 | [`PoincareConjecture.poincare_conjecture.variants.smooth_implication`](https://lefttosolve.com/p/PoincareConjecture.poincare_conjecture.variants.smooth_implication) | PoincareConjecture — smooth implication | known | General Topology, Manifolds |  |  |
-| 16 | [`PoincareConjecture.poincare_conjecture.variants.smooth_known_cases`](https://lefttosolve.com/p/PoincareConjecture.poincare_conjecture.variants.smooth_known_cases) | PoincareConjecture — smooth known cases | known | General Topology, Manifolds |  |  |
-| 17 | [`PoincareConjecture.poincare_conjecture.variants.smooth_other_cases`](https://lefttosolve.com/p/PoincareConjecture.poincare_conjecture.variants.smooth_other_cases) | PoincareConjecture — smooth other cases | open | General Topology, Manifolds |  |  |
-| 18 | [`WeierstrassCurve.Affine.NumberField.strongBSD`](https://lefttosolve.com/p/WeierstrassCurve.Affine.NumberField.strongBSD) | The Birch and Swinnerton-Dyer (BSD) Conjecture — strongBSD | open | Algebraic Geometry, Number Theory |  |  |
-| 19 | [`WeierstrassCurve.Affine.NumberField.weakBSD`](https://lefttosolve.com/p/WeierstrassCurve.Affine.NumberField.weakBSD) | The Birch and Swinnerton-Dyer (BSD) Conjecture — weakBSD | open | Algebraic Geometry, Number Theory |  |  |
-| 20 | [`WeierstrassCurve.Affine.Rat.strongBSD`](https://lefttosolve.com/p/WeierstrassCurve.Affine.Rat.strongBSD) | The Birch and Swinnerton-Dyer (BSD) Conjecture — strongBSD | open | Algebraic Geometry, Number Theory |  |  |
-| 21 | [`WeierstrassCurve.Affine.Rat.weakBSD`](https://lefttosolve.com/p/WeierstrassCurve.Affine.Rat.weakBSD) | The Birch and Swinnerton-Dyer (BSD) Conjecture — weakBSD | open | Algebraic Geometry, Number Theory |  |  |
+| 1 | [`ComplexityTheory.P_ne_NP`](https://lefttosolve.com/p/ComplexityTheory.P_ne_NP) | P ≠ NP | open | Computer Science |  |  |
+| 2 | [`NavierStokes.navier_stokes_existence_and_smoothness_R3`](https://lefttosolve.com/p/NavierStokes.navier_stokes_existence_and_smoothness_R3) | Existence And Smoothness Of The Navier–Stokes Equation — navier stokes existence and smoothness R3 | open | PDEs |  |  |
+| 3 | [`NavierStokes.navier_stokes_existence_and_smoothness_periodic`](https://lefttosolve.com/p/NavierStokes.navier_stokes_existence_and_smoothness_periodic) | Existence And Smoothness Of The Navier–Stokes Equation — navier stokes existence and smoothness periodic | open | PDEs |  |  |
+| 4 | [`PoincareConjecture.poincare_conjecture`](https://lefttosolve.com/p/PoincareConjecture.poincare_conjecture) | PoincareConjecture | known | General Topology, Manifolds |  |  |
+| 5 | [`WeierstrassCurve.Affine.Rat.strongBSD`](https://lefttosolve.com/p/WeierstrassCurve.Affine.Rat.strongBSD) | The Birch and Swinnerton-Dyer (BSD) Conjecture — strongBSD | open | Algebraic Geometry, Number Theory |  |  |
+| 6 | [`WeierstrassCurve.Affine.Rat.weakBSD`](https://lefttosolve.com/p/WeierstrassCurve.Affine.Rat.weakBSD) | The Birch and Swinnerton-Dyer (BSD) Conjecture — weakBSD | open | Algebraic Geometry, Number Theory |  |  |

@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Mathematics%20Stack%20Exchange%20%28not%20formalized%29) · Open questions from Mathematics Stack Exchange, still without an accepted answer.
 
-Targets 392 · open 262 · solved by kind (site claim): `open: 18, known: 78` · kinds open/known/warmup/unformalized/other = 253/87/0/52/0 · snapshot `8eee89f227ce8721` (`2026-12-07T07:46:36Z`).
+Targets 392 · open 259 · solved by kind (site claim): `open: 18, known: 79` · kinds open/known/warmup/unformalized/other = 255/87/0/50/0 · snapshot `7fda05bb913c045a` (`2026-12-08T07:44:41Z`).
 
 Back to [all programs](../PROGRAMS.md).
 
@@ -208,7 +208,7 @@ Back to [all programs](../PROGRAMS.md).
 | 186 | [`mse-3400484`](https://lefttosolve.com/p/mse-3400484) | Is it true that φ(μ)=μ F(μ)²-∫_(μ)^overline vF(v)[1-F(v)]dv≥ 0? | open | Probability, Real Functions |  | yes |
 | 187 | [`mse-3459480`](https://lefttosolve.com/p/mse-3459480) | Is there a notion of polynomial ring in "one half variable"? | open | Commutative Algebra |  | yes |
 | 188 | [`mse-3477463`](https://lefttosolve.com/p/mse-3477463) | 2'nd Law of thermodynamics in a relativistic gas? | unformalized | Number Theory |  |  |
-| 189 | [`mse-3506375`](https://lefttosolve.com/p/mse-3506375) | Are there any known Collatz-like results? | unformalized | Number Theory |  |  |
+| 189 | [`mse-3506375`](https://lefttosolve.com/p/mse-3506375) | Are there any known Collatz-like results? | open | Number Theory |  |  |
 | 190 | [`mse-3531282`](https://lefttosolve.com/p/mse-3531282) | Is there a volume-preserving diffeomorphism of the disk with prescribed singular values? | open | Manifolds, Real Functions |  |  |
 | 191 | [`mse-3534503`](https://lefttosolve.com/p/mse-3534503) | Conjecture: an odd perfect square n>1 raised to the m-th power is never divisible by the sum of n's divisors | open | Number Theory |  |  |
 | 192 | [`mse-3543357`](https://lefttosolve.com/p/mse-3543357) | Is it true that Lebesgue's differentiation theorem follows from Lebesgue's density theorem? | open | Measure & Integration |  |  |
@@ -265,7 +265,7 @@ Back to [all programs](../PROGRAMS.md).
 | 243 | [`mse-4190405`](https://lefttosolve.com/p/mse-4190405) | Asymptotic behavior of recurrence xₙ₊₁=mbox Stdev(x₁,…,xₙ) | open | Probability, Sequences & Series |  | yes |
 | 244 | [`mse-4191460`](https://lefttosolve.com/p/mse-4191460) | Does this "improvement" to I(m) < 2, if pᵏ m² is an odd perfect number with special prime p, work? | open | Number Theory |  |  |
 | 245 | [`mse-4191843`](https://lefttosolve.com/p/mse-4191843) | Another 6 points circle associated with a triangle? | open | Geometry |  |  |
-| 246 | [`mse-4226512`](https://lefttosolve.com/p/mse-4226512) | What's the link between de Bruijn-Newman constant and RH | unformalized | Number Theory |  |  |
+| 246 | [`mse-4226512`](https://lefttosolve.com/p/mse-4226512) | What's the link between de Bruijn-Newman constant and RH | open | Number Theory |  |  |
 | 247 | [`mse-4238053`](https://lefttosolve.com/p/mse-4238053) | Trying to prove the Erdős–Straus conjecture | open | Number Theory |  |  |
 | 248 | [`mse-4248961`](https://lefttosolve.com/p/mse-4248961) | Open problems in Proof theory and Logic | unformalized | Number Theory |  |  |
 | 249 | [`mse-4250823`](https://lefttosolve.com/p/mse-4250823) | Is there any reason to consider the bounded derived category? | open | Algebraic Geometry, Logic & Foundations |  |  |
@@ -368,7 +368,7 @@ Back to [all programs](../PROGRAMS.md).
 | 346 | [`mse-5113277`](https://lefttosolve.com/p/mse-5113277) | What is the physical sense of "no blowups" in Navier-Stokes? | unformalized | Number Theory |  |  |
 | 347 | [`mse-511378`](https://lefttosolve.com/p/mse-511378) | Apery's constant | open | Number Theory |  |  |
 | 348 | [`mse-5116875`](https://lefttosolve.com/p/mse-5116875) | Exotic Smooth/PL Structures on Projective Spaces | unformalized | Number Theory |  |  |
-| 349 | [`mse-511808`](https://lefttosolve.com/p/mse-511808) | Using the Brun Sieve to show very weak approximation to twin prime conjecture | known | Number Theory |  |  |
+| 349 | [`mse-511808`](https://lefttosolve.com/p/mse-511808) | Using the Brun Sieve to show very weak approximation to twin prime conjecture | known | Number Theory |  | yes |
 | 350 | [`mse-5120935`](https://lefttosolve.com/p/mse-5120935) | Behavior of polynomial roots when removing a single term. | known | Commutative Algebra, Complex Analysis |  | yes |
 | 351 | [`mse-5124478`](https://lefttosolve.com/p/mse-5124478) | Is there a classification of ℵ₀-categorical varieties? | open | Logic & Foundations |  |  |
 | 352 | [`mse-5127397`](https://lefttosolve.com/p/mse-5127397) | Characterization of complete ultrametric vector space | known | General Topology |  | yes |

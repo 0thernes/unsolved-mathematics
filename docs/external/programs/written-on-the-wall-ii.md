@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Written%20on%20the%20Wall%20II) · Open problems stated in research papers and books.
 
-Targets 31 · open 4 · solved by kind (site claim): `known: 20, warmup: 7` · kinds open/known/warmup/unformalized/other = 4/20/7/0/0 · snapshot `8eee89f227ce8721` (`2026-12-07T07:46:36Z`).
+Targets 31 · open 4 · solved by kind (site claim): `known: 20, warmup: 7` · kinds open/known/warmup/unformalized/other = 4/20/7/0/0 · snapshot `7fda05bb913c045a` (`2026-12-08T07:44:41Z`).
 
 Back to [all programs](../PROGRAMS.md).
 

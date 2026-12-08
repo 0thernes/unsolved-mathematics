@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Papers) · Open problems stated in research papers and books.
 
-Targets 180 · open 71 · solved by kind (site claim): `open: 2, known: 74, warmup: 5` · kinds open/known/warmup/unformalized/other = 75/100/5/0/0 · snapshot `8eee89f227ce8721` (`2026-12-07T07:46:36Z`).
+Targets 180 · open 71 · solved by kind (site claim): `open: 2, known: 74, warmup: 5` · kinds open/known/warmup/unformalized/other = 75/100/5/0/0 · snapshot `7fda05bb913c045a` (`2026-12-08T07:44:41Z`).
 
 Back to [all programs](../PROGRAMS.md).
 

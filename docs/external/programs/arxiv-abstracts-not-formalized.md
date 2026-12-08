@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/arXiv%20abstracts%20%28not%20formalized%29) · Open problems stated in research papers and books.
 
-Targets 3,367 · open 1,496 · solved by kind (site claim): `open: 28, known: 417` · kinds open/known/warmup/unformalized/other = 2246/422/0/699/0 · snapshot `8eee89f227ce8721` (`2026-12-07T07:46:36Z`).
+Targets 3,367 · open 1,459 · solved by kind (site claim): `open: 28, known: 424` · kinds open/known/warmup/unformalized/other = 2271/429/0/667/0 · snapshot `7fda05bb913c045a` (`2026-12-08T07:44:41Z`).
 
 Back to [all programs](../PROGRAMS.md).
 
@@ -85,12 +85,12 @@ This program contains **3,367** mirrored items stored across **1** JSONL shard(s
 | 29 | [`arxiv-1802.05200`](https://lefttosolve.com/p/arxiv-1802.05200) | Perfect shuffling by lazy swaps | known | Probability |
 | 30 | [`arxiv-1802.05904`](https://lefttosolve.com/p/arxiv-1802.05904) | Error and Stability Estimates of a Least-Squares Variational Kernel-Based Method for Second Order Elliptic PDEs | open | Approximation |
 | 31 | [`arxiv-1802.07309`](https://lefttosolve.com/p/arxiv-1802.07309) | Detection limits in the high-dimensional spiked rectangular model | open | Probability |
-| 32 | [`arxiv-1802.08097`](https://lefttosolve.com/p/arxiv-1802.08097) | On residual categories for Grassmannians | unformalized | Algebraic Geometry |
+| 32 | [`arxiv-1802.08097`](https://lefttosolve.com/p/arxiv-1802.08097) | On residual categories for Grassmannians | open | Algebraic Geometry |
 | 33 | [`arxiv-1802.08329`](https://lefttosolve.com/p/arxiv-1802.08329) | Selmer groups of symmetric powers of ordinary modular Galois representations | open | Number Theory |
 | 34 | [`arxiv-1802.08750`](https://lefttosolve.com/p/arxiv-1802.08750) | Spectral stability of traveling fronts for nonlinear hyperbolic equations of bistable type | unformalized | PDEs |
 | 35 | [`arxiv-1802.08796`](https://lefttosolve.com/p/arxiv-1802.08796) | Lexicographic and reverse lexicographic quadratic Gröbner bases of cut ideals | open | Commutative Algebra |
 | 36 | [`arxiv-1803.00324`](https://lefttosolve.com/p/arxiv-1803.00324) | Primitive weird numbers having more than three distinct prime factors | known | Number Theory |
-| 37 | [`arxiv-1803.00379`](https://lefttosolve.com/p/arxiv-1803.00379) | Global analytic solutions of the semiconductor Boltzmann-Dirac-Benney equation with relaxation time approximation | unformalized | PDEs |
+| 37 | [`arxiv-1803.00379`](https://lefttosolve.com/p/arxiv-1803.00379) | Global analytic solutions of the semiconductor Boltzmann-Dirac-Benney equation with relaxation time approximation | open | PDEs |
 | 38 | [`arxiv-1803.00416`](https://lefttosolve.com/p/arxiv-1803.00416) | Embeddability and quasi-isometric classification of partially commutative groups | open | Group Theory |
 | 39 | [`arxiv-1803.00671`](https://lefttosolve.com/p/arxiv-1803.00671) | On the Classification of Topological Quandles | known | General Topology |
 | 40 | [`arxiv-1803.00792`](https://lefttosolve.com/p/arxiv-1803.00792) | A microscopic model for a one parameter class of fractional laplacians with dirichlet boundary conditions | open | PDEs |

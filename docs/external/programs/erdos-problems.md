@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Erd%C5%91s%20Problems) · Paul Erdős's problems, many with cash prizes, as catalogued on erdosproblems.com by Thomas Bloom.
 
-Targets 2,068 · open 710 · solved by kind (site claim): `open: 11, known: 1248, warmup: 14` · kinds open/known/warmup/unformalized/other = 729/1325/14/0/0 · snapshot `8eee89f227ce8721` (`2026-12-07T07:46:36Z`).
+Targets 2,068 · open 710 · solved by kind (site claim): `open: 11, known: 1250, warmup: 14` · kinds open/known/warmup/unformalized/other = 729/1325/14/0/0 · snapshot `7fda05bb913c045a` (`2026-12-08T07:44:41Z`).
 
 Back to [all programs](../PROGRAMS.md).
 
@@ -129,7 +129,7 @@ Back to [all programs](../PROGRAMS.md).
 | 107 | [`Erdos1056.erdos_1056`](https://lefttosolve.com/p/Erdos1056.erdos_1056) | Erdős Problem 1056 | open | Number Theory |  |  |
 | 108 | [`Erdos1056.erdos_1056.variants.noll_simmons`](https://lefttosolve.com/p/Erdos1056.erdos_1056.variants.noll_simmons) | Erdős Problem 1056 — noll simmons | open | Number Theory |  |  |
 | 109 | [`Erdos1057.erdos_1057`](https://lefttosolve.com/p/Erdos1057.erdos_1057) | Erdős Problem 1057 | open | Number Theory |  |  |
-| 110 | [`Erdos1057.erdos_1057.variants.agp_infinite`](https://lefttosolve.com/p/Erdos1057.erdos_1057.variants.agp_infinite) | Erdős Problem 1057 — agp infinite | known | Number Theory |  |  |
+| 110 | [`Erdos1057.erdos_1057.variants.agp_infinite`](https://lefttosolve.com/p/Erdos1057.erdos_1057.variants.agp_infinite) | Erdős Problem 1057 — agp infinite | known | Number Theory |  | yes |
 | 111 | [`Erdos1057.erdos_1057.variants.agp_lower_bound`](https://lefttosolve.com/p/Erdos1057.erdos_1057.variants.agp_lower_bound) | Erdős Problem 1057 — agp lower bound | known | Number Theory |  |  |
 | 112 | [`Erdos1057.erdos_1057.variants.harman_lower_bound`](https://lefttosolve.com/p/Erdos1057.erdos_1057.variants.harman_lower_bound) | Erdős Problem 1057 — harman lower bound | known | Number Theory |  |  |
 | 113 | [`Erdos1057.erdos_1057.variants.lichtman_lower_bound`](https://lefttosolve.com/p/Erdos1057.erdos_1057.variants.lichtman_lower_bound) | Erdős Problem 1057 — lichtman lower bound | known | Number Theory |  |  |
@@ -1499,7 +1499,7 @@ Back to [all programs](../PROGRAMS.md).
 | 1477 | [`Erdos704.erdos_704.parts.i`](https://lefttosolve.com/p/Erdos704.erdos_704.parts.i) | Erdős Problem 704 — i | known | Combinatorics, Convex & Discrete Geometry |  | yes |
 | 1478 | [`Erdos704.erdos_704.parts.ii`](https://lefttosolve.com/p/Erdos704.erdos_704.parts.ii) | Erdős Problem 704 — ii | open | Combinatorics, Convex & Discrete Geometry |  |  |
 | 1479 | [`Erdos704.erdos_704.variants.cube_colouring`](https://lefttosolve.com/p/Erdos704.erdos_704.variants.cube_colouring) | Erdős Problem 704 — cube colouring | known | Combinatorics, Convex & Discrete Geometry |  | yes |
-| 1480 | [`Erdos704.erdos_704.variants.davies_lower`](https://lefttosolve.com/p/Erdos704.erdos_704.variants.davies_lower) | Erdős Problem 704 — davies lower | known | Combinatorics, Convex & Discrete Geometry |  |  |
+| 1480 | [`Erdos704.erdos_704.variants.davies_lower`](https://lefttosolve.com/p/Erdos704.erdos_704.variants.davies_lower) | Erdős Problem 704 — davies lower | known | Combinatorics, Convex & Discrete Geometry |  | yes |
 | 1481 | [`Erdos704.erdos_704.variants.davies_upper`](https://lefttosolve.com/p/Erdos704.erdos_704.variants.davies_upper) | Erdős Problem 704 — davies upper | known | Combinatorics, Convex & Discrete Geometry |  | yes |
 | 1482 | [`Erdos704.erdos_704.variants.frankl_wilson`](https://lefttosolve.com/p/Erdos704.erdos_704.variants.frankl_wilson) | Erdős Problem 704 — frankl wilson | known | Combinatorics, Convex & Discrete Geometry |  | yes |
 | 1483 | [`Erdos704.erdos_704.variants.larman_rogers`](https://lefttosolve.com/p/Erdos704.erdos_704.variants.larman_rogers) | Erdős Problem 704 — larman rogers | known | Combinatorics, Convex & Discrete Geometry |  | yes |

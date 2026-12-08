@@ -186,7 +186,7 @@
 {"fields": ["Probability", "Real Functions"], "id": "mse-3400484", "kind": "open", "prize": null, "solved": true, "title": "Is it true that φ(μ)=μ F(μ)²-∫_(μ)^overline vF(v)[1-F(v)]dv≥ 0?"}
 {"fields": ["Commutative Algebra"], "id": "mse-3459480", "kind": "open", "prize": null, "solved": true, "title": "Is there a notion of polynomial ring in \"one half variable\"?"}
 {"fields": ["Number Theory"], "id": "mse-3477463", "kind": "unformalized", "prize": null, "solved": false, "title": "2'nd Law of thermodynamics in a relativistic gas?"}
-{"fields": ["Number Theory"], "id": "mse-3506375", "kind": "unformalized", "prize": null, "solved": false, "title": "Are there any known Collatz-like results?"}
+{"fields": ["Number Theory"], "id": "mse-3506375", "kind": "open", "prize": null, "solved": false, "title": "Are there any known Collatz-like results?"}
 {"fields": ["Manifolds", "Real Functions"], "id": "mse-3531282", "kind": "open", "prize": null, "solved": false, "title": "Is there a volume-preserving diffeomorphism of the disk with prescribed singular values?"}
 {"fields": ["Number Theory"], "id": "mse-3534503", "kind": "open", "prize": null, "solved": false, "title": "Conjecture: an odd perfect square n>1 raised to the m-th power is never divisible by the sum of n's divisors"}
 {"fields": ["Measure & Integration"], "id": "mse-3543357", "kind": "open", "prize": null, "solved": false, "title": "Is it true that Lebesgue's differentiation theorem follows from Lebesgue's density theorem?"}
@@ -243,7 +243,7 @@
 {"fields": ["Probability", "Sequences & Series"], "id": "mse-4190405", "kind": "open", "prize": null, "solved": true, "title": "Asymptotic behavior of recurrence xₙ₊₁=mbox Stdev(x₁,…,xₙ)"}
 {"fields": ["Number Theory"], "id": "mse-4191460", "kind": "open", "prize": null, "solved": false, "title": "Does this \"improvement\" to I(m) < 2, if pᵏ m² is an odd perfect number with special prime p, work?"}
 {"fields": ["Geometry"], "id": "mse-4191843", "kind": "open", "prize": null, "solved": false, "title": "Another 6 points circle associated with a triangle?"}
-{"fields": ["Number Theory"], "id": "mse-4226512", "kind": "unformalized", "prize": null, "solved": false, "title": "What's the link between de Bruijn-Newman constant and RH"}
+{"fields": ["Number Theory"], "id": "mse-4226512", "kind": "open", "prize": null, "solved": false, "title": "What's the link between de Bruijn-Newman constant and RH"}
 {"fields": ["Number Theory"], "id": "mse-4238053", "kind": "open", "prize": null, "solved": false, "title": "Trying to prove the Erdős–Straus conjecture"}
 {"fields": ["Number Theory"], "id": "mse-4248961", "kind": "unformalized", "prize": null, "solved": false, "title": "Open problems in Proof theory and Logic"}
 {"fields": ["Algebraic Geometry", "Logic & Foundations"], "id": "mse-4250823", "kind": "open", "prize": null, "solved": false, "title": "Is there any reason to consider the bounded derived category?"}
@@ -346,7 +346,7 @@
 {"fields": ["Number Theory"], "id": "mse-5113277", "kind": "unformalized", "prize": null, "solved": false, "title": "What is the physical sense of \"no blowups\" in Navier-Stokes?"}
 {"fields": ["Number Theory"], "id": "mse-511378", "kind": "open", "prize": null, "solved": false, "title": "Apery's constant"}
 {"fields": ["Number Theory"], "id": "mse-5116875", "kind": "unformalized", "prize": null, "solved": false, "title": "Exotic Smooth/PL Structures on Projective Spaces"}
-{"fields": ["Number Theory"], "id": "mse-511808", "kind": "known", "prize": null, "solved": false, "title": "Using the Brun Sieve to show very weak approximation to twin prime conjecture"}
+{"fields": ["Number Theory"], "id": "mse-511808", "kind": "known", "prize": null, "solved": true, "title": "Using the Brun Sieve to show very weak approximation to twin prime conjecture"}
 {"fields": ["Commutative Algebra", "Complex Analysis"], "id": "mse-5120935", "kind": "known", "prize": null, "solved": true, "title": "Behavior of polynomial roots when removing a single term."}
 {"fields": ["Logic & Foundations"], "id": "mse-5124478", "kind": "open", "prize": null, "solved": false, "title": "Is there a classification of ℵ₀-categorical varieties?"}
 {"fields": ["General Topology"], "id": "mse-5127397", "kind": "known", "prize": null, "solved": true, "title": "Characterization of complete ultrametric vector space"}

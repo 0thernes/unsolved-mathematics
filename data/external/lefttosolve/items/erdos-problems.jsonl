@@ -107,7 +107,7 @@
 {"fields": ["Number Theory"], "id": "Erdos1056.erdos_1056", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 1056"}
 {"fields": ["Number Theory"], "id": "Erdos1056.erdos_1056.variants.noll_simmons", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 1056 — noll simmons"}
 {"fields": ["Number Theory"], "id": "Erdos1057.erdos_1057", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 1057"}
-{"fields": ["Number Theory"], "id": "Erdos1057.erdos_1057.variants.agp_infinite", "kind": "known", "prize": null, "solved": false, "title": "Erdős Problem 1057 — agp infinite"}
+{"fields": ["Number Theory"], "id": "Erdos1057.erdos_1057.variants.agp_infinite", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 1057 — agp infinite"}
 {"fields": ["Number Theory"], "id": "Erdos1057.erdos_1057.variants.agp_lower_bound", "kind": "known", "prize": null, "solved": false, "title": "Erdős Problem 1057 — agp lower bound"}
 {"fields": ["Number Theory"], "id": "Erdos1057.erdos_1057.variants.harman_lower_bound", "kind": "known", "prize": null, "solved": false, "title": "Erdős Problem 1057 — harman lower bound"}
 {"fields": ["Number Theory"], "id": "Erdos1057.erdos_1057.variants.lichtman_lower_bound", "kind": "known", "prize": null, "solved": false, "title": "Erdős Problem 1057 — lichtman lower bound"}
@@ -1477,7 +1477,7 @@
 {"fields": ["Combinatorics", "Convex & Discrete Geometry"], "id": "Erdos704.erdos_704.parts.i", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 704 — i"}
 {"fields": ["Combinatorics", "Convex & Discrete Geometry"], "id": "Erdos704.erdos_704.parts.ii", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 704 — ii"}
 {"fields": ["Combinatorics", "Convex & Discrete Geometry"], "id": "Erdos704.erdos_704.variants.cube_colouring", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 704 — cube colouring"}
-{"fields": ["Combinatorics", "Convex & Discrete Geometry"], "id": "Erdos704.erdos_704.variants.davies_lower", "kind": "known", "prize": null, "solved": false, "title": "Erdős Problem 704 — davies lower"}
+{"fields": ["Combinatorics", "Convex & Discrete Geometry"], "id": "Erdos704.erdos_704.variants.davies_lower", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 704 — davies lower"}
 {"fields": ["Combinatorics", "Convex & Discrete Geometry"], "id": "Erdos704.erdos_704.variants.davies_upper", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 704 — davies upper"}
 {"fields": ["Combinatorics", "Convex & Discrete Geometry"], "id": "Erdos704.erdos_704.variants.frankl_wilson", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 704 — frankl wilson"}
 {"fields": ["Combinatorics", "Convex & Discrete Geometry"], "id": "Erdos704.erdos_704.variants.larman_rogers", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 704 — larman rogers"}

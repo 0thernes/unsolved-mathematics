@@ -52,7 +52,7 @@
 {"fields": ["Number Theory"], "id": "erdos-306", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 306"}
 {"fields": ["Number Theory"], "id": "erdos-327", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 327"}
 {"fields": ["Number Theory"], "id": "erdos-334", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 334"}
-{"fields": ["Combinatorics", "Number Theory"], "id": "erdos-335", "kind": "unformalized", "prize": null, "solved": false, "title": "Erdős Problem 335"}
+{"fields": ["Combinatorics", "Number Theory"], "id": "erdos-335", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 335"}
 {"fields": ["Number Theory"], "id": "erdos-336", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 336"}
 {"fields": ["Number Theory"], "id": "erdos-341", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 341"}
 {"fields": ["Number Theory"], "id": "erdos-371", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 371"}
