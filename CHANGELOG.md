@@ -5,6 +5,12 @@ Format follows [Keep a Changelog](https://keepachangelog.com/); versions follow
 [SemVer](https://semver.org/) on the *structure/schema* (content grows
 continuously between structural versions).
 
+## [Unreleased] — 2026-12-08
+
+### Changed
+- Added a one-line pointer in the Collatz dossier (`problems/collatz-conjecture/README.md`) to the standalone Collatz repo [0thernes/collatz-conjecture](https://github.com/0thernes/collatz-conjecture).
+- The approved removal of the Collatz cycle-bounds working code from 8380c1d (`lean/FormalAtlas/CollatzCycleBounds.lean`, its 7 `thm_*` entries, 3 witnesses, 3 adversarial refutations) was **not** applied. Later releases v0.11.0/v0.12.0 (`3f9c81a`, `b461458`) added `lean/FormalAtlas/CollatzFrontierChain.lean`, which imports that module and uses `collatz_cycle_ratio_sandwich` and `collatz_nontrivial_cycle_elements_gt_of_verified`. Deleting it breaks `lake build`. The comparator now lists 106 theorems, so the planned 81 → 74 count change is out of date. No Lean, count, manifest or test changes were made.
+
 ## [0.12.0] — 2026-12-07
 
 ### Added (Operation Ouroboros · 6-Link Collatz Frontier Chain · 5-Language Polyglot Suite + x86-64 ASM + Zig `u512` · 106 Lean Theorems / 173 Audited Decls · 1,000,000 Fuzz Cases · 16-Layer Provenance Stack)

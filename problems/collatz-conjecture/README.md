@@ -2,6 +2,8 @@
 
 > **Atlas Rank #28** · CSS **69.333** · Field: *Number Theory / Dynamical Systems* · Posed: **1937** · Status: `open`
 
+> **Standalone Collatz repo:** kernel-checked Lean partial results, computations, red-team checklist and anomaly dossier live in [0thernes/collatz-conjecture](https://github.com/0thernes/collatz-conjecture). The Collatz Conjecture remains OPEN.
+
 ## Plain statement
 
 Iterating n -> n/2 (even) or 3n+1 (odd) eventually reaches 1 for every positive integer.
