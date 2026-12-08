@@ -6,7 +6,7 @@
   "dateCreated": "2026-07-01",
   "dateModified": "2026-12-07",
   "datePublished": "2026-12-07",
-  "description": "Reproducible, ranked, research-grade atlas of 120 open mathematical problems across 38 fields paired with a standalone zero-Mathlib multi-kernel Lean 4.35.0 formal verification core (106 comparator theorems, 31 non-vacuity witnesses, 36 adversarial refutations = 173 audited declarations across 6 independent kernels), 5-language bit-exact polyglot Collatz verification oracles (C17, x86-64 ASM, C++20, Safe Rust, Zig u512) with 1,000,000 combined ASan/UBSan fuzz cases, primary-source citation & retraction auditing, deterministic BM25/dense RAG corpus, and compiled AMS-LaTeX white paper.",
+  "description": "Reproducible, ranked, research-grade atlas of 120 open mathematical problems across 38 fields paired with a standalone zero-Mathlib multi-kernel Lean 4.35.0 formal verification core (38 comparator theorems, 10 non-vacuity witnesses, 13 adversarial refutations = 61 audited declarations across 7 domains; the Collatz Lean modules and 5-language native suite moved to https://github.com/0thernes/collatz-conjecture on 2026-12-08), primary-source citation & retraction auditing, deterministic BM25/dense RAG corpus, and compiled AMS-LaTeX white paper.",
   "identifier": "https://github.com/0thernes/unsolved-mathematics",
   "codeRepository": "https://github.com/0thernes/unsolved-mathematics",
   "issueTracker": "https://github.com/0thernes/unsolved-mathematics/issues",

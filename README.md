@@ -6,7 +6,7 @@
 
 [![CI](https://github.com/0thernes/unsolved-mathematics/actions/workflows/ci.yml/badge.svg)](https://github.com/0thernes/unsolved-mathematics/actions/workflows/ci.yml)
 [![Version](https://img.shields.io/badge/version-0.12.0-blue.svg)](VERSION)
-[![Lean](https://img.shields.io/badge/Lean-4.35.0%20(6--kernel%20·%20106%20thms%20·%208%20domains)-7c3aed.svg)](lean/STATEMENT_FIDELITY.md)
+[![Lean](https://img.shields.io/badge/Lean-4.35.0%20(6--kernel%20·%2038%20thms%20·%207%20domains)-7c3aed.svg)](lean/STATEMENT_FIDELITY.md)
 [![Citations](https://img.shields.io/badge/API--verified%20citations-537%20(0%20retracted)-10b981.svg)](data/citation-verification-log.json)
 [![Paper](https://img.shields.io/badge/White%20Paper-AMS--LaTeX%20PDF-b45309.svg)](paper/Donahue_2026_unsolved_mathematics_atlas.pdf)
 [![Timestamps](https://img.shields.io/badge/Timestamps-RFC3161%20%2B%20Bitcoin%20OTS-0f766e.svg)](data/MANIFEST.sha256)
@@ -15,12 +15,14 @@
 
 **Each problem gets its own world — origin, the mind that posed it, every serious attack on it,
 key papers with primary-source verification & retraction flags, key mathematicians, a deterministic RAG corpus,
-FAIR RO-Crate 1.1, Croissant 1.0 & CodeMeta 2.0 metadata, dual RFC 3161 + Bitcoin OpenTimestamps manifest proofs, a daily full mirror of all 26 Left to Solve programs (62,790 targets), a 5-language polyglot native Collatz suite (C17/BMI2 + hand-written x86-64 GAS assembly + C++20 + Safe Rust + Zig 0.17 `u512`; up to 7,137× faster, 4 KiB DFS stack, 1,000,000 fuzz cases), a compiled AMS-LaTeX white paper, and a standalone
-eight-domain, six-kernel Lean 4.35.0 formal verification core (`autoImplicit = false`).**
+FAIR RO-Crate 1.1, Croissant 1.0 & CodeMeta 2.0 metadata, dual RFC 3161 + Bitcoin OpenTimestamps manifest proofs, a daily full mirror of all 26 Left to Solve programs (62,790 targets), a compiled AMS-LaTeX white paper, and a standalone
+seven-domain, six-kernel Lean 4.35.0 formal verification core (`autoImplicit = false`).**
 
-`v0.12.0` · branch `main` · **120 curated problems** (+ **5** unranked Discovered Materials grand challenges, outside the CSS ranking; + **62,790+** daily-mirrored Left to Solve items across all 26 programs) · **106 Lean 4 theorems + 67 witnesses/refutations across 8 domains (173 decls; 0 `sorry` in proof modules, while `lean/Challenge.lean` holds the 106 `sorry`-stated comparator specifications by design; 6 kernels + live negative rejection)** · author **Alexander S. Donahue** ([ORCID 0009-0006-8168-9648](https://orcid.org/0009-0006-8168-9648)) · Status: `active`
+`v0.12.0` · branch `main` · **120 curated problems** (+ **5** unranked Discovered Materials grand challenges, outside the CSS ranking; + **62,790+** daily-mirrored Left to Solve items across all 26 programs) · **38 Lean 4 theorems + 23 witnesses/refutations across 7 domains (61 decls; 0 `sorry` in proof modules, while `lean/Challenge.lean` holds the 38 `sorry`-stated comparator specifications by design; 6 kernels + live negative rejection)** · author **Alexander S. Donahue** ([ORCID 0009-0006-8168-9648](https://orcid.org/0009-0006-8168-9648)) · Status: `active`
 
-[Live Web Atlas, Blueprint & Ouroboros](https://0thernes.github.io/unsolved-mathematics/) · [Master Ranking](RANKING.md) · [White Paper PDF](paper/Donahue_2026_unsolved_mathematics_atlas.pdf) · [Formal Core (`lean/`)](lean/STATEMENT_FIDELITY.md) · [Operation Ouroboros (6-Link Chain & 5-Lang Polyglot)](problems/collatz-conjecture/experiments/COLLATZ-OUROBOROS-2026-12-07.md) · [Asymmetric Collatz Hydra](problems/collatz-conjecture/experiments/COLLATZ-ASYMMETRIC-HYDRA-2026-11-27.md) · [Operation Chimera (6 Vectors)](problems/collatz-conjecture/experiments/COLLATZ-CHIMERA-2026-12-06.md) · [Benchmarks](docs/benchmarks.md) · [Collatz Toolstack Audit](docs/COLLATZ-TOOLSTACK-AND-CATALYTIC-AUDIT.md) · [Cross-Atlas Audit (2,000)](docs/CROSS_ATLAS_AUDIT_2026-11-25.md) · [Claims Ledger](CLAIMS.md) · [Limitations](LIMITATIONS.md) · [Errata](ERRATA.md) · [Hardening Index](HARDENING_INDEX.md) · [Replication](REPLICATION.md) · [Indexes](docs/indexes/)
+> **Collatz moved (2026-12-08):** all Collatz working code — the Lean modules (68 theorems, 125 audited declarations there with the continued-fraction module), experiments, native engines and the full working dossier — now lives in the standalone repo **[`0thernes/collatz-conjecture`](https://github.com/0thernes/collatz-conjecture)**. This atlas keeps only the catalog entry ([`problems/collatz-conjecture/`](problems/collatz-conjecture/README.md), status **OPEN**).
+
+[Live Web Atlas & Blueprint](https://0thernes.github.io/unsolved-mathematics/) · [Master Ranking](RANKING.md) · [White Paper PDF](paper/Donahue_2026_unsolved_mathematics_atlas.pdf) · [Formal Core (`lean/`)](lean/STATEMENT_FIDELITY.md) · [Collatz repo (moved)](https://github.com/0thernes/collatz-conjecture) · [Cross-Atlas Audit (2,000)](docs/CROSS_ATLAS_AUDIT_2026-11-25.md) · [Claims Ledger](CLAIMS.md) · [Limitations](LIMITATIONS.md) · [Errata](ERRATA.md) · [Hardening Index](HARDENING_INDEX.md) · [Replication](REPLICATION.md) · [Indexes](docs/indexes/)
 
 </div>
 
@@ -45,12 +47,12 @@ For **every** problem you get a self-contained 7-section dossier:
 - 📚 **`papers.md`** — key papers with primary-source verification flags (`verified`, `high-confidence`, `needs-verification`, `ai-suggested`)
 - 🧠 **`mathematicians.md`** — the top minds who shaped the problem
 - 🎯 **`status.md`** — the live mathematical frontier (updated through November 2026)
-- 🤖 **`rag/`** — deterministic chunked corpus (`3,985` unique chunks across `823,624` tokens) with zero-dependency BM25 retrieval
+- 🤖 **`rag/`** — deterministic chunked corpus (`3,984` unique chunks across `817,526` tokens) with zero-dependency BM25 retrieval
 - 🌐 **`data/external/` & `scripts/search_all_problems.py`** — daily full metadata mirror of **all 26 Left to Solve programs (62,790 targets across 27 `< 4 MB` shards, zero excerpts, carved out of CC BY 4.0)** with `solved_by_kind` disaggregation (review signals only; 0 Atlas statuses auto-changed) and unified offline search across both the 120 curated dossiers and all 62,790 mirrored items
-- 🔬 **`lean/`** — standalone zero-Mathlib Lean 4.35.0 formal core (`autoImplicit = false`) proving **106 structural theorems** + **31 non-vacuity witnesses** + **36 adversarial false-variant refutations** (**173 audited declarations**, 18 zero-axiom, 58 choice-free) across **8 open-problem domains**: Collatz (68 thms, incl. **Operation Ouroboros's 6-link frontier chain** in `CollatzFrontierChain.lean`: Donahue Modular-Mirror No-Go Barrier $G_c(M) \cong G_{-c}(M)$ for ALL $M \ge 1$, 160-bit dyadic rational-bracket telescoping tower through $k=24$, Eliahou $2^{40}$, world-record Bařina $2^{71}$ cycle bound + exact sharpness barrier disproof + predictive $2^{72}$ phase transition, **100% unconditional $2.302\text{-trillion-step}$ 1-circuit exclusion**, Simons–de Weger 2-circuit architecture, accelerated Syracuse cocycle conjugacy, and generalized $(3x+c)/(qx+1)$ obstructions & 13-cycle countermodel atlas; plus Eliahou $o \ge 971$ unconditional cycle bound, 3:1 chiral base-3 conservation break, Steiner 1-circuit lock, global $3 \nmid x$ exclusion, Fine–Wilf valuation ceiling, and catalytic cylinder), Erdős–Straus (5), **constructive Lonely Runner through $n = 3$** (8), Brocard $n \le 20$ (7), Primes/Twin Primes (4), Goldbach $4 \le n \le 100$ (3), **Complete Euclid–Euler even perfect number theorem & Euler $2p \mid (q-1)$** (7), and **exact Ramsey $R(3,3)=6$ and $R(3,4)=9$** (4) (0 `sorry`, 0 `admit`, 0 `native_decide` in proof modules; `lean/Challenge.lean` is the `sorry`-stated comparator specification; standard axioms only, 6 independent kernels + live negative kernel rejection). None settles an overarching open conjecture.
-- ⚡ **`problems/collatz-conjecture/native/`** — zero-workspace catalytic C17/BMI2 accelerator (`collatz_catalytic.c`), **5-Vector Asymmetric Hydra** (`collatz_asymmetric_hydra.c`), **6-Vector Operation Chimera** (`collatz_chimera.c`, `0.188 s`), **5-Language Polyglot Operation Ouroboros** (`collatz_ouroboros.c` + hand-written dual-ABI x86-64 GAS `collatz_syracuse_x64.S` running `1,000,000` odd Syracuse trajectories in `0.150 s` / `322.5M` steps/s + C++20 `collatz_ouroboros.cpp` + Safe Rust `collatz_ouroboros_oracle.rs` + Zig 0.17 native `u512` `collatz_ouroboros_oracle.zig`, 23/23 bit-exact parity), independent zero-`unsafe` Rust cross-oracles, and **1,000,000** combined ASan/UBSan fuzz cases (`0` traps) delivering **1,683×–7,137×** verified speedups (`884.4M` exact spine pairs through $t \le 26$ in `0.133 s`; `174.4M` DFS leaves through $d = 34$ in `1.65 s` using `4,096 B` stack; see [`COLLATZ-OUROBOROS-2026-12-07.md`](problems/collatz-conjecture/experiments/COLLATZ-OUROBOROS-2026-12-07.md), [`COLLATZ-CHIMERA-2026-12-06.md`](problems/collatz-conjecture/experiments/COLLATZ-CHIMERA-2026-12-06.md), [`COLLATZ-ASYMMETRIC-HYDRA-2026-11-27.md`](problems/collatz-conjecture/experiments/COLLATZ-ASYMMETRIC-HYDRA-2026-11-27.md), [`docs/benchmarks.md`](docs/benchmarks.md) & [`docs/COLLATZ-TOOLSTACK-AND-CATALYTIC-AUDIT.md`](docs/COLLATZ-TOOLSTACK-AND-CATALYTIC-AUDIT.md))
+- 🔬 **`lean/`** — standalone zero-Mathlib Lean 4.35.0 formal core (`autoImplicit = false`) proving **38 structural theorems** + **10 non-vacuity witnesses** + **13 adversarial false-variant refutations** (**61 audited declarations**, 11 zero-axiom, 47 choice-free) across **7 open-problem domains**: Erdős–Straus (5), **constructive Lonely Runner through $n = 3$** (8), Brocard $n \le 20$ (7), Primes/Twin Primes (4), Goldbach $4 \le n \le 100$ (3), **Complete Euclid–Euler even perfect number theorem & Euler $2p \mid (q-1)$** (7), and **exact Ramsey $R(3,3)=6$ and $R(3,4)=9$** (4) (0 `sorry`, 0 `admit`, 0 `native_decide` in proof modules; `lean/Challenge.lean` is the `sorry`-stated comparator specification; standard axioms only). The Collatz domain (68 theorems) moved to [`0thernes/collatz-conjecture`](https://github.com/0thernes/collatz-conjecture) on 2026-12-08. None settles an overarching open conjecture.
+- ⚡ **Collatz native engines** (catalytic C17/BMI2, Asymmetric Hydra, Operation Chimera, 5-language Operation Ouroboros polyglot, Rust cross-oracles, fuzzers) moved to [`0thernes/collatz-conjecture/dossier/native`](https://github.com/0thernes/collatz-conjecture/tree/main/dossier/native) on 2026-12-08, with their CI parity job.
 - 📄 **`paper/`** — publication-grade AMS-LaTeX white paper with running ORCID footers & embedded PDF metadata ([PDF](paper/Donahue_2026_unsolved_mathematics_atlas.pdf) + clean-room-verified `arxiv_submission.tar.gz`)
-- 🌐 **FAIR, Provenance, Timestamps & Interactive Dashboards** — [`NOTICE`](NOTICE), [`codemeta.json`](codemeta.json), [RO-Crate 1.1](ro-crate-metadata.json), [MLCommons Croissant 1.0](croissant.json), Schema.org `ScholarlyArticle` JSON-LD, dual DigiCert RFC 3161 (`.tsr`) + Bitcoin OpenTimestamps (`.ots`) proofs over `data/MANIFEST.sha256`, and live GitHub Pages [Atlas Explorer, 8-Domain Proof Blueprint & Operation Ouroboros Dashboard](https://0thernes.github.io/unsolved-mathematics/collatz-ouroboros.html)
+- 🌐 **FAIR, Provenance, Timestamps & Interactive Dashboards** — [`NOTICE`](NOTICE), [`codemeta.json`](codemeta.json), [RO-Crate 1.1](ro-crate-metadata.json), [MLCommons Croissant 1.0](croissant.json), Schema.org `ScholarlyArticle` JSON-LD, dual DigiCert RFC 3161 (`.tsr`) + Bitcoin OpenTimestamps (`.ots`) proofs over `data/MANIFEST.sha256`, and live GitHub Pages [Atlas Explorer & 7-Domain Proof Blueprint](https://0thernes.github.io/unsolved-mathematics/blueprint.html)
 
 ## Quickstart
 
@@ -92,7 +94,7 @@ python scripts/build_indexes.py
 python rag/build_corpus.py
 python scripts/build_data_manifest.py
 
-# Build and verify the Lean 4.35.0 formal core (zero Mathlib, autoImplicit = false, 8 domains, 173 audited declarations)
+# Build and verify the Lean 4.35.0 formal core (zero Mathlib, autoImplicit = false, 7 domains, 61 audited declarations)
 cd lean
 lake build Challenge Solution NonVacuity Adversarial
 lake env lean VerifyAxioms.lean
@@ -282,16 +284,16 @@ unsolved-mathematics/
 │   └── kanban/               ← the research board
 ├── AUTHORS.md · SUBMISSIONS.md · ERRATA.md  ← credit · outreach · post-release errata
 ├── ro-crate-metadata.json · croissant.json · codemeta.json · NOTICE  ← FAIR & provenance
-├── lean/                     ← standalone 8-domain, 6-kernel Lean 4.35.0 core (106 thms + 67 checks)
+├── lean/                     ← standalone 7-domain Lean 4.35.0 core (38 thms + 23 checks)
 ├── paper/                    ← compiled AMS-LaTeX white paper PDF & arXiv source bundle
 └── .github/                  ← CI/CD, Pages blueprint, SLSA releases, 10-class issue forms
 ```
 
 ## Formal Verification Core (`lean/`)
 
-`v0.12.0` ships the **zero-Mathlib, pure Lean 4.35.0** formal package (`autoImplicit = false`, commit `eb6cafb7`) verifying **106 headline theorems, 31 concrete non-vacuity witnesses, and 36 explicit adversarial false-variant refutations** (**173 audited declarations**, 18 requiring zero axioms, 58 choice-free) across **eight** canonical open-problem domains:
+The atlas ships the **zero-Mathlib, pure Lean 4.35.0** formal package (`autoImplicit = false`) verifying **38 headline theorems, 10 concrete non-vacuity witnesses, and 13 explicit adversarial false-variant refutations** (**61 audited declarations**, 11 requiring zero axioms, 47 choice-free) across **seven** canonical open-problem domains:
 
-- **Collatz Conjecture (68 theorems — `Collatz.lean` 41 + `CollatzCycleBounds.lean` 7 + `CollatzFrontierChain.lean` 20):** **Operation Ouroboros 6-Link Frontier Chain** (`CollatzFrontierChain.lean`): **Donahue Modular-Mirror No-Go Barrier** ($G_c(M) \cong G_{-c}(M)$ for ALL $M \ge 1$ + word-preserving walk/cycle bijection), pure-`Nat` choice-free two-sided Bernoulli engine + **160-Bit Dyadic Rational-Bracket Telescoping Tower** ($k = 7\dots 24$, certifying exact power inequalities up to $2^{1{,}411{,}629{,}234{,}715}$ vs $3^{890{,}638{,}885{,}193}$ in 71 checks), conditional Eliahou $2^{40}$ ($d+o \ge 27{,}869{,}189$), conditional **Bařina $2^{71}$ cycle bound** ($o \ge 72{,}057{,}431{,}991,\; d \ge 114{,}208{,}327{,}604,\; d+o \ge 186{,}265{,}759{,}595$), **unconditional exact sharpness barrier disproof** at $2^{71}$, **predictive $2^{72}$ phase transition** ($d+o \ge 355{,}504{,}839{,}929$), **100% unconditional $2.302\text{-trillion-step}$ 1-circuit exclusion** ($o \ge 890.639\text{B}, d \ge 1.412\text{T}, d+o \ge 2.302\text{T}$, ZERO computational hypothesis), Simons–de Weger exact 2-circuit Diophantine equation & symmetric collapse, choice-free Syracuse map $S(x)$ & $k$-step valuation-cocycle conjugacy, and generalized $(3x+c)/(qx+1)$ obstructions ($3 \mid c$ collapse, universal $q \nmid x$ exclusion for all odd $q \ge 3$, 13 certified countermodel cycles); alongside `CollatzCycleBounds.lean` ($o \ge 971, d \ge 1539$ unconditional via kernel-checked $2^{18}$ descent + parametric verification transfer) and `Collatz.lean` (41 structural theorems: dual-base halving-carry transducer & 3:1 chiral base-3 cycle conservation break, Steiner 1977 exact 1-circuit lock, sign conjugacy, mod-3 chiral asymmetry, global $3 \nmid x$ cycle exclusion, unconditional 1-/2-/3-/4-odd-step & $d \le 7$ exclusion, sharp intercept & Eliahou–Steiner ceilings, Fine–Wilf Odd-Unit-Lock valuation ceiling, 2-adic isometry, Positivity Localization, and catalytic cylinder).
+- **Collatz Conjecture — moved.** The 68 Collatz theorems (`Collatz.lean` 41 + `CollatzCycleBounds.lean` 7 + `CollatzFrontierChain.lean` 20), their witnesses and refutations moved on 2026-12-08 to [`0thernes/collatz-conjecture`](https://github.com/0thernes/collatz-conjecture) (namespace `CollatzLean`), where they build and are axiom-checked on their own. The conjecture stays catalogued here as **OPEN**.
 - **Erdős–Straus Conjecture (5 theorems):** Mordell mod-840 covering (`834/840 = 99.286%`), multiplicative closure (prime reduction), cyclic symmetry, base range $2 \le n \le 30$, and all 6 smallest exceptional squares $\{121, 169, 289, 361, 529, 841\}$.
 - **Lonely Runner Conjecture (8 theorems — complete through $n = 3$):** all-$n$ rational sharpness $\delta \le 1/(n+1)$, constructive base cases $n \in \{1, 2\}$, symmetry group (speed scaling, period shift, time reversal), the $t = 1/4$ family (`thm_lonely_runner_n3_nondiv4`: speed triples with no speed divisible by 4, i.e. 27 of the 64 residue classes of speed triples mod 4), and a **4-runner Lonely Runner theorem (`thm_lonely_runner_n3`) for all positive integer speed triples** via 2-adic strong induction, quarter-shift counting, Bézout congruence, and exact rational nudging. The 4-runner case is a classical result (Betke–Wills 1972; Cusick 1973); the conjecture itself is proved for up to 13 runners in recent preprints (Rosenfeld, `arXiv:2509.14111`, 8 runners; Trakulthongchai, `arXiv:2511.22427`, 9 and 10; Sungkawichai & Trakulthongchai, `arXiv:2604.23906`, 11 to 13), well beyond the cases formalized here.
 - **Brocard's Problem (7 theorems):** Brown solutions `(4,5), (5,11), (7,71)`, mod-3/4/10 modular invariants, and exhaustive classification through $n \le 20$ ($20!+1 = 2{,}432{,}902{,}008{,}176{,}640{,}001$, zero `native_decide`).
@@ -300,7 +302,7 @@ unsolved-mathematics/
 - **Odd Perfect Numbers & Mersenne Primes (7 theorems):** algebraic proof of Mersenne prime exponent necessity ($2^a - 1 \mid 2^{ab} - 1$), first four even perfect numbers $\{6, 28, 496, 8128\}$, exhaustive odd-perfect exclusion $n \le 100$, **Complete Euclid–Euler Biconditional Theorem** (`thm_euclid_even_perfect`, `thm_euler_even_perfect_converse`, `thm_euclid_euler_even_perfect_iff`) for ALL even perfect numbers (with `divSum_eq_divSumLin` proved unconditionally $\forall n \in \mathbb{N}$), and **Euler's 1750 Mersenne Prime Divisor Congruence (`thm_mersenne_prime_divisor_congruence`: $2p \mid q - 1$)** via Fermat's Little Theorem.
 - **Ramsey Theory (4 theorems):** exact first-principles determinations of **$R(3,3) = 6$** ($K_6$ pigeonhole + $C_5$ on $K_5$) and **$R(3,4) = 9$** (Handshaking Lemma $9 \times 3 = 27$ odd contradiction on $K_9$ + explicit symmetric circulant $C_8(1,4,7)$ coloring on $K_8$).
 
-The 106 headline theorems are checked against the specifications in [`lean/Challenge.lean`](lean/Challenge.lean) by `lake comparator --paranoid` (`lean/comparator.json` lists exactly these 106); the 31 witnesses and 36 refutations are covered by `lake build`, `leanchecker-paranoid --fresh`, and the six-kernel `lake check --paranoid`. The theorems are paired with concrete witnesses in [`lean/NonVacuity.lean`](lean/NonVacuity.lean), false-variant refutations in [`lean/Adversarial.lean`](lean/Adversarial.lean), and live negative kernel rejection (`scripts/test_lean_negative.py`), axiom-checked by [`lean/VerifyAxioms.lean`](lean/VerifyAxioms.lean), documented in [`lean/STATEMENT_FIDELITY.md`](lean/STATEMENT_FIDELITY.md), and replayed across all 6 independent Lean 4.35.0 kernels ([`lean/six_kernel_audit.txt`](lean/six_kernel_audit.txt) + `bwrap`-sandboxed Ubuntu CI). **None of these theorems claims to resolve the underlying open conjectures.**
+The 38 headline theorems are checked against the specifications in [`lean/Challenge.lean`](lean/Challenge.lean) by `lake comparator --paranoid` (`lean/comparator.json` lists exactly these 38); the 10 witnesses and 13 refutations are covered by `lake build`, `leanchecker-paranoid --fresh`, and the six-kernel `lake check --paranoid`. The theorems are paired with concrete witnesses in [`lean/NonVacuity.lean`](lean/NonVacuity.lean), false-variant refutations in [`lean/Adversarial.lean`](lean/Adversarial.lean), and live negative kernel rejection (`scripts/test_lean_negative.py`), axiom-checked by [`lean/VerifyAxioms.lean`](lean/VerifyAxioms.lean), documented in [`lean/STATEMENT_FIDELITY.md`](lean/STATEMENT_FIDELITY.md), and replayed in `bwrap`-sandboxed Ubuntu CI ([`lean/six_kernel_audit.txt`](lean/six_kernel_audit.txt) records the v0.12.0 six-kernel replay, before the Collatz move; not re-run since). **None of these theorems claims to resolve the underlying open conjectures.**
 
 An independent statement audit on 2026-11-26 ([audit log](https://github.com/0thernes/0thernes-research-archive/blob/main/docs/reviews/2026-11-26-statement-audit.md)) covered `v0.5.0` (commit `0604df5`, 69 declarations) and flagged six items (`3n-1` barrier overstatement, Lonely Runner 13-runner prior art & 27/64 mod-4 coverage, `Challenge.lean` `sorry` disclosure, `Collatz.lean` docstrings, and the missing Lean `divSum = ∑_{d|n} d` lemma). All six items are resolved in `v0.7.0` (including the unconditional Lean proof `divSum_eq_divSumLin` in `PerfectNumbers.lean`); the 104 declarations added in `v0.6.0`–`v0.12.0` have not yet undergone a separate independent statement audit. See [`ERRATA.md`](ERRATA.md).
 
@@ -308,74 +310,6 @@ An independent statement audit on 2026-11-26 ([audit log](https://github.com/0th
 
 <!-- AXIOMS:START -->
 ```text
-'FormalAtlas.Challenge.thm_collatz_cylinder_affine_law' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FormalAtlas.Challenge.thm_collatz_exact_intercept_law' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FormalAtlas.Challenge.thm_terras_parity_word_bijection' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FormalAtlas.Challenge.thm_collatz_descent_certificate_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FormalAtlas.Challenge.thm_collatz_no_finite_subcritical_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FormalAtlas.Challenge.thm_collatz_spine_ladder_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FormalAtlas.Challenge.thm_collatz_positivity_localization' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FormalAtlas.Challenge.thm_collatz_epsilon_invariance_barrier' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FormalAtlas.Challenge.thm_collatz_cycle_equation' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FormalAtlas.Challenge.thm_collatz_parity_word_append' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FormalAtlas.Challenge.thm_collatz_negative_cycles' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FormalAtlas.Challenge.thm_collatz_zero_fixed_point' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FormalAtlas.Challenge.thm_collatz_intercept_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FormalAtlas.Challenge.thm_collatz_parity_word_length' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FormalAtlas.Challenge.thm_collatz_positive_cycle_has_odd_step' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FormalAtlas.Challenge.thm_collatz_positive_cycle_intercept_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FormalAtlas.Challenge.thm_collatz_positive_cycle_subcritical' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FormalAtlas.Challenge.thm_collatz_no_positive_cycle_d1' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FormalAtlas.Challenge.thm_collatz_positive_cycle_one_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FormalAtlas.Challenge.thm_collatz_positive_cycle_two_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FormalAtlas.Challenge.thm_collatz_2adic_isometry' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FormalAtlas.Challenge.thm_collatz_periodic_spine_congruence' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FormalAtlas.Challenge.thm_collatz_odd_unit_lock_valuation_isometry' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FormalAtlas.Challenge.thm_collatz_fine_wilf_spine_ceiling' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FormalAtlas.Challenge.thm_collatz_trivial_cycle_orbit' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FormalAtlas.Challenge.thm_collatz_no_nontrivial_positive_cycle_le_7' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FormalAtlas.Challenge.thm_collatz_no_positive_cycle_odd_le_7' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FormalAtlas.Challenge.thm_collatz_catalytic_reversible_cylinder' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FormalAtlas.Challenge.thm_collatz_positive_cycle_three_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FormalAtlas.Challenge.thm_collatz_intercept_upper_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FormalAtlas.Challenge.thm_collatz_cycle_amplitude_ceiling' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FormalAtlas.Challenge.thm_collatz_sign_conjugacy' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FormalAtlas.Challenge.thm_collatz_mod3_chiral_asymmetry' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FormalAtlas.Challenge.thm_collatz_intercept_not_div3' depends on axioms: [propext, Quot.sound]
-'FormalAtlas.Challenge.thm_collatz_cycle_no_div3' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FormalAtlas.Challenge.thm_collatz_positive_cycle_four_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FormalAtlas.Challenge.thm_collatz_cycle_product_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FormalAtlas.Challenge.thm_collatz_cycle_ratio_sandwich' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FormalAtlas.Challenge.thm_collatz_descent_verified_le_2pow18' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FormalAtlas.Challenge.thm_collatz_nontrivial_cycle_elements_gt_2pow18' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FormalAtlas.Challenge.thm_collatz_nontrivial_cycle_odd_steps_ge_971' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FormalAtlas.Challenge.thm_collatz_nontrivial_cycle_elements_gt_of_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FormalAtlas.Challenge.thm_collatz_cycle_sandwich_of_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FormalAtlas.Challenge.thm_collatz_base3_halving_carry_law' depends on axioms: [propext, Quot.sound]
-'FormalAtlas.Challenge.thm_collatz_base3_telescoping_law' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FormalAtlas.Challenge.thm_collatz_cycle_base3_conservation' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FormalAtlas.Challenge.thm_collatz_minus_cycle_base3_conservation' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FormalAtlas.Challenge.thm_collatz_steiner_one_circuit_lock' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FormalAtlas.Challenge.thm_collatz_tshift_negation_conjugacy' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FormalAtlas.Challenge.thm_collatz_tshift_scaling_homomorphism' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FormalAtlas.Challenge.thm_collatz_modular_mirror_barrier' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FormalAtlas.Challenge.thm_collatz_quotient_walk_mirror_barrier' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FormalAtlas.Challenge.thm_collatz_bernoulli_nat_bounds' depends on axioms: [propext, Quot.sound]
-'FormalAtlas.Challenge.thm_collatz_unimodular_convergent_elimination' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FormalAtlas.Challenge.thm_collatz_bracket_convergent_tower_k24' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FormalAtlas.Challenge.thm_collatz_eliahou_1993_conditional_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FormalAtlas.Challenge.thm_collatz_barina_2pow71_cycle_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FormalAtlas.Challenge.thm_collatz_barina_2pow71_sandwich_sharpness_barrier' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FormalAtlas.Challenge.thm_collatz_future_2pow72_phase_transition' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FormalAtlas.Challenge.thm_collatz_unconditional_one_circuit_ge_890B' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FormalAtlas.Challenge.thm_collatz_two_circuit_diophantine_equation' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FormalAtlas.Challenge.thm_collatz_two_circuit_symmetric_collapse' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FormalAtlas.Challenge.thm_collatz_syracuse_preserves_odd_pos' depends on axioms: [propext, Quot.sound]
-'FormalAtlas.Challenge.thm_collatz_syracuse_exact_shortcut_conjugacy' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FormalAtlas.Challenge.thm_collatz_syracuse_k_step_cocycle_law' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FormalAtlas.Challenge.thm_collatz_tshift_div3_collapse_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FormalAtlas.Challenge.thm_collatz_qmul_universal_q_adic_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FormalAtlas.Challenge.thm_collatz_generalized_chiral_countermodel_atlas' depends on axioms: [propext, Classical.choice, Quot.sound]
 'FormalAtlas.Challenge.thm_erdos_straus_mordell_840' depends on axioms: [propext, Quot.sound]
 'FormalAtlas.Challenge.thm_erdos_straus_multiplicative_closure' depends on axioms: [propext]
 'FormalAtlas.Challenge.thm_erdos_straus_mordell_exceptions_small' depends on axioms: [propext, Quot.sound]
@@ -414,9 +348,6 @@ An independent statement audit on 2026-11-26 ([audit log](https://github.com/0th
 'FormalAtlas.Challenge.thm_ramsey_R33_lower' depends on axioms: [propext, Quot.sound]
 'FormalAtlas.Challenge.thm_ramsey_R34_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
 'FormalAtlas.Challenge.thm_ramsey_R34_lower' depends on axioms: [propext, Quot.sound]
-'FormalAtlas.NonVacuity.witness_descent_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FormalAtlas.NonVacuity.witness_positivity_localization' does not depend on any axioms
-'FormalAtlas.NonVacuity.witness_subcritical_positive_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
 'FormalAtlas.NonVacuity.witness_erdos_straus_hypotheses' does not depend on any axioms
 'FormalAtlas.NonVacuity.witness_lonely_runner_concrete' does not depend on any axioms
 'FormalAtlas.NonVacuity.witness_brocard_non_solution' does not depend on any axioms
@@ -427,29 +358,8 @@ An independent statement audit on 2026-11-26 ([audit log](https://github.com/0th
 'FormalAtlas.NonVacuity.witness_lonely_runner_n3_div4' does not depend on any axioms
 'FormalAtlas.NonVacuity.witness_euclid_perfect_28' depends on axioms: [propext, Classical.choice, Quot.sound]
 'FormalAtlas.NonVacuity.witness_mersenne_divisor_23_of_M11' depends on axioms: [propext, Quot.sound]
-'FormalAtlas.NonVacuity.witness_collatz_two_odd_trivial_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FormalAtlas.NonVacuity.witness_odd_unit_lock_fine_wilf' does not depend on any axioms
-'FormalAtlas.NonVacuity.witness_catalytic_cylinder' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FormalAtlas.NonVacuity.witness_collatz_three_odd_trivial_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FormalAtlas.NonVacuity.witness_collatz_intercept_bound_sharp' does not depend on any axioms
-'FormalAtlas.NonVacuity.witness_collatz_mod3_chiral_asymmetry' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FormalAtlas.NonVacuity.witness_collatz_four_odd_trivial_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FormalAtlas.NonVacuity.witness_collatz_product_identity_trivial' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FormalAtlas.NonVacuity.witness_collatz_verified_hypothesis_B8' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FormalAtlas.NonVacuity.witness_collatz_5x1_short_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FormalAtlas.NonVacuity.witness_collatz_base3_chiral_conservation_break' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FormalAtlas.NonVacuity.witness_collatz_steiner_one_circuit_trivial' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FormalAtlas.NonVacuity.witness_collatz_modular_mirror_m6' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FormalAtlas.NonVacuity.witness_collatz_bracket_k3' does not depend on any axioms
-'FormalAtlas.NonVacuity.witness_collatz_two_circuit_trivial_doubled' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FormalAtlas.NonVacuity.witness_collatz_syracuse_cocycle_7' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FormalAtlas.NonVacuity.witness_collatz_tshift_div3_collapse_c3' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FormalAtlas.NonVacuity.witness_collatz_qmul_5x1_13_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
 'FormalAtlas.Adversarial.adv_erdos_straus_zero_denom_blocked' depends on axioms: [propext, Quot.sound]
 'FormalAtlas.Adversarial.adv_erdos_straus_wrong_witness_refuted' does not depend on any axioms
-'FormalAtlas.Adversarial.adv_collatz_no_universal_descent_d1' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FormalAtlas.Adversarial.adv_collatz_positivity_required_for_no_nontrivial_cycles' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FormalAtlas.Adversarial.adv_collatz_positivity_converse_false' does not depend on any axioms
 'FormalAtlas.Adversarial.adv_lonely_runner_strict_threshold_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
 'FormalAtlas.Adversarial.adv_lonely_runner_bad_time_refuted' does not depend on any axioms
 'FormalAtlas.Adversarial.adv_brocard_false_candidates_refuted' does not depend on any axioms
@@ -460,27 +370,7 @@ An independent statement audit on 2026-11-26 ([audit log](https://github.com/0th
 'FormalAtlas.Adversarial.adv_ramsey_R33_not_le_5' depends on axioms: [propext, Quot.sound]
 'FormalAtlas.Adversarial.adv_goldbach_requires_even' depends on axioms: [propext, Quot.sound]
 'FormalAtlas.Adversarial.adv_ramsey_R34_not_le_8' depends on axioms: [propext, Quot.sound]
-'FormalAtlas.Adversarial.adv_collatz_no_d1_positive_fixed_point' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FormalAtlas.Adversarial.adv_collatz_no_nontrivial_low_odd_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
 'FormalAtlas.Adversarial.adv_even_non_mersenne_not_perfect' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FormalAtlas.Adversarial.adv_collatz_no_odd_period_le_7' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FormalAtlas.Adversarial.adv_collatz_distinct_spines_bounded_v2' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FormalAtlas.Adversarial.adv_collatz_no_nontrivial_three_odd_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FormalAtlas.Adversarial.adv_collatz_intercept_bound_strict_false' does not depend on any axioms
-'FormalAtlas.Adversarial.adv_collatz_no_mult3_nonzero_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FormalAtlas.Adversarial.adv_collatz_no_nontrivial_four_odd_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FormalAtlas.Adversarial.adv_collatz_cycle_bound_needs_nontrivial' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FormalAtlas.Adversarial.adv_collatz_odd_step_bound_needs_positivity' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FormalAtlas.Adversarial.adv_collatz_odd_step_bound_fails_3nminus1' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FormalAtlas.Adversarial.adv_collatz_base3_3o_law_fails_for_3n_minus_1' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FormalAtlas.Adversarial.adv_collatz_steiner_no_one_circuit_o_ge_2_at_1' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FormalAtlas.Adversarial.adv_collatz_modular_mirror_fails_without_negation' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FormalAtlas.Adversarial.adv_collatz_tshift_scaling_fails_even_k' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FormalAtlas.Adversarial.adv_collatz_barina_2pow71_sandwich_cannot_beat_72B' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FormalAtlas.Adversarial.adv_collatz_two_circuit_asymmetric_no_half_match' does not depend on any axioms
-'FormalAtlas.Adversarial.adv_collatz_div3_exclusion_fails_when_3_div_c' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FormalAtlas.Adversarial.adv_collatz_5x1_no_unique_positive_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FormalAtlas.Adversarial.adv_collatz_3x5_no_unique_positive_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
 ```
 <!-- AXIOMS:END -->
 
@@ -498,7 +388,7 @@ See [`PHILOSOPHY.md`](PHILOSOPHY.md), [`docs/methodology/SOURCING.md`](docs/meth
 
 ## Maintenance Status
 
-**Status: active** (`v0.12.0`, updated `2026-12-07`). Planned milestones live in [`ROADMAP.md`](ROADMAP.md), operational tasks in [`docs/kanban/KANBAN.md`](docs/kanban/KANBAN.md), errata in [`ERRATA.md`](ERRATA.md), hardening index in [`HARDENING_INDEX.md`](HARDENING_INDEX.md), performance budgets & native benchmarks in [`docs/benchmarks.md`](docs/benchmarks.md), literature & export-control audit in [`docs/LITERATURE_AND_EXPORT_CONTROL.md`](docs/LITERATURE_AND_EXPORT_CONTROL.md), and verification history in [`docs/run-log.md`](docs/run-log.md) and [`CHANGELOG.md`](CHANGELOG.md).
+**Status: active** (`v0.12.0`, updated `2026-12-07`). Planned milestones live in [`ROADMAP.md`](ROADMAP.md), operational tasks in [`docs/kanban/KANBAN.md`](docs/kanban/KANBAN.md), errata in [`ERRATA.md`](ERRATA.md), hardening index in [`HARDENING_INDEX.md`](HARDENING_INDEX.md), performance budgets & native benchmarks in [`docs/benchmarks.md`](https://github.com/0thernes/collatz-conjecture/blob/main/docs/benchmarks.md), literature & export-control audit in [`docs/LITERATURE_AND_EXPORT_CONTROL.md`](docs/LITERATURE_AND_EXPORT_CONTROL.md), and verification history in [`docs/run-log.md`](docs/run-log.md) and [`CHANGELOG.md`](CHANGELOG.md).
 
 ## Author & Accreditation
 

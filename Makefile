@@ -54,7 +54,6 @@ formal:  ## Build and multi-kernel verify the Lean 4.35.0 formal core + live neg
 
 lint:  ## Run report-only linter and strict type check across all core Python files
 	ruff check scripts rag tests examples || true
-	ruff check --select E9,F63,F7,F82,B023 problems/collatz-conjecture/experiments || true
 	mypy --explicit-package-bases scripts rag examples || true
 
 mutate:  ## Run targeted mutation test suite (100% kill required)
@@ -64,7 +63,7 @@ audit:  ## Run Build Standard v1.2.0 repository audit
 	bash scripts/audit-repo.sh . || true
 
 test:  ## Run full test suite + targeted mutation checks
-	@if $(PY) -c "import pytest" 2>/dev/null; then $(PY) -m pytest -v tests/ && $(PY) tests/mutation_check.py; else $(PY) tests/test_atlas.py && $(PY) tests/test_collatz_instruments.py; fi
+	@if $(PY) -c "import pytest" 2>/dev/null; then $(PY) -m pytest -v tests/ && $(PY) tests/mutation_check.py; else $(PY) tests/test_atlas.py; fi
 
 all: build corpus index register site check test  ## Full local build + checks + tests
 

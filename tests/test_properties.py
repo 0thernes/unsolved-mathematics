@@ -20,19 +20,6 @@ import build_corpus  # noqa: E402
 import generate  # noqa: E402
 
 
-def _T(x: int) -> int:
-    return x // 2 if x % 2 == 0 else (3 * x + 1) // 2
-
-
-def _word_intercept(w: list[bool]) -> int:
-    if not w:
-        return 0
-    b, *ws = w
-    if not b:
-        return 2 * _word_intercept(ws)
-    return (3 ** sum(ws)) + 2 * _word_intercept(ws)
-
-
 @given(
     difficulty=st.integers(min_value=0, max_value=100),
     centrality=st.integers(min_value=0, max_value=100),
@@ -59,22 +46,6 @@ def test_property_css_bounded_finite_and_monotone(
         assert generate.composite_severity({**p, "centrality": centrality + 1}) >= score
     if tractability > 0:
         assert generate.composite_severity({**p, "tractability": tractability - 1}) >= score
-
-
-@given(
-    x=st.integers(min_value=-10_000, max_value=100_000),
-    d=st.integers(min_value=0, max_value=14),
-)
-@settings(max_examples=150, deadline=None)
-def test_property_collatz_exact_affine_identity(x: int, d: int):
-    """Exact integer affine identity 2^d * T^d(x) = 3^k * x + c(w) holds for ALL integers x."""
-    cur = x
-    w: list[bool] = []
-    for _ in range(d):
-        w.append((cur % 2) != 0)
-        cur = _T(cur)
-    k = sum(w)
-    assert (2**d) * cur == (3**k) * x + _word_intercept(w)
 
 
 @given(

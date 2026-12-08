@@ -30,7 +30,8 @@ Coined Eponymous Methods & Theorems (Attribution Anchors):
   convergents of `log_2(3)` up to `k = 24` (`1.41e12`-bit exponents).
 - Odd-Unit-Lock Exact Periodic-Echo Valuation Isometry & Fine–Wilf Spine Ceiling
   (`thm_collatz_odd_unit_lock_valuation_isometry`, `thm_collatz_fine_wilf_spine_ceiling`).
-- Operation Ouroboros, Operation Chimera, and Operation Hydra Collatz Verification Suites.
+- Operation Ouroboros, Operation Chimera, and Operation Hydra Collatz Verification Suites
+  (moved with all Collatz working code to https://github.com/0thernes/collatz-conjecture on 2026-12-08).
 
 Epistemic Notice:
 No overarching open conjecture (including the Collatz Conjecture) is claimed

@@ -34,7 +34,7 @@
       "sameAs": "https://orcid.org/0009-0006-8168-9648"
     }
   ],
-  "description": "Audited, ranked dataset of 120 unsolved mathematical problems across 38 fields paired with 3,985 deterministic RAG text chunks (823,624 tokens), live arXiv/Crossref/DataCite citation and retraction audit logs (537 verified / 287 DOIs audited, 0 retracted, exact 1-to-1 bijection), a daily full metadata mirror of all 26 Left to Solve research programs (62,790 targets), an unranked annex of 5 Discovered Materials grand challenges (outside the CSS ranking; 30 separately verified citations), dual RFC 3161 + Bitcoin OpenTimestamps manifest proofs, a 6-kernel Lean 4.35.0 formal core (106 headline theorems / 173 audited declarations across 8 domains), a 5-language polyglot native Collatz suite (C17/BMI2 + x86-64 ASM + C++20 + Safe Rust + Zig u512; 1,000,000 ASan/UBSan fuzz cases), and a compiled AMS-LaTeX white paper.",
+  "description": "Audited, ranked dataset of 120 unsolved mathematical problems across 38 fields paired with 3,984 deterministic RAG text chunks (817,526 tokens), live arXiv/Crossref/DataCite citation and retraction audit logs (537 verified / 287 DOIs audited, 0 retracted, exact 1-to-1 bijection), a daily full metadata mirror of all 26 Left to Solve research programs (62,790 targets), an unranked annex of 5 Discovered Materials grand challenges (outside the CSS ranking; 30 separately verified citations), dual RFC 3161 + Bitcoin OpenTimestamps manifest proofs, a 6-kernel Lean 4.35.0 formal core (38 headline theorems / 61 audited declarations across 7 domains; Collatz Lean modules and native suite moved to https://github.com/0thernes/collatz-conjecture on 2026-12-08), and a compiled AMS-LaTeX white paper.",
   "distribution": [
     {
       "@type": "cr:FileObject",
@@ -50,7 +50,7 @@
       "name": "rag/corpus.jsonl",
       "contentUrl": "rag/corpus.jsonl",
       "encodingFormat": "application/x-ndjson",
-      "description": "3,985 globally uniquely indexed text chunks (823,624 tokens) across all 120 seven-section mathematical dossiers."
+      "description": "3,984 globally uniquely indexed text chunks (817,526 tokens) across all 120 seven-section mathematical dossiers."
     },
     {
       "@type": "cr:FileObject",
@@ -97,7 +97,7 @@
       "@type": "cr:RecordSet",
       "@id": "rag_chunks",
       "name": "rag_chunks",
-      "description": "3,985 deterministic RAG text chunks with unique IDs and token counts.",
+      "description": "3,984 deterministic RAG text chunks with unique IDs and token counts.",
       "field": [
         { "@type": "cr:Field", "@id": "rag_chunks/id", "name": "id", "dataType": "sc:Text", "source": { "fileObject": { "@id": "rag-corpus-jsonl" }, "extract": { "column": "id" } } },
         { "@type": "cr:Field", "@id": "rag_chunks/slug", "name": "slug", "dataType": "sc:Text", "source": { "fileObject": { "@id": "rag-corpus-jsonl" }, "extract": { "column": "slug" } } },

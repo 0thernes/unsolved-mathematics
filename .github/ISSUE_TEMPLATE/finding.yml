@@ -25,7 +25,7 @@ body:
     id: component
     attributes:
       label: Affected file(s) or module(s)
-      placeholder: "lean/FormalAtlas/Collatz.lean or scripts/validate.py"
+      placeholder: "lean/FormalAtlas/ErdosStraus.lean or scripts/validate.py"
     validations:
       required: true
   - type: textarea

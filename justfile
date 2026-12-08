@@ -52,7 +52,6 @@ formal-nosandbox:
 
 lint:
     ruff check scripts rag tests examples || true
-    ruff check --select E9,F63,F7,F82,B023 problems/collatz-conjecture/experiments || true
     mypy --explicit-package-bases scripts rag examples || true
 
 mutate:

@@ -1,6 +1,6 @@
 # Palomar Registry & Verification Disclosure Metadata
 # Schema reference: https://github.com/PalomarRegistry/PalomarPolicy/blob/main/CONTRIBUTING.md
-title: "FormalAtlas: Eight-Domain Multi-Kernel Lean 4.35.0 Structural Core for The Unsolved Mathematics Atlas"
+title: "FormalAtlas: Seven-Domain Multi-Kernel Lean 4.35.0 Structural Core for The Unsolved Mathematics Atlas"
 version: "0.12.0"
 date: "2026-12-07"
 authors:
@@ -19,11 +19,11 @@ comparator_config: "comparator.json"
 non_vacuity_file: "NonVacuity.lean"
 adversarial_file: "Adversarial.lean"
 axiom_audit_file: "VerifyAxioms.lean"
-domain_count: 8
-theorem_count: 106
-witness_count: 31
-adversarial_refutation_count: 36
-audited_declaration_count: 173
+domain_count: 7
+theorem_count: 38
+witness_count: 10
+adversarial_refutation_count: 13
+audited_declaration_count: 61
 permitted_axioms:
   - "propext"
   - "Classical.choice"
@@ -42,21 +42,13 @@ automation:
     - "con-ron (verified Rust)"
 review_status: "Not peer-reviewed; mechanically checked by Lean 4.35.0 multi-kernel stack, lake comparator, and live negative kernel rejection"
 scope_and_limitations: >
-  Formalizes 106 structural theorems, classical foundations, modular reductions,
-  a formal Modular-Mirror Isomorphism No-Go Barrier over all finite quotients Z/MZ,
-  a 160-bit Dyadic Rational-Bracket telescoping convergent certificator through k=24,
-  conditional Eliahou (B=2^40), Barina (B=2^71, 186.26B steps) and predictive (B=2^72,
-  355.50B steps) cycle lower bounds, an exact sharpness disproof at B=2^71, an
-  unconditional 2.302-trillion-step 1-circuit exclusion, Simons–de Weger 2-circuit
-  Diophantine laws, Syracuse valuation-cocycle conjugacy, and constructive disproofs
-  across generalized (3x+c)/(qx+1) families across eight open-problem domains (Collatz 68,
-  Erdős–Straus 5, Lonely Runner 8 incl. constructive n=3 for all positive triples,
-  Brocard 7 incl. n <= 20, Primes/Twin Primes 4, Goldbach 3 incl. 4 <= n <= 100,
-  Odd Perfect/Mersenne Primes 7 incl. Complete Euclid–Euler Theorem and Euler's 1750
-  Mersenne prime divisor congruence 2p | q - 1, and Ramsey Theory 4 proving exact
-  R(3,3)=6 and R(3,4)=9), paired with 31 concrete non-vacuity witnesses and 36 explicit
-  adversarial false-variant refutations (173 audited declarations). Challenge.lean holds the
-  106 sorry-stated comparator specifications; the proof modules contain zero sorry.
-  Explicitly does NOT prove the overarching Collatz Conjecture or any open conjecture;
-  conditional cycle bounds take finite convergence verification up to B as an explicit
-  hypothesis, never an axiom.
+  Formalizes 38 structural theorems across seven open-problem domains (Erdős–Straus 5,
+  Lonely Runner 8 incl. constructive n=3 for all positive triples, Brocard 7 incl. n <= 20,
+  Primes/Twin Primes 4, Goldbach 3 incl. 4 <= n <= 100, Odd Perfect/Mersenne Primes 7
+  incl. the complete Euclid–Euler theorem and Euler's 1750 Mersenne prime divisor
+  congruence 2p | q - 1, and Ramsey Theory 4 proving exact R(3,3)=6 and R(3,4)=9), paired
+  with 10 concrete non-vacuity witnesses and 13 explicit adversarial false-variant
+  refutations (61 audited declarations). Challenge.lean holds the 38 sorry-stated
+  comparator specifications; the proof modules contain zero sorry. The Collatz domain
+  (68 theorems, 21 witnesses, 23 refutations; atlas v0.9.0–v0.12.0) moved to
+  https://github.com/0thernes/collatz-conjecture on 2026-12-08. Explicitly does NOT prove any open conjecture.

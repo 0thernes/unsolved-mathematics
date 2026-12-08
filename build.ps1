@@ -70,7 +70,6 @@ switch ($Target) {
     'lint'     {
         Invoke-Step 'Report-only ruff & mypy' {
             ruff check "$root/scripts" "$root/rag" "$root/tests" "$root/examples"
-            ruff check --select E9,F63,F7,F82,B023 "$root/problems/collatz-conjecture/experiments"
             mypy --explicit-package-bases "$root/scripts" "$root/rag" "$root/examples"
         }
     }
