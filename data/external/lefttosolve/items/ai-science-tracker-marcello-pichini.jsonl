@@ -12,7 +12,7 @@
 {"fields": ["Combinatorics", "Geometry"], "id": "aist-isosceles-free-grid", "kind": "open", "prize": null, "solved": false, "title": "Largest isosceles-free subsets of the n×n grid"}
 {"fields": ["Combinatorics"], "id": "aist-latin-square-imbalance-1-mod-3", "kind": "open", "prize": null, "solved": false, "title": "Minimum imbalance of Latin squares of order n ≡ 1 (mod 3)"}
 {"fields": ["Combinatorics"], "id": "aist-loebl-komlos-sos-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Loebl–Komlós–Sós conjecture"}
-{"fields": ["Combinatorics", "Functional Analysis"], "id": "aist-optimal-komlos-constant", "kind": "open", "prize": null, "solved": false, "title": "Optimal constant in the Komlós vector-balancing theorem"}
+{"fields": ["Combinatorics", "Functional Analysis"], "id": "aist-optimal-komlos-constant", "kind": "known", "prize": null, "solved": true, "title": "Optimal constant in the Komlós vector-balancing theorem"}
 {"fields": ["Differential Geometry", "PDEs"], "id": "aist-ovals-problem-benguria-loss", "kind": "open", "prize": null, "solved": false, "title": "Ovals problem (Benguria–Loss conjecture)"}
 {"fields": ["Combinatorics", "Geometry"], "id": "aist-plane-six-colourings-second-distance", "kind": "open", "prize": null, "solved": false, "title": "Six-colourings of the plane with a second forbidden distance"}
 {"fields": ["Computational Complexity", "Linear Algebra"], "id": "aist-rank-3x3-matrix-multiplication", "kind": "open", "prize": null, "solved": false, "title": "Tensor rank of 3×3 matrix multiplication over ℂ"}

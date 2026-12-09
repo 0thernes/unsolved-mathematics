@@ -17,7 +17,7 @@
 {"fields": ["Geometry"], "id": "wpc-heesch-problem", "kind": "open", "prize": null, "solved": false, "title": "Heesch's problem"}
 {"fields": ["Real Functions"], "id": "wpc-hilbert-13-algebraic", "kind": "open", "prize": null, "solved": false, "title": "Hilbert's thirteenth problem (algebraic version)"}
 {"fields": ["Number Theory"], "id": "wpc-hilbert-twelfth-problem", "kind": "open", "prize": null, "solved": false, "title": "Hilbert's twelfth problem (Kronecker's Jugendtraum) for general number fields"}
-{"fields": ["Algebraic Geometry"], "id": "wpc-homological-mirror-symmetry", "kind": "unformalized", "prize": null, "solved": false, "title": "Kontsevich's homological mirror symmetry conjecture"}
+{"fields": ["Algebraic Geometry"], "id": "wpc-homological-mirror-symmetry", "kind": "open", "prize": null, "solved": false, "title": "Kontsevich's homological mirror symmetry conjecture"}
 {"fields": ["Convex & Discrete Geometry"], "id": "wpc-illumination-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Illumination (Levi–Hadwiger–Gohberg–Markus) conjecture"}
 {"fields": ["Differential Geometry"], "id": "wpc-isometric-immersion-hyperbolic-plane-r4", "kind": "open", "prize": null, "solved": false, "title": "Isometric immersion of the hyperbolic plane into R⁴"}
 {"fields": ["General Algebra"], "id": "wpc-jacobi-bound-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Jacobi bound conjecture for differential systems"}

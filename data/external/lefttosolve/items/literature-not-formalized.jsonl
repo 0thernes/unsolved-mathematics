@@ -8,7 +8,7 @@
 {"fields": ["Differential Geometry"], "id": "isometric-immersion-hyperbolic-plane-r4", "kind": "open", "prize": null, "solved": false, "title": "Isometric immersion of the hyperbolic plane into R⁴"}
 {"fields": ["Geometry of Numbers", "Number Theory"], "id": "minkowski-product-linear-forms", "kind": "open", "prize": null, "solved": false, "title": "Minkowski's conjecture on products of inhomogeneous linear forms"}
 {"fields": ["Combinatorics"], "id": "orientable-five-cycle-double-cover", "kind": "open", "prize": null, "solved": false, "title": "Orientable 5-cycle double cover conjecture (Archdeacon, Jaeger)"}
-{"fields": ["Combinatorics", "Convex Geometry"], "id": "sierksma-tverberg-partitions-conjecture", "kind": "unformalized", "prize": null, "solved": false, "title": "Sierksma's conjecture on the number of Tverberg partitions (Dutch cheese problem)"}
+{"fields": ["Combinatorics", "Convex Geometry"], "id": "sierksma-tverberg-partitions-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Sierksma's conjecture on the number of Tverberg partitions (Dutch cheese problem)"}
 {"fields": ["Combinatorics"], "id": "smith-longest-cycles-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Smith's conjecture: two longest cycles in a k-connected graph share k vertices"}
 {"fields": ["Combinatorics"], "id": "vizing-independence-critical-graphs", "kind": "open", "prize": null, "solved": false, "title": "Vizing's independence number conjecture for edge-chromatic critical graphs"}
 {"fields": ["Algebraic Geometry", "Commutative Algebra"], "id": "zariski-cancellation-affine-three-space", "kind": "open", "prize": null, "solved": false, "title": "Zariski cancellation problem for affine 3-space over ℂ"}

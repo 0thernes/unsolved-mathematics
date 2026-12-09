@@ -121,7 +121,7 @@
 {"fields": ["Number Theory"], "id": "PartitionParity.ono_swaminathan.odd_bound", "kind": "known", "prize": null, "solved": false, "title": "Parities of partition numbers — odd bound"}
 {"fields": ["Number Theory"], "id": "PartitionParity.ono_swaminathan.quadratic", "kind": "known", "prize": null, "solved": false, "title": "Parities of partition numbers — quadratic"}
 {"fields": ["Number Theory"], "id": "PartitionParity.parkin_shanks", "kind": "open", "prize": null, "solved": false, "title": "Parities of partition numbers — parkin shanks"}
-{"fields": ["Number Theory"], "id": "PartitionParity.subbarao.even", "kind": "known", "prize": null, "solved": false, "title": "Parities of partition numbers — even"}
+{"fields": ["Number Theory"], "id": "PartitionParity.subbarao.even", "kind": "known", "prize": null, "solved": true, "title": "Parities of partition numbers — even"}
 {"fields": ["Number Theory"], "id": "PartitionParity.subbarao.odd", "kind": "known", "prize": null, "solved": false, "title": "Parities of partition numbers — odd"}
 {"fields": ["Number Theory"], "id": "PartitionParity.zheng.odd", "kind": "known", "prize": null, "solved": false, "title": "Parities of partition numbers — odd"}
 {"fields": ["Algebraic Geometry", "Field Theory", "Number Theory"], "id": "PfisterPythagorasNumber.pfister_problem", "kind": "open", "prize": null, "solved": false, "title": "Pfister's problem"}
@@ -152,7 +152,7 @@
 {"fields": ["Number Theory"], "id": "RiemannZetaMoments.moment_isEquiv-115", "kind": "open", "prize": null, "solved": false, "title": "Moments of the Riemann zeta function on the critical line — moment isEquiv₄"}
 {"fields": ["Number Theory"], "id": "RiemannZetaMoments.moment_isEquiv-122", "kind": "open", "prize": null, "solved": false, "title": "Moments of the Riemann zeta function on the critical line — moment isEquivₖ"}
 {"fields": ["Number Theory"], "id": "RiemannZetaMoments.moment_isEquiv-77", "kind": "known", "prize": null, "solved": true, "title": "Moments of the Riemann zeta function on the critical line — moment isEquiv₁"}
-{"fields": ["Number Theory"], "id": "RiemannZetaMoments.moment_isEquiv-83", "kind": "known", "prize": null, "solved": false, "title": "Moments of the Riemann zeta function on the critical line — moment isEquiv₂"}
+{"fields": ["Number Theory"], "id": "RiemannZetaMoments.moment_isEquiv-83", "kind": "known", "prize": null, "solved": true, "title": "Moments of the Riemann zeta function on the critical line — moment isEquiv₂"}
 {"fields": ["Combinatorics"], "id": "RingelConjecture.ringel_conjecture", "kind": "open", "prize": null, "solved": false, "title": "Ringel's Conjecture"}
 {"fields": ["Algebraic Geometry", "Number Theory"], "id": "SerreUniformity.serre_uniformity", "kind": "open", "prize": null, "solved": false, "title": "Serre's uniformity question over ℚ"}
 {"fields": ["Algebraic Geometry", "Number Theory"], "id": "SerreUniformity.serre_uniformity.variants.bound_37", "kind": "open", "prize": null, "solved": false, "title": "Serre's uniformity conjecture over ℚ, explicit form"}

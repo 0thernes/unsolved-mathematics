@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/AI%20Science%20Tracker%20%28Marcello%20Pichini%29) · Open problems stated in research papers and books.
 
-Targets 23 · open 17 · solved by kind (site claim): `known: 1` · kinds open/known/warmup/unformalized/other = 22/1/0/0/0 · snapshot `7fda05bb913c045a` (`2026-12-08T07:44:41Z`).
+Targets 23 · open 17 · solved by kind (site claim): `known: 2` · kinds open/known/warmup/unformalized/other = 21/2/0/0/0 · snapshot `ca2073603948ef63` (`2026-12-09T07:47:22Z`).
 
 Back to [all programs](../PROGRAMS.md).
 
@@ -34,7 +34,7 @@ Back to [all programs](../PROGRAMS.md).
 | 12 | [`aist-isosceles-free-grid`](https://lefttosolve.com/p/aist-isosceles-free-grid) | Largest isosceles-free subsets of the n×n grid | open | Combinatorics, Geometry |  |  |
 | 13 | [`aist-latin-square-imbalance-1-mod-3`](https://lefttosolve.com/p/aist-latin-square-imbalance-1-mod-3) | Minimum imbalance of Latin squares of order n ≡ 1 (mod 3) | open | Combinatorics |  |  |
 | 14 | [`aist-loebl-komlos-sos-conjecture`](https://lefttosolve.com/p/aist-loebl-komlos-sos-conjecture) | Loebl–Komlós–Sós conjecture | open | Combinatorics |  |  |
-| 15 | [`aist-optimal-komlos-constant`](https://lefttosolve.com/p/aist-optimal-komlos-constant) | Optimal constant in the Komlós vector-balancing theorem | open | Combinatorics, Functional Analysis |  |  |
+| 15 | [`aist-optimal-komlos-constant`](https://lefttosolve.com/p/aist-optimal-komlos-constant) | Optimal constant in the Komlós vector-balancing theorem | known | Combinatorics, Functional Analysis |  | yes |
 | 16 | [`aist-ovals-problem-benguria-loss`](https://lefttosolve.com/p/aist-ovals-problem-benguria-loss) | Ovals problem (Benguria–Loss conjecture) | open | Differential Geometry, PDEs |  |  |
 | 17 | [`aist-plane-six-colourings-second-distance`](https://lefttosolve.com/p/aist-plane-six-colourings-second-distance) | Six-colourings of the plane with a second forbidden distance | open | Combinatorics, Geometry |  |  |
 | 18 | [`aist-rank-3x3-matrix-multiplication`](https://lefttosolve.com/p/aist-rank-3x3-matrix-multiplication) | Tensor rank of 3×3 matrix multiplication over ℂ | open | Computational Complexity, Linear Algebra |  |  |

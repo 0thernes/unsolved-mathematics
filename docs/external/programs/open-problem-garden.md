@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Open%20Problem%20Garden) · Problems from the Open Problem Garden wiki (graph theory, combinatorics, number theory…), not yet stated in Lean.
 
-Targets 316 · open 212 · solved by kind (site claim): `open: 9, known: 73` · kinds open/known/warmup/unformalized/other = 229/83/0/4/0 · snapshot `7fda05bb913c045a` (`2026-12-08T07:44:41Z`).
+Targets 316 · open 211 · solved by kind (site claim): `open: 9, known: 74` · kinds open/known/warmup/unformalized/other = 228/84/0/4/0 · snapshot `ca2073603948ef63` (`2026-12-09T07:47:22Z`).
 
 Back to [all programs](../PROGRAMS.md).
 
@@ -244,7 +244,7 @@ Back to [all programs](../PROGRAMS.md).
 | 222 | [`opg-partitionning-a-tournament-into-k-strongly-connected-subtournaments`](https://lefttosolve.com/p/opg-partitionning-a-tournament-into-k-strongly-connected-subtournaments) | Partitionning a tournament into k-strongly connected subtournaments. | known | Combinatorics |  | yes |
 | 223 | [`opg-pebbling-a-cartesian-product`](https://lefttosolve.com/p/opg-pebbling-a-cartesian-product) | Pebbling a cartesian product | open | Combinatorics |  |  |
 | 224 | [`opg-pentagon-problem`](https://lefttosolve.com/p/opg-pentagon-problem) | Pentagon problem | open | Combinatorics |  |  |
-| 225 | [`opg-point-sets-with-no-empty-pentagon`](https://lefttosolve.com/p/opg-point-sets-with-no-empty-pentagon) | Point sets with no empty pentagon | open | Geometry |  |  |
+| 225 | [`opg-point-sets-with-no-empty-pentagon`](https://lefttosolve.com/p/opg-point-sets-with-no-empty-pentagon) | Point sets with no empty pentagon | known | Geometry |  | yes |
 | 226 | [`opg-ptas-for-feedback-arc-set-in-tournaments`](https://lefttosolve.com/p/opg-ptas-for-feedback-arc-set-in-tournaments) | PTAS for feedback arc set in tournaments | known | Combinatorics |  |  |
 | 227 | [`opg-quartic-rationally-derived-polynomials`](https://lefttosolve.com/p/opg-quartic-rationally-derived-polynomials) | Quartic rationally derived polynomials | open | Number Theory |  |  |
 | 228 | [`opg-rainbow-ap-4-in-an-almost-equinumerous-coloring`](https://lefttosolve.com/p/opg-rainbow-ap-4-in-an-almost-equinumerous-coloring) | Rainbow AP(4) in an almost equinumerous coloring | open | Combinatorics |  |  |

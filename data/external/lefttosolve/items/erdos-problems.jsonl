@@ -1693,7 +1693,7 @@
 {"fields": ["Combinatorics"], "id": "Erdos82.erdos_82", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 82"}
 {"fields": ["Combinatorics"], "id": "Erdos82.erdos_82.variants.F_upper_bound", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 82 — F upper bound"}
 {"fields": ["Number Theory"], "id": "Erdos820.erdos_820", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 820"}
-{"fields": ["Number Theory"], "id": "Erdos820.erdos_820.variants.erdos_lower", "kind": "known", "prize": null, "solved": false, "title": "Erdős Problem 820 — erdos lower"}
+{"fields": ["Number Theory"], "id": "Erdos820.erdos_820.variants.erdos_lower", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 820 — erdos lower"}
 {"fields": ["Number Theory"], "id": "Erdos820.erdos_820.variants.log_log_exponent", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 820 — log log exponent"}
 {"fields": ["Number Theory"], "id": "Erdos820.erdos_820.variants.two_pow_upper", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 820 — two pow upper"}
 {"fields": ["Number Theory"], "id": "Erdos821.erdos_821.variants.erdos", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 821 — erdos"}
@@ -1758,7 +1758,7 @@
 {"fields": ["Number Theory"], "id": "Erdos856.erdos_856.variants.tang_zhang_lower", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 856 — tang zhang lower"}
 {"fields": ["Number Theory"], "id": "Erdos856.erdos_856.variants.tang_zhang_three_lower", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 856 — tang zhang three lower"}
 {"fields": ["Number Theory"], "id": "Erdos856.erdos_856.variants.tang_zhang_three_upper", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 856 — tang zhang three upper"}
-{"fields": ["Combinatorics"], "id": "Erdos857.erdos_857", "kind": "known", "prize": null, "solved": false, "title": "Erdős Problem 857"}
+{"fields": ["Combinatorics"], "id": "Erdos857.erdos_857", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 857"}
 {"fields": ["Number Theory"], "id": "Erdos858.erdos_858.variants.infinite", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 858 — infinite"}
 {"fields": ["Number Theory"], "id": "Erdos858.erdos_858.variants.positive", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 858 — positive"}
 {"fields": ["Number Theory"], "id": "Erdos859.erdos_859", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 859"}

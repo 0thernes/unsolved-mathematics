@@ -222,7 +222,7 @@
 {"fields": ["Combinatorics"], "id": "opg-partitionning-a-tournament-into-k-strongly-connected-subtournaments", "kind": "known", "prize": null, "solved": true, "title": "Partitionning a tournament into k-strongly connected subtournaments."}
 {"fields": ["Combinatorics"], "id": "opg-pebbling-a-cartesian-product", "kind": "open", "prize": null, "solved": false, "title": "Pebbling a cartesian product"}
 {"fields": ["Combinatorics"], "id": "opg-pentagon-problem", "kind": "open", "prize": null, "solved": false, "title": "Pentagon problem"}
-{"fields": ["Geometry"], "id": "opg-point-sets-with-no-empty-pentagon", "kind": "open", "prize": null, "solved": false, "title": "Point sets with no empty pentagon"}
+{"fields": ["Geometry"], "id": "opg-point-sets-with-no-empty-pentagon", "kind": "known", "prize": null, "solved": true, "title": "Point sets with no empty pentagon"}
 {"fields": ["Combinatorics"], "id": "opg-ptas-for-feedback-arc-set-in-tournaments", "kind": "known", "prize": null, "solved": false, "title": "PTAS for feedback arc set in tournaments"}
 {"fields": ["Number Theory"], "id": "opg-quartic-rationally-derived-polynomials", "kind": "open", "prize": null, "solved": false, "title": "Quartic rationally derived polynomials"}
 {"fields": ["Combinatorics"], "id": "opg-rainbow-ap-4-in-an-almost-equinumerous-coloring", "kind": "open", "prize": null, "solved": false, "title": "Rainbow AP(4) in an almost equinumerous coloring"}

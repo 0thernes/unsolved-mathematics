@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Wikipedia%20list%20%28not%20formalized%29) · Wikipedia's list of unsolved problems and list of conjectures: everything not yet stated in Lean. Step one is a faithful statement.
 
-Targets 323 · open 283 · solved by kind (site claim): `known: 22` · kinds open/known/warmup/unformalized/other = 274/32/0/17/0 · snapshot `7fda05bb913c045a` (`2026-12-08T07:44:41Z`).
+Targets 323 · open 282 · solved by kind (site claim): `known: 22` · kinds open/known/warmup/unformalized/other = 275/32/0/16/0 · snapshot `ca2073603948ef63` (`2026-12-09T07:47:22Z`).
 
 Back to [all programs](../PROGRAMS.md).
 
@@ -82,7 +82,7 @@ Back to [all programs](../PROGRAMS.md).
 | 60 | [`wp-catalan-s-mersenne-conjecture`](https://lefttosolve.com/p/wp-catalan-s-mersenne-conjecture) | Catalan's Mersenne conjecture | open | Number Theory |  |  |
 | 61 | [`wp-categorical`](https://lefttosolve.com/p/wp-categorical) | Does categoricity of atomic models in every ℵₙ imply categoricity in every cardinal? | open | Logic & Foundations |  |  |
 | 62 | [`wp-cereceda-s-conjecture-on-the-diameter-of-the-space-of-colorings-of-degenerate-gr`](https://lefttosolve.com/p/wp-cereceda-s-conjecture-on-the-diameter-of-the-space-of-colorings-of-degenerate-gr) | Cereceda's conjecture on the diameter of the space of colorings of degenerate graphs | open | Combinatorics |  |  |
-| 63 | [`wp-characterize-all-algebraic-number-fields-that-have-some-power-basis`](https://lefttosolve.com/p/wp-characterize-all-algebraic-number-fields-that-have-some-power-basis) | Characterize all algebraic number fields that have some power basis. | unformalized | Number Theory |  |  |
+| 63 | [`wp-characterize-all-algebraic-number-fields-that-have-some-power-basis`](https://lefttosolve.com/p/wp-characterize-all-algebraic-number-fields-that-have-some-power-basis) | Characterize all algebraic number fields that have some power basis. | open | Number Theory |  |  |
 | 64 | [`wp-cherlin-zilber-conjecture`](https://lefttosolve.com/p/wp-cherlin-zilber-conjecture) | Cherlin–Zilber conjecture | open | Logic & Foundations |  |  |
 | 65 | [`wp-chern-s-conjecture-affine-geometry`](https://lefttosolve.com/p/wp-chern-s-conjecture-affine-geometry) | Chern's conjecture (affine geometry) | open | Differential Geometry |  |  |
 | 66 | [`wp-chvatal-s-toughness-conjecture`](https://lefttosolve.com/p/wp-chvatal-s-toughness-conjecture) | Chvátal's toughness conjecture | open | Combinatorics |  |  |

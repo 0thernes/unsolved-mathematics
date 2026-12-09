@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Wikipedia) · Problems from Wikipedia's list of unsolved problems in mathematics.
 
-Targets 614 · open 316 · solved by kind (site claim): `open: 2, known: 229, warmup: 5` · kinds open/known/warmup/unformalized/other = 321/288/5/0/0 · snapshot `7fda05bb913c045a` (`2026-12-08T07:44:41Z`).
+Targets 614 · open 316 · solved by kind (site claim): `open: 2, known: 230, warmup: 5` · kinds open/known/warmup/unformalized/other = 321/288/5/0/0 · snapshot `ca2073603948ef63` (`2026-12-09T07:47:22Z`).
 
 Back to [all programs](../PROGRAMS.md).
 
@@ -46,7 +46,7 @@ Back to [all programs](../PROGRAMS.md).
 | 24 | [`AlonSaksSeymourConjecture.alon_saks_seymour_conjecture`](https://lefttosolve.com/p/AlonSaksSeymourConjecture.alon_saks_seymour_conjecture) | The Alon–Saks–Seymour conjecture — disproved. | known | Combinatorics |  | yes |
 | 25 | [`AlonSaksSeymourConjecture.alon_saks_seymour_conjecture.variants.graham_pollak`](https://lefttosolve.com/p/AlonSaksSeymourConjecture.alon_saks_seymour_conjecture.variants.graham_pollak) | The Graham–Pollak theorem (1971). | known | Combinatorics |  | yes |
 | 26 | [`AlonSaksSeymourConjecture.alon_saks_seymour_conjecture.variants.huang_sudakov`](https://lefttosolve.com/p/AlonSaksSeymourConjecture.alon_saks_seymour_conjecture.variants.huang_sudakov) | Huang–Sudakov (2012): a polynomial separation. | known | Combinatorics |  | yes |
-| 27 | [`AlspachConjecture.alspach_conjecture`](https://lefttosolve.com/p/AlspachConjecture.alspach_conjecture) | Alspach's conjecture (1981), proved by Bryant, Horsley and Pettersson (2014). | known | Combinatorics |  |  |
+| 27 | [`AlspachConjecture.alspach_conjecture`](https://lefttosolve.com/p/AlspachConjecture.alspach_conjecture) | Alspach's conjecture (1981), proved by Bryant, Horsley and Pettersson (2014). | known | Combinatorics |  | yes |
 | 28 | [`AlspachConjecture.alspach_conjecture.variants.even`](https://lefttosolve.com/p/AlspachConjecture.alspach_conjecture.variants.even) | The even case (Bryant–Horsley–Pettersson 2014). | known | Combinatorics |  |  |
 | 29 | [`AlspachConjecture.alspach_conjecture.variants.long_cycles`](https://lefttosolve.com/p/AlspachConjecture.alspach_conjecture.variants.long_cycles) | Alspach's conjecture on cycle decompositions of complete graphs (1981; proved 2014) — long cycles | known | Combinatorics |  | yes |
 | 30 | [`AlspachConjecture.alspach_conjecture.variants.oberwolfach`](https://lefttosolve.com/p/AlspachConjecture.alspach_conjecture.variants.oberwolfach) | The Oberwolfach problem (Ringel 1967). | open | Combinatorics |  |  |

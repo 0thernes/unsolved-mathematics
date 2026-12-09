@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Erd%C5%91s%20Problems) · Paul Erdős's problems, many with cash prizes, as catalogued on erdosproblems.com by Thomas Bloom.
 
-Targets 2,068 · open 710 · solved by kind (site claim): `open: 11, known: 1250, warmup: 14` · kinds open/known/warmup/unformalized/other = 729/1325/14/0/0 · snapshot `7fda05bb913c045a` (`2026-12-08T07:44:41Z`).
+Targets 2,068 · open 709 · solved by kind (site claim): `open: 11, known: 1251, warmup: 14` · kinds open/known/warmup/unformalized/other = 730/1324/14/0/0 · snapshot `ca2073603948ef63` (`2026-12-09T07:47:22Z`).
 
 Back to [all programs](../PROGRAMS.md).
 
@@ -1715,7 +1715,7 @@ Back to [all programs](../PROGRAMS.md).
 | 1693 | [`Erdos82.erdos_82`](https://lefttosolve.com/p/Erdos82.erdos_82) | Erdős Problem 82 | open | Combinatorics |  |  |
 | 1694 | [`Erdos82.erdos_82.variants.F_upper_bound`](https://lefttosolve.com/p/Erdos82.erdos_82.variants.F_upper_bound) | Erdős Problem 82 — F upper bound | known | Combinatorics |  | yes |
 | 1695 | [`Erdos820.erdos_820`](https://lefttosolve.com/p/Erdos820.erdos_820) | Erdős Problem 820 | open | Number Theory |  |  |
-| 1696 | [`Erdos820.erdos_820.variants.erdos_lower`](https://lefttosolve.com/p/Erdos820.erdos_820.variants.erdos_lower) | Erdős Problem 820 — erdos lower | known | Number Theory |  |  |
+| 1696 | [`Erdos820.erdos_820.variants.erdos_lower`](https://lefttosolve.com/p/Erdos820.erdos_820.variants.erdos_lower) | Erdős Problem 820 — erdos lower | known | Number Theory |  | yes |
 | 1697 | [`Erdos820.erdos_820.variants.log_log_exponent`](https://lefttosolve.com/p/Erdos820.erdos_820.variants.log_log_exponent) | Erdős Problem 820 — log log exponent | open | Number Theory |  |  |
 | 1698 | [`Erdos820.erdos_820.variants.two_pow_upper`](https://lefttosolve.com/p/Erdos820.erdos_820.variants.two_pow_upper) | Erdős Problem 820 — two pow upper | known | Number Theory |  | yes |
 | 1699 | [`Erdos821.erdos_821.variants.erdos`](https://lefttosolve.com/p/Erdos821.erdos_821.variants.erdos) | Erdős Problem 821 — erdos | known | Number Theory |  | yes |
@@ -1780,7 +1780,7 @@ Back to [all programs](../PROGRAMS.md).
 | 1758 | [`Erdos856.erdos_856.variants.tang_zhang_lower`](https://lefttosolve.com/p/Erdos856.erdos_856.variants.tang_zhang_lower) | Erdős Problem 856 — tang zhang lower | known | Number Theory |  | yes |
 | 1759 | [`Erdos856.erdos_856.variants.tang_zhang_three_lower`](https://lefttosolve.com/p/Erdos856.erdos_856.variants.tang_zhang_three_lower) | Erdős Problem 856 — tang zhang three lower | known | Number Theory |  | yes |
 | 1760 | [`Erdos856.erdos_856.variants.tang_zhang_three_upper`](https://lefttosolve.com/p/Erdos856.erdos_856.variants.tang_zhang_three_upper) | Erdős Problem 856 — tang zhang three upper | known | Number Theory |  | yes |
-| 1761 | [`Erdos857.erdos_857`](https://lefttosolve.com/p/Erdos857.erdos_857) | Erdős Problem 857 | known | Combinatorics |  |  |
+| 1761 | [`Erdos857.erdos_857`](https://lefttosolve.com/p/Erdos857.erdos_857) | Erdős Problem 857 | open | Combinatorics |  |  |
 | 1762 | [`Erdos858.erdos_858.variants.infinite`](https://lefttosolve.com/p/Erdos858.erdos_858.variants.infinite) | Erdős Problem 858 — infinite | known | Number Theory |  | yes |
 | 1763 | [`Erdos858.erdos_858.variants.positive`](https://lefttosolve.com/p/Erdos858.erdos_858.variants.positive) | Erdős Problem 858 — positive | known | Number Theory |  | yes |
 | 1764 | [`Erdos859.erdos_859`](https://lefttosolve.com/p/Erdos859.erdos_859) | Erdős Problem 859 | open | Number Theory |  |  |

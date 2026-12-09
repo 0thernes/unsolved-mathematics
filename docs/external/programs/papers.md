@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Papers) · Open problems stated in research papers and books.
 
-Targets 180 · open 71 · solved by kind (site claim): `open: 2, known: 74, warmup: 5` · kinds open/known/warmup/unformalized/other = 75/100/5/0/0 · snapshot `7fda05bb913c045a` (`2026-12-08T07:44:41Z`).
+Targets 180 · open 71 · solved by kind (site claim): `open: 2, known: 76, warmup: 5` · kinds open/known/warmup/unformalized/other = 75/100/5/0/0 · snapshot `ca2073603948ef63` (`2026-12-09T07:47:22Z`).
 
 Back to [all programs](../PROGRAMS.md).
 
@@ -143,7 +143,7 @@ Back to [all programs](../PROGRAMS.md).
 | 121 | [`PartitionParity.ono_swaminathan.odd_bound`](https://lefttosolve.com/p/PartitionParity.ono_swaminathan.odd_bound) | Parities of partition numbers — odd bound | known | Number Theory |  |  |
 | 122 | [`PartitionParity.ono_swaminathan.quadratic`](https://lefttosolve.com/p/PartitionParity.ono_swaminathan.quadratic) | Parities of partition numbers — quadratic | known | Number Theory |  |  |
 | 123 | [`PartitionParity.parkin_shanks`](https://lefttosolve.com/p/PartitionParity.parkin_shanks) | Parities of partition numbers — parkin shanks | open | Number Theory |  |  |
-| 124 | [`PartitionParity.subbarao.even`](https://lefttosolve.com/p/PartitionParity.subbarao.even) | Parities of partition numbers — even | known | Number Theory |  |  |
+| 124 | [`PartitionParity.subbarao.even`](https://lefttosolve.com/p/PartitionParity.subbarao.even) | Parities of partition numbers — even | known | Number Theory |  | yes |
 | 125 | [`PartitionParity.subbarao.odd`](https://lefttosolve.com/p/PartitionParity.subbarao.odd) | Parities of partition numbers — odd | known | Number Theory |  |  |
 | 126 | [`PartitionParity.zheng.odd`](https://lefttosolve.com/p/PartitionParity.zheng.odd) | Parities of partition numbers — odd | known | Number Theory |  |  |
 | 127 | [`PfisterPythagorasNumber.pfister_problem`](https://lefttosolve.com/p/PfisterPythagorasNumber.pfister_problem) | Pfister's problem | open | Algebraic Geometry, Field Theory, Number Theory |  |  |
@@ -174,7 +174,7 @@ Back to [all programs](../PROGRAMS.md).
 | 152 | [`RiemannZetaMoments.moment_isEquiv-115`](https://lefttosolve.com/p/RiemannZetaMoments.moment_isEquiv-115) | Moments of the Riemann zeta function on the critical line — moment isEquiv₄ | open | Number Theory |  |  |
 | 153 | [`RiemannZetaMoments.moment_isEquiv-122`](https://lefttosolve.com/p/RiemannZetaMoments.moment_isEquiv-122) | Moments of the Riemann zeta function on the critical line — moment isEquivₖ | open | Number Theory |  |  |
 | 154 | [`RiemannZetaMoments.moment_isEquiv-77`](https://lefttosolve.com/p/RiemannZetaMoments.moment_isEquiv-77) | Moments of the Riemann zeta function on the critical line — moment isEquiv₁ | known | Number Theory |  | yes |
-| 155 | [`RiemannZetaMoments.moment_isEquiv-83`](https://lefttosolve.com/p/RiemannZetaMoments.moment_isEquiv-83) | Moments of the Riemann zeta function on the critical line — moment isEquiv₂ | known | Number Theory |  |  |
+| 155 | [`RiemannZetaMoments.moment_isEquiv-83`](https://lefttosolve.com/p/RiemannZetaMoments.moment_isEquiv-83) | Moments of the Riemann zeta function on the critical line — moment isEquiv₂ | known | Number Theory |  | yes |
 | 156 | [`RingelConjecture.ringel_conjecture`](https://lefttosolve.com/p/RingelConjecture.ringel_conjecture) | Ringel's Conjecture | open | Combinatorics |  |  |
 | 157 | [`SerreUniformity.serre_uniformity`](https://lefttosolve.com/p/SerreUniformity.serre_uniformity) | Serre's uniformity question over ℚ | open | Algebraic Geometry, Number Theory |  |  |
 | 158 | [`SerreUniformity.serre_uniformity.variants.bound_37`](https://lefttosolve.com/p/SerreUniformity.serre_uniformity.variants.bound_37) | Serre's uniformity conjecture over ℚ, explicit form | open | Algebraic Geometry, Number Theory |  |  |

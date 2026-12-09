@@ -24,7 +24,7 @@
 {"fields": ["Combinatorics"], "id": "AlonSaksSeymourConjecture.alon_saks_seymour_conjecture", "kind": "known", "prize": null, "solved": true, "title": "The Alon–Saks–Seymour conjecture — disproved."}
 {"fields": ["Combinatorics"], "id": "AlonSaksSeymourConjecture.alon_saks_seymour_conjecture.variants.graham_pollak", "kind": "known", "prize": null, "solved": true, "title": "The Graham–Pollak theorem (1971)."}
 {"fields": ["Combinatorics"], "id": "AlonSaksSeymourConjecture.alon_saks_seymour_conjecture.variants.huang_sudakov", "kind": "known", "prize": null, "solved": true, "title": "Huang–Sudakov (2012): a polynomial separation."}
-{"fields": ["Combinatorics"], "id": "AlspachConjecture.alspach_conjecture", "kind": "known", "prize": null, "solved": false, "title": "Alspach's conjecture (1981), proved by Bryant, Horsley and Pettersson (2014)."}
+{"fields": ["Combinatorics"], "id": "AlspachConjecture.alspach_conjecture", "kind": "known", "prize": null, "solved": true, "title": "Alspach's conjecture (1981), proved by Bryant, Horsley and Pettersson (2014)."}
 {"fields": ["Combinatorics"], "id": "AlspachConjecture.alspach_conjecture.variants.even", "kind": "known", "prize": null, "solved": false, "title": "The even case (Bryant–Horsley–Pettersson 2014)."}
 {"fields": ["Combinatorics"], "id": "AlspachConjecture.alspach_conjecture.variants.long_cycles", "kind": "known", "prize": null, "solved": true, "title": "Alspach's conjecture on cycle decompositions of complete graphs (1981; proved 2014) — long cycles"}
 {"fields": ["Combinatorics"], "id": "AlspachConjecture.alspach_conjecture.variants.oberwolfach", "kind": "open", "prize": null, "solved": false, "title": "The Oberwolfach problem (Ringel 1967)."}

@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Erd%C5%91s%20Problems%20%28not%20formalized%29) · Open Erdős problems that nobody has stated in Lean yet.
 
-Targets 116 · open 71 · solved by kind (site claim): `known: 39` · kinds open/known/warmup/unformalized/other = 74/39/0/3/0 · snapshot `7fda05bb913c045a` (`2026-12-08T07:44:41Z`).
+Targets 116 · open 69 · solved by kind (site claim): `known: 39` · kinds open/known/warmup/unformalized/other = 74/39/0/3/0 · snapshot `ca2073603948ef63` (`2026-12-09T07:47:22Z`).
 
 Back to [all programs](../PROGRAMS.md).
 

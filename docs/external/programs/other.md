@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Other) · Open problems stated in research papers and books.
 
-Targets 29 · open 13 · solved by kind (site claim): `open: 2, known: 12` · kinds open/known/warmup/unformalized/other = 15/14/0/0/0 · snapshot `7fda05bb913c045a` (`2026-12-08T07:44:41Z`).
+Targets 29 · open 13 · solved by kind (site claim): `open: 2, known: 12` · kinds open/known/warmup/unformalized/other = 15/14/0/0/0 · snapshot `ca2073603948ef63` (`2026-12-09T07:47:22Z`).
 
 Back to [all programs](../PROGRAMS.md).
 

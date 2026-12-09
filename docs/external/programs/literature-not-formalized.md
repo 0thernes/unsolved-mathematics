@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Literature%20%28not%20formalized%29) · Open problems stated in research papers and books.
 
-Targets 14 · open 13 · solved by kind (site claim): `0` · kinds open/known/warmup/unformalized/other = 12/0/0/2/0 · snapshot `7fda05bb913c045a` (`2026-12-08T07:44:41Z`).
+Targets 14 · open 13 · solved by kind (site claim): `0` · kinds open/known/warmup/unformalized/other = 13/0/0/1/0 · snapshot `ca2073603948ef63` (`2026-12-09T07:47:22Z`).
 
 Back to [all programs](../PROGRAMS.md).
 
@@ -30,7 +30,7 @@ Back to [all programs](../PROGRAMS.md).
 | 8 | [`isometric-immersion-hyperbolic-plane-r4`](https://lefttosolve.com/p/isometric-immersion-hyperbolic-plane-r4) | Isometric immersion of the hyperbolic plane into R⁴ | open | Differential Geometry |  |  |
 | 9 | [`minkowski-product-linear-forms`](https://lefttosolve.com/p/minkowski-product-linear-forms) | Minkowski's conjecture on products of inhomogeneous linear forms | open | Geometry of Numbers, Number Theory |  |  |
 | 10 | [`orientable-five-cycle-double-cover`](https://lefttosolve.com/p/orientable-five-cycle-double-cover) | Orientable 5-cycle double cover conjecture (Archdeacon, Jaeger) | open | Combinatorics |  |  |
-| 11 | [`sierksma-tverberg-partitions-conjecture`](https://lefttosolve.com/p/sierksma-tverberg-partitions-conjecture) | Sierksma's conjecture on the number of Tverberg partitions (Dutch cheese problem) | unformalized | Combinatorics, Convex Geometry |  |  |
+| 11 | [`sierksma-tverberg-partitions-conjecture`](https://lefttosolve.com/p/sierksma-tverberg-partitions-conjecture) | Sierksma's conjecture on the number of Tverberg partitions (Dutch cheese problem) | open | Combinatorics, Convex Geometry |  |  |
 | 12 | [`smith-longest-cycles-conjecture`](https://lefttosolve.com/p/smith-longest-cycles-conjecture) | Smith's conjecture: two longest cycles in a k-connected graph share k vertices | open | Combinatorics |  |  |
 | 13 | [`vizing-independence-critical-graphs`](https://lefttosolve.com/p/vizing-independence-critical-graphs) | Vizing's independence number conjecture for edge-chromatic critical graphs | open | Combinatorics |  |  |
 | 14 | [`zariski-cancellation-affine-three-space`](https://lefttosolve.com/p/zariski-cancellation-affine-three-space) | Zariski cancellation problem for affine 3-space over ℂ | open | Algebraic Geometry, Commutative Algebra |  |  |

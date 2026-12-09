@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Litt%27s%20Problems) · Open problems stated in research papers and books.
 
-Targets 3 · open 2 · solved by kind (site claim): `known: 1` · kinds open/known/warmup/unformalized/other = 2/1/0/0/0 · snapshot `7fda05bb913c045a` (`2026-12-08T07:44:41Z`).
+Targets 3 · open 2 · solved by kind (site claim): `known: 1` · kinds open/known/warmup/unformalized/other = 2/1/0/0/0 · snapshot `ca2073603948ef63` (`2026-12-09T07:47:22Z`).
 
 Back to [all programs](../PROGRAMS.md).
 

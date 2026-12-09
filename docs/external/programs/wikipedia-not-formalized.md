@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Wikipedia%20%28not%20formalized%29) · Open problems stated in research papers and books.
 
-Targets 60 · open 47 · solved by kind (site claim): `known: 7` · kinds open/known/warmup/unformalized/other = 44/9/0/7/0 · snapshot `7fda05bb913c045a` (`2026-12-08T07:44:41Z`).
+Targets 60 · open 46 · solved by kind (site claim): `known: 7` · kinds open/known/warmup/unformalized/other = 45/9/0/6/0 · snapshot `ca2073603948ef63` (`2026-12-09T07:47:22Z`).
 
 Back to [all programs](../PROGRAMS.md).
 
@@ -39,7 +39,7 @@ Back to [all programs](../PROGRAMS.md).
 | 17 | [`wpc-heesch-problem`](https://lefttosolve.com/p/wpc-heesch-problem) | Heesch's problem | open | Geometry |  |  |
 | 18 | [`wpc-hilbert-13-algebraic`](https://lefttosolve.com/p/wpc-hilbert-13-algebraic) | Hilbert's thirteenth problem (algebraic version) | open | Real Functions |  |  |
 | 19 | [`wpc-hilbert-twelfth-problem`](https://lefttosolve.com/p/wpc-hilbert-twelfth-problem) | Hilbert's twelfth problem (Kronecker's Jugendtraum) for general number fields | open | Number Theory |  |  |
-| 20 | [`wpc-homological-mirror-symmetry`](https://lefttosolve.com/p/wpc-homological-mirror-symmetry) | Kontsevich's homological mirror symmetry conjecture | unformalized | Algebraic Geometry |  |  |
+| 20 | [`wpc-homological-mirror-symmetry`](https://lefttosolve.com/p/wpc-homological-mirror-symmetry) | Kontsevich's homological mirror symmetry conjecture | open | Algebraic Geometry |  |  |
 | 21 | [`wpc-illumination-conjecture`](https://lefttosolve.com/p/wpc-illumination-conjecture) | Illumination (Levi–Hadwiger–Gohberg–Markus) conjecture | open | Convex & Discrete Geometry |  |  |
 | 22 | [`wpc-isometric-immersion-hyperbolic-plane-r4`](https://lefttosolve.com/p/wpc-isometric-immersion-hyperbolic-plane-r4) | Isometric immersion of the hyperbolic plane into R⁴ | open | Differential Geometry |  |  |
 | 23 | [`wpc-jacobi-bound-conjecture`](https://lefttosolve.com/p/wpc-jacobi-bound-conjecture) | Jacobi bound conjecture for differential systems | open | General Algebra |  |  |
