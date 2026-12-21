@@ -151,7 +151,7 @@
 {"fields": ["Algebraic Geometry", "Number Theory"], "id": "EllipticCurveRank.RatEllipticCurve.avg_rank_lt_0885", "kind": "known", "prize": null, "solved": false, "title": "Some conjectures about ranks of elliptic curves over ℚ — avg rank lt 0885"}
 {"fields": ["Algebraic Geometry", "Number Theory"], "id": "EllipticCurveRank.RatEllipticCurve.card_heightLE_div_pow_five_div_six_tensto", "kind": "known", "prize": null, "solved": true, "title": "Some conjectures about ranks of elliptic curves over ℚ — card heightLE div pow five div six tensto"}
 {"fields": ["Algebraic Geometry", "Number Theory"], "id": "EllipticCurveRank.RatEllipticCurve.exists_rank_ge_thirtyone", "kind": "known", "prize": null, "solved": true, "title": "Some conjectures about ranks of elliptic curves over ℚ — exists rank ge thirtyone"}
-{"fields": ["Algebraic Geometry", "Number Theory"], "id": "EllipticCurveRank.RatEllipticCurve.exists_rank_ge_thirtytwo", "kind": "open", "prize": null, "solved": false, "title": "Some conjectures about ranks of elliptic curves over ℚ — exists rank ge thirtytwo"}
+{"fields": ["Algebraic Geometry", "Number Theory"], "id": "EllipticCurveRank.RatEllipticCurve.exists_rank_ge_thirtytwo", "kind": "known", "prize": null, "solved": true, "title": "Some conjectures about ranks of elliptic curves over ℚ — exists rank ge thirtytwo"}
 {"fields": ["Algebraic Geometry", "Number Theory"], "id": "EllipticCurveRank.RatEllipticCurve.finite_twentyone_lt_finrank", "kind": "open", "prize": null, "solved": false, "title": "Some conjectures about ranks of elliptic curves over ℚ — finite twentyone lt finrank"}
 {"fields": ["Algebraic Geometry", "Number Theory"], "id": "EllipticCurveRank.RatEllipticCurve.goldfeld_conjecture", "kind": "open", "prize": null, "solved": false, "title": "Goldfeld's conjecture — goldfeld conjecture"}
 {"fields": ["Algebraic Geometry", "Number Theory"], "id": "EllipticCurveRank.RatEllipticCurve.goldfeld_conjecture.variants.squarefree", "kind": "open", "prize": null, "solved": false, "title": "Some conjectures about ranks of elliptic curves over ℚ — squarefree"}
@@ -246,13 +246,13 @@
 {"fields": ["Number Theory"], "id": "HyperperfectNumber.mccranie_odd_hyperperfect_conjecture", "kind": "open", "prize": null, "solved": false, "title": "Hyperperfect numbers — mccranie odd hyperperfect conjecture"}
 {"fields": ["Number Theory"], "id": "HyperperfectNumber.minoli_bear_hyperperfect_conjecture", "kind": "open", "prize": null, "solved": false, "title": "Hyperperfect numbers — minoli bear hyperperfect conjecture"}
 {"fields": ["Number Theory"], "id": "HyperperfectNumber.two_hyperperfect_characterization", "kind": "known", "prize": null, "solved": true, "title": "Hyperperfect numbers — two hyperperfect characterization"}
-{"fields": ["Number Theory"], "id": "Idoneal.idoneal_numbers_completeness", "kind": "known", "prize": null, "solved": false, "title": "Idoneal numbers completeness conjecture"}
+{"fields": ["Number Theory"], "id": "Idoneal.idoneal_numbers_completeness", "kind": "known", "prize": null, "solved": true, "title": "Idoneal numbers completeness conjecture"}
 {"fields": ["Geometry"], "id": "InscribedSquare.exists_inscribed_rectangle", "kind": "known", "prize": null, "solved": true, "title": "Inscribed square problem — exists inscribed rectangle"}
 {"fields": ["Geometry"], "id": "InscribedSquare.exists_inscribed_rectangle_of_smooth", "kind": "known", "prize": null, "solved": false, "title": "Inscribed square problem — exists inscribed rectangle of smooth"}
 {"fields": ["Geometry"], "id": "InscribedSquare.exists_inscribed_square_of_C2", "kind": "known", "prize": null, "solved": true, "title": "Inscribed square problem — exists inscribed square of C2"}
 {"fields": ["Geometry"], "id": "InscribedSquare.inscribed_rectangle_problem", "kind": "open", "prize": null, "solved": false, "title": "Inscribed rectangle problem"}
 {"fields": ["Geometry"], "id": "InscribedSquare.inscribed_square_problem", "kind": "open", "prize": null, "solved": false, "title": "Inscribed square problem"}
-{"fields": ["Operator Theory"], "id": "InvariantSubspaceProblem.Invariant_subspace_problem", "kind": "open", "prize": null, "solved": false, "title": "Invariant Subspace Problem"}
+{"fields": ["Operator Theory"], "id": "InvariantSubspaceProblem.Invariant_subspace_problem", "kind": "known", "prize": null, "solved": true, "title": "Invariant Subspace Problem"}
 {"fields": ["Field Theory"], "id": "InverseGalois.inverse_galois_problem", "kind": "open", "prize": null, "solved": false, "title": "Inverse Galois problem"}
 {"fields": ["Field Theory"], "id": "InverseGalois.inverse_galois_problem.variants.abelian", "kind": "known", "prize": null, "solved": true, "title": "Inverse Galois problem — abelian"}
 {"fields": ["Field Theory"], "id": "InverseGalois.inverse_galois_problem.variants.complex_function_field", "kind": "known", "prize": null, "solved": true, "title": "Inverse Galois problem — complex function field"}
@@ -483,7 +483,7 @@
 {"fields": ["Algebraic Geometry", "Commutative Algebra"], "id": "SerreMultiplicityConjectures.intersectionMultiplicity_eq_zero_of_lt", "kind": "known", "prize": null, "solved": false, "title": "Vanishing"}
 {"fields": ["Algebraic Geometry", "Commutative Algebra"], "id": "SerreMultiplicityConjectures.intersectionMultiplicity_nonneg", "kind": "known", "prize": null, "solved": false, "title": "Non-negativity"}
 {"fields": ["Algebraic Geometry", "Commutative Algebra"], "id": "SerreMultiplicityConjectures.intersectionMultiplicity_pos", "kind": "open", "prize": null, "solved": false, "title": "Positivity conjecture."}
-{"fields": ["Algebraic Geometry", "Commutative Algebra"], "id": "SerreMultiplicityConjectures.intersectionMultiplicity_pos_of_equalCharacteristic", "kind": "known", "prize": null, "solved": false, "title": "Serre's multiplicity conjectures — intersectionMultiplicity pos of equalCharacteristic"}
+{"fields": ["Algebraic Geometry", "Commutative Algebra"], "id": "SerreMultiplicityConjectures.intersectionMultiplicity_pos_of_equalCharacteristic", "kind": "known", "prize": null, "solved": true, "title": "Serre's multiplicity conjectures — intersectionMultiplicity pos of equalCharacteristic"}
 {"fields": ["Algebraic Geometry", "Commutative Algebra"], "id": "SerreMultiplicityConjectures.intersectionMultiplicity_pos_of_unramified", "kind": "known", "prize": null, "solved": true, "title": "Serre's multiplicity conjectures — intersectionMultiplicity pos of unramified"}
 {"fields": ["Algebraic Geometry", "Commutative Algebra"], "id": "SerreMultiplicityConjectures.intersectionMultiplicity_pos_quotient", "kind": "open", "prize": null, "solved": false, "title": "Positivity conjecture"}
 {"fields": ["Algebraic Geometry", "Commutative Algebra"], "id": "SerreMultiplicityConjectures.supportDim_add_supportDim_le_ringKrullDim", "kind": "known", "prize": null, "solved": true, "title": "Dimension inequality."}
@@ -523,7 +523,7 @@
 {"fields": ["Combinatorics"], "id": "SnakeInBox.snake_upper_bound", "kind": "known", "prize": null, "solved": true, "title": "Snake in the box — snake upper bound"}
 {"fields": ["Number Theory"], "id": "SolitaryNumber.infinite_club_exists", "kind": "open", "prize": null, "solved": false, "title": "Existence of an infinite club."}
 {"fields": ["Number Theory"], "id": "SolitaryNumber.is_ten_solitary", "kind": "open", "prize": null, "solved": false, "title": "Is 10 a solitary number?"}
-{"fields": ["Combinatorics"], "id": "SparseRuler.wichmann_conjecture", "kind": "open", "prize": null, "solved": false, "title": "Wichmann's conjecture on optimal rulers."}
+{"fields": ["Combinatorics"], "id": "SparseRuler.wichmann_conjecture", "kind": "known", "prize": null, "solved": true, "title": "Wichmann's conjecture on optimal rulers."}
 {"fields": ["Geometry"], "id": "SquarePacking.eleven_square_packing_in_square_bound", "kind": "known", "prize": null, "solved": true, "title": "Packing — eleven square packing in square bound"}
 {"fields": ["Geometry"], "id": "SquarePacking.fifteen_circle_packing_in_circle_bound", "kind": "known", "prize": null, "solved": true, "title": "Packing — fifteen circle packing in circle bound"}
 {"fields": ["Geometry"], "id": "SquarePacking.least_eleven_square_packing_in_square", "kind": "open", "prize": null, "solved": false, "title": "Packing — least eleven square packing in square"}
@@ -575,7 +575,7 @@
 {"fields": ["Number Theory", "Special Functions"], "id": "Transcendental.transcendental_catalanConstant", "kind": "open", "prize": null, "solved": false, "title": "Open questions on transcendence of numbers — transcendental catalanConstant"}
 {"fields": ["Number Theory", "Special Functions"], "id": "Transcendental.transcendental_eulerMascheroniConstant_or_gompertzConstant", "kind": "known", "prize": null, "solved": true, "title": "Open questions on transcendence of numbers — transcendental eulerMascheroniConstant or gompertzConstant"}
 {"fields": ["Special Functions"], "id": "Transcendental.transcendental_gamma_one_div", "kind": "open", "prize": null, "solved": false, "title": "Open questions on transcendence of numbers — transcendental gamma one div"}
-{"fields": ["Special Functions"], "id": "Transcendental.transcendental_gamma_one_div_four", "kind": "known", "prize": null, "solved": false, "title": "Open questions on transcendence of numbers — transcendental gamma one div four"}
+{"fields": ["Special Functions"], "id": "Transcendental.transcendental_gamma_one_div_four", "kind": "known", "prize": null, "solved": true, "title": "Open questions on transcendence of numbers — transcendental gamma one div four"}
 {"fields": ["Special Functions"], "id": "Transcendental.transcendental_gamma_one_div_six", "kind": "known", "prize": null, "solved": false, "title": "Open questions on transcendence of numbers — transcendental gamma one div six"}
 {"fields": ["Special Functions"], "id": "Transcendental.transcendental_gamma_one_div_three", "kind": "known", "prize": null, "solved": false, "title": "Open questions on transcendence of numbers — transcendental gamma one div three"}
 {"fields": ["Special Functions"], "id": "Transcendental.transcendental_gamma_one_div_two", "kind": "known", "prize": null, "solved": true, "title": "Open questions on transcendence of numbers — transcendental gamma one div two"}

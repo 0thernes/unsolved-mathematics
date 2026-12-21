@@ -86,7 +86,7 @@
 {"fields": ["Combinatorics"], "id": "LatinSquare.oddOrderLeq9LatinSquareTransversal", "kind": "known", "prize": null, "solved": false, "title": "Conjectures about Latin Squares — oddOrderLeq9LatinSquareTransversal"}
 {"fields": ["Combinatorics"], "id": "LatinTableau.SimpleGraph.LatinTableauConjecture", "kind": "open", "prize": null, "solved": false, "title": "Latin Tableau Conjecture"}
 {"fields": ["Combinatorics", "Probability"], "id": "LennonPittel.lennon_pittel_conjecture", "kind": "known", "prize": null, "solved": true, "title": "Lennon–Pittel conjecture on random stable matchings"}
-{"fields": ["Combinatorics"], "id": "ManickamMiklosSinghiConjecture.manickam_miklos_singhi_conjecture", "kind": "open", "prize": null, "solved": false, "title": "The Manickam–Miklós–Singhi conjecture (1988)."}
+{"fields": ["Combinatorics"], "id": "ManickamMiklosSinghiConjecture.manickam_miklos_singhi_conjecture", "kind": "known", "prize": null, "solved": true, "title": "The Manickam–Miklós–Singhi conjecture (1988)."}
 {"fields": ["Combinatorics"], "id": "ManickamMiklosSinghiConjecture.manickam_miklos_singhi_conjecture.variants.pokrovskiy", "kind": "known", "prize": null, "solved": true, "title": "The Manickam–Miklós–Singhi conjecture (1988) — pokrovskiy"}
 {"fields": ["Combinatorics"], "id": "ManickamMiklosSinghiConjecture.manickam_miklos_singhi_conjecture.variants.quadratic", "kind": "known", "prize": null, "solved": true, "title": "Chowdhury–Sarkis–Shahriari (2014): the conjecture holds for n ≥ 8k²."}
 {"fields": ["Algebraic Geometry", "Combinatorics", "Quantum Theory"], "id": "MonochromaticQuantumGraph.eqSystem10_no_solution_d3", "kind": "known", "prize": null, "solved": true, "title": "Monochromatic quantum graphs (inherited vertex colorings) — eqSystem10 no solution d3"}
@@ -109,7 +109,7 @@
 {"fields": ["Algebraic Geometry", "Combinatorics", "Quantum Theory"], "id": "MonochromaticQuantumGraph.eqSystem_no_solution_nnreal_even_ge6_ge3", "kind": "known", "prize": null, "solved": true, "title": "Monochromatic quantum graphs (inherited vertex colorings) — eqSystem no solution nnreal even ge6 ge3"}
 {"fields": ["PDEs"], "id": "NLSCritical.NLS_apriori", "kind": "known", "prize": null, "solved": false, "title": "Energy-critical NLS in three dimensions."}
 {"fields": ["Combinatorics"], "id": "OneTwoThreeConjecture.one_two_three_conjecture", "kind": "known", "prize": null, "solved": true, "title": "The 1-2-3 conjecture (Karoński–Łuczak–Thomason 2004), proved by Keusch (2024)."}
-{"fields": ["Number Theory"], "id": "PartitionParity.ahlgren.even", "kind": "known", "prize": null, "solved": false, "title": "Parities of partition numbers — even"}
+{"fields": ["Number Theory"], "id": "PartitionParity.ahlgren.even", "kind": "known", "prize": null, "solved": true, "title": "Parities of partition numbers — even"}
 {"fields": ["Number Theory"], "id": "PartitionParity.ahlgren.odd", "kind": "known", "prize": null, "solved": false, "title": "Parities of partition numbers — odd"}
 {"fields": ["Number Theory"], "id": "PartitionParity.bellaiche_green_soundararajan.odd", "kind": "known", "prize": null, "solved": false, "title": "Parities of partition numbers — odd"}
 {"fields": ["Number Theory"], "id": "PartitionParity.bellaiche_nicolas.even", "kind": "known", "prize": null, "solved": true, "title": "Parities of partition numbers — even"}
@@ -166,14 +166,14 @@
 {"fields": ["Computer Science"], "id": "StrongSensitivityConjecture.nisanExample_sensitivity", "kind": "warmup", "prize": null, "solved": true, "title": "Strong Sensitivity Conjecture (bs(f) ≤ s(f)²) — nisanExample sensitivity"}
 {"fields": ["Combinatorics", "Information & Communication", "Number Theory"], "id": "TuDengConjecture.tu_deng_conjecture", "kind": "known", "prize": null, "solved": true, "title": "The Tu-Deng conjecture."}
 {"fields": ["Operator Theory", "Real Functions", "Sequences & Series"], "id": "VoronovskajaTypeFormula.voronovskaja_theorem.bernstein_operators", "kind": "known", "prize": null, "solved": true, "title": "Voronovskaja-type Formula for the Bezier Variant of the Bernstein Operators"}
-{"fields": ["Functional Analysis", "Harmonic Analysis"], "id": "WeakTiling.problem_4_2", "kind": "open", "prize": null, "solved": false, "title": "Problem 4.2."}
+{"fields": ["Functional Analysis", "Harmonic Analysis"], "id": "WeakTiling.problem_4_2", "kind": "open", "prize": null, "solved": true, "title": "Problem 4.2."}
 {"fields": ["General Topology"], "id": "WeaklyFirstCountable.CH.existsWeaklyFirstCountableCompactNotFirstCountable", "kind": "known", "prize": null, "solved": true, "title": "Conjectures about Weakly First Countable spaces — existsWeaklyFirstCountableCompactNotFirstCountable"}
 {"fields": ["General Topology"], "id": "WeaklyFirstCountable.cardinalMk_le_continuum_of_weaklyFirstCountable_of_countableSouslinNumber", "kind": "open", "prize": null, "solved": false, "title": "Conjectures about Weakly First Countable spaces — cardinalMk le continuum of weaklyFirstCountable of countableSouslinNumber"}
 {"fields": ["General Topology"], "id": "WeaklyFirstCountable.existsWeaklyFirstCountableCompactBig", "kind": "open", "prize": null, "solved": false, "title": "Conjectures about Weakly First Countable spaces — existsWeaklyFirstCountableCompactBig"}
 {"fields": ["General Topology"], "id": "WeaklyFirstCountable.existsWeaklyFirstCountableCompactNotFirstCountable", "kind": "open", "prize": null, "solved": false, "title": "Conjectures about Weakly First Countable spaces — existsWeaklyFirstCountableCompactNotFirstCountable"}
 {"fields": ["General Topology"], "id": "WeaklyFirstCountable.exists_weakly_first_countable_not_first_countable", "kind": "known", "prize": null, "solved": true, "title": "Conjectures about Weakly First Countable spaces — exists weakly first countable not first countable"}
 {"fields": ["Number Theory"], "id": "ZagierMZV.zagier_conjecture", "kind": "open", "prize": null, "solved": false, "title": "Zagier's conjecture"}
-{"fields": ["Number Theory"], "id": "ZagierMZV.zagier_upper_bound", "kind": "known", "prize": null, "solved": false, "title": "Upper bound"}
+{"fields": ["Number Theory"], "id": "ZagierMZV.zagier_upper_bound", "kind": "known", "prize": null, "solved": true, "title": "Upper bound"}
 {"fields": ["Number Theory"], "id": "riemannZeta.distinct_prop_lt", "kind": "known", "prize": null, "solved": true, "title": "Simple zeros of the Riemann zeta function on the critical line — distinct prop lt"}
 {"fields": ["Number Theory"], "id": "riemannZeta.distinct_prop_one_hundred", "kind": "open", "prize": null, "solved": false, "title": "Simple zeros of the Riemann zeta function on the critical line — distinct prop one hundred"}
 {"fields": ["Number Theory"], "id": "riemannZeta.simple_prop_lt", "kind": "open", "prize": null, "solved": false, "title": "Simple zeros of the Riemann zeta function on the critical line — simple prop lt"}

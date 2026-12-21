@@ -1,7 +1,7 @@
 {"fields": ["Combinatorics"], "id": "wp-1-3-2-3-conjecture", "kind": "open", "prize": null, "solved": false, "title": "1/3–2/3 conjecture"}
 {"fields": ["Combinatorics"], "id": "wp-1-factorization-conjecture", "kind": "open", "prize": null, "solved": false, "title": "1-factorization conjecture"}
 {"fields": ["Algebraic Geometry"], "id": "wp-abundance-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Abundance conjecture"}
-{"fields": ["Logic & Foundations"], "id": "wp-advances-in-mathematics", "kind": "unformalized", "prize": null, "solved": false, "title": "Structure of Keisler's order"}
+{"fields": ["Logic & Foundations"], "id": "wp-advances-in-mathematics", "kind": "open", "prize": null, "solved": false, "title": "Structure of Keisler's order"}
 {"fields": ["Logic & Foundations"], "id": "wp-aec", "kind": "open", "prize": null, "solved": false, "title": "Shelah's eventual categoricity conjecture for abstract elementary classes"}
 {"fields": ["Number Theory"], "id": "wp-agrawal-s-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Agrawal's conjecture"}
 {"fields": ["Combinatorics"], "id": "wp-albertson-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Albertson conjecture"}
@@ -49,7 +49,7 @@
 {"fields": ["General Topology"], "id": "wp-borel-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Borel conjecture"}
 {"fields": ["Geometry"], "id": "wp-borromean-rings", "kind": "open", "prize": null, "solved": false, "title": "Borromean rings"}
 {"fields": ["General Algebra"], "id": "wp-bost-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Bost conjecture"}
-{"fields": ["Combinatorics"], "id": "wp-brouwer-s-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Brouwer's conjecture"}
+{"fields": ["Combinatorics"], "id": "wp-brouwer-s-conjecture", "kind": "known", "prize": null, "solved": true, "title": "Brouwer's conjecture"}
 {"fields": ["Number Theory"], "id": "wp-brumer-stark-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Brumer–Stark conjecture"}
 {"fields": ["Number Theory"], "id": "wp-can-a-discrete-logarithm-be-computed-in-polynomial-time", "kind": "open", "prize": null, "solved": false, "title": "Can a discrete logarithm be computed in polynomial time?"}
 {"fields": ["Number Theory"], "id": "wp-can-every-integer-be-written-as-a-sum-of-four-perfect-cubes", "kind": "open", "prize": null, "solved": false, "title": "Can every integer be written as a sum of four perfect cubes?"}
@@ -74,7 +74,7 @@
 {"fields": ["Combinatorics"], "id": "wp-conway-s-thrackle-conjecture-that-thrackles-cannot-have-more-edges-than-vertices", "kind": "open", "prize": null, "solved": false, "title": "Conway's thrackle conjecture that thrackles cannot have more edges than vertices"}
 {"fields": ["Convex & Discrete Geometry"], "id": "wp-covering-problem-of-rado", "kind": "open", "prize": null, "solved": false, "title": "Covering problem of Rado"}
 {"fields": ["Convex & Discrete Geometry"], "id": "wp-crossing-number", "kind": "open", "prize": null, "solved": false, "title": "Rectilinear crossing number and halving lines"}
-{"fields": ["Combinatorics"], "id": "wp-cycle-double-cover-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Cycle double cover conjecture"}
+{"fields": ["Combinatorics"], "id": "wp-cycle-double-cover-conjecture", "kind": "known", "prize": null, "solved": true, "title": "Cycle double cover conjecture"}
 {"fields": ["Group Theory"], "id": "wp-dade-s-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Dade's conjecture"}
 {"fields": ["Geometry"], "id": "wp-danzer-set", "kind": "open", "prize": null, "solved": false, "title": "Danzer set"}
 {"fields": ["Number Theory"], "id": "wp-de-polignac-s-conjecture", "kind": "open", "prize": null, "solved": false, "title": "De Polignac's conjecture"}
@@ -92,10 +92,10 @@
 {"fields": ["Number Theory"], "id": "wp-do-any-odd-noncototients-exist", "kind": "open", "prize": null, "solved": false, "title": "Do any odd noncototients exist?"}
 {"fields": ["Number Theory"], "id": "wp-do-any-odd-weird-numbers-exist", "kind": "open", "prize": null, "solved": false, "title": "Do any odd weird numbers exist?"}
 {"fields": ["Number Theory"], "id": "wp-do-any-taxicab-5-2-n-exist-for-n-1", "kind": "open", "prize": null, "solved": false, "title": "Do any Taxicab(5, 2, n) exist for n > 1?"}
-{"fields": ["Logic & Foundations"], "id": "wp-do-the-henson-graphs-have-the-finite-model-property", "kind": "open", "prize": null, "solved": false, "title": "Do the Henson graphs have the finite model property?"}
+{"fields": ["Logic & Foundations"], "id": "wp-do-the-henson-graphs-have-the-finite-model-property", "kind": "known", "prize": null, "solved": true, "title": "Do the Henson graphs have the finite model property?"}
 {"fields": ["Number Theory"], "id": "wp-do-the-ulam-numbers-have-a-positive-density", "kind": "open", "prize": null, "solved": false, "title": "Do the Ulam numbers have a positive density?"}
 {"fields": ["Combinatorics"], "id": "wp-does-a-moore-graph-with-girth-5-and-degree-57-exist", "kind": "open", "prize": null, "solved": false, "title": "Does a Moore graph with girth 5 and degree 57 exist?"}
-{"fields": ["Geometry"], "id": "wp-does-every-convex-polyhedron-have-rupert-s-property", "kind": "known", "prize": null, "solved": false, "title": "Does every convex polyhedron have Rupert's property?"}
+{"fields": ["Geometry"], "id": "wp-does-every-convex-polyhedron-have-rupert-s-property", "kind": "known", "prize": null, "solved": true, "title": "Does every convex polyhedron have Rupert's property?"}
 {"fields": ["Number Theory"], "id": "wp-does-every-rational-number-with-an-odd-denominator-have-an-odd-greedy-expansion", "kind": "open", "prize": null, "solved": false, "title": "Does every rational number with an odd denominator have an odd greedy expansion?"}
 {"fields": ["Group Theory"], "id": "wp-does-generalized-moonshine-exist", "kind": "unformalized", "prize": null, "solved": false, "title": "Does generalized moonshine exist?"}
 {"fields": ["Number Theory"], "id": "wp-does-the-converse-of-wolstenholme-s-theorem-hold-for-all-natural-numbers", "kind": "open", "prize": null, "solved": false, "title": "Does the converse of Wolstenholme's theorem hold for all natural numbers?"}
@@ -103,7 +103,7 @@
 {"fields": ["Logic & Foundations"], "id": "wp-does-there-exist-a-jonsson-algebra-on", "kind": "open", "prize": null, "solved": false, "title": "Does there exist a Jónsson algebra on ℵω?"}
 {"fields": ["Combinatorics"], "id": "wp-earth-moon-problem", "kind": "open", "prize": null, "solved": false, "title": "Earth–Moon problem"}
 {"fields": ["Dynamical Systems"], "id": "wp-eden-s-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Eden's conjecture"}
-{"fields": ["Geometry"], "id": "wp-ehrhart-s-volume-conjecture", "kind": "known", "prize": null, "solved": false, "title": "Ehrhart's volume conjecture"}
+{"fields": ["Geometry"], "id": "wp-ehrhart-s-volume-conjecture", "kind": "known", "prize": null, "solved": true, "title": "Ehrhart's volume conjecture"}
 {"fields": ["General Algebra"], "id": "wp-eilenberg-ganea-conjecture", "kind": "known", "prize": null, "solved": true, "title": "Eilenberg–Ganea conjecture"}
 {"fields": ["Combinatorics"], "id": "wp-erdos-faber-lovasz-conjecture-on-coloring-unions-of-cliques", "kind": "open", "prize": null, "solved": false, "title": "Erdős–Faber–Lovász conjecture on coloring unions of cliques"}
 {"fields": ["Combinatorics"], "id": "wp-erdos-gyarfas-conjecture-on-cycles-with-power-of-two-lengths-in-cubic-graphs", "kind": "open", "prize": null, "solved": false, "title": "Erdős–Gyárfás conjecture on cycles with power-of-two lengths in cubic graphs"}
@@ -141,7 +141,7 @@
 {"fields": ["Combinatorics"], "id": "wp-gnrs-conjecture", "kind": "open", "prize": null, "solved": false, "title": "GNRS conjecture"}
 {"fields": ["Order Theory"], "id": "wp-gold-partition-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Gold partition conjecture"}
 {"fields": ["Combinatorics"], "id": "wp-goldberg-seymour-conjecture", "kind": "known", "prize": null, "solved": false, "title": "Goldberg–Seymour conjecture"}
-{"fields": ["General Algebra"], "id": "wp-goncharov-conjecture-on-the-cohomology-of-certain-motivic-complexes", "kind": "unformalized", "prize": null, "solved": false, "title": "Goncharov conjecture on the cohomology of certain motivic complexes."}
+{"fields": ["General Algebra"], "id": "wp-goncharov-conjecture-on-the-cohomology-of-certain-motivic-complexes", "kind": "open", "prize": null, "solved": false, "title": "Goncharov conjecture on the cohomology of certain motivic complexes."}
 {"fields": ["Combinatorics"], "id": "wp-graham-s-pebbling-conjecture-on-the-pebbling-number-of-cartesian-products-of-gra", "kind": "open", "prize": null, "solved": false, "title": "Graham's pebbling conjecture on the pebbling number of Cartesian products of graphs"}
 {"fields": ["Number Theory"], "id": "wp-grand-riemann-hypothesis", "kind": "open", "prize": null, "solved": false, "title": "Grand Riemann hypothesis"}
 {"fields": ["General Algebra"], "id": "wp-green-s-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Green's conjecture"}
@@ -158,7 +158,7 @@
 {"fields": ["Number Theory"], "id": "wp-hilbert-polya-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Hilbert–Pólya conjecture"}
 {"fields": ["Number Theory"], "id": "wp-hilbert-s-12th-problem", "kind": "open", "prize": null, "solved": false, "title": "Hilbert's 12th problem"}
 {"fields": ["Number Theory"], "id": "wp-hilbert-s-9th-problem", "kind": "open", "prize": null, "solved": false, "title": "Hilbert's 9th problem"}
-{"fields": ["General Algebra"], "id": "wp-hilbert-s-fifteenth-problem", "kind": "unformalized", "prize": null, "solved": false, "title": "Hilbert's fifteenth problem"}
+{"fields": ["General Algebra"], "id": "wp-hilbert-s-fifteenth-problem", "kind": "open", "prize": null, "solved": false, "title": "Hilbert's fifteenth problem"}
 {"fields": ["General Algebra"], "id": "wp-hilbert-s-sixteenth-problem", "kind": "open", "prize": null, "solved": false, "title": "Hilbert's sixteenth problem"}
 {"fields": ["Geometry"], "id": "wp-hilbert-s-third-problem-for-non-euclidean-geometries", "kind": "open", "prize": null, "solved": false, "title": "Hilbert's third problem for non-Euclidean geometries"}
 {"fields": ["Algebraic Geometry"], "id": "wp-hodge-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Hodge conjecture"}
@@ -168,7 +168,7 @@
 {"fields": ["Probability"], "id": "wp-ibragimov-iosifescu-conjecture-for-mixing-sequences", "kind": "open", "prize": null, "solved": false, "title": "Ibragimov–Iosifescu conjecture for φ-mixing sequences"}
 {"fields": ["Combinatorics"], "id": "wp-imbalance-conjecture", "kind": "known", "prize": null, "solved": true, "title": "Imbalance conjecture"}
 {"fields": ["Combinatorics"], "id": "wp-implicit-graph-conjecture", "kind": "known", "prize": null, "solved": true, "title": "Implicit graph conjecture"}
-{"fields": ["Convex & Discrete Geometry"], "id": "wp-improving-lower-and-upper-bounds-for-the-heilbronn-triangle-problem", "kind": "unformalized", "prize": null, "solved": false, "title": "Improving lower and upper bounds for the Heilbronn triangle problem."}
+{"fields": ["Convex & Discrete Geometry"], "id": "wp-improving-lower-and-upper-bounds-for-the-heilbronn-triangle-problem", "kind": "open", "prize": null, "solved": false, "title": "Improving lower and upper bounds for the Heilbronn triangle problem."}
 {"fields": ["Geometry"], "id": "wp-in-meissner-body", "kind": "open", "prize": null, "solved": false, "title": "Bonnesen–Fenchel conjecture on Meissner bodies"}
 {"fields": ["Geometry"], "id": "wp-in-parallelohedron", "kind": "open", "prize": null, "solved": false, "title": "Voronoi's conjecture on parallelohedra"}
 {"fields": ["Number Theory"], "id": "wp-is-509-203-the-lowest-riesel-number", "kind": "open", "prize": null, "solved": false, "title": "Is 509,203 the lowest Riesel number?"}
@@ -197,12 +197,12 @@
 {"fields": ["Number Theory"], "id": "wp-lindelof-hypothesis-that-for-all-varepsilon-0-zeta-1-2-it-o-t-varepsilon", "kind": "open", "prize": null, "solved": false, "title": "Lindelöf hypothesis that for all ε > 0, ζ(1/2 + it) = o(t^ε)"}
 {"fields": ["Combinatorics"], "id": "wp-lovasz-conjecture-on-hamiltonian-paths-in-symmetric-graphs", "kind": "open", "prize": null, "solved": false, "title": "Lovász conjecture on Hamiltonian paths in symmetric graphs"}
 {"fields": ["Number Theory"], "id": "wp-lucas-wieferich-prime", "kind": "open", "prize": null, "solved": false, "title": "Infinitely many Lucas–Wieferich primes for the pair (a, −1)?"}
-{"fields": ["Dynamical Systems"], "id": "wp-lyapunov-function-lyapunov-s-second-method-for-stability", "kind": "unformalized", "prize": null, "solved": false, "title": "Lyapunov function: Lyapunov's second method for stability"}
+{"fields": ["Dynamical Systems"], "id": "wp-lyapunov-function-lyapunov-s-second-method-for-stability", "kind": "open", "prize": null, "solved": false, "title": "Lyapunov function: Lyapunov's second method for stability"}
 {"fields": ["Geometry"], "id": "wp-mahler-s-conjecture", "kind": "known", "prize": null, "solved": true, "title": "Mahler's conjecture"}
 {"fields": ["Number Theory"], "id": "wp-manin-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Manin conjecture"}
 {"fields": ["Dynamical Systems"], "id": "wp-margulis", "kind": "open", "prize": null, "solved": false, "title": "Margulis's measure classification conjecture"}
 {"fields": ["Number Theory"], "id": "wp-marshall-hall-s-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Marshall Hall's conjecture"}
-{"fields": ["Algebraic Geometry"], "id": "wp-maulik-nekrasov-okounkov-pandharipande-conjecture", "kind": "unformalized", "prize": null, "solved": false, "title": "Maulik–Nekrasov–Okounkov–Pandharipande conjecture"}
+{"fields": ["Algebraic Geometry"], "id": "wp-maulik-nekrasov-okounkov-pandharipande-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Maulik–Nekrasov–Okounkov–Pandharipande conjecture"}
 {"fields": ["Group Theory"], "id": "wp-mckay-conjecture", "kind": "known", "prize": null, "solved": false, "title": "McKay conjecture"}
 {"fields": ["Convex & Discrete Geometry"], "id": "wp-mcmullen-problem-on-projectively-transforming-sets-of-points-into-convex-positio", "kind": "open", "prize": null, "solved": false, "title": "McMullen problem on projectively transforming sets of points into convex position"}
 {"fields": ["Number Theory"], "id": "wp-minimum-overlap-problem", "kind": "open", "prize": null, "solved": false, "title": "Minimum overlap problem"}
@@ -241,7 +241,7 @@
 {"fields": ["Real Functions"], "id": "wp-regularity-of-solutions-of-vlasov-maxwell-equations", "kind": "open", "prize": null, "solved": false, "title": "Regularity of solutions of Vlasov–Maxwell equations"}
 {"fields": ["Logic & Foundations"], "id": "wp-reinhardt-cardinals", "kind": "open", "prize": null, "solved": false, "title": "Reinhardt cardinals"}
 {"fields": ["Convex & Discrete Geometry"], "id": "wp-reinhardt-s-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Reinhardt's conjecture"}
-{"fields": ["Game Theory & Economics"], "id": "wp-rendezvous-problem", "kind": "open", "prize": null, "solved": false, "title": "Rendezvous problem"}
+{"fields": ["Game Theory & Economics"], "id": "wp-rendezvous-problem", "kind": "known", "prize": null, "solved": true, "title": "Rendezvous problem"}
 {"fields": ["Combinatorics"], "id": "wp-representation", "kind": "open", "prize": null, "solved": false, "title": "Graphs needing more than ⌊n/2⌋ copies of each letter in a word-representant"}
 {"fields": ["Dynamical Systems"], "id": "wp-rokhlin-s", "kind": "open", "prize": null, "solved": false, "title": "Rokhlin's multiple mixing problem"}
 {"fields": ["General Algebra"], "id": "wp-rota-s-basis-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Rota's basis conjecture"}
@@ -268,7 +268,7 @@
 {"fields": ["Combinatorics"], "id": "wp-strongly-regular", "kind": "open", "prize": null, "solved": false, "title": "Strongly regular geodetic graphs"}
 {"fields": ["Combinatorics"], "id": "wp-sumner-s-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Sumner's conjecture"}
 {"fields": ["Combinatorics"], "id": "wp-sunflower-conjecture", "kind": "known", "prize": null, "solved": false, "title": "Sunflower conjecture"}
-{"fields": ["Combinatorics"], "id": "wp-superpermutation", "kind": "known", "prize": null, "solved": false, "title": "Superpermutation"}
+{"fields": ["Combinatorics"], "id": "wp-superpermutation", "kind": "known", "prize": null, "solved": true, "title": "Superpermutation"}
 {"fields": ["Number Theory"], "id": "wp-supersingular-primes", "kind": "open", "prize": null, "solved": false, "title": "Lang–Trotter conjecture on supersingular primes"}
 {"fields": ["Number Theory"], "id": "wp-szpiro-s-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Szpiro's conjecture"}
 {"fields": ["Combinatorics"], "id": "wp-szymanski-s-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Szymanski's conjecture"}
@@ -287,21 +287,21 @@
 {"fields": ["General Algebra"], "id": "wp-uniform-boundedness-conjecture-for-rational-points", "kind": "open", "prize": null, "solved": false, "title": "Uniform boundedness conjecture for rational points"}
 {"fields": ["Computational Complexity"], "id": "wp-unique-games-conjecture", "kind": "known", "prize": null, "solved": false, "title": "Unique games conjecture"}
 {"fields": ["Number Theory"], "id": "wp-uniqueness-conjecture-for-markov-numbers", "kind": "open", "prize": null, "solved": false, "title": "Uniqueness conjecture for Markov numbers"}
-{"fields": ["Combinatorics"], "id": "wp-universal-point-sets-of-subquadratic-size-for-planar-graphs", "kind": "open", "prize": null, "solved": false, "title": "Universal point sets of subquadratic size for planar graphs"}
+{"fields": ["Combinatorics"], "id": "wp-universal-point-sets-of-subquadratic-size-for-planar-graphs", "kind": "known", "prize": null, "solved": true, "title": "Universal point sets of subquadratic size for planar graphs"}
 {"fields": ["General Topology"], "id": "wp-unknotting-problem", "kind": "open", "prize": null, "solved": false, "title": "Unknotting problem"}
 {"fields": ["Number Theory"], "id": "wp-values-of-g-k-and-g-k-in-waring-s-problem", "kind": "open", "prize": null, "solved": false, "title": "Values of g(k) and G(k) in Waring's problem"}
 {"fields": ["Geometry"], "id": "wp-values-of-the-hermite-constants-for-dimensions-other-than-1-8-and-24", "kind": "open", "prize": null, "solved": false, "title": "Values of the Hermite constants for dimensions other than 1–8 and 24"}
 {"fields": ["Combinatorics"], "id": "wp-values-of-the-van-der-waerden-numbers", "kind": "open", "prize": null, "solved": false, "title": "Values of the Van der Waerden numbers"}
 {"fields": ["Algebraic Geometry"], "id": "wp-varieties", "kind": "open", "prize": null, "solved": false, "title": "Zariski multiplicity conjecture"}
 {"fields": ["Combinatorics"], "id": "wp-vertex-coloring-game", "kind": "open", "prize": null, "solved": false, "title": "Vertex coloring game"}
-{"fields": ["Algebraic Geometry"], "id": "wp-virasoro-conjecture", "kind": "unformalized", "prize": null, "solved": false, "title": "Virasoro conjecture"}
+{"fields": ["Algebraic Geometry"], "id": "wp-virasoro-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Virasoro conjecture"}
 {"fields": ["Real Functions"], "id": "wp-vitushkin-s-conjecture-on-compact-subsets-of-mathbb-c-with-analytic-capacity-0", "kind": "open", "prize": null, "solved": false, "title": "Vitushkin's conjecture on compact subsets of ℂ with analytic capacity 0"}
 {"fields": ["Combinatorics"], "id": "wp-vizing-s-conjecture-on-the-domination-number-of-cartesian-products-of-graphs", "kind": "open", "prize": null, "solved": false, "title": "Vizing's conjecture on the domination number of cartesian products of graphs"}
 {"fields": ["Number Theory"], "id": "wp-vojta-s-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Vojta's conjecture"}
 {"fields": ["General Topology"], "id": "wp-volume-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Volume conjecture"}
 {"fields": ["Geometry"], "id": "wp-voronoi-diagram", "kind": "open", "prize": null, "solved": false, "title": "Voronoi's conjecture on translational tilings by convex polytopes"}
 {"fields": ["Combinatorics"], "id": "wp-walescki-s-theorem-for-hypergraphs", "kind": "open", "prize": null, "solved": false, "title": "Walescki's theorem for hypergraphs"}
-{"fields": ["Geometry"], "id": "wp-weaire-phelan-structure", "kind": "unformalized", "prize": null, "solved": false, "title": "Kelvin problem"}
+{"fields": ["Geometry"], "id": "wp-weaire-phelan-structure", "kind": "open", "prize": null, "solved": false, "title": "Kelvin problem"}
 {"fields": ["Algebraic Geometry"], "id": "wp-weight-monodromy-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Weight monodromy conjecture"}
 {"fields": ["Dynamical Systems"], "id": "wp-weinstein-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Weinstein conjecture"}
 {"fields": ["Real Functions"], "id": "wp-what-is-the-exact-value-of-landau-s-constants-including-bloch-s-constant", "kind": "open", "prize": null, "solved": false, "title": "What is the exact value of Landau's constants, including Bloch's constant?"}
@@ -320,4 +320,4 @@
 {"fields": ["General Algebra"], "id": "wp-zariski-lipman-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Zariski–Lipman conjecture"}
 {"fields": ["Operator Theory"], "id": "wp-zauner-s-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Zauner's conjecture"}
 {"fields": ["General Topology"], "id": "wp-zeeman-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Zeeman conjecture"}
-{"fields": ["Number Theory"], "id": "wp-zilber-pink-conjecture", "kind": "unformalized", "prize": null, "solved": false, "title": "Zilber–Pink conjecture"}
+{"fields": ["Number Theory"], "id": "wp-zilber-pink-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Zilber–Pink conjecture"}

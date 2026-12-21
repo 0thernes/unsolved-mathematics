@@ -3,7 +3,7 @@
 # Papers — Left to Solve program mirror
 
 > [!IMPORTANT]
-> **Third-party data, mirrored daily (all 25 programs / all items).** Counts, kinds and "solved here" flags come from
+> **Third-party data, mirrored daily (all 32 programs / all items).** Counts, kinds and "solved here" flags come from
 > [lefttosolve.com](https://lefttosolve.com/programs) (formal Lean statements from
 > [google-deepmind/formal-conjectures](https://github.com/google-deepmind/formal-conjectures), Apache-2.0; titles from
 > MathOverflow, Math StackExchange, OEIS and Wikipedia remain under their upstream CC BY-SA 4.0 / source licenses and
@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Papers) · Open problems stated in research papers and books.
 
-Targets 180 · open 71 · solved by kind (site claim): `open: 2, known: 76, warmup: 5` · kinds open/known/warmup/unformalized/other = 75/100/5/0/0 · snapshot `ca2073603948ef63` (`2026-12-09T07:47:22Z`).
+Targets 180 · open 70 · solved by kind (site claim): `open: 3, known: 79, warmup: 5` · kinds open/known/warmup/unformalized/other = 74/101/5/0/0 · snapshot `b22535355a35a5cf` (`2026-12-21T09:27:53Z`).
 
 Back to [all programs](../PROGRAMS.md).
 
@@ -108,7 +108,7 @@ Back to [all programs](../PROGRAMS.md).
 | 86 | [`LatinSquare.oddOrderLeq9LatinSquareTransversal`](https://lefttosolve.com/p/LatinSquare.oddOrderLeq9LatinSquareTransversal) | Conjectures about Latin Squares — oddOrderLeq9LatinSquareTransversal | known | Combinatorics |  |  |
 | 87 | [`LatinTableau.SimpleGraph.LatinTableauConjecture`](https://lefttosolve.com/p/LatinTableau.SimpleGraph.LatinTableauConjecture) | Latin Tableau Conjecture | open | Combinatorics |  |  |
 | 88 | [`LennonPittel.lennon_pittel_conjecture`](https://lefttosolve.com/p/LennonPittel.lennon_pittel_conjecture) | Lennon–Pittel conjecture on random stable matchings | known | Combinatorics, Probability |  | yes |
-| 89 | [`ManickamMiklosSinghiConjecture.manickam_miklos_singhi_conjecture`](https://lefttosolve.com/p/ManickamMiklosSinghiConjecture.manickam_miklos_singhi_conjecture) | The Manickam–Miklós–Singhi conjecture (1988). | open | Combinatorics |  |  |
+| 89 | [`ManickamMiklosSinghiConjecture.manickam_miklos_singhi_conjecture`](https://lefttosolve.com/p/ManickamMiklosSinghiConjecture.manickam_miklos_singhi_conjecture) | The Manickam–Miklós–Singhi conjecture (1988). | known | Combinatorics |  | yes |
 | 90 | [`ManickamMiklosSinghiConjecture.manickam_miklos_singhi_conjecture.variants.pokrovskiy`](https://lefttosolve.com/p/ManickamMiklosSinghiConjecture.manickam_miklos_singhi_conjecture.variants.pokrovskiy) | The Manickam–Miklós–Singhi conjecture (1988) — pokrovskiy | known | Combinatorics |  | yes |
 | 91 | [`ManickamMiklosSinghiConjecture.manickam_miklos_singhi_conjecture.variants.quadratic`](https://lefttosolve.com/p/ManickamMiklosSinghiConjecture.manickam_miklos_singhi_conjecture.variants.quadratic) | Chowdhury–Sarkis–Shahriari (2014): the conjecture holds for n ≥ 8k². | known | Combinatorics |  | yes |
 | 92 | [`MonochromaticQuantumGraph.eqSystem10_no_solution_d3`](https://lefttosolve.com/p/MonochromaticQuantumGraph.eqSystem10_no_solution_d3) | Monochromatic quantum graphs (inherited vertex colorings) — eqSystem10 no solution d3 | known | Algebraic Geometry, Combinatorics, Quantum Theory |  | yes |
@@ -131,7 +131,7 @@ Back to [all programs](../PROGRAMS.md).
 | 109 | [`MonochromaticQuantumGraph.eqSystem_no_solution_nnreal_even_ge6_ge3`](https://lefttosolve.com/p/MonochromaticQuantumGraph.eqSystem_no_solution_nnreal_even_ge6_ge3) | Monochromatic quantum graphs (inherited vertex colorings) — eqSystem no solution nnreal even ge6 ge3 | known | Algebraic Geometry, Combinatorics, Quantum Theory |  | yes |
 | 110 | [`NLSCritical.NLS_apriori`](https://lefttosolve.com/p/NLSCritical.NLS_apriori) | Energy-critical NLS in three dimensions. | known | PDEs |  |  |
 | 111 | [`OneTwoThreeConjecture.one_two_three_conjecture`](https://lefttosolve.com/p/OneTwoThreeConjecture.one_two_three_conjecture) | The 1-2-3 conjecture (Karoński–Łuczak–Thomason 2004), proved by Keusch (2024). | known | Combinatorics |  | yes |
-| 112 | [`PartitionParity.ahlgren.even`](https://lefttosolve.com/p/PartitionParity.ahlgren.even) | Parities of partition numbers — even | known | Number Theory |  |  |
+| 112 | [`PartitionParity.ahlgren.even`](https://lefttosolve.com/p/PartitionParity.ahlgren.even) | Parities of partition numbers — even | known | Number Theory |  | yes |
 | 113 | [`PartitionParity.ahlgren.odd`](https://lefttosolve.com/p/PartitionParity.ahlgren.odd) | Parities of partition numbers — odd | known | Number Theory |  |  |
 | 114 | [`PartitionParity.bellaiche_green_soundararajan.odd`](https://lefttosolve.com/p/PartitionParity.bellaiche_green_soundararajan.odd) | Parities of partition numbers — odd | known | Number Theory |  |  |
 | 115 | [`PartitionParity.bellaiche_nicolas.even`](https://lefttosolve.com/p/PartitionParity.bellaiche_nicolas.even) | Parities of partition numbers — even | known | Number Theory |  | yes |
@@ -188,14 +188,14 @@ Back to [all programs](../PROGRAMS.md).
 | 166 | [`StrongSensitivityConjecture.nisanExample_sensitivity`](https://lefttosolve.com/p/StrongSensitivityConjecture.nisanExample_sensitivity) | Strong Sensitivity Conjecture (bs(f) ≤ s(f)²) — nisanExample sensitivity | warmup | Computer Science |  | yes |
 | 167 | [`TuDengConjecture.tu_deng_conjecture`](https://lefttosolve.com/p/TuDengConjecture.tu_deng_conjecture) | The Tu-Deng conjecture. | known | Combinatorics, Information & Communication, Number Theory |  | yes |
 | 168 | [`VoronovskajaTypeFormula.voronovskaja_theorem.bernstein_operators`](https://lefttosolve.com/p/VoronovskajaTypeFormula.voronovskaja_theorem.bernstein_operators) | Voronovskaja-type Formula for the Bezier Variant of the Bernstein Operators | known | Operator Theory, Real Functions, Sequences & Series |  | yes |
-| 169 | [`WeakTiling.problem_4_2`](https://lefttosolve.com/p/WeakTiling.problem_4_2) | Problem 4.2. | open | Functional Analysis, Harmonic Analysis |  |  |
+| 169 | [`WeakTiling.problem_4_2`](https://lefttosolve.com/p/WeakTiling.problem_4_2) | Problem 4.2. | open | Functional Analysis, Harmonic Analysis |  | yes |
 | 170 | [`WeaklyFirstCountable.CH.existsWeaklyFirstCountableCompactNotFirstCountable`](https://lefttosolve.com/p/WeaklyFirstCountable.CH.existsWeaklyFirstCountableCompactNotFirstCountable) | Conjectures about Weakly First Countable spaces — existsWeaklyFirstCountableCompactNotFirstCountable | known | General Topology |  | yes |
 | 171 | [`WeaklyFirstCountable.cardinalMk_le_continuum_of_weaklyFirstCountable_of_countableSouslinNumber`](https://lefttosolve.com/p/WeaklyFirstCountable.cardinalMk_le_continuum_of_weaklyFirstCountable_of_countableSouslinNumber) | Conjectures about Weakly First Countable spaces — cardinalMk le continuum of weaklyFirstCountable of countableSouslinNumber | open | General Topology |  |  |
 | 172 | [`WeaklyFirstCountable.existsWeaklyFirstCountableCompactBig`](https://lefttosolve.com/p/WeaklyFirstCountable.existsWeaklyFirstCountableCompactBig) | Conjectures about Weakly First Countable spaces — existsWeaklyFirstCountableCompactBig | open | General Topology |  |  |
 | 173 | [`WeaklyFirstCountable.existsWeaklyFirstCountableCompactNotFirstCountable`](https://lefttosolve.com/p/WeaklyFirstCountable.existsWeaklyFirstCountableCompactNotFirstCountable) | Conjectures about Weakly First Countable spaces — existsWeaklyFirstCountableCompactNotFirstCountable | open | General Topology |  |  |
 | 174 | [`WeaklyFirstCountable.exists_weakly_first_countable_not_first_countable`](https://lefttosolve.com/p/WeaklyFirstCountable.exists_weakly_first_countable_not_first_countable) | Conjectures about Weakly First Countable spaces — exists weakly first countable not first countable | known | General Topology |  | yes |
 | 175 | [`ZagierMZV.zagier_conjecture`](https://lefttosolve.com/p/ZagierMZV.zagier_conjecture) | Zagier's conjecture | open | Number Theory |  |  |
-| 176 | [`ZagierMZV.zagier_upper_bound`](https://lefttosolve.com/p/ZagierMZV.zagier_upper_bound) | Upper bound | known | Number Theory |  |  |
+| 176 | [`ZagierMZV.zagier_upper_bound`](https://lefttosolve.com/p/ZagierMZV.zagier_upper_bound) | Upper bound | known | Number Theory |  | yes |
 | 177 | [`riemannZeta.distinct_prop_lt`](https://lefttosolve.com/p/riemannZeta.distinct_prop_lt) | Simple zeros of the Riemann zeta function on the critical line — distinct prop lt | known | Number Theory |  | yes |
 | 178 | [`riemannZeta.distinct_prop_one_hundred`](https://lefttosolve.com/p/riemannZeta.distinct_prop_one_hundred) | Simple zeros of the Riemann zeta function on the critical line — distinct prop one hundred | open | Number Theory |  |  |
 | 179 | [`riemannZeta.simple_prop_lt`](https://lefttosolve.com/p/riemannZeta.simple_prop_lt) | Simple zeros of the Riemann zeta function on the critical line — simple prop lt | open | Number Theory |  |  |

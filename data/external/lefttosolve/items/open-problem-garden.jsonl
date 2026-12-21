@@ -1,7 +1,7 @@
 {"fields": ["Combinatorics"], "id": "opg-2-accessibility-of-primes", "kind": "open", "prize": null, "solved": false, "title": "2-accessibility of primes"}
 {"fields": ["Combinatorics"], "id": "opg-3-accessibility-of-fibonacci-numbers", "kind": "known", "prize": null, "solved": true, "title": "3-accessibility of Fibonacci numbers"}
 {"fields": ["Combinatorics"], "id": "opg-3-colourability-of-arrangements-of-great-circles", "kind": "open", "prize": null, "solved": false, "title": "3-Colourability of Arrangements of Great Circles"}
-{"fields": ["Combinatorics"], "id": "opg-3-decomposition-conjecture", "kind": "open", "prize": null, "solved": false, "title": "3-Decomposition Conjecture"}
+{"fields": ["Combinatorics"], "id": "opg-3-decomposition-conjecture", "kind": "known", "prize": null, "solved": true, "title": "3-Decomposition Conjecture"}
 {"fields": ["Combinatorics"], "id": "opg-3-edge-coloring-conjecture", "kind": "open", "prize": null, "solved": false, "title": "3-Edge-Coloring Conjecture"}
 {"fields": ["Combinatorics"], "id": "opg-3-flow-conjecture", "kind": "open", "prize": null, "solved": false, "title": "3-flow conjecture"}
 {"fields": ["Combinatorics"], "id": "opg-4-connected-graphs-are-not-uniquely-hamiltonian", "kind": "open", "prize": null, "solved": false, "title": "4-connected graphs are not uniquely hamiltonian"}
@@ -15,7 +15,7 @@
 {"fields": ["Number Theory"], "id": "opg-a-discrete-iteration-related-to-pierce-expansions", "kind": "open", "prize": null, "solved": false, "title": "A discrete iteration related to Pierce expansions"}
 {"fields": ["General Topology"], "id": "opg-a-funcoid-related-to-directed-topological-spaces", "kind": "open", "prize": null, "solved": true, "title": "A funcoid related to directed topological spaces"}
 {"fields": ["Combinatorics"], "id": "opg-a-game-on-an-n-x-n-grid", "kind": "known", "prize": null, "solved": true, "title": "Square achievement game on an n x n grid"}
-{"fields": ["Combinatorics"], "id": "opg-a-generalization-of-vizings-theorem", "kind": "open", "prize": null, "solved": false, "title": "A generalization of Vizing's Theorem?"}
+{"fields": ["Combinatorics"], "id": "opg-a-generalization-of-vizings-theorem", "kind": "open", "prize": null, "solved": true, "title": "A generalization of Vizing's Theorem?"}
 {"fields": ["Combinatorics"], "id": "opg-a-gold-grabbing-game", "kind": "open", "prize": null, "solved": false, "title": "A gold-grabbing game"}
 {"fields": ["Combinatorics"], "id": "opg-a-homomorphism-problem-for-flows", "kind": "known", "prize": null, "solved": true, "title": "A homomorphism problem for flows"}
 {"fields": ["Combinatorics"], "id": "opg-a-nowhere-zero-point-in-a-linear-mapping", "kind": "open", "prize": null, "solved": false, "title": "A nowhere-zero point in a linear mapping"}
@@ -29,7 +29,7 @@
 {"fields": ["Combinatorics"], "id": "opg-almost-all-non-hamiltonian-3-regular-graphs-are-1-connected", "kind": "open", "prize": null, "solved": false, "title": "Almost all non-Hamiltonian 3-regular graphs are 1-connected"}
 {"fields": ["General Topology"], "id": "opg-another-conjecture-about-reloids-and-funcoids", "kind": "known", "prize": null, "solved": true, "title": "Another conjecture about reloids and funcoids"}
 {"fields": ["Combinatorics"], "id": "opg-antichains-in-the-cycle-continuous-order", "kind": "known", "prize": null, "solved": true, "title": "Antichains in the cycle continuous order"}
-{"fields": ["Combinatorics"], "id": "opg-antidirected-trees-in-digraphs", "kind": "open", "prize": null, "solved": false, "title": "Antidirected trees in digraphs"}
+{"fields": ["Combinatorics"], "id": "opg-antidirected-trees-in-digraphs", "kind": "known", "prize": null, "solved": true, "title": "Antidirected trees in digraphs"}
 {"fields": ["Combinatorics"], "id": "opg-approximation-ratio-for-k-outerplanar-graphs", "kind": "open", "prize": null, "solved": false, "title": "Approximation ratio for k-outerplanar graphs"}
 {"fields": ["Combinatorics"], "id": "opg-approximation-ratio-for-maximum-edge-disjoint-paths-problem", "kind": "known", "prize": null, "solved": false, "title": "Approximation Ratio for Maximum Edge Disjoint Paths problem"}
 {"fields": ["Combinatorics"], "id": "opg-arc-disjoint-directed-cycles-in-regular-directed-graphs", "kind": "open", "prize": null, "solved": false, "title": "Arc-disjoint directed cycles in regular directed graphs"}
@@ -86,7 +86,7 @@
 {"fields": ["Geometry"], "id": "opg-cube-simplex-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Cube-Simplex conjecture"}
 {"fields": ["Combinatorics"], "id": "opg-cycle-double-covers-containing-predefined-2-regular-subgraphs", "kind": "open", "prize": null, "solved": false, "title": "Cycle Double Covers Containing Predefined 2-Regular Subgraphs"}
 {"fields": ["Combinatorics"], "id": "opg-cyclic-spanning-subdigraph-with-small-cyclomatic-number", "kind": "open", "prize": null, "solved": false, "title": "Cyclic spanning subdigraph with small cyclomatic number"}
-{"fields": ["Geometry"], "id": "opg-d-urers-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Durer's Conjecture"}
+{"fields": ["Geometry"], "id": "opg-d-urers-conjecture", "kind": "known", "prize": null, "solved": false, "title": "Durer's Conjecture"}
 {"fields": ["Combinatorics"], "id": "opg-decomposing-a-connected-graph-into-paths", "kind": "open", "prize": null, "solved": false, "title": "Decomposing a connected graph into paths."}
 {"fields": ["Combinatorics"], "id": "opg-decomposing-an-eulerian-graph-into-cycles", "kind": "open", "prize": null, "solved": false, "title": "Decomposing an eulerian graph into cycles."}
 {"fields": ["Combinatorics"], "id": "opg-decomposing-an-eulerian-graph-into-cycles-with-no-two-consecutives-edges-on-a-pr", "kind": "known", "prize": null, "solved": true, "title": "Decomposing an eulerian graph into cycles with no two consecutives edges on a prescribed eulerian tour."}
@@ -132,7 +132,7 @@
 {"fields": ["Geometry"], "id": "opg-fat-4-polytopes", "kind": "open", "prize": null, "solved": false, "title": "Fat 4-polytopes"}
 {"fields": ["Combinatorics"], "id": "opg-finding-k-edge-outerplanar-graph-embeddings", "kind": "open", "prize": null, "solved": false, "title": "Finding k-edge-outerplanar graph embeddings"}
 {"fields": ["Logic & Foundations"], "id": "opg-finite-satisfiability-of-positive-horn-logic-entailment", "kind": "known", "prize": null, "solved": true, "title": "Finite entailment of Positive Horn logic"}
-{"fields": ["Logic & Foundations"], "id": "opg-fixed-point-logic-with-counting", "kind": "open", "prize": null, "solved": false, "title": "Fixed-point logic with counting"}
+{"fields": ["Logic & Foundations"], "id": "opg-fixed-point-logic-with-counting", "kind": "known", "prize": null, "solved": true, "title": "Fixed-point logic with counting"}
 {"fields": ["Combinatorics"], "id": "opg-forcing-a-2-regular-minor", "kind": "known", "prize": null, "solved": true, "title": "Forcing a 2-regular minor"}
 {"fields": ["Combinatorics"], "id": "opg-forcing-a-k-6-minor", "kind": "open", "prize": null, "solved": false, "title": "Forcing a K₆-minor"}
 {"fields": ["Combinatorics"], "id": "opg-fractional-hadwiger", "kind": "open", "prize": null, "solved": false, "title": "Fractional Hadwiger"}
@@ -165,7 +165,7 @@
 {"fields": ["Combinatorics"], "id": "opg-hoand-reed-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Hoàng-Reed Conjecture"}
 {"fields": ["Real Functions"], "id": "opg-inequality-for-square-summable-complex-series", "kind": "known", "prize": null, "solved": true, "title": "Inequality for square summable complex series"}
 {"fields": ["General Topology"], "id": "opg-infinite-distributivity-of-meet-over-join-for-a-principal-funcoid", "kind": "known", "prize": null, "solved": true, "title": "Infinite distributivity of meet over join for a principal funcoid"}
-{"fields": ["Combinatorics"], "id": "opg-infinite-uniquely-hamiltonian-graphs", "kind": "open", "prize": null, "solved": false, "title": "Infinite uniquely hamiltonian graphs"}
+{"fields": ["Combinatorics"], "id": "opg-infinite-uniquely-hamiltonian-graphs", "kind": "open", "prize": null, "solved": true, "title": "Infinite uniquely hamiltonian graphs"}
 {"fields": ["Combinatorics"], "id": "opg-intersecting-two-perfect-matchings", "kind": "open", "prize": null, "solved": false, "title": "The intersection of two perfect matchings"}
 {"fields": ["General Algebra"], "id": "opg-inverse-of-an-integer-matrix", "kind": "known", "prize": null, "solved": true, "title": "Inverse of an integer matrix"}
 {"fields": ["General Topology"], "id": "opg-is-there-an-algorithm-to-determine-if-a-triangulated-4-manifold-is-combinatorial", "kind": "open", "prize": null, "solved": false, "title": "Is there an algorithm to determine if a triangulated 4-manifold is combinatorially equivalent to the 4-sphere?"}
@@ -197,8 +197,8 @@
 {"fields": ["Combinatorics"], "id": "opg-monochromatoc-reachability-in-arc-colored-digraphs", "kind": "open", "prize": null, "solved": false, "title": "Monochromatic reachability in arc-colored digraphs"}
 {"fields": ["Combinatorics"], "id": "opg-monotone-4-term-arithmetic-progressions", "kind": "known", "prize": null, "solved": true, "title": "Monotone 4-term Arithmetic Progressions"}
 {"fields": ["Logic & Foundations"], "id": "opg-mso-alternation-hierarchy-over-pictures", "kind": "open", "prize": null, "solved": false, "title": "MSO alternation hierarchy over pictures"}
-{"fields": ["Combinatorics"], "id": "opg-multicolour-erdos-hajnal-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Multicolour Erdős--Hajnal Conjecture"}
-{"fields": ["Combinatorics"], "id": "opg-nearly-spanning-regular-subgraphs", "kind": "open", "prize": null, "solved": false, "title": "Nearly spanning regular subgraphs"}
+{"fields": ["Combinatorics"], "id": "opg-multicolour-erdos-hajnal-conjecture", "kind": "known", "prize": null, "solved": true, "title": "Multicolour Erdős--Hajnal Conjecture"}
+{"fields": ["Combinatorics"], "id": "opg-nearly-spanning-regular-subgraphs", "kind": "known", "prize": null, "solved": true, "title": "Nearly spanning regular subgraphs"}
 {"fields": ["Combinatorics"], "id": "opg-negative-association-in-uniform-forests", "kind": "open", "prize": null, "solved": false, "title": "Negative association in uniform forests"}
 {"fields": ["Combinatorics"], "id": "opg-non-edges-vs-feedback-edge-sets-in-digraphs", "kind": "open", "prize": null, "solved": false, "title": "Non-edges vs. feedback edge sets in digraphs"}
 {"fields": ["Combinatorics"], "id": "opg-number-of-cliques-in-minor-closed-classes", "kind": "known", "prize": null, "solved": true, "title": "Number of Cliques in Minor-Closed Classes"}
@@ -218,29 +218,29 @@
 {"fields": ["Combinatorics"], "id": "opg-partition-of-a-cubic-3-connected-graphs-into-paths-of-length-2", "kind": "open", "prize": null, "solved": false, "title": "Partition of a cubic 3-connected graphs into paths of length 2."}
 {"fields": ["Combinatorics"], "id": "opg-partitioning-edge-connectivity", "kind": "open", "prize": null, "solved": false, "title": "Partitioning edge-connectivity"}
 {"fields": ["Combinatorics"], "id": "opg-partitioning-planar-digraphs", "kind": "open", "prize": null, "solved": false, "title": "The Two Color Conjecture"}
-{"fields": ["Geometry"], "id": "opg-partitioning-the-projective-plane", "kind": "open", "prize": null, "solved": false, "title": "Partitioning the Projective Plane"}
+{"fields": ["Geometry"], "id": "opg-partitioning-the-projective-plane", "kind": "known", "prize": null, "solved": true, "title": "Partitioning the Projective Plane"}
 {"fields": ["Combinatorics"], "id": "opg-partitionning-a-tournament-into-k-strongly-connected-subtournaments", "kind": "known", "prize": null, "solved": true, "title": "Partitionning a tournament into k-strongly connected subtournaments."}
 {"fields": ["Combinatorics"], "id": "opg-pebbling-a-cartesian-product", "kind": "open", "prize": null, "solved": false, "title": "Pebbling a cartesian product"}
 {"fields": ["Combinatorics"], "id": "opg-pentagon-problem", "kind": "open", "prize": null, "solved": false, "title": "Pentagon problem"}
 {"fields": ["Geometry"], "id": "opg-point-sets-with-no-empty-pentagon", "kind": "known", "prize": null, "solved": true, "title": "Point sets with no empty pentagon"}
-{"fields": ["Combinatorics"], "id": "opg-ptas-for-feedback-arc-set-in-tournaments", "kind": "known", "prize": null, "solved": false, "title": "PTAS for feedback arc set in tournaments"}
+{"fields": ["Combinatorics"], "id": "opg-ptas-for-feedback-arc-set-in-tournaments", "kind": "known", "prize": null, "solved": true, "title": "PTAS for feedback arc set in tournaments"}
 {"fields": ["Number Theory"], "id": "opg-quartic-rationally-derived-polynomials", "kind": "open", "prize": null, "solved": false, "title": "Quartic rationally derived polynomials"}
 {"fields": ["Combinatorics"], "id": "opg-rainbow-ap-4-in-an-almost-equinumerous-coloring", "kind": "open", "prize": null, "solved": false, "title": "Rainbow AP(4) in an almost equinumerous coloring"}
 {"fields": ["Combinatorics"], "id": "opg-ramsey-properties-of-cayley-graphs", "kind": "open", "prize": null, "solved": false, "title": "Ramsey properties of Cayley graphs"}
 {"fields": ["Combinatorics"], "id": "opg-random-stable-roommates", "kind": "open", "prize": null, "solved": false, "title": "Random stable roommates"}
 {"fields": ["General Topology"], "id": "opg-rank-vs-genus", "kind": "known", "prize": null, "solved": false, "title": "Rank vs. Genus"}
 {"fields": ["Combinatorics"], "id": "opg-real-roots-of-the-flow-polynomial", "kind": "known", "prize": null, "solved": true, "title": "Real roots of the flow polynomial"}
-{"fields": ["General Topology"], "id": "opg-realisation-problem-for-the-space-of-knots-in-the-3-sphere", "kind": "unformalized", "prize": null, "solved": false, "title": "Realisation problem for the space of knots in the 3-sphere"}
+{"fields": ["General Topology"], "id": "opg-realisation-problem-for-the-space-of-knots-in-the-3-sphere", "kind": "open", "prize": null, "solved": false, "title": "Realisation problem for the space of knots in the 3-sphere"}
 {"fields": ["Computer Science"], "id": "opg-refuting-random-3sat-instances-on-o-n-clauses-weak-form", "kind": "open", "prize": null, "solved": false, "title": "Refuting random 3SAT-instances on O(n) clauses (weak form)"}
 {"fields": ["Uncategorised"], "id": "opg-rendezvous-on-a-line", "kind": "open", "prize": null, "solved": false, "title": "Rendezvous on a line"}
-{"fields": ["Combinatorics"], "id": "opg-roller-coaster-permutations", "kind": "open", "prize": null, "solved": false, "title": "Roller Coaster permutations"}
+{"fields": ["Combinatorics"], "id": "opg-roller-coaster-permutations", "kind": "open", "prize": null, "solved": true, "title": "Roller Coaster permutations"}
 {"fields": ["Combinatorics"], "id": "opg-rotas-unimodal-conjecture", "kind": "known", "prize": null, "solved": true, "title": "Rota's unimodal conjecture"}
 {"fields": ["General Topology"], "id": "opg-s-s-f-s-f-for-reloids", "kind": "known", "prize": null, "solved": true, "title": "S(S(f)) = S(f) for reloids"}
 {"fields": ["Combinatorics"], "id": "opg-saturated-k-sperner-systems-of-minimum-size", "kind": "open", "prize": null, "solved": false, "title": "Saturated k-Sperner Systems of Minimum Size"}
 {"fields": ["Combinatorics"], "id": "opg-saturation-in-the-hypercube", "kind": "open", "prize": null, "solved": false, "title": "Saturation in the Hypercube"}
 {"fields": ["Combinatorics"], "id": "opg-seagull-problem", "kind": "open", "prize": null, "solved": false, "title": "Seagull problem"}
 {"fields": ["Number Theory"], "id": "opg-sets-with-distinct-subset-sums", "kind": "open", "prize": null, "solved": false, "title": "Sets with distinct subset sums"}
-{"fields": ["General Topology"], "id": "opg-several-ways-to-apply-a-multivalued-multiargument-function-to-a-family-of-filter", "kind": "unformalized", "prize": null, "solved": false, "title": "Several ways to apply a (multivalued) multiargument function to a family of filters"}
+{"fields": ["General Topology"], "id": "opg-several-ways-to-apply-a-multivalued-multiargument-function-to-a-family-of-filter", "kind": "open", "prize": null, "solved": false, "title": "Several ways to apply a (multivalued) multiargument function to a family of filters"}
 {"fields": ["Combinatorics"], "id": "opg-seymours-r-graph-conjecture", "kind": "known", "prize": null, "solved": false, "title": "Seymour's r-graph conjecture"}
 {"fields": ["Combinatorics"], "id": "opg-seymours-second-neighbourhood-conjecture", "kind": "known", "prize": null, "solved": true, "title": "Seymour's Second Neighbourhood Conjecture"}
 {"fields": ["Combinatorics"], "id": "opg-seymours-self-minor-conjecture", "kind": "known", "prize": null, "solved": false, "title": "Seymour's self-minor conjecture"}
@@ -256,7 +256,7 @@
 {"fields": ["Real Functions"], "id": "opg-something-like-picard-for-1-forms", "kind": "open", "prize": null, "solved": false, "title": "Something like Picard for 1-forms"}
 {"fields": ["Number Theory"], "id": "opg-special-primes", "kind": "open", "prize": null, "solved": false, "title": "Special Primes"}
 {"fields": ["Combinatorics"], "id": "opg-splitting-a-digraph-with-minimum-outdegree-constraints", "kind": "open", "prize": null, "solved": false, "title": "Splitting a digraph with minimum outdegree constraints"}
-{"fields": ["Combinatorics"], "id": "opg-stable-set-meeting-all-longest-directed-paths", "kind": "open", "prize": null, "solved": false, "title": "Stable set meeting all longest directed paths."}
+{"fields": ["Combinatorics"], "id": "opg-stable-set-meeting-all-longest-directed-paths", "kind": "known", "prize": null, "solved": true, "title": "Stable set meeting all longest directed paths."}
 {"fields": ["Combinatorics"], "id": "opg-star-chromatic-index-of-complete-graphs", "kind": "open", "prize": null, "solved": false, "title": "Star chromatic index of complete graphs"}
 {"fields": ["Combinatorics"], "id": "opg-star-chromatic-index-of-cubic-graphs", "kind": "open", "prize": null, "solved": false, "title": "Star chromatic index of cubic graphs"}
 {"fields": ["Number Theory"], "id": "opg-strange-series", "kind": "open", "prize": null, "solved": false, "title": "The 3n+1 conjecture"}
@@ -279,8 +279,8 @@
 {"fields": ["Combinatorics"], "id": "opg-the-bermond-thomassen-conjecture", "kind": "open", "prize": null, "solved": false, "title": "The Bermond-Thomassen Conjecture"}
 {"fields": ["Combinatorics"], "id": "opg-the-borodin-kostochka-conjecture", "kind": "open", "prize": null, "solved": false, "title": "The Borodin-Kostochka Conjecture"}
 {"fields": ["Combinatorics"], "id": "opg-the-circular-embedding-conjecture", "kind": "open", "prize": null, "solved": false, "title": "The circular embedding conjecture"}
-{"fields": ["Combinatorics"], "id": "opg-the-crossing-number-of-the-complete-bipartite-graph", "kind": "open", "prize": null, "solved": false, "title": "The Crossing Number of the Complete Bipartite Graph"}
-{"fields": ["Combinatorics"], "id": "opg-the-crossing-number-of-the-hypercube", "kind": "open", "prize": null, "solved": false, "title": "The Crossing Number of the Hypercube"}
+{"fields": ["Combinatorics"], "id": "opg-the-crossing-number-of-the-complete-bipartite-graph", "kind": "known", "prize": null, "solved": true, "title": "The Crossing Number of the Complete Bipartite Graph"}
+{"fields": ["Combinatorics"], "id": "opg-the-crossing-number-of-the-hypercube", "kind": "known", "prize": null, "solved": true, "title": "The Crossing Number of the Hypercube"}
 {"fields": ["Combinatorics"], "id": "opg-the-double-cap-conjecture", "kind": "known", "prize": null, "solved": true, "title": "The Double Cap Conjecture"}
 {"fields": ["Combinatorics"], "id": "opg-the-large-sets-conjecture", "kind": "open", "prize": null, "solved": false, "title": "The large sets conjecture"}
 {"fields": ["Combinatorics"], "id": "opg-the-permanent-conjecture", "kind": "open", "prize": null, "solved": false, "title": "The permanent conjecture"}
@@ -306,7 +306,7 @@
 {"fields": ["General Algebra"], "id": "opg-waring-rank-of-determinant", "kind": "open", "prize": null, "solved": false, "title": "Waring rank of determinant"}
 {"fields": ["Combinatorics"], "id": "opg-weak-pentagon-problem", "kind": "open", "prize": null, "solved": false, "title": "Weak pentagon problem"}
 {"fields": ["Combinatorics"], "id": "opg-weak-saturation-of-the-cube-in-the-clique", "kind": "open", "prize": null, "solved": false, "title": "Weak saturation of the cube in the clique"}
-{"fields": ["General Topology"], "id": "opg-what-are-hyperfuncoids-isomorphic-to", "kind": "unformalized", "prize": null, "solved": false, "title": "What are hyperfuncoids isomorphic to?"}
+{"fields": ["General Topology"], "id": "opg-what-are-hyperfuncoids-isomorphic-to", "kind": "open", "prize": null, "solved": false, "title": "What are hyperfuncoids isomorphic to?"}
 {"fields": ["General Topology"], "id": "opg-what-is-the-homotopy-type-of-the-group-of-diffeomorphisms-of-the-4-sphere", "kind": "open", "prize": null, "solved": false, "title": "What is the homotopy type of the group of diffeomorphisms of the 4-sphere?"}
 {"fields": ["Combinatorics"], "id": "opg-what-is-the-largest-graph-of-positive-curvature", "kind": "known", "prize": null, "solved": false, "title": "What is the largest graph of positive curvature?"}
 {"fields": ["Combinatorics"], "id": "opg-what-is-the-smallest-number-of-disjoint-spanning-trees-made-a-graph-hamiltonian", "kind": "known", "prize": null, "solved": true, "title": "What is the smallest number of disjoint spanning trees made a graph Hamiltonian"}

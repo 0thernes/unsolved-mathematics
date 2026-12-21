@@ -4,5 +4,5 @@
 {"fields": ["Manifolds", "Topological Groups"], "id": "Hilbert5.hilbert_fifth_problem", "kind": "known", "prize": null, "solved": false, "title": "Hilbert's fifth problem"}
 {"fields": ["Global Analysis", "Manifolds", "Topological Groups"], "id": "Hilbert5.hilbert_smith_conjecture", "kind": "open", "prize": null, "solved": false, "title": "Hilbert–Smith conjecture"}
 {"fields": ["Global Analysis", "Manifolds", "Topological Groups"], "id": "Hilbert5.hilbert_smith_conjecture.variants.dimension_three", "kind": "known", "prize": null, "solved": false, "title": "Pardon's theorem"}
-{"fields": ["Differential Geometry", "Global Analysis", "Manifolds", "Topological Groups"], "id": "Hilbert5.hilbert_smith_conjecture.variants.riemannian", "kind": "known", "prize": null, "solved": false, "title": "Hilbert's Fifth Problem and the Hilbert–Smith Conjecture — riemannian"}
+{"fields": ["Differential Geometry", "Global Analysis", "Manifolds", "Topological Groups"], "id": "Hilbert5.hilbert_smith_conjecture.variants.riemannian", "kind": "known", "prize": null, "solved": true, "title": "Hilbert's Fifth Problem and the Hilbert–Smith Conjecture — riemannian"}
 {"fields": ["Global Analysis", "Manifolds", "Topological Groups"], "id": "Hilbert5.hilbert_smith_padic_formulation", "kind": "open", "prize": null, "solved": false, "title": "p-adic formulation"}

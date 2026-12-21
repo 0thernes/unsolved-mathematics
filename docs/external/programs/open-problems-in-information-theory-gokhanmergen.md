@@ -3,7 +3,7 @@
 # Open problems in information theory (gokhanmergen) — Left to Solve program mirror
 
 > [!IMPORTANT]
-> **Third-party data, mirrored daily (all 25 programs / all items).** Counts, kinds and "solved here" flags come from
+> **Third-party data, mirrored daily (all 32 programs / all items).** Counts, kinds and "solved here" flags come from
 > [lefttosolve.com](https://lefttosolve.com/programs) (formal Lean statements from
 > [google-deepmind/formal-conjectures](https://github.com/google-deepmind/formal-conjectures), Apache-2.0; titles from
 > MathOverflow, Math StackExchange, OEIS and Wikipedia remain under their upstream CC BY-SA 4.0 / source licenses and
@@ -14,13 +14,13 @@
 
 [Program page](https://lefttosolve.com/programs/Open%20problems%20in%20information%20theory%20%28gokhanmergen%29) · Open problems stated in research papers and books.
 
-Targets 6 · open 3 · solved by kind (site claim): `known: 1` · kinds open/known/warmup/unformalized/other = 5/1/0/0/0 · snapshot `ca2073603948ef63` (`2026-12-09T07:47:22Z`).
+Targets 6 · open 3 · solved by kind (site claim): `known: 2` · kinds open/known/warmup/unformalized/other = 4/2/0/0/0 · snapshot `b22535355a35a5cf` (`2026-12-21T09:27:53Z`).
 
 Back to [all programs](../PROGRAMS.md).
 
 | # | Item id | Title | Kind | Fields | Prize | Site-solved flag |
 |---:|---|---|---|---|---|---|
-| 1 | [`itp-broadcast-channel`](https://lefttosolve.com/p/itp-broadcast-channel) | Capacity region of the two-receiver broadcast channel | open | Information & Communication |  |  |
+| 1 | [`itp-broadcast-channel`](https://lefttosolve.com/p/itp-broadcast-channel) | Capacity region of the two-receiver broadcast channel | known | Information & Communication |  | yes |
 | 2 | [`itp-courtade-kumar`](https://lefttosolve.com/p/itp-courtade-kumar) | Courtade–Kumar conjecture (most informative Boolean function) | known | Combinatorics, Information & Communication |  | yes |
 | 3 | [`itp-deletion-channel`](https://lefttosolve.com/p/itp-deletion-channel) | Capacity of the binary deletion channel | open | Information & Communication, Probability |  |  |
 | 4 | [`itp-gaussian-interference-channel`](https://lefttosolve.com/p/itp-gaussian-interference-channel) | Capacity region of the two-user Gaussian interference channel | open | Information & Communication |  |  |

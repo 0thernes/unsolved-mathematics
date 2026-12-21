@@ -3,7 +3,7 @@
 # Wikipedia — Left to Solve program mirror
 
 > [!IMPORTANT]
-> **Third-party data, mirrored daily (all 25 programs / all items).** Counts, kinds and "solved here" flags come from
+> **Third-party data, mirrored daily (all 32 programs / all items).** Counts, kinds and "solved here" flags come from
 > [lefttosolve.com](https://lefttosolve.com/programs) (formal Lean statements from
 > [google-deepmind/formal-conjectures](https://github.com/google-deepmind/formal-conjectures), Apache-2.0; titles from
 > MathOverflow, Math StackExchange, OEIS and Wikipedia remain under their upstream CC BY-SA 4.0 / source licenses and
@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Wikipedia) · Problems from Wikipedia's list of unsolved problems in mathematics.
 
-Targets 614 · open 316 · solved by kind (site claim): `open: 2, known: 230, warmup: 5` · kinds open/known/warmup/unformalized/other = 321/288/5/0/0 · snapshot `ca2073603948ef63` (`2026-12-09T07:47:22Z`).
+Targets 614 · open 314 · solved by kind (site claim): `open: 2, known: 236, warmup: 5` · kinds open/known/warmup/unformalized/other = 318/291/5/0/0 · snapshot `b22535355a35a5cf` (`2026-12-21T09:27:53Z`).
 
 Back to [all programs](../PROGRAMS.md).
 
@@ -173,7 +173,7 @@ Back to [all programs](../PROGRAMS.md).
 | 151 | [`EllipticCurveRank.RatEllipticCurve.avg_rank_lt_0885`](https://lefttosolve.com/p/EllipticCurveRank.RatEllipticCurve.avg_rank_lt_0885) | Some conjectures about ranks of elliptic curves over ℚ — avg rank lt 0885 | known | Algebraic Geometry, Number Theory |  |  |
 | 152 | [`EllipticCurveRank.RatEllipticCurve.card_heightLE_div_pow_five_div_six_tensto`](https://lefttosolve.com/p/EllipticCurveRank.RatEllipticCurve.card_heightLE_div_pow_five_div_six_tensto) | Some conjectures about ranks of elliptic curves over ℚ — card heightLE div pow five div six tensto | known | Algebraic Geometry, Number Theory |  | yes |
 | 153 | [`EllipticCurveRank.RatEllipticCurve.exists_rank_ge_thirtyone`](https://lefttosolve.com/p/EllipticCurveRank.RatEllipticCurve.exists_rank_ge_thirtyone) | Some conjectures about ranks of elliptic curves over ℚ — exists rank ge thirtyone | known | Algebraic Geometry, Number Theory |  | yes |
-| 154 | [`EllipticCurveRank.RatEllipticCurve.exists_rank_ge_thirtytwo`](https://lefttosolve.com/p/EllipticCurveRank.RatEllipticCurve.exists_rank_ge_thirtytwo) | Some conjectures about ranks of elliptic curves over ℚ — exists rank ge thirtytwo | open | Algebraic Geometry, Number Theory |  |  |
+| 154 | [`EllipticCurveRank.RatEllipticCurve.exists_rank_ge_thirtytwo`](https://lefttosolve.com/p/EllipticCurveRank.RatEllipticCurve.exists_rank_ge_thirtytwo) | Some conjectures about ranks of elliptic curves over ℚ — exists rank ge thirtytwo | known | Algebraic Geometry, Number Theory |  | yes |
 | 155 | [`EllipticCurveRank.RatEllipticCurve.finite_twentyone_lt_finrank`](https://lefttosolve.com/p/EllipticCurveRank.RatEllipticCurve.finite_twentyone_lt_finrank) | Some conjectures about ranks of elliptic curves over ℚ — finite twentyone lt finrank | open | Algebraic Geometry, Number Theory |  |  |
 | 156 | [`EllipticCurveRank.RatEllipticCurve.goldfeld_conjecture`](https://lefttosolve.com/p/EllipticCurveRank.RatEllipticCurve.goldfeld_conjecture) | Goldfeld's conjecture — goldfeld conjecture | open | Algebraic Geometry, Number Theory |  |  |
 | 157 | [`EllipticCurveRank.RatEllipticCurve.goldfeld_conjecture.variants.squarefree`](https://lefttosolve.com/p/EllipticCurveRank.RatEllipticCurve.goldfeld_conjecture.variants.squarefree) | Some conjectures about ranks of elliptic curves over ℚ — squarefree | open | Algebraic Geometry, Number Theory |  |  |
@@ -268,13 +268,13 @@ Back to [all programs](../PROGRAMS.md).
 | 246 | [`HyperperfectNumber.mccranie_odd_hyperperfect_conjecture`](https://lefttosolve.com/p/HyperperfectNumber.mccranie_odd_hyperperfect_conjecture) | Hyperperfect numbers — mccranie odd hyperperfect conjecture | open | Number Theory |  |  |
 | 247 | [`HyperperfectNumber.minoli_bear_hyperperfect_conjecture`](https://lefttosolve.com/p/HyperperfectNumber.minoli_bear_hyperperfect_conjecture) | Hyperperfect numbers — minoli bear hyperperfect conjecture | open | Number Theory |  |  |
 | 248 | [`HyperperfectNumber.two_hyperperfect_characterization`](https://lefttosolve.com/p/HyperperfectNumber.two_hyperperfect_characterization) | Hyperperfect numbers — two hyperperfect characterization | known | Number Theory |  | yes |
-| 249 | [`Idoneal.idoneal_numbers_completeness`](https://lefttosolve.com/p/Idoneal.idoneal_numbers_completeness) | Idoneal numbers completeness conjecture | known | Number Theory |  |  |
+| 249 | [`Idoneal.idoneal_numbers_completeness`](https://lefttosolve.com/p/Idoneal.idoneal_numbers_completeness) | Idoneal numbers completeness conjecture | known | Number Theory |  | yes |
 | 250 | [`InscribedSquare.exists_inscribed_rectangle`](https://lefttosolve.com/p/InscribedSquare.exists_inscribed_rectangle) | Inscribed square problem — exists inscribed rectangle | known | Geometry |  | yes |
 | 251 | [`InscribedSquare.exists_inscribed_rectangle_of_smooth`](https://lefttosolve.com/p/InscribedSquare.exists_inscribed_rectangle_of_smooth) | Inscribed square problem — exists inscribed rectangle of smooth | known | Geometry |  |  |
 | 252 | [`InscribedSquare.exists_inscribed_square_of_C2`](https://lefttosolve.com/p/InscribedSquare.exists_inscribed_square_of_C2) | Inscribed square problem — exists inscribed square of C2 | known | Geometry |  | yes |
 | 253 | [`InscribedSquare.inscribed_rectangle_problem`](https://lefttosolve.com/p/InscribedSquare.inscribed_rectangle_problem) | Inscribed rectangle problem | open | Geometry |  |  |
 | 254 | [`InscribedSquare.inscribed_square_problem`](https://lefttosolve.com/p/InscribedSquare.inscribed_square_problem) | Inscribed square problem | open | Geometry |  |  |
-| 255 | [`InvariantSubspaceProblem.Invariant_subspace_problem`](https://lefttosolve.com/p/InvariantSubspaceProblem.Invariant_subspace_problem) | Invariant Subspace Problem | open | Operator Theory |  |  |
+| 255 | [`InvariantSubspaceProblem.Invariant_subspace_problem`](https://lefttosolve.com/p/InvariantSubspaceProblem.Invariant_subspace_problem) | Invariant Subspace Problem | known | Operator Theory |  | yes |
 | 256 | [`InverseGalois.inverse_galois_problem`](https://lefttosolve.com/p/InverseGalois.inverse_galois_problem) | Inverse Galois problem | open | Field Theory |  |  |
 | 257 | [`InverseGalois.inverse_galois_problem.variants.abelian`](https://lefttosolve.com/p/InverseGalois.inverse_galois_problem.variants.abelian) | Inverse Galois problem — abelian | known | Field Theory |  | yes |
 | 258 | [`InverseGalois.inverse_galois_problem.variants.complex_function_field`](https://lefttosolve.com/p/InverseGalois.inverse_galois_problem.variants.complex_function_field) | Inverse Galois problem — complex function field | known | Field Theory |  | yes |
@@ -505,7 +505,7 @@ Back to [all programs](../PROGRAMS.md).
 | 483 | [`SerreMultiplicityConjectures.intersectionMultiplicity_eq_zero_of_lt`](https://lefttosolve.com/p/SerreMultiplicityConjectures.intersectionMultiplicity_eq_zero_of_lt) | Vanishing | known | Algebraic Geometry, Commutative Algebra |  |  |
 | 484 | [`SerreMultiplicityConjectures.intersectionMultiplicity_nonneg`](https://lefttosolve.com/p/SerreMultiplicityConjectures.intersectionMultiplicity_nonneg) | Non-negativity | known | Algebraic Geometry, Commutative Algebra |  |  |
 | 485 | [`SerreMultiplicityConjectures.intersectionMultiplicity_pos`](https://lefttosolve.com/p/SerreMultiplicityConjectures.intersectionMultiplicity_pos) | Positivity conjecture. | open | Algebraic Geometry, Commutative Algebra |  |  |
-| 486 | [`SerreMultiplicityConjectures.intersectionMultiplicity_pos_of_equalCharacteristic`](https://lefttosolve.com/p/SerreMultiplicityConjectures.intersectionMultiplicity_pos_of_equalCharacteristic) | Serre's multiplicity conjectures — intersectionMultiplicity pos of equalCharacteristic | known | Algebraic Geometry, Commutative Algebra |  |  |
+| 486 | [`SerreMultiplicityConjectures.intersectionMultiplicity_pos_of_equalCharacteristic`](https://lefttosolve.com/p/SerreMultiplicityConjectures.intersectionMultiplicity_pos_of_equalCharacteristic) | Serre's multiplicity conjectures — intersectionMultiplicity pos of equalCharacteristic | known | Algebraic Geometry, Commutative Algebra |  | yes |
 | 487 | [`SerreMultiplicityConjectures.intersectionMultiplicity_pos_of_unramified`](https://lefttosolve.com/p/SerreMultiplicityConjectures.intersectionMultiplicity_pos_of_unramified) | Serre's multiplicity conjectures — intersectionMultiplicity pos of unramified | known | Algebraic Geometry, Commutative Algebra |  | yes |
 | 488 | [`SerreMultiplicityConjectures.intersectionMultiplicity_pos_quotient`](https://lefttosolve.com/p/SerreMultiplicityConjectures.intersectionMultiplicity_pos_quotient) | Positivity conjecture | open | Algebraic Geometry, Commutative Algebra |  |  |
 | 489 | [`SerreMultiplicityConjectures.supportDim_add_supportDim_le_ringKrullDim`](https://lefttosolve.com/p/SerreMultiplicityConjectures.supportDim_add_supportDim_le_ringKrullDim) | Dimension inequality. | known | Algebraic Geometry, Commutative Algebra |  | yes |
@@ -545,7 +545,7 @@ Back to [all programs](../PROGRAMS.md).
 | 523 | [`SnakeInBox.snake_upper_bound`](https://lefttosolve.com/p/SnakeInBox.snake_upper_bound) | Snake in the box — snake upper bound | known | Combinatorics |  | yes |
 | 524 | [`SolitaryNumber.infinite_club_exists`](https://lefttosolve.com/p/SolitaryNumber.infinite_club_exists) | Existence of an infinite club. | open | Number Theory |  |  |
 | 525 | [`SolitaryNumber.is_ten_solitary`](https://lefttosolve.com/p/SolitaryNumber.is_ten_solitary) | Is 10 a solitary number? | open | Number Theory |  |  |
-| 526 | [`SparseRuler.wichmann_conjecture`](https://lefttosolve.com/p/SparseRuler.wichmann_conjecture) | Wichmann's conjecture on optimal rulers. | open | Combinatorics |  |  |
+| 526 | [`SparseRuler.wichmann_conjecture`](https://lefttosolve.com/p/SparseRuler.wichmann_conjecture) | Wichmann's conjecture on optimal rulers. | known | Combinatorics |  | yes |
 | 527 | [`SquarePacking.eleven_square_packing_in_square_bound`](https://lefttosolve.com/p/SquarePacking.eleven_square_packing_in_square_bound) | Packing — eleven square packing in square bound | known | Geometry |  | yes |
 | 528 | [`SquarePacking.fifteen_circle_packing_in_circle_bound`](https://lefttosolve.com/p/SquarePacking.fifteen_circle_packing_in_circle_bound) | Packing — fifteen circle packing in circle bound | known | Geometry |  | yes |
 | 529 | [`SquarePacking.least_eleven_square_packing_in_square`](https://lefttosolve.com/p/SquarePacking.least_eleven_square_packing_in_square) | Packing — least eleven square packing in square | open | Geometry |  |  |
@@ -597,7 +597,7 @@ Back to [all programs](../PROGRAMS.md).
 | 575 | [`Transcendental.transcendental_catalanConstant`](https://lefttosolve.com/p/Transcendental.transcendental_catalanConstant) | Open questions on transcendence of numbers — transcendental catalanConstant | open | Number Theory, Special Functions |  |  |
 | 576 | [`Transcendental.transcendental_eulerMascheroniConstant_or_gompertzConstant`](https://lefttosolve.com/p/Transcendental.transcendental_eulerMascheroniConstant_or_gompertzConstant) | Open questions on transcendence of numbers — transcendental eulerMascheroniConstant or gompertzConstant | known | Number Theory, Special Functions |  | yes |
 | 577 | [`Transcendental.transcendental_gamma_one_div`](https://lefttosolve.com/p/Transcendental.transcendental_gamma_one_div) | Open questions on transcendence of numbers — transcendental gamma one div | open | Special Functions |  |  |
-| 578 | [`Transcendental.transcendental_gamma_one_div_four`](https://lefttosolve.com/p/Transcendental.transcendental_gamma_one_div_four) | Open questions on transcendence of numbers — transcendental gamma one div four | known | Special Functions |  |  |
+| 578 | [`Transcendental.transcendental_gamma_one_div_four`](https://lefttosolve.com/p/Transcendental.transcendental_gamma_one_div_four) | Open questions on transcendence of numbers — transcendental gamma one div four | known | Special Functions |  | yes |
 | 579 | [`Transcendental.transcendental_gamma_one_div_six`](https://lefttosolve.com/p/Transcendental.transcendental_gamma_one_div_six) | Open questions on transcendence of numbers — transcendental gamma one div six | known | Special Functions |  |  |
 | 580 | [`Transcendental.transcendental_gamma_one_div_three`](https://lefttosolve.com/p/Transcendental.transcendental_gamma_one_div_three) | Open questions on transcendence of numbers — transcendental gamma one div three | known | Special Functions |  |  |
 | 581 | [`Transcendental.transcendental_gamma_one_div_two`](https://lefttosolve.com/p/Transcendental.transcendental_gamma_one_div_two) | Open questions on transcendence of numbers — transcendental gamma one div two | known | Special Functions |  | yes |

@@ -3,7 +3,7 @@
 # MathOverflow (not formalized) — Left to Solve program mirror
 
 > [!IMPORTANT]
-> **Third-party data, mirrored daily (all 25 programs / all items).** Counts, kinds and "solved here" flags come from
+> **Third-party data, mirrored daily (all 32 programs / all items).** Counts, kinds and "solved here" flags come from
 > [lefttosolve.com](https://lefttosolve.com/programs) (formal Lean statements from
 > [google-deepmind/formal-conjectures](https://github.com/google-deepmind/formal-conjectures), Apache-2.0; titles from
 > MathOverflow, Math StackExchange, OEIS and Wikipedia remain under their upstream CC BY-SA 4.0 / source licenses and
@@ -14,11 +14,11 @@
 
 [Program page](https://lefttosolve.com/programs/MathOverflow%20%28not%20formalized%29) · Open questions asked by research mathematicians on MathOverflow, still without an accepted answer.
 
-Targets 35,753 · open 21,889 · solved by kind (site claim): `open: 286, known: 1475` · kinds open/known/warmup/unformalized/other = 17685/1505/0/16563/0 · snapshot `ca2073603948ef63` (`2026-12-09T07:47:22Z`).
+Targets 35,760 · open 14,364 · solved by kind (site claim): `open: 391, known: 1671` · kinds open/known/warmup/unformalized/other = 26756/1712/0/7292/0 · snapshot `b22535355a35a5cf` (`2026-12-21T09:27:53Z`).
 
 Back to [all programs](../PROGRAMS.md).
 
-This program contains **35,753** mirrored items stored across **2** JSONL shard(s) under `data/external/lefttosolve/items/` (each strictly < 5 MB). Search all items locally with `python scripts/search_all_problems.py --program "MathOverflow (not formalized)" --query "<term>"`.
+This program contains **35,760** mirrored items stored across **2** JSONL shard(s) under `data/external/lefttosolve/items/` (each strictly < 5 MB). Search all items locally with `python scripts/search_all_problems.py --program "MathOverflow (not formalized)" --query "<term>"`.
 
 ## JSONL Shards
 
@@ -29,22 +29,22 @@ This program contains **35,753** mirrored items stored across **2** JSONL shard(
 
 | Field | Items |
 |---|---:|
-| General Algebra | 8,809 |
+| General Algebra | 8,810 |
 | Algebraic Geometry | 6,138 |
 | Number Theory | 4,662 |
-| General Topology | 4,245 |
+| General Topology | 4,247 |
 | Combinatorics | 3,445 |
 | Operator Theory | 2,908 |
-| Logic & Foundations | 2,764 |
-| Differential Geometry | 2,718 |
-| Probability | 2,550 |
+| Logic & Foundations | 2,767 |
+| Differential Geometry | 2,719 |
+| Probability | 2,549 |
 | Harmonic Analysis | 2,437 |
-| Uncategorised | 2,312 |
-| Group Theory | 1,906 |
-| Convex & Discrete Geometry | 1,616 |
+| Uncategorised | 2,314 |
+| Group Theory | 1,907 |
+| Convex & Discrete Geometry | 1,617 |
 | Real Functions | 1,392 |
 | Dynamical Systems | 631 |
-| Computational Complexity | 565 |
+| Computational Complexity | 564 |
 | Geometry | 17 |
 
 ## First 50 Items (Sample)
@@ -58,15 +58,15 @@ This program contains **35,753** mirrored items stored across **2** JSONL shard(
 | 5 | [`mo-10013`](https://lefttosolve.com/p/mo-10013) | Term to describe how much harder an optimization problem can become after constraining a small part of the domain? | unformalized | Combinatorics |
 | 6 | [`mo-100131`](https://lefttosolve.com/p/mo-100131) | Bound for the Picard number of a Fano 3-fold | unformalized | Algebraic Geometry |
 | 7 | [`mo-100140`](https://lefttosolve.com/p/mo-100140) | Topological index and Dirac operator with a non compact group | unformalized | Differential Geometry |
-| 8 | [`mo-100146`](https://lefttosolve.com/p/mo-100146) | When is the cohomology cross product square nonzero? | unformalized | General Topology |
+| 8 | [`mo-100146`](https://lefttosolve.com/p/mo-100146) | When is the cohomology cross product square nonzero? | open | General Topology |
 | 9 | [`mo-100152`](https://lefttosolve.com/p/mo-100152) | Generating stationary, ergodic random fields on a homogeneous space | open | Dynamical Systems, Probability |
-| 10 | [`mo-100223`](https://lefttosolve.com/p/mo-100223) | Loop space: various manifold structure. | unformalized | Differential Geometry |
+| 10 | [`mo-100223`](https://lefttosolve.com/p/mo-100223) | Loop space: various manifold structure. | open | Differential Geometry |
 | 11 | [`mo-100254`](https://lefttosolve.com/p/mo-100254) | Positive estimator | open | Probability |
-| 12 | [`mo-100261`](https://lefttosolve.com/p/mo-100261) | Convexity and probability | unformalized | Convex & Discrete Geometry, Probability |
-| 13 | [`mo-10031`](https://lefttosolve.com/p/mo-10031) | Collapsing the medial axis of a polytope | unformalized | Convex & Discrete Geometry, General Topology |
+| 12 | [`mo-100261`](https://lefttosolve.com/p/mo-100261) | Convexity and probability | open | Convex & Discrete Geometry, Probability |
+| 13 | [`mo-10031`](https://lefttosolve.com/p/mo-10031) | Collapsing the medial axis of a polytope | open | Convex & Discrete Geometry, General Topology |
 | 14 | [`mo-100350`](https://lefttosolve.com/p/mo-100350) | Consistency of a system of linear equations | open | General Algebra |
 | 15 | [`mo-100354`](https://lefttosolve.com/p/mo-100354) | Extreme eigenvalues of real symmetric matrix with main diagonal variance twice non-diagonal | open | Uncategorised |
-| 16 | [`mo-100361`](https://lefttosolve.com/p/mo-100361) | A question about automorphisms of II₁ factors | unformalized | Operator Theory |
+| 16 | [`mo-100361`](https://lefttosolve.com/p/mo-100361) | A question about automorphisms of II₁ factors | open | Operator Theory |
 | 17 | [`mo-100387`](https://lefttosolve.com/p/mo-100387) | Is the solution of this linear system always positive definite? | known | General Algebra |
 | 18 | [`mo-100397`](https://lefttosolve.com/p/mo-100397) | local deformation rings and Hecke algebras | unformalized | General Algebra, Number Theory |
 | 19 | [`mo-100423`](https://lefttosolve.com/p/mo-100423) | More familiar description of wonderful compactification of SLₙ/S(GL₂ × GLₙ-2) | unformalized | Algebraic Geometry, General Algebra |
@@ -76,26 +76,26 @@ This program contains **35,753** mirrored items stored across **2** JSONL shard(
 | 23 | [`mo-100562`](https://lefttosolve.com/p/mo-100562) | English version of Manin's "Correspondences, motifs and monoidal transformations " | unformalized | Algebraic Geometry |
 | 24 | [`mo-100595`](https://lefttosolve.com/p/mo-100595) | How about the Wadge rank of A union B when A and B are Wadge equivalent? | open | Logic & Foundations |
 | 25 | [`mo-100612`](https://lefttosolve.com/p/mo-100612) | contractible open sets | open | General Topology |
-| 26 | [`mo-100636`](https://lefttosolve.com/p/mo-100636) | Hodge numbers of a Calabi-Yau 3-fold via deformation theory | unformalized | Algebraic Geometry |
+| 26 | [`mo-100636`](https://lefttosolve.com/p/mo-100636) | Hodge numbers of a Calabi-Yau 3-fold via deformation theory | open | Algebraic Geometry |
 | 27 | [`mo-100638`](https://lefttosolve.com/p/mo-100638) | Equitable division of a contiguous resource | open | Uncategorised |
 | 28 | [`mo-100645`](https://lefttosolve.com/p/mo-100645) | axiomatizing the abelian part of the topological fundamental groupoid functor on algebraic varieties | unformalized | Algebraic Geometry, Logic & Foundations |
-| 29 | [`mo-100670`](https://lefttosolve.com/p/mo-100670) | On cyclic homology of Ginzburg's DG algebra | unformalized | Algebraic Geometry, General Algebra |
+| 29 | [`mo-100670`](https://lefttosolve.com/p/mo-100670) | On cyclic homology of Ginzburg's DG algebra | open | Algebraic Geometry, General Algebra |
 | 30 | [`mo-100687`](https://lefttosolve.com/p/mo-100687) | prove that flat shape maximizes a functional | open | Harmonic Analysis |
 | 31 | [`mo-100695`](https://lefttosolve.com/p/mo-100695) | H^(p,q)(CY singularity) vs H^(p,q)(its resolution) | unformalized | Algebraic Geometry |
 | 32 | [`mo-100712`](https://lefttosolve.com/p/mo-100712) | Proving generating functions equality | known | Combinatorics, Number Theory |
 | 33 | [`mo-100739`](https://lefttosolve.com/p/mo-100739) | Smoothness of the convolution of a singular measure with itself | open | Convex & Discrete Geometry, Harmonic Analysis |
-| 34 | [`mo-100747`](https://lefttosolve.com/p/mo-100747) | Vertex embeddings of quantum groups via quivers | unformalized | General Algebra |
+| 34 | [`mo-100747`](https://lefttosolve.com/p/mo-100747) | Vertex embeddings of quantum groups via quivers | open | General Algebra |
 | 35 | [`mo-100776`](https://lefttosolve.com/p/mo-100776) | braids and dynamics of roots of a polynomial | open | Algebraic Geometry, General Algebra |
 | 36 | [`mo-100804`](https://lefttosolve.com/p/mo-100804) | Deforming isometric embeddings in low codimension | unformalized | Differential Geometry |
 | 37 | [`mo-100816`](https://lefttosolve.com/p/mo-100816) | Maximal class of simple graphs of order n with mutually distinct numbers of spanning trees | known | Combinatorics |
 | 38 | [`mo-100844`](https://lefttosolve.com/p/mo-100844) | Invariant for group actions | open | Number Theory |
-| 39 | [`mo-100854`](https://lefttosolve.com/p/mo-100854) | Is there a concrete description of relative jet spaces that invokes neither internal Hom nor individual generators? | unformalized | Algebraic Geometry |
+| 39 | [`mo-100854`](https://lefttosolve.com/p/mo-100854) | Is there a concrete description of relative jet spaces that invokes neither internal Hom nor individual generators? | open | Algebraic Geometry |
 | 40 | [`mo-100857`](https://lefttosolve.com/p/mo-100857) | Is the "Toeplitz algebra" the representation ring of a Hopf algebra related to SU(2)? | open | General Algebra |
 | 41 | [`mo-100869`](https://lefttosolve.com/p/mo-100869) | Existence of the universal family for the Hilbert scheme of plane curves | open | Algebraic Geometry |
 | 42 | [`mo-100874`](https://lefttosolve.com/p/mo-100874) | On π₁ of surface of general type | unformalized | Algebraic Geometry, General Algebra |
-| 43 | [`mo-100876`](https://lefttosolve.com/p/mo-100876) | Proof of the existence of hyperimmune-free degrees | unformalized | Logic & Foundations |
+| 43 | [`mo-100876`](https://lefttosolve.com/p/mo-100876) | Proof of the existence of hyperimmune-free degrees | open | Logic & Foundations |
 | 44 | [`mo-100880`](https://lefttosolve.com/p/mo-100880) | Versions of Helly's Theorem for Unbounded Parallelpipeds | open | Algebraic Geometry, Convex & Discrete Geometry |
-| 45 | [`mo-100903`](https://lefttosolve.com/p/mo-100903) | Where does directed random walk hit the boundary of a region? | unformalized | Probability |
+| 45 | [`mo-100903`](https://lefttosolve.com/p/mo-100903) | Where does directed random walk hit the boundary of a region? | open | Probability |
 | 46 | [`mo-100941`](https://lefttosolve.com/p/mo-100941) | Bonnesen's inequality for non-simple curves | open | Uncategorised |
 | 47 | [`mo-100962`](https://lefttosolve.com/p/mo-100962) | Actions of the discrete Heisenberg group by formal power series of two variables | open | Dynamical Systems, Group Theory |
 | 48 | [`mo-100972`](https://lefttosolve.com/p/mo-100972) | Cohomologies of polyvector fields of a toric variety. | unformalized | Algebraic Geometry |

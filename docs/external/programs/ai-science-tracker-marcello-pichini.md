@@ -3,7 +3,7 @@
 # AI Science Tracker (Marcello Pichini) — Left to Solve program mirror
 
 > [!IMPORTANT]
-> **Third-party data, mirrored daily (all 25 programs / all items).** Counts, kinds and "solved here" flags come from
+> **Third-party data, mirrored daily (all 32 programs / all items).** Counts, kinds and "solved here" flags come from
 > [lefttosolve.com](https://lefttosolve.com/programs) (formal Lean statements from
 > [google-deepmind/formal-conjectures](https://github.com/google-deepmind/formal-conjectures), Apache-2.0; titles from
 > MathOverflow, Math StackExchange, OEIS and Wikipedia remain under their upstream CC BY-SA 4.0 / source licenses and
@@ -14,14 +14,14 @@
 
 [Program page](https://lefttosolve.com/programs/AI%20Science%20Tracker%20%28Marcello%20Pichini%29) · Open problems stated in research papers and books.
 
-Targets 23 · open 17 · solved by kind (site claim): `known: 2` · kinds open/known/warmup/unformalized/other = 21/2/0/0/0 · snapshot `ca2073603948ef63` (`2026-12-09T07:47:22Z`).
+Targets 23 · open 17 · solved by kind (site claim): `open: 2, known: 3` · kinds open/known/warmup/unformalized/other = 20/3/0/0/0 · snapshot `b22535355a35a5cf` (`2026-12-21T09:27:53Z`).
 
 Back to [all programs](../PROGRAMS.md).
 
 | # | Item id | Title | Kind | Fields | Prize | Site-solved flag |
 |---:|---|---|---|---|---|---|
 | 1 | [`aist-alon-random-permutation-universality`](https://lefttosolve.com/p/aist-alon-random-permutation-universality) | Sharp length for a random permutation to contain every k-pattern (Alon's conjecture) | open | Combinatorics, Probability |  |  |
-| 2 | [`aist-apn-x3-trace-ccz-permutation`](https://lefttosolve.com/p/aist-apn-x3-trace-ccz-permutation) | Is x³ + a⁻¹Tr(a³x⁹) never CCZ-equivalent to a permutation in even dimension? | open | General Algebra, Information & Communication |  |  |
+| 2 | [`aist-apn-x3-trace-ccz-permutation`](https://lefttosolve.com/p/aist-apn-x3-trace-ccz-permutation) | Is x³ + a⁻¹Tr(a³x⁹) never CCZ-equivalent to a permutation in even dimension? | open | General Algebra, Information & Communication |  | yes |
 | 3 | [`aist-arithmetic-kakeya-conjecture`](https://lefttosolve.com/p/aist-arithmetic-kakeya-conjecture) | Arithmetic Kakeya conjecture (Katz–Tao) | open | Combinatorics, Number Theory |  |  |
 | 4 | [`aist-border-rank-3x3-matrix-multiplication`](https://lefttosolve.com/p/aist-border-rank-3x3-matrix-multiplication) | Border rank of 3×3 matrix multiplication | open | Algebraic Geometry, Linear Algebra |  |  |
 | 5 | [`aist-cap-set-dimension-8`](https://lefttosolve.com/p/aist-cap-set-dimension-8) | Largest cap set in 𝔽₃⁸ | open | Combinatorics |  |  |
@@ -30,8 +30,8 @@ Back to [all programs](../PROGRAMS.md).
 | 8 | [`aist-depolarizing-qubit-quantum-capacity-threshold`](https://lefttosolve.com/p/aist-depolarizing-qubit-quantum-capacity-threshold) | Quantum-capacity threshold of the qubit depolarizing channel | open | Information & Communication, Quantum Theory |  |  |
 | 9 | [`aist-difference-bases-constant`](https://lefttosolve.com/p/aist-difference-bases-constant) | Asymptotic constant for difference bases of an interval | open | Combinatorics, Number Theory |  |  |
 | 10 | [`aist-erdos-squares-in-a-square`](https://lefttosolve.com/p/aist-erdos-squares-in-a-square) | Erdős's squares-in-a-square problem: is f(k²+1) = k? | known | Convex & Discrete Geometry, Geometry |  | yes |
-| 11 | [`aist-hebbian-antihebbian-global-stability`](https://lefttosolve.com/p/aist-hebbian-antihebbian-global-stability) | Global stability of the Hebbian/anti-Hebbian subspace network for every timescale ratio τ ≤ 1/2 | open | Dynamical Systems |  |  |
-| 12 | [`aist-isosceles-free-grid`](https://lefttosolve.com/p/aist-isosceles-free-grid) | Largest isosceles-free subsets of the n×n grid | open | Combinatorics, Geometry |  |  |
+| 11 | [`aist-hebbian-antihebbian-global-stability`](https://lefttosolve.com/p/aist-hebbian-antihebbian-global-stability) | Global stability of the Hebbian/anti-Hebbian subspace network for every timescale ratio τ ≤ 1/2 | open | Dynamical Systems |  | yes |
+| 12 | [`aist-isosceles-free-grid`](https://lefttosolve.com/p/aist-isosceles-free-grid) | Largest isosceles-free subsets of the n×n grid | known | Combinatorics, Geometry |  | yes |
 | 13 | [`aist-latin-square-imbalance-1-mod-3`](https://lefttosolve.com/p/aist-latin-square-imbalance-1-mod-3) | Minimum imbalance of Latin squares of order n ≡ 1 (mod 3) | open | Combinatorics |  |  |
 | 14 | [`aist-loebl-komlos-sos-conjecture`](https://lefttosolve.com/p/aist-loebl-komlos-sos-conjecture) | Loebl–Komlós–Sós conjecture | open | Combinatorics |  |  |
 | 15 | [`aist-optimal-komlos-constant`](https://lefttosolve.com/p/aist-optimal-komlos-constant) | Optimal constant in the Komlós vector-balancing theorem | known | Combinatorics, Functional Analysis |  | yes |

@@ -3,7 +3,7 @@
 # OEIS — Left to Solve program mirror
 
 > [!IMPORTANT]
-> **Third-party data, mirrored daily (all 25 programs / all items).** Counts, kinds and "solved here" flags come from
+> **Third-party data, mirrored daily (all 32 programs / all items).** Counts, kinds and "solved here" flags come from
 > [lefttosolve.com](https://lefttosolve.com/programs) (formal Lean statements from
 > [google-deepmind/formal-conjectures](https://github.com/google-deepmind/formal-conjectures), Apache-2.0; titles from
 > MathOverflow, Math StackExchange, OEIS and Wikipedia remain under their upstream CC BY-SA 4.0 / source licenses and
@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/OEIS) · Conjectures attached to sequences in the On-Line Encyclopedia of Integer Sequences. Often numerically explorable.
 
-Targets 461 · open 337 · solved by kind (site claim): `open: 15, known: 60, warmup: 42` · kinds open/known/warmup/unformalized/other = 353/66/42/0/0 · snapshot `ca2073603948ef63` (`2026-12-09T07:47:22Z`).
+Targets 461 · open 337 · solved by kind (site claim): `open: 16, known: 60, warmup: 42` · kinds open/known/warmup/unformalized/other = 353/66/42/0/0 · snapshot `b22535355a35a5cf` (`2026-12-21T09:27:53Z`).
 
 Back to [all programs](../PROGRAMS.md).
 
@@ -106,7 +106,7 @@ Back to [all programs](../PROGRAMS.md).
 | 84 | [`OeisA167918.conjecture_infinite`](https://lefttosolve.com/p/OeisA167918.conjecture_infinite) | Smallest index k > n such that (pₖ+pₖ₊₁)/(pₙ+pₙ₊₁) is an integer ≥ 2 — conjecture infinite | open | Number Theory |  |  |
 | 85 | [`OeisA17666.conjecture`](https://lefttosolve.com/p/OeisA17666.conjecture) | Denominator of sum of reciprocals of divisors | open | Number Theory |  |  |
 | 86 | [`OeisA179524.conjecture1`](https://lefttosolve.com/p/OeisA179524.conjecture1) | Central binomial sum a(n) = ∑_(k=0)ⁿ (-4)ᵏ C(n, k)² C(n-k, k)² — conjecture1 | open | Number Theory |  | yes |
-| 87 | [`OeisA179524.conjecture2`](https://lefttosolve.com/p/OeisA179524.conjecture2) | Central binomial sum a(n) = ∑_(k=0)ⁿ (-4)ᵏ C(n, k)² C(n-k, k)² — conjecture2 | open | Number Theory |  |  |
+| 87 | [`OeisA179524.conjecture2`](https://lefttosolve.com/p/OeisA179524.conjecture2) | Central binomial sum a(n) = ∑_(k=0)ⁿ (-4)ᵏ C(n, k)² C(n-k, k)² — conjecture2 | open | Number Theory |  | yes |
 | 88 | [`OeisA179524.conjecture3`](https://lefttosolve.com/p/OeisA179524.conjecture3) | Central binomial sum a(n) = ∑_(k=0)ⁿ (-4)ᵏ C(n, k)² C(n-k, k)² — conjecture3 | open | Number Theory |  | yes |
 | 89 | [`OeisA179524.conjecture4`](https://lefttosolve.com/p/OeisA179524.conjecture4) | Central binomial sum a(n) = ∑_(k=0)ⁿ (-4)ᵏ C(n, k)² C(n-k, k)² — conjecture4 | open | Number Theory |  | yes |
 | 90 | [`OeisA179524.conjecture5`](https://lefttosolve.com/p/OeisA179524.conjecture5) | Central binomial sum a(n) = ∑_(k=0)ⁿ (-4)ᵏ C(n, k)² C(n-k, k)² — conjecture5 | open | Number Theory |  | yes |

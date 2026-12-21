@@ -1,6 +1,6 @@
 {"fields": ["Combinatorics", "Number Theory"], "id": "Green1.green_1", "kind": "known", "prize": null, "solved": true, "title": "Ben Green's Open Problem 1"}
 {"fields": ["Group Theory"], "id": "Green100.green_100.parts.i", "kind": "known", "prize": null, "solved": true, "title": "Ben Green's Open Problem 100 — i"}
-{"fields": ["Functional Analysis", "Group Theory"], "id": "Green100.green_100.parts.ii", "kind": "known", "prize": null, "solved": true, "title": "Ben Green's Open Problem 100 — ii"}
+{"fields": ["Functional Analysis", "Group Theory"], "id": "Green100.green_100.parts.ii", "kind": "known", "prize": null, "solved": false, "title": "Ben Green's Open Problem 100 — ii"}
 {"fields": ["Group Theory", "Number Theory"], "id": "Green100.green_100.variants.helfgott_juschenko", "kind": "known", "prize": null, "solved": true, "title": "Helfgott and Juschenko."}
 {"fields": ["Functional Analysis", "Group Theory"], "id": "Green100.green_100.variants.higman_isHyperlinear", "kind": "open", "prize": null, "solved": false, "title": "Ben Green's Open Problem 100 — higman isHyperlinear"}
 {"fields": ["Group Theory"], "id": "Green100.green_100.variants.higman_isSofic", "kind": "open", "prize": null, "solved": false, "title": "Ben Green's Open Problem 100 — higman isSofic"}
@@ -70,7 +70,7 @@
 {"fields": ["Combinatorics", "Number Theory"], "id": "Green16.zhao_question", "kind": "open", "prize": null, "solved": false, "title": "Ben Green's Open Problem 16 — zhao question"}
 {"fields": ["Combinatorics", "Number Theory"], "id": "Green17.green_17.parts.i", "kind": "open", "prize": null, "solved": false, "title": "Ben Green's Open Problem 17 — i"}
 {"fields": ["Combinatorics", "Number Theory"], "id": "Green17.green_17.parts.ii", "kind": "open", "prize": null, "solved": false, "title": "Ben Green's Open Problem 17 — ii"}
-{"fields": ["Combinatorics", "Number Theory"], "id": "Green17.green_17.variants.bklm", "kind": "known", "prize": null, "solved": false, "title": "Bhangale, Khot, Liu and Minzer."}
+{"fields": ["Combinatorics", "Number Theory"], "id": "Green17.green_17.variants.bklm", "kind": "known", "prize": null, "solved": true, "title": "Bhangale, Khot, Liu and Minzer."}
 {"fields": ["Combinatorics", "Number Theory"], "id": "Green17.green_17.variants.exponential", "kind": "open", "prize": null, "solved": false, "title": "Ben Green's Open Problem 17 — exponential"}
 {"fields": ["Combinatorics", "Number Theory"], "id": "Green17.green_17.variants.symmetric", "kind": "known", "prize": null, "solved": true, "title": "Hązła"}
 {"fields": ["Combinatorics", "Group Theory", "Number Theory"], "id": "Green18.green_18", "kind": "open", "prize": null, "solved": false, "title": "Ben Green's Open Problem 18"}
@@ -203,14 +203,13 @@
 {"fields": ["Convex & Discrete Geometry", "Functional Analysis", "Probability"], "id": "Green54.green_54_known_case", "kind": "known", "prize": null, "solved": true, "title": "Ben Green's Open Problem 54 — green 54 known case"}
 {"fields": ["Combinatorics", "Number Theory"], "id": "Green55.green_55", "kind": "open", "prize": null, "solved": false, "title": "Ben Green's Open Problem 55"}
 {"fields": ["Combinatorics", "Number Theory"], "id": "Green58.green_58", "kind": "open", "prize": null, "solved": false, "title": "Ben Green's Open Problem 58"}
-{"fields": ["Number Theory"], "id": "Green59.green_59", "kind": "open", "prize": null, "solved": false, "title": "Ben Green's Open Problem 59"}
 {"fields": ["Number Theory"], "id": "Green59.green_59.variants.balog", "kind": "known", "prize": null, "solved": false, "title": "Balog's theorem."}
 {"fields": ["Number Theory"], "id": "Green60.green_60", "kind": "open", "prize": null, "solved": false, "title": "Ben Green's Open Problem 60"}
 {"fields": ["Number Theory"], "id": "Green61.green_61", "kind": "open", "prize": null, "solved": false, "title": "Ben Green's Open Problem 61"}
 {"fields": ["Number Theory"], "id": "Green62.green_62", "kind": "open", "prize": null, "solved": false, "title": "Ben Green's Open Problem 62"}
 {"fields": ["Number Theory"], "id": "Green64.green_64.variants.p_sub_one", "kind": "open", "prize": null, "solved": false, "title": "Green's Open Problem 64 — p sub one"}
 {"fields": ["Combinatorics", "Number Theory"], "id": "Green65.green_65", "kind": "known", "prize": null, "solved": true, "title": "Ben Green's Open Problem 65"}
-{"fields": ["Combinatorics", "Number Theory"], "id": "Green65.green_65.variants.prime_minus_one", "kind": "known", "prize": null, "solved": false, "title": "Ben Green's Open Problem 65 — prime minus one"}
+{"fields": ["Combinatorics", "Number Theory"], "id": "Green65.green_65.variants.prime_minus_one", "kind": "known", "prize": null, "solved": true, "title": "Ben Green's Open Problem 65 — prime minus one"}
 {"fields": ["Number Theory"], "id": "Green66.green_66", "kind": "open", "prize": null, "solved": false, "title": "Ben Green's Open Problem 66"}
 {"fields": ["Algebraic Geometry", "Combinatorics", "Geometry"], "id": "Green68.green_68", "kind": "open", "prize": null, "solved": false, "title": "Ben Green's Open Problem 68"}
 {"fields": ["Combinatorics", "Geometry"], "id": "Green68.green_68.variants.blocking_set", "kind": "open", "prize": null, "solved": false, "title": "Ben Green's Open Problem 68 — blocking set"}
@@ -250,7 +249,7 @@
 {"fields": ["Combinatorics", "Harmonic Analysis"], "id": "Green84.green_84.variants.golay", "kind": "known", "prize": null, "solved": true, "title": "Ben Green's Open Problem 84 — golay"}
 {"fields": ["Combinatorics", "Complex Analysis", "Harmonic Analysis"], "id": "Green84.green_84.variants.littlewood", "kind": "open", "prize": null, "solved": false, "title": "Ben Green's Open Problem 84 — littlewood"}
 {"fields": ["Combinatorics", "Harmonic Analysis", "Number Theory"], "id": "Green84.green_84.variants.ultraflat_mod", "kind": "known", "prize": null, "solved": true, "title": "Ben Green's Open Problem 84 — ultraflat mod"}
-{"fields": ["Convex & Discrete Geometry", "Measure & Integration"], "id": "Green85.green_85", "kind": "open", "prize": null, "solved": false, "title": "Green's Open Problem 85 — green 85"}
+{"fields": ["Convex & Discrete Geometry", "Measure & Integration"], "id": "Green85.green_85", "kind": "known", "prize": null, "solved": true, "title": "Green's Open Problem 85 — green 85"}
 {"fields": ["Convex & Discrete Geometry", "Measure & Integration"], "id": "Green85.green_85_loose", "kind": "known", "prize": null, "solved": true, "title": "Green's Open Problem 85 — green 85 loose"}
 {"fields": ["Number Theory"], "id": "Green86.green_86", "kind": "open", "prize": null, "solved": false, "title": "Ben Green's Open Problem 86"}
 {"fields": ["Combinatorics", "Group Theory", "Probability"], "id": "Green87.green_87.asymptotic", "kind": "open", "prize": null, "solved": false, "title": "Green's Open Problem 87 — asymptotic"}
@@ -269,8 +268,8 @@
 {"fields": ["Computer Science", "Probability"], "id": "Green92.green_92.variants.chase_upper", "kind": "known", "prize": null, "solved": true, "title": "Chase's upper bound."}
 {"fields": ["Field Theory", "Number Theory", "Probability"], "id": "Green93.green_93", "kind": "known", "prize": null, "solved": true, "title": "Ben Green's Open Problem 93"}
 {"fields": ["Field Theory", "Number Theory", "Probability"], "id": "Green93.green_93.variants.breuillard_varju", "kind": "known", "prize": null, "solved": true, "title": "Breuillard and Varjú."}
-{"fields": ["Field Theory", "Number Theory", "Probability"], "id": "Green93.green_93.variants.bskk_large", "kind": "known", "prize": null, "solved": false, "title": "Ben Green's Open Problem 93 — bskk large"}
-{"fields": ["Field Theory", "Number Theory", "Probability"], "id": "Green93.green_93.variants.bskk_small", "kind": "known", "prize": null, "solved": false, "title": "Ben Green's Open Problem 93 — bskk small"}
+{"fields": ["Field Theory", "Number Theory", "Probability"], "id": "Green93.green_93.variants.bskk_large", "kind": "known", "prize": null, "solved": true, "title": "Ben Green's Open Problem 93 — bskk large"}
+{"fields": ["Field Theory", "Number Theory", "Probability"], "id": "Green93.green_93.variants.bskk_small", "kind": "known", "prize": null, "solved": true, "title": "Ben Green's Open Problem 93 — bskk small"}
 {"fields": ["Field Theory", "Number Theory", "Probability"], "id": "Green93.green_93.variants.konyagin", "kind": "known", "prize": null, "solved": true, "title": "Ben Green's Open Problem 93 — konyagin"}
 {"fields": ["Number Theory"], "id": "Green95.green_95", "kind": "known", "prize": null, "solved": true, "title": "Ben Green's Open Problem 95"}
 {"fields": ["Number Theory"], "id": "Green95.green_95.variants.lower_bound", "kind": "known", "prize": null, "solved": true, "title": "Cilleruelo, Luca and Baxter. — lower bound"}

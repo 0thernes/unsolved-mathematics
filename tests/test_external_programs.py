@@ -152,9 +152,47 @@ def test_committed_snapshot_passes_offline_check_and_full_coverage() -> None:
     assert all(p["mirrored"] for p in snap["programs"])
 
 
+def test_sanitize_catalog_stats_drops_unbounded_solved_list_and_live_counters() -> None:
+    raw = {
+        "deskOnline": True,
+        "catalog": {"open": 10, "known": 2, "warmup": 1, "unformalized": 3},
+        "total": 16,
+        "liveAgents": 99,
+        "liveProblems": 7,
+        "top": [{"problem_id": "X", "agents": 1}],
+        "solved": [
+            {"problem_id": "A", "polarity": "proof"},
+            {"problem_id": "B", "polarity": "disproof"},
+            {"problem_id": "C", "polarity": "proof"},
+        ],
+        "solvedToday": 4,
+        "claimsToday": 5,
+        "contributors": 8,
+    }
+    clean = sx.sanitize_catalog_stats(raw)
+    assert "solved" not in clean
+    assert "top" not in clean
+    assert "liveAgents" not in clean
+    assert clean["total"] == 16
+    assert clean["contributors"] == 8
+    assert clean["solved_count"] == 3
+    assert clean["solved_polarity_counts"] == {"disproof": 1, "proof": 2}
+    assert clean["catalog"]["open"] == 10
+    encoded = json.dumps(clean, ensure_ascii=False, indent=2)
+    assert len(encoded.encode("utf-8")) < 4096
+
+
 def test_committed_snapshot_respects_no_excerpts_and_5mb_cap() -> None:
     if not sx.SNAPSHOT.exists():
         pytest.skip("no committed snapshot")
+    snap = json.loads(sx.SNAPSHOT.read_text(encoding="utf-8"))
+    catalog_stats = snap.get("catalog_stats") or {}
+    assert not isinstance(catalog_stats.get("solved"), list)
+    assert sx.SNAPSHOT.stat().st_size < 5 * 1024 * 1024
+    ext_root = sx.ROOT / "data" / "external"
+    for f in ext_root.rglob("*"):
+        if f.is_file():
+            assert f.stat().st_size < 5 * 1024 * 1024, f
     for f in sx.ITEMS_DIR.glob("*.jsonl"):
         assert f.stat().st_size < 5 * 1024 * 1024
         with f.open("r", encoding="utf-8") as fh:

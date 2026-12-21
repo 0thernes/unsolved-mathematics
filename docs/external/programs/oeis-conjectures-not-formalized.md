@@ -3,7 +3,7 @@
 # OEIS conjectures (not formalized) — Left to Solve program mirror
 
 > [!IMPORTANT]
-> **Third-party data, mirrored daily (all 25 programs / all items).** Counts, kinds and "solved here" flags come from
+> **Third-party data, mirrored daily (all 32 programs / all items).** Counts, kinds and "solved here" flags come from
 > [lefttosolve.com](https://lefttosolve.com/programs) (formal Lean statements from
 > [google-deepmind/formal-conjectures](https://github.com/google-deepmind/formal-conjectures), Apache-2.0; titles from
 > MathOverflow, Math StackExchange, OEIS and Wikipedia remain under their upstream CC BY-SA 4.0 / source licenses and
@@ -14,11 +14,11 @@
 
 [Program page](https://lefttosolve.com/programs/OEIS%20conjectures%20%28not%20formalized%29) · Conjectures stated in the On-Line Encyclopedia of Integer Sequences that are not marked proved or refuted. Often testable by computation first.
 
-Targets 18,433 · open 7,302 · solved by kind (site claim): `open: 2713, known: 4554` · kinds open/known/warmup/unformalized/other = 13603/4582/0/248/0 · snapshot `ca2073603948ef63` (`2026-12-09T07:47:22Z`).
+Targets 18,445 · open 6,916 · solved by kind (site claim): `open: 3166, known: 4780` · kinds open/known/warmup/unformalized/other = 13632/4799/0/14/0 · snapshot `b22535355a35a5cf` (`2026-12-21T09:27:53Z`).
 
 Back to [all programs](../PROGRAMS.md).
 
-This program contains **18,433** mirrored items stored across **1** JSONL shard(s) under `data/external/lefttosolve/items/` (each strictly < 5 MB). Search all items locally with `python scripts/search_all_problems.py --program "OEIS conjectures (not formalized)" --query "<term>"`.
+This program contains **18,445** mirrored items stored across **1** JSONL shard(s) under `data/external/lefttosolve/items/` (each strictly < 5 MB). Search all items locally with `python scripts/search_all_problems.py --program "OEIS conjectures (not formalized)" --query "<term>"`.
 
 ## JSONL Shards
 
@@ -28,10 +28,10 @@ This program contains **18,433** mirrored items stored across **1** JSONL shard(
 
 | Field | Items |
 |---|---:|
-| Number Theory | 15,573 |
-| Combinatorics | 1,908 |
-| General Algebra | 537 |
-| Geometry | 415 |
+| Number Theory | 15,581 |
+| Combinatorics | 1,909 |
+| General Algebra | 539 |
+| Geometry | 416 |
 
 ## First 50 Items (Sample)
 

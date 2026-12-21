@@ -1,5 +1,5 @@
 {"fields": ["Combinatorics", "Probability"], "id": "aist-alon-random-permutation-universality", "kind": "open", "prize": null, "solved": false, "title": "Sharp length for a random permutation to contain every k-pattern (Alon's conjecture)"}
-{"fields": ["General Algebra", "Information & Communication"], "id": "aist-apn-x3-trace-ccz-permutation", "kind": "open", "prize": null, "solved": false, "title": "Is x³ + a⁻¹Tr(a³x⁹) never CCZ-equivalent to a permutation in even dimension?"}
+{"fields": ["General Algebra", "Information & Communication"], "id": "aist-apn-x3-trace-ccz-permutation", "kind": "open", "prize": null, "solved": true, "title": "Is x³ + a⁻¹Tr(a³x⁹) never CCZ-equivalent to a permutation in even dimension?"}
 {"fields": ["Combinatorics", "Number Theory"], "id": "aist-arithmetic-kakeya-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Arithmetic Kakeya conjecture (Katz–Tao)"}
 {"fields": ["Algebraic Geometry", "Linear Algebra"], "id": "aist-border-rank-3x3-matrix-multiplication", "kind": "open", "prize": null, "solved": false, "title": "Border rank of 3×3 matrix multiplication"}
 {"fields": ["Combinatorics"], "id": "aist-cap-set-dimension-8", "kind": "open", "prize": null, "solved": false, "title": "Largest cap set in 𝔽₃⁸"}
@@ -8,8 +8,8 @@
 {"fields": ["Information & Communication", "Quantum Theory"], "id": "aist-depolarizing-qubit-quantum-capacity-threshold", "kind": "open", "prize": null, "solved": false, "title": "Quantum-capacity threshold of the qubit depolarizing channel"}
 {"fields": ["Combinatorics", "Number Theory"], "id": "aist-difference-bases-constant", "kind": "open", "prize": null, "solved": false, "title": "Asymptotic constant for difference bases of an interval"}
 {"fields": ["Convex & Discrete Geometry", "Geometry"], "id": "aist-erdos-squares-in-a-square", "kind": "known", "prize": null, "solved": true, "title": "Erdős's squares-in-a-square problem: is f(k²+1) = k?"}
-{"fields": ["Dynamical Systems"], "id": "aist-hebbian-antihebbian-global-stability", "kind": "open", "prize": null, "solved": false, "title": "Global stability of the Hebbian/anti-Hebbian subspace network for every timescale ratio τ ≤ 1/2"}
-{"fields": ["Combinatorics", "Geometry"], "id": "aist-isosceles-free-grid", "kind": "open", "prize": null, "solved": false, "title": "Largest isosceles-free subsets of the n×n grid"}
+{"fields": ["Dynamical Systems"], "id": "aist-hebbian-antihebbian-global-stability", "kind": "open", "prize": null, "solved": true, "title": "Global stability of the Hebbian/anti-Hebbian subspace network for every timescale ratio τ ≤ 1/2"}
+{"fields": ["Combinatorics", "Geometry"], "id": "aist-isosceles-free-grid", "kind": "known", "prize": null, "solved": true, "title": "Largest isosceles-free subsets of the n×n grid"}
 {"fields": ["Combinatorics"], "id": "aist-latin-square-imbalance-1-mod-3", "kind": "open", "prize": null, "solved": false, "title": "Minimum imbalance of Latin squares of order n ≡ 1 (mod 3)"}
 {"fields": ["Combinatorics"], "id": "aist-loebl-komlos-sos-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Loebl–Komlós–Sós conjecture"}
 {"fields": ["Combinatorics", "Functional Analysis"], "id": "aist-optimal-komlos-constant", "kind": "known", "prize": null, "solved": true, "title": "Optimal constant in the Komlós vector-balancing theorem"}
