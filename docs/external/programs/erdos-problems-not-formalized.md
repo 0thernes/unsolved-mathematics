@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Erd%C5%91s%20Problems%20%28not%20formalized%29) · Open Erdős problems that nobody has stated in Lean yet.
 
-Targets 115 · open 60 · solved by kind (site claim): `open: 1, known: 40` · kinds open/known/warmup/unformalized/other = 75/40/0/0/0 · snapshot `b22535355a35a5cf` (`2026-12-21T09:27:53Z`).
+Targets 115 · card open 60 · mirrored open 75 · solved by kind (site claim): `open: 1, known: 40` · kinds open/known/warmup/unformalized/other = 75/40/0/0/0 · snapshot `b22535355a35a5cf` (`2026-12-21T09:27:53Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
 
 Back to [all programs](../PROGRAMS.md).
 

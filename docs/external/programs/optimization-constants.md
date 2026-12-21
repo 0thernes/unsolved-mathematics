@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Optimization%20Constants) · Open problems stated in research papers and books.
 
-Targets 31 · open 6 · solved by kind (site claim): `known: 16` · kinds open/known/warmup/unformalized/other = 7/24/0/0/0 · snapshot `b22535355a35a5cf` (`2026-12-21T09:27:53Z`).
+Targets 31 · card open 6 · mirrored open 7 · solved by kind (site claim): `known: 16` · kinds open/known/warmup/unformalized/other = 7/24/0/0/0 · snapshot `b22535355a35a5cf` (`2026-12-21T09:27:53Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
 
 Back to [all programs](../PROGRAMS.md).
 

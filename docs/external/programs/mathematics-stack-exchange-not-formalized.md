@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Mathematics%20Stack%20Exchange%20%28not%20formalized%29) · Open questions from Mathematics Stack Exchange, still without an accepted answer.
 
-Targets 394 · open 241 · solved by kind (site claim): `open: 21, known: 82` · kinds open/known/warmup/unformalized/other = 276/89/0/29/0 · snapshot `b22535355a35a5cf` (`2026-12-21T09:27:53Z`).
+Targets 394 · card open 241 · mirrored open 276 · solved by kind (site claim): `open: 21, known: 82` · kinds open/known/warmup/unformalized/other = 276/89/0/29/0 · snapshot `b22535355a35a5cf` (`2026-12-21T09:27:53Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
 
 Back to [all programs](../PROGRAMS.md).
 

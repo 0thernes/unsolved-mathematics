@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Wikipedia%20%28not%20formalized%29) · Open problems stated in research papers and books.
 
-Targets 60 · open 50 · solved by kind (site claim): `known: 8` · kinds open/known/warmup/unformalized/other = 48/10/0/2/0 · snapshot `b22535355a35a5cf` (`2026-12-21T09:27:53Z`).
+Targets 60 · card open 50 · mirrored open 48 · solved by kind (site claim): `known: 8` · kinds open/known/warmup/unformalized/other = 48/10/0/2/0 · snapshot `b22535355a35a5cf` (`2026-12-21T09:27:53Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
 
 Back to [all programs](../PROGRAMS.md).
 

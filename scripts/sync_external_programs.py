@@ -583,9 +583,9 @@ def build_crosswalk(
         status = prob.get("status", "")
         for m in matches:
             if m["relation"] == "primary" and m["kind"] == "known" and status in ("open", "active-progress"):
-                signals.append(f"{m['id']}: formal-conjectures lists the primary statement as `known` while the Atlas status is `{status}`")
+                signals.append(f"{m['id']}: Left to Solve lists the primary statement as `known` while the Atlas status is `{status}`")
             if m["relation"] == "primary" and m["kind"] == "open" and status == "recently-resolved":
-                signals.append(f"{m['id']}: formal-conjectures still lists the primary statement as `open` while the Atlas status is `recently-resolved`")
+                signals.append(f"{m['id']}: Left to Solve still lists the primary statement as `open` while the Atlas status is `recently-resolved`")
             if m["site_solved_flag"] and m["kind"] == "open" and m["relation"] != "related":
                 signals.append(f"{m['id']}: lefttosolve.com marks this still-`open` statement solved by its agents (unverified third-party claim)")
         rows.append({"slug": slug, "title": prob["title"], "atlas_status": status, "matches": matches, "signals": signals})
@@ -750,11 +750,17 @@ def render_program_md(prog: dict[str, Any], rows: list[dict[str, Any]], snap: di
         notice_md(int((snap.get("totals") or {}).get("programs") or 0) or None),
         f"[Program page]({prog['url']}) · {md_cell(prog['description'])}",
         "",
-        f"Targets {fmt_int(prog['targets'])} · open {fmt_int(prog['open'])} · "
+        f"Targets {fmt_int(prog['targets'])} · card open {fmt_int(prog['open'])} · "
+        f"mirrored open {fmt_int(k.get('open', 0))} · "
         f"solved by kind (site claim): `{format_solved_by_kind(psbk)}` · "
         f"kinds open/known/warmup/unformalized/other = "
         f"{k.get('open', 0)}/{k.get('known', 0)}/{k.get('warmup', 0)}/{k.get('unformalized', 0)}/{k.get('other', 0)} · "
-        f"snapshot `{snap['content_sha256'][:16]}` (`{snap['last_changed_utc']}`).",
+        f"snapshot `{snap['content_sha256'][:16]}` (`{snap['last_changed_utc']}`)."
+        + (
+            " Card `open` and mirrored `kind=open` counts differ; both figures are kept as published."
+            if int(prog["open"]) != int(k.get("open", 0))
+            else ""
+        ),
         "",
         "Back to [all programs](../PROGRAMS.md).",
         "",
@@ -894,19 +900,15 @@ def cmd_sync(allow_shrink: bool) -> int:
             "programs",
         )
     }
-    # Write sharded JSONL files (removing stale files cleanly)
-    ITEMS_DIR.mkdir(parents=True, exist_ok=True)
+    # Prepare shard names and the serialized snapshot before mutating the checkout.
+    prepared: list[tuple[str, str]] = []
     written_shards: set[str] = set()
     for prog in ordered["programs"]:
-        pslug = prog["slug"]
-        shards = shard_jsonl_lines(pslug, items[pslug])
+        shards = shard_jsonl_lines(prog["slug"], items[prog["slug"]])
         prog["shards"] = [fn for fn, _ in shards]
         for fn, payload in shards:
-            write_text(ITEMS_DIR / fn, payload)
+            prepared.append((fn, payload))
             written_shards.add(fn)
-    for stale in ITEMS_DIR.glob("*.jsonl"):
-        if stale.name not in written_shards:
-            stale.unlink()
 
     snapshot_text = json.dumps(ordered, ensure_ascii=False, indent=2) + "\n"
     snapshot_bytes = len(snapshot_text.encode("utf-8"))
@@ -914,6 +916,13 @@ def cmd_sync(allow_shrink: bool) -> int:
         raise RuntimeError(
             f"snapshot.json would be {snapshot_bytes} bytes (>= {A24_MAX_BYTES} A24 cap); refusing to write."
         )
+
+    ITEMS_DIR.mkdir(parents=True, exist_ok=True)
+    for fn, payload in prepared:
+        write_text(ITEMS_DIR / fn, payload)
+    for stale in ITEMS_DIR.glob("*.jsonl"):
+        if stale.name not in written_shards:
+            stale.unlink()
     write_text(SNAPSHOT, snapshot_text)
     entry = diff_summary(old, ordered, items)
     with HISTORY.open("a", encoding="utf-8", newline="\n") as fh:

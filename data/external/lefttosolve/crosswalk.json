@@ -340,7 +340,7 @@
         }
       ],
       "signals": [
-        "InvariantSubspaceProblem.Invariant_subspace_problem: formal-conjectures lists the primary statement as `known` while the Atlas status is `active-progress`"
+        "InvariantSubspaceProblem.Invariant_subspace_problem: Left to Solve lists the primary statement as `known` while the Atlas status is `active-progress`"
       ]
     },
     {
@@ -871,7 +871,7 @@
         }
       ],
       "signals": [
-        "wpc-crouzeix-conjecture: formal-conjectures lists the primary statement as `known` while the Atlas status is `active-progress`"
+        "wpc-crouzeix-conjecture: Left to Solve lists the primary statement as `known` while the Atlas status is `active-progress`"
       ]
     },
     {
@@ -1176,7 +1176,7 @@
         }
       ],
       "signals": [
-        "wp-unique-games-conjecture: formal-conjectures lists the primary statement as `known` while the Atlas status is `active-progress`"
+        "wp-unique-games-conjecture: Left to Solve lists the primary statement as `known` while the Atlas status is `active-progress`"
       ]
     },
     {
@@ -1242,7 +1242,7 @@
         }
       ],
       "signals": [
-        "wp-sunflower-conjecture: formal-conjectures lists the primary statement as `known` while the Atlas status is `active-progress`"
+        "wp-sunflower-conjecture: Left to Solve lists the primary statement as `known` while the Atlas status is `active-progress`"
       ]
     },
     {
@@ -1280,7 +1280,7 @@
         }
       ],
       "signals": [
-        "wp-cycle-double-cover-conjecture: formal-conjectures lists the primary statement as `known` while the Atlas status is `open`"
+        "wp-cycle-double-cover-conjecture: Left to Solve lists the primary statement as `known` while the Atlas status is `open`"
       ]
     },
     {
@@ -1392,7 +1392,7 @@
         }
       ],
       "signals": [
-        "wp-falconer-s-conjecture: formal-conjectures lists the primary statement as `known` while the Atlas status is `active-progress`"
+        "wp-falconer-s-conjecture: Left to Solve lists the primary statement as `known` while the Atlas status is `active-progress`"
       ]
     },
     {
@@ -1797,7 +1797,7 @@
         }
       ],
       "signals": [
-        "wp-eilenberg-ganea-conjecture: formal-conjectures lists the primary statement as `known` while the Atlas status is `open`"
+        "wp-eilenberg-ganea-conjecture: Left to Solve lists the primary statement as `known` while the Atlas status is `open`"
       ]
     },
     {
@@ -1845,8 +1845,8 @@
         }
       ],
       "signals": [
-        "opg-seymours-second-neighbourhood-conjecture: formal-conjectures lists the primary statement as `known` while the Atlas status is `open`",
-        "wp-second-neighborhood-problem: formal-conjectures lists the primary statement as `known` while the Atlas status is `open`"
+        "opg-seymours-second-neighbourhood-conjecture: Left to Solve lists the primary statement as `known` while the Atlas status is `open`",
+        "wp-second-neighborhood-problem: Left to Solve lists the primary statement as `known` while the Atlas status is `open`"
       ]
     },
     {
@@ -2020,7 +2020,7 @@
         }
       ],
       "signals": [
-        "Koethe.KotheConjecture: formal-conjectures lists the primary statement as `known` while the Atlas status is `open`"
+        "Koethe.KotheConjecture: Left to Solve lists the primary statement as `known` while the Atlas status is `open`"
       ]
     },
     {
@@ -2228,7 +2228,7 @@
         }
       ],
       "signals": [
-        "wp-ryser-s-conjecture: formal-conjectures lists the primary statement as `known` while the Atlas status is `active-progress`"
+        "wp-ryser-s-conjecture: Left to Solve lists the primary statement as `known` while the Atlas status is `active-progress`"
       ]
     },
     {
@@ -2382,7 +2382,7 @@
         }
       ],
       "signals": [
-        "BrennanConjecture.brennan_universalSpectrumBounded: formal-conjectures lists the primary statement as `known` while the Atlas status is `open`"
+        "BrennanConjecture.brennan_universalSpectrumBounded: Left to Solve lists the primary statement as `known` while the Atlas status is `open`"
       ]
     },
     {
@@ -2824,7 +2824,7 @@
         }
       ],
       "signals": [
-        "BeckFiala.beck_fiala_conjecture: formal-conjectures lists the primary statement as `known` while the Atlas status is `active-progress`"
+        "BeckFiala.beck_fiala_conjecture: Left to Solve lists the primary statement as `known` while the Atlas status is `active-progress`"
       ]
     },
     {

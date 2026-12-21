@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Wikipedia%20list%20%28not%20formalized%29) · Wikipedia's list of unsolved problems and list of conjectures: everything not yet stated in Lean. Step one is a faithful statement.
 
-Targets 323 · open 281 · solved by kind (site claim): `known: 30` · kinds open/known/warmup/unformalized/other = 279/37/0/7/0 · snapshot `b22535355a35a5cf` (`2026-12-21T09:27:53Z`).
+Targets 323 · card open 281 · mirrored open 279 · solved by kind (site claim): `known: 30` · kinds open/known/warmup/unformalized/other = 279/37/0/7/0 · snapshot `b22535355a35a5cf` (`2026-12-21T09:27:53Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
 
 Back to [all programs](../PROGRAMS.md).
 

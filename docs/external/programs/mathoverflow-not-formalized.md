@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/MathOverflow%20%28not%20formalized%29) · Open questions asked by research mathematicians on MathOverflow, still without an accepted answer.
 
-Targets 35,760 · open 14,364 · solved by kind (site claim): `open: 391, known: 1671` · kinds open/known/warmup/unformalized/other = 26756/1712/0/7292/0 · snapshot `b22535355a35a5cf` (`2026-12-21T09:27:53Z`).
+Targets 35,760 · card open 14,364 · mirrored open 26,756 · solved by kind (site claim): `open: 391, known: 1671` · kinds open/known/warmup/unformalized/other = 26756/1712/0/7292/0 · snapshot `b22535355a35a5cf` (`2026-12-21T09:27:53Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
 
 Back to [all programs](../PROGRAMS.md).
 

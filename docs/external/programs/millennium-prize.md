@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Millennium%20Prize) · The Clay Millennium Prize problems that can be stated in Lean today.
 
-Targets 6 · open 5 · solved by kind (site claim): `0` · kinds open/known/warmup/unformalized/other = 5/1/0/0/0 · snapshot `b22535355a35a5cf` (`2026-12-21T09:27:53Z`).
+Targets 6 · card open 5 · mirrored open 5 · solved by kind (site claim): `0` · kinds open/known/warmup/unformalized/other = 5/1/0/0/0 · snapshot `b22535355a35a5cf` (`2026-12-21T09:27:53Z`).
 
 Back to [all programs](../PROGRAMS.md).
 

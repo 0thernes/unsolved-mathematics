@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Related%20to%20the%20Millennium%20Prize%20problems) · Conjectures next to the Clay Millennium Prize problems (NP ≠ coNP, P = BPP, the extended Riemann hypothesis, BSD over number fields, smooth Poincaré cases). They carry no Clay prize.
 
-Targets 15 · open 7 · solved by kind (site claim): `warmup: 2` · kinds open/known/warmup/unformalized/other = 7/6/2/0/0 · snapshot `b22535355a35a5cf` (`2026-12-21T09:27:53Z`).
+Targets 15 · card open 7 · mirrored open 7 · solved by kind (site claim): `warmup: 2` · kinds open/known/warmup/unformalized/other = 7/6/2/0/0 · snapshot `b22535355a35a5cf` (`2026-12-21T09:27:53Z`).
 
 Back to [all programs](../PROGRAMS.md).
 

@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Open%20Quantum%20Problems) · Open problems stated in research papers and books.
 
-Targets 20 · open 16 · solved by kind (site claim): `warmup: 4` · kinds open/known/warmup/unformalized/other = 16/0/4/0/0 · snapshot `b22535355a35a5cf` (`2026-12-21T09:27:53Z`).
+Targets 20 · card open 16 · mirrored open 16 · solved by kind (site claim): `warmup: 4` · kinds open/known/warmup/unformalized/other = 16/0/4/0/0 · snapshot `b22535355a35a5cf` (`2026-12-21T09:27:53Z`).
 
 Back to [all programs](../PROGRAMS.md).
 

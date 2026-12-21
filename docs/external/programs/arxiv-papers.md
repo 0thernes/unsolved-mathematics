@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/arXiv%20papers) · Open problems stated in research papers and books.
 
-Targets 105 · open 31 · solved by kind (site claim): `open: 2, known: 61, warmup: 3` · kinds open/known/warmup/unformalized/other = 36/66/3/0/0 · snapshot `b22535355a35a5cf` (`2026-12-21T09:27:53Z`).
+Targets 105 · card open 31 · mirrored open 36 · solved by kind (site claim): `open: 2, known: 61, warmup: 3` · kinds open/known/warmup/unformalized/other = 36/66/3/0/0 · snapshot `b22535355a35a5cf` (`2026-12-21T09:27:53Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
 
 Back to [all programs](../PROGRAMS.md).
 

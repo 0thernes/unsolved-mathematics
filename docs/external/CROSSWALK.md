@@ -19,30 +19,30 @@ Snapshot `b22535355a35a5cf` (last content change `2026-12-21T09:27:53Z`). 110/12
 ## Review signals (human review required — no Atlas status is changed automatically)
 
 - **The Invariant Subspace Problem** (`invariant-subspace-problem`, Atlas status `active-progress`)
-  - InvariantSubspaceProblem.Invariant_subspace_problem: formal-conjectures lists the primary statement as `known` while the Atlas status is `active-progress`
+  - InvariantSubspaceProblem.Invariant_subspace_problem: Left to Solve lists the primary statement as `known` while the Atlas status is `active-progress`
 - **Crouzeix's Conjecture** (`crouzeix-conjecture`, Atlas status `active-progress`)
-  - wpc-crouzeix-conjecture: formal-conjectures lists the primary statement as `known` while the Atlas status is `active-progress`
+  - wpc-crouzeix-conjecture: Left to Solve lists the primary statement as `known` while the Atlas status is `active-progress`
 - **The Unique Games Conjecture** (`unique-games-conjecture`, Atlas status `active-progress`)
-  - wp-unique-games-conjecture: formal-conjectures lists the primary statement as `known` while the Atlas status is `active-progress`
+  - wp-unique-games-conjecture: Left to Solve lists the primary statement as `known` while the Atlas status is `active-progress`
 - **The Sunflower Conjecture** (`sunflower-conjecture`, Atlas status `active-progress`)
-  - wp-sunflower-conjecture: formal-conjectures lists the primary statement as `known` while the Atlas status is `active-progress`
+  - wp-sunflower-conjecture: Left to Solve lists the primary statement as `known` while the Atlas status is `active-progress`
 - **The Cycle Double Cover Conjecture** (`cycle-double-cover-conjecture`, Atlas status `open`)
-  - wp-cycle-double-cover-conjecture: formal-conjectures lists the primary statement as `known` while the Atlas status is `open`
+  - wp-cycle-double-cover-conjecture: Left to Solve lists the primary statement as `known` while the Atlas status is `open`
 - **The Falconer Distance Conjecture** (`falconer-distance-conjecture`, Atlas status `active-progress`)
-  - wp-falconer-s-conjecture: formal-conjectures lists the primary statement as `known` while the Atlas status is `active-progress`
+  - wp-falconer-s-conjecture: Left to Solve lists the primary statement as `known` while the Atlas status is `active-progress`
 - **The Eilenberg–Ganea Conjecture** (`eilenberg-ganea-conjecture`, Atlas status `open`)
-  - wp-eilenberg-ganea-conjecture: formal-conjectures lists the primary statement as `known` while the Atlas status is `open`
+  - wp-eilenberg-ganea-conjecture: Left to Solve lists the primary statement as `known` while the Atlas status is `open`
 - **Seymour's Second Neighborhood Conjecture** (`seymour-second-neighborhood-conjecture`, Atlas status `open`)
-  - opg-seymours-second-neighbourhood-conjecture: formal-conjectures lists the primary statement as `known` while the Atlas status is `open`
-  - wp-second-neighborhood-problem: formal-conjectures lists the primary statement as `known` while the Atlas status is `open`
+  - opg-seymours-second-neighbourhood-conjecture: Left to Solve lists the primary statement as `known` while the Atlas status is `open`
+  - wp-second-neighborhood-problem: Left to Solve lists the primary statement as `known` while the Atlas status is `open`
 - **Köthe's Conjecture** (`kothe-conjecture`, Atlas status `open`)
-  - Koethe.KotheConjecture: formal-conjectures lists the primary statement as `known` while the Atlas status is `open`
+  - Koethe.KotheConjecture: Left to Solve lists the primary statement as `known` while the Atlas status is `open`
 - **Ryser's Conjecture (Hypergraph Covering)** (`ryser-conjecture`, Atlas status `active-progress`)
-  - wp-ryser-s-conjecture: formal-conjectures lists the primary statement as `known` while the Atlas status is `active-progress`
+  - wp-ryser-s-conjecture: Left to Solve lists the primary statement as `known` while the Atlas status is `active-progress`
 - **Brennan's Conjecture** (`brennan-conjecture`, Atlas status `open`)
-  - BrennanConjecture.brennan_universalSpectrumBounded: formal-conjectures lists the primary statement as `known` while the Atlas status is `open`
+  - BrennanConjecture.brennan_universalSpectrumBounded: Left to Solve lists the primary statement as `known` while the Atlas status is `open`
 - **The Beck–Fiala Conjecture** (`beck-fiala-conjecture`, Atlas status `active-progress`)
-  - BeckFiala.beck_fiala_conjecture: formal-conjectures lists the primary statement as `known` while the Atlas status is `active-progress`
+  - BeckFiala.beck_fiala_conjecture: Left to Solve lists the primary statement as `known` while the Atlas status is `active-progress`
 
 ## Crosswalk table
 

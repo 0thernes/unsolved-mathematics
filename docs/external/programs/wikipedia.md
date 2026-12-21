@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Wikipedia) · Problems from Wikipedia's list of unsolved problems in mathematics.
 
-Targets 614 · open 314 · solved by kind (site claim): `open: 2, known: 236, warmup: 5` · kinds open/known/warmup/unformalized/other = 318/291/5/0/0 · snapshot `b22535355a35a5cf` (`2026-12-21T09:27:53Z`).
+Targets 614 · card open 314 · mirrored open 318 · solved by kind (site claim): `open: 2, known: 236, warmup: 5` · kinds open/known/warmup/unformalized/other = 318/291/5/0/0 · snapshot `b22535355a35a5cf` (`2026-12-21T09:27:53Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
 
 Back to [all programs](../PROGRAMS.md).
 

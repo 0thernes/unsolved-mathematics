@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Conjectures%20of%20Luc%20Gillibert) · Open problems stated in research papers and books.
 
-Targets 3 · open 1 · solved by kind (site claim): `open: 2` · kinds open/known/warmup/unformalized/other = 3/0/0/0/0 · snapshot `b22535355a35a5cf` (`2026-12-21T09:27:53Z`).
+Targets 3 · card open 1 · mirrored open 3 · solved by kind (site claim): `open: 2` · kinds open/known/warmup/unformalized/other = 3/0/0/0/0 · snapshot `b22535355a35a5cf` (`2026-12-21T09:27:53Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
 
 Back to [all programs](../PROGRAMS.md).
 

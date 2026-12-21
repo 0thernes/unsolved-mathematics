@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Literature%20%28not%20formalized%29) · Open problems stated in research papers and books.
 
-Targets 14 · open 14 · solved by kind (site claim): `0` · kinds open/known/warmup/unformalized/other = 14/0/0/0/0 · snapshot `b22535355a35a5cf` (`2026-12-21T09:27:53Z`).
+Targets 14 · card open 14 · mirrored open 14 · solved by kind (site claim): `0` · kinds open/known/warmup/unformalized/other = 14/0/0/0/0 · snapshot `b22535355a35a5cf` (`2026-12-21T09:27:53Z`).
 
 Back to [all programs](../PROGRAMS.md).
 

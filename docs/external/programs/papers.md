@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Papers) · Open problems stated in research papers and books.
 
-Targets 180 · open 70 · solved by kind (site claim): `open: 3, known: 79, warmup: 5` · kinds open/known/warmup/unformalized/other = 74/101/5/0/0 · snapshot `b22535355a35a5cf` (`2026-12-21T09:27:53Z`).
+Targets 180 · card open 70 · mirrored open 74 · solved by kind (site claim): `open: 3, known: 79, warmup: 5` · kinds open/known/warmup/unformalized/other = 74/101/5/0/0 · snapshot `b22535355a35a5cf` (`2026-12-21T09:27:53Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
 
 Back to [all programs](../PROGRAMS.md).
 

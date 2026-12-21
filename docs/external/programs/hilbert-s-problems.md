@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Hilbert%27s%20Problems) · What remains open of Hilbert's 1900 list.
 
-Targets 8 · open 2 · solved by kind (site claim): `known: 4` · kinds open/known/warmup/unformalized/other = 2/6/0/0/0 · snapshot `b22535355a35a5cf` (`2026-12-21T09:27:53Z`).
+Targets 8 · card open 2 · mirrored open 2 · solved by kind (site claim): `known: 4` · kinds open/known/warmup/unformalized/other = 2/6/0/0/0 · snapshot `b22535355a35a5cf` (`2026-12-21T09:27:53Z`).
 
 Back to [all programs](../PROGRAMS.md).
 

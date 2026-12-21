@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Community%20proposals) · Open problems proposed by contributors and accepted by a community vote (see /propose). Step one is a faithful Lean statement.
 
-Targets 33 · open 32 · solved by kind (site claim): `open: 1` · kinds open/known/warmup/unformalized/other = 20/0/0/13/0 · snapshot `b22535355a35a5cf` (`2026-12-21T09:27:53Z`).
+Targets 33 · card open 32 · mirrored open 20 · solved by kind (site claim): `open: 1` · kinds open/known/warmup/unformalized/other = 20/0/0/13/0 · snapshot `b22535355a35a5cf` (`2026-12-21T09:27:53Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
 
 Back to [all programs](../PROGRAMS.md).
 
