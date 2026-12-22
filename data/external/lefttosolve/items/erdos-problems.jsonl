@@ -1,7 +1,7 @@
 {"fields": ["Combinatorics", "Number Theory"], "id": "Erdos1.erdos_1.variants.lb", "kind": "known", "prize": "$500", "solved": true, "title": "Erdős Problem 1 — lb"}
-{"fields": ["Combinatorics", "Number Theory"], "id": "Erdos1.erdos_1.variants.least_N_9", "kind": "known", "prize": "$500", "solved": false, "title": "Erdős Problem 1 — least N 9"}
+{"fields": ["Combinatorics", "Number Theory"], "id": "Erdos1.erdos_1.variants.least_N_9", "kind": "known", "prize": "$500", "solved": true, "title": "Erdős Problem 1 — least N 9"}
 {"fields": ["Combinatorics", "Number Theory"], "id": "Erdos10.erdos_10", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 10"}
-{"fields": ["Combinatorics", "Number Theory"], "id": "Erdos10.erdos_10.variants.gallagher", "kind": "known", "prize": null, "solved": false, "title": "Erdős Problem 10 — gallagher"}
+{"fields": ["Combinatorics", "Number Theory"], "id": "Erdos10.erdos_10.variants.gallagher", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 10 — gallagher"}
 {"fields": ["Combinatorics", "Number Theory"], "id": "Erdos10.erdos_10.variants.granville_soundararajan_odd", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 10 — granville soundararajan odd"}
 {"fields": ["Convex & Discrete Geometry"], "id": "Erdos100.erdos_100", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 100"}
 {"fields": ["Convex & Discrete Geometry"], "id": "Erdos100.erdos_100.variants.guth_katz", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 100 — guth katz"}
@@ -10,7 +10,7 @@
 {"fields": ["Number Theory"], "id": "Erdos1000.erdos_1000.variants.liminf_eq_zero", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 1000 — liminf eq zero"}
 {"fields": ["Number Theory"], "id": "Erdos1000.erdos_1000.variants.limsup_eq_one", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 1000 — limsup eq one"}
 {"fields": ["Number Theory"], "id": "Erdos1000.erdos_1000.variants.not_tendsto_zero", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 1000 — not tendsto zero"}
-{"fields": ["Number Theory"], "id": "Erdos1002.erdos_1002", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 1002"}
+{"fields": ["Number Theory"], "id": "Erdos1002.erdos_1002", "kind": "known", "prize": null, "solved": false, "title": "Erdős Problem 1002"}
 {"fields": ["Number Theory"], "id": "Erdos1002.erdos_1002.variants.kesten", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 1002 — kesten"}
 {"fields": ["Number Theory"], "id": "Erdos1003.erdos_1003", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 1003"}
 {"fields": ["Number Theory"], "id": "Erdos1003.erdos_1003.variants.Icc", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 1003 — Icc"}
@@ -117,7 +117,7 @@
 {"fields": ["Number Theory"], "id": "Erdos1060.erdos_1060.parts.i", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 1060 — i"}
 {"fields": ["Number Theory"], "id": "Erdos1060.erdos_1060.parts.ii", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 1060 — ii"}
 {"fields": ["Number Theory"], "id": "Erdos1061.erdos_1061", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 1061"}
-{"fields": ["Number Theory"], "id": "Erdos1062.erdos_1062.parts.ii", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 1062 — ii"}
+{"fields": ["Number Theory"], "id": "Erdos1062.erdos_1062.parts.ii", "kind": "known", "prize": null, "solved": false, "title": "Erdős Problem 1062 — ii"}
 {"fields": ["Number Theory"], "id": "Erdos1062.erdos_1062.variants.lebensold_bounds", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 1062 — lebensold bounds"}
 {"fields": ["Number Theory"], "id": "Erdos1063.erdos_1063.better_upper", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 1063 — better upper"}
 {"fields": ["Number Theory"], "id": "Erdos1064.erdos_1064", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 1064"}
@@ -186,7 +186,7 @@
 {"fields": ["Number Theory"], "id": "Erdos1094.erdos_1094", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 1094"}
 {"fields": ["Number Theory"], "id": "Erdos1095.erdos_1095.variants.log_equivalent", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 1095 — log equivalent"}
 {"fields": ["Number Theory"], "id": "Erdos1095.erdos_1095.variants.lower_conjecture", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 1095 — lower conjecture"}
-{"fields": ["Number Theory"], "id": "Erdos1095.erdos_1095.variants.lower_solved", "kind": "known", "prize": null, "solved": false, "title": "Erdős Problem 1095 — lower solved"}
+{"fields": ["Number Theory"], "id": "Erdos1095.erdos_1095.variants.lower_solved", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 1095 — lower solved"}
 {"fields": ["Number Theory"], "id": "Erdos1095.erdos_1095.variants.upper_conjecture", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 1095 — upper conjecture"}
 {"fields": ["Combinatorics", "Group Theory"], "id": "Erdos1098.erdos_1098.variants.center_finiteIndex", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 1098 — center finiteIndex"}
 {"fields": ["Number Theory"], "id": "Erdos1099.erdos_1099.variants.factorial", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 1099 — factorial"}
@@ -217,7 +217,7 @@
 {"fields": ["Number Theory"], "id": "Erdos1106.erdos_1106.parts.i", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 1106 — i"}
 {"fields": ["Number Theory"], "id": "Erdos1106.erdos_1106.parts.ii", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 1106 — ii"}
 {"fields": ["Number Theory"], "id": "Erdos1107.erdos_1107", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 1107"}
-{"fields": ["Number Theory"], "id": "Erdos1107.erdos_1107.variants.two", "kind": "known", "prize": null, "solved": false, "title": "Erdős Problem 1107 — two"}
+{"fields": ["Number Theory"], "id": "Erdos1107.erdos_1107.variants.two", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 1107 — two"}
 {"fields": ["Number Theory"], "id": "Erdos1108.erdos_1108.parts.i", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 1108 — i"}
 {"fields": ["Number Theory"], "id": "Erdos1108.erdos_1108.parts.ii", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 1108 — ii"}
 {"fields": ["Combinatorics", "Number Theory"], "id": "Erdos1109.erdos_1109", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 1109"}
@@ -393,7 +393,7 @@
 {"fields": ["Number Theory"], "id": "Erdos12.erdos_12.variants.schoen", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 12 — schoen"}
 {"fields": ["Combinatorics", "Measure & Integration"], "id": "Erdos120.erdos_120", "kind": "open", "prize": "$100", "solved": false, "title": "Erdős Problem 120"}
 {"fields": ["Combinatorics", "Measure & Integration"], "id": "Erdos120.erdos_120.variants.finite_set", "kind": "known", "prize": "$100", "solved": true, "title": "Erdős Problem 120 — finite set"}
-{"fields": ["Number Theory"], "id": "Erdos1201.erdos_1201", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 1201"}
+{"fields": ["Number Theory"], "id": "Erdos1201.erdos_1201", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 1201"}
 {"fields": ["Number Theory"], "id": "Erdos1201.erdos_1201.variants.epsilon_half", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 1201 — epsilon half"}
 {"fields": ["Number Theory"], "id": "Erdos1203.erdos_1203", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 1203"}
 {"fields": ["Number Theory"], "id": "Erdos1203.erdos_1203.variants.lower_bound", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 1203 — lower bound"}
@@ -578,7 +578,7 @@
 {"fields": ["Combinatorics", "Geometry"], "id": "Erdos210.erdos_210.variants.seven", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 210 — seven"}
 {"fields": ["Combinatorics", "Convex & Discrete Geometry"], "id": "Erdos211.erdos_211.variants.one_sixth", "kind": "open", "prize": "$100", "solved": true, "title": "Erdős Problem 211 — one sixth"}
 {"fields": ["Combinatorics", "Convex & Discrete Geometry"], "id": "Erdos211.erdos_211.variants.sharpness", "kind": "known", "prize": "$100", "solved": true, "title": "Erdős Problem 211 — sharpness"}
-{"fields": ["Convex & Discrete Geometry"], "id": "Erdos212.erdos_212", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 212"}
+{"fields": ["Convex & Discrete Geometry"], "id": "Erdos212.erdos_212", "kind": "known", "prize": null, "solved": false, "title": "Erdős Problem 212"}
 {"fields": ["Convex & Discrete Geometry"], "id": "Erdos213.erdos_213", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 213"}
 {"fields": ["Convex & Discrete Geometry"], "id": "Erdos213.erdos_213.variants.KK08", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 213 — KK08"}
 {"fields": ["Combinatorics", "Convex & Discrete Geometry"], "id": "Erdos214.erdos_214.variants.bounds", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 214 — bounds"}
@@ -994,7 +994,7 @@
 {"fields": ["Combinatorics", "Number Theory"], "id": "Erdos423.erdos_423.variants.lower_bound", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 423 — lower bound"}
 {"fields": ["Combinatorics", "Number Theory"], "id": "Erdos423.erdos_423.variants.unbounded", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 423 — unbounded"}
 {"fields": ["Combinatorics", "Number Theory"], "id": "Erdos423.erdos_423.variants.upper_bound", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 423 — upper bound"}
-{"fields": ["Number Theory"], "id": "Erdos424.erdos_424.variants.exact_density", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 424: Sequence generated by aᵢ aⱼ - 1 — exact density"}
+{"fields": ["Number Theory"], "id": "Erdos424.erdos_424.variants.exact_density", "kind": "known", "prize": null, "solved": false, "title": "Erdős Problem 424: Sequence generated by aᵢ aⱼ - 1 — exact density"}
 {"fields": ["Combinatorics", "Number Theory"], "id": "Erdos425.erdos_425.parts.i", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 425 — i"}
 {"fields": ["Combinatorics", "Number Theory"], "id": "Erdos425.erdos_425.parts.ii", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 425 — ii"}
 {"fields": ["Number Theory"], "id": "Erdos427.erdos_427.variants.shiu", "kind": "known", "prize": null, "solved": true, "title": "Shiu's theorem"}
@@ -1195,7 +1195,7 @@
 {"fields": ["Combinatorics"], "id": "Erdos556.erdos_556.variants.luczak_asymptotic", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 556 — luczak asymptotic"}
 {"fields": ["Combinatorics"], "id": "Erdos556.erdos_556.variants.luczak_asymptotic_even", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 556 — luczak asymptotic even"}
 {"fields": ["Combinatorics"], "id": "Erdos556.erdos_556.variants.odd_lower_bound", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 556 — odd lower bound"}
-{"fields": ["Combinatorics"], "id": "Erdos559.erdos_559.variants.draganic_petrova", "kind": "known", "prize": null, "solved": false, "title": "Erdős Problem 559 — draganic petrova"}
+{"fields": ["Combinatorics"], "id": "Erdos559.erdos_559.variants.draganic_petrova", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 559 — draganic petrova"}
 {"fields": ["Combinatorics"], "id": "Erdos559.erdos_559.variants.rodl_szemeredi", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 559 — rodl szemeredi"}
 {"fields": ["Combinatorics"], "id": "Erdos559.erdos_559.variants.tikhomirov", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 559 — tikhomirov"}
 {"fields": ["Combinatorics"], "id": "Erdos559.erdos_559.variants.trees", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 559 — trees"}
@@ -1262,7 +1262,7 @@
 {"fields": ["Combinatorics"], "id": "Erdos599.erdos_599.variants.aharoni_berger", "kind": "known", "prize": null, "solved": true, "title": "Menger's theorem for infinite graphs"}
 {"fields": ["Number Theory"], "id": "Erdos6.erdos_6.variants.decreasing", "kind": "known", "prize": "$100", "solved": true, "title": "Erdős Problem 6 — decreasing"}
 {"fields": ["Number Theory"], "id": "Erdos6.erdos_6.variants.increasing", "kind": "known", "prize": "$100", "solved": true, "title": "Erdős Problem 6 — increasing"}
-{"fields": ["Combinatorics"], "id": "Erdos60.erdos_60", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 60"}
+{"fields": ["Combinatorics"], "id": "Erdos60.erdos_60", "kind": "known", "prize": null, "solved": false, "title": "Erdős Problem 60"}
 {"fields": ["Combinatorics"], "id": "Erdos60.erdos_60.variants.he_ma_yang", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 60 — he ma yang"}
 {"fields": ["Combinatorics"], "id": "Erdos60.erdos_60.variants.two_copies", "kind": "known", "prize": null, "solved": false, "title": "Erdős Problem 60 — two copies"}
 {"fields": ["Combinatorics"], "id": "Erdos600.erdos_600.parts.i", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 600 — i"}
@@ -1341,7 +1341,7 @@
 {"fields": ["Combinatorics"], "id": "Erdos642.erdos_642", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 642"}
 {"fields": ["Combinatorics"], "id": "Erdos642.erdos_642.variants.upper_bound_n_log_pow_eight", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 642 — upper bound n log pow eight"}
 {"fields": ["Combinatorics"], "id": "Erdos642.erdos_642.variants.upper_bound_n_pow_three_halves", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 642 — upper bound n pow three halves"}
-{"fields": ["Combinatorics"], "id": "Erdos643.erdos_643.parts.i", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 643 — i"}
+{"fields": ["Combinatorics"], "id": "Erdos643.erdos_643.parts.i", "kind": "known", "prize": null, "solved": false, "title": "Erdős Problem 643 — i"}
 {"fields": ["Combinatorics"], "id": "Erdos643.erdos_643.parts.ii", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 643 — ii"}
 {"fields": ["Combinatorics"], "id": "Erdos643.erdos_643.variants.exact_t_ge_four", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 643 — exact t ge four"}
 {"fields": ["Combinatorics"], "id": "Erdos644.erdos_644.parts.i", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 644 — i"}
@@ -1373,7 +1373,7 @@
 {"fields": ["Convex & Discrete Geometry"], "id": "Erdos654.erdos_654.variants.erdos_pach", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 654 — erdos pach"}
 {"fields": ["Convex & Discrete Geometry"], "id": "Erdos654.erdos_654.variants.general_position", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 654 — general position"}
 {"fields": ["Convex & Discrete Geometry"], "id": "Erdos654.erdos_654.variants.general_position_one_sub_eps", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 654 — general position one sub eps"}
-{"fields": ["Combinatorics", "Convex & Discrete Geometry"], "id": "Erdos655.erdos_655.variants.general_position", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 655 — general position"}
+{"fields": ["Combinatorics", "Convex & Discrete Geometry"], "id": "Erdos655.erdos_655.variants.general_position", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 655 — general position"}
 {"fields": ["Combinatorics", "Number Theory"], "id": "Erdos656.erdos_656", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 656"}
 {"fields": ["Convex & Discrete Geometry"], "id": "Erdos657.erdos_657", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 657"}
 {"fields": ["Convex & Discrete Geometry", "Number Theory"], "id": "Erdos657.erdos_657.variants.dim_one", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 657 — dim one"}
@@ -1438,7 +1438,7 @@
 {"fields": ["Number Theory"], "id": "Erdos686.erdos_686.variants.twenty_five", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 686 — twenty five"}
 {"fields": ["Number Theory"], "id": "Erdos687.erdos_687.parts.i", "kind": "open", "prize": "$1,000", "solved": false, "title": "Erdős Problem 687 — i"}
 {"fields": ["Number Theory"], "id": "Erdos687.erdos_687.parts.iii", "kind": "open", "prize": "$1,000", "solved": false, "title": "Erdős Problem 687 — iii"}
-{"fields": ["Number Theory"], "id": "Erdos687.erdos_687.variants.fgkmt", "kind": "known", "prize": "$1,000", "solved": false, "title": "Erdős Problem 687 — fgkmt"}
+{"fields": ["Number Theory"], "id": "Erdos687.erdos_687.variants.fgkmt", "kind": "known", "prize": "$1,000", "solved": true, "title": "Erdős Problem 687 — fgkmt"}
 {"fields": ["Number Theory"], "id": "Erdos687.erdos_687.variants.iwaniec", "kind": "known", "prize": "$1,000", "solved": true, "title": "Erdős Problem 687 — iwaniec"}
 {"fields": ["Number Theory"], "id": "Erdos687.erdos_687.variants.maier_pomerance", "kind": "open", "prize": "$1,000", "solved": false, "title": "Erdős Problem 687 — maier pomerance"}
 {"fields": ["Number Theory"], "id": "Erdos688.erdos_688.parts.i", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 688 — i"}
@@ -1483,7 +1483,7 @@
 {"fields": ["Combinatorics", "Convex & Discrete Geometry"], "id": "Erdos704.erdos_704.variants.larman_rogers", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 704 — larman rogers"}
 {"fields": ["Combinatorics", "Convex & Discrete Geometry"], "id": "Erdos704.erdos_704.variants.larman_rogers_conjecture", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 704 — larman rogers conjecture"}
 {"fields": ["Combinatorics", "Convex & Discrete Geometry"], "id": "Erdos704.erdos_704.variants.raigorodskii", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 704 — raigorodskii"}
-{"fields": ["Combinatorics", "Convex & Discrete Geometry"], "id": "Erdos706.erdos_706", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 706"}
+{"fields": ["Combinatorics", "Convex & Discrete Geometry"], "id": "Erdos706.erdos_706", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 706"}
 {"fields": ["Combinatorics", "Number Theory"], "id": "Erdos707.erdos_707.variants.counterexample_hall", "kind": "known", "prize": "$1,000", "solved": true, "title": "Erdős Problem 707: Embedding Sidon Sets in Perfect Difference Sets — counterexample hall"}
 {"fields": ["Combinatorics", "Number Theory"], "id": "Erdos707.erdos_707.variants.counterexample_mian_chowla", "kind": "known", "prize": "$1,000", "solved": true, "title": "Erdős Problem 707: Embedding Sidon Sets in Perfect Difference Sets — counterexample mian chowla"}
 {"fields": ["Combinatorics", "Number Theory"], "id": "Erdos707.erdos_707.variants.counterexample_prime", "kind": "known", "prize": "$1,000", "solved": true, "title": "Erdős Problem 707: Embedding Sidon Sets in Perfect Difference Sets — counterexample prime"}
@@ -1522,7 +1522,7 @@
 {"fields": ["Combinatorics"], "id": "Erdos724.erdos_724.variants.bose_parker_shrikhande", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 724 — bose parker shrikhande"}
 {"fields": ["Combinatorics"], "id": "Erdos724.erdos_724.variants.chowla_erdos_straus", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 724 — chowla erdos straus"}
 {"fields": ["Combinatorics"], "id": "Erdos724.erdos_724.variants.wilson", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 724 — wilson"}
-{"fields": ["Combinatorics"], "id": "Erdos725.erdos_725", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 725"}
+{"fields": ["Combinatorics"], "id": "Erdos725.erdos_725", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 725"}
 {"fields": ["Combinatorics"], "id": "Erdos725.erdos_725.variants.erdos_kaplansky", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 725 — erdos kaplansky"}
 {"fields": ["Combinatorics"], "id": "Erdos725.erdos_725.variants.yamamoto", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 725 — yamamoto"}
 {"fields": ["Number Theory"], "id": "Erdos726.erdos_726", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 726"}
@@ -1790,7 +1790,7 @@
 {"fields": ["Number Theory"], "id": "Erdos875.erdos_875.variants.deshouillers_freiman", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 875 — deshouillers freiman"}
 {"fields": ["Number Theory"], "id": "Erdos875.erdos_875.variants.erdos_nicolas_sarkozy", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 875 — erdos nicolas sarkozy"}
 {"fields": ["Number Theory"], "id": "Erdos875.erdos_875.variants.polynomial_gaps", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 875 — polynomial gaps"}
-{"fields": ["Number Theory"], "id": "Erdos876.erdos_876.parts.i", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 876 — i"}
+{"fields": ["Number Theory"], "id": "Erdos876.erdos_876.parts.i", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 876 — i"}
 {"fields": ["Number Theory"], "id": "Erdos876.erdos_876.parts.ii", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 876 — ii"}
 {"fields": ["Number Theory"], "id": "Erdos876.erdos_876.variants.dem_polynomial", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 876 — dem polynomial"}
 {"fields": ["Number Theory"], "id": "Erdos876.erdos_876.variants.dem_ratio", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 876 — dem ratio"}
@@ -1869,7 +1869,7 @@
 {"fields": ["General Topology"], "id": "Erdos910.erdos_910.parts.i", "kind": "known", "prize": null, "solved": false, "title": "Erdős Problem 910 — i"}
 {"fields": ["General Topology"], "id": "Erdos910.erdos_910.parts.ii", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 910 — ii"}
 {"fields": ["General Topology"], "id": "Erdos910.erdos_910.variants.rudin_CH", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 910 — rudin CH"}
-{"fields": ["Combinatorics"], "id": "Erdos911.erdos_911", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 911"}
+{"fields": ["Combinatorics"], "id": "Erdos911.erdos_911", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 911"}
 {"fields": ["Number Theory"], "id": "Erdos912.erdos_912", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 912"}
 {"fields": ["Number Theory"], "id": "Erdos912.erdos_912.variants.selfridge", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 912 — selfridge"}
 {"fields": ["Number Theory"], "id": "Erdos912.erdos_912.variants.tao", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 912 — tao"}
@@ -1936,11 +1936,11 @@
 {"fields": ["Number Theory"], "id": "Erdos939.erdos_939.variants.seven", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 939 — seven"}
 {"fields": ["Number Theory"], "id": "Erdos939.erdos_939.variants.triples", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 939 — triples"}
 {"fields": ["Combinatorics", "Convex & Discrete Geometry"], "id": "Erdos94.erdos_94.variants.no_three_on_a_line", "kind": "known", "prize": "£25", "solved": true, "title": "Erdős Problem 94 — no three on a line"}
-{"fields": ["Combinatorics", "Convex & Discrete Geometry"], "id": "Erdos94.erdos_94.variants.regular_ngon", "kind": "open", "prize": "£25", "solved": false, "title": "Erdős Problem 94 — regular ngon"}
+{"fields": ["Combinatorics", "Convex & Discrete Geometry"], "id": "Erdos94.erdos_94.variants.regular_ngon", "kind": "known", "prize": "£25", "solved": false, "title": "Erdős Problem 94 — regular ngon"}
 {"fields": ["Number Theory"], "id": "Erdos940.erdos_940", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 940"}
 {"fields": ["Number Theory"], "id": "Erdos940.erdos_940.variants.large_integers", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 940 — large integers"}
 {"fields": ["Number Theory"], "id": "Erdos940.erdos_940.variants.three_cubes", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 940 — three cubes"}
-{"fields": ["Number Theory"], "id": "Erdos940.erdos_940.variants.three_powerful", "kind": "known", "prize": null, "solved": false, "title": "Erdős Problem 940 — three powerful"}
+{"fields": ["Number Theory"], "id": "Erdos940.erdos_940.variants.three_powerful", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 940 — three powerful"}
 {"fields": ["Number Theory"], "id": "Erdos940.erdos_940.variants.two", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 940 — two"}
 {"fields": ["Number Theory"], "id": "Erdos942.erdos_942", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 942"}
 {"fields": ["Number Theory"], "id": "Erdos942.erdos_942.variants.density", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 942 — density"}

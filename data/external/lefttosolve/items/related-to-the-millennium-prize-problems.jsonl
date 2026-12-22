@@ -2,7 +2,7 @@
 {"fields": ["Computer Science"], "id": "ComplexityTheory.P_eq_BPP", "kind": "open", "prize": null, "solved": false, "title": "P = BPP"}
 {"fields": ["Computer Science"], "id": "ComplexityTheory.P_subset_BPP", "kind": "warmup", "prize": null, "solved": true, "title": "Conjectures in Complexity Theory — P subset BPP"}
 {"fields": ["Computer Science"], "id": "ComplexityTheory.coP_eq_P", "kind": "warmup", "prize": null, "solved": true, "title": "Conjectures in Complexity Theory — coP eq P"}
-{"fields": ["Number Theory"], "id": "ERH.extended_riemann_hypothesis", "kind": "open", "prize": null, "solved": false, "title": "Extended Riemann Hypothesis (Dedekind zeta functions)"}
+{"fields": ["Number Theory"], "id": "ERH.extended_riemann_hypothesis", "kind": "open", "prize": null, "solved": false, "title": "Riemann Hypothesis and its generalizations"}
 {"fields": ["General Topology", "Manifolds"], "id": "PoincareConjecture.poincare_conjecture.variants.dimension_four", "kind": "known", "prize": null, "solved": false, "title": "PoincareConjecture — dimension four"}
 {"fields": ["General Topology", "Manifolds"], "id": "PoincareConjecture.poincare_conjecture.variants.dimension_ge_five", "kind": "known", "prize": null, "solved": false, "title": "PoincareConjecture — dimension ge five"}
 {"fields": ["General Topology", "Manifolds"], "id": "PoincareConjecture.poincare_conjecture.variants.dimension_two", "kind": "known", "prize": null, "solved": false, "title": "PoincareConjecture — dimension two"}

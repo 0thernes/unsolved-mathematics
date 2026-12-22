@@ -3,7 +3,7 @@
 # Books — Left to Solve program mirror
 
 > [!IMPORTANT]
-> **Third-party data, mirrored daily (all 25 programs / all items).** Counts, kinds and "solved here" flags come from
+> **Third-party data, mirrored daily (all 32 programs / all items).** Counts, kinds and "solved here" flags come from
 > [lefttosolve.com](https://lefttosolve.com/programs) (formal Lean statements from
 > [google-deepmind/formal-conjectures](https://github.com/google-deepmind/formal-conjectures), Apache-2.0; titles from
 > MathOverflow, Math StackExchange, OEIS and Wikipedia remain under their upstream CC BY-SA 4.0 / source licenses and
@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Books) · Open problems stated in research papers and books.
 
-Targets 26 · open 11 · solved by kind (site claim): `known: 13` · kinds open/known/warmup/unformalized/other = 11/15/0/0/0 · snapshot `ca2073603948ef63` (`2026-12-09T07:47:22Z`).
+Targets 26 · card open 11 · mirrored open 11 · solved by kind (site claim): `known: 14` · kinds open/known/warmup/unformalized/other = 11/15/0/0/0 · snapshot `b22535355a35a5cf` (`2026-12-21T09:27:53Z`).
 
 Back to [all programs](../PROGRAMS.md).
 
@@ -30,7 +30,7 @@ Back to [all programs](../PROGRAMS.md).
 | 8 | [`Bugeaud06.problem_10_6_variant_1`](https://lefttosolve.com/p/Bugeaud06.problem_10_6_variant_1) | Bugeaud Collection of Conjectures and Open Questions: Rapidly Increasing Sequences Dense Modulo One — problem 10 6 variant 1 | open | Number Theory |  |  |
 | 9 | [`Bugeaud07.problem_10_7`](https://lefttosolve.com/p/Bugeaud07.problem_10_7) | Bugeaud Collection of Conjectures and Open Questions: Confined Powers of Non-Pisot Numbers | open | Number Theory |  |  |
 | 10 | [`Bugeaud08.problem_10_8`](https://lefttosolve.com/p/Bugeaud08.problem_10_8) | Bugeaud Collection of Conjectures and Open Questions: p-adic Littlewood Conjecture | open | Number Theory |  |  |
-| 11 | [`Bugeaud08.problem_10_8.variants.exceptional_set_dimH_zero`](https://lefttosolve.com/p/Bugeaud08.problem_10_8.variants.exceptional_set_dimH_zero) | Bugeaud Collection of Conjectures and Open Questions: p-adic Littlewood Conjecture — exceptional set dimH zero | known | Number Theory |  |  |
+| 11 | [`Bugeaud08.problem_10_8.variants.exceptional_set_dimH_zero`](https://lefttosolve.com/p/Bugeaud08.problem_10_8.variants.exceptional_set_dimH_zero) | Bugeaud Collection of Conjectures and Open Questions: p-adic Littlewood Conjecture — exceptional set dimH zero | known | Number Theory |  | yes |
 | 12 | [`Bugeaud08.problem_10_8.variants.quadratic`](https://lefttosolve.com/p/Bugeaud08.problem_10_8.variants.quadratic) | Bugeaud Collection of Conjectures and Open Questions: p-adic Littlewood Conjecture — quadratic | known | Number Theory |  | yes |
 | 13 | [`Bugeaud09.problem_10_9`](https://lefttosolve.com/p/Bugeaud09.problem_10_9) | Bugeaud Collection of Conjectures and Open Questions: Mahler's Z-numbers | open | Number Theory |  |  |
 | 14 | [`Bugeaud09.problem_10_9.variants.dimH_lt_one`](https://lefttosolve.com/p/Bugeaud09.problem_10_9.variants.dimH_lt_one) | Bugeaud Collection of Conjectures and Open Questions: Mahler's Z-numbers — dimH lt one | known | Number Theory |  | yes |

@@ -15,10 +15,10 @@
 
 **Each problem gets its own world — origin, the mind that posed it, every serious attack on it,
 key papers with primary-source verification & retraction flags, key mathematicians, a deterministic RAG corpus,
-FAIR RO-Crate 1.1, Croissant 1.0 & CodeMeta 2.0 metadata, dual RFC 3161 + Bitcoin OpenTimestamps manifest proofs, a daily full mirror of all 26 Left to Solve programs (62,790 targets), a compiled AMS-LaTeX white paper, and a standalone
+FAIR RO-Crate 1.1, Croissant 1.0 & CodeMeta 2.0 metadata, dual RFC 3161 + Bitcoin OpenTimestamps manifest proofs, a daily full mirror of all 32 Left to Solve programs (62,781 targets), a compiled AMS-LaTeX white paper, and a standalone
 seven-domain, six-kernel Lean 4.35.0 formal verification core (`autoImplicit = false`).**
 
-`v0.12.0` · branch `main` · **120 curated problems** (+ **5** unranked Discovered Materials grand challenges, outside the CSS ranking; + **62,790+** daily-mirrored Left to Solve items across all 26 programs) · **38 Lean 4 theorems + 23 witnesses/refutations across 7 domains (61 decls; 0 `sorry` in proof modules, while `lean/Challenge.lean` holds the 38 `sorry`-stated comparator specifications by design; 6 kernels + live negative rejection)** · author **Alexander S. Donahue** ([ORCID 0009-0006-8168-9648](https://orcid.org/0009-0006-8168-9648)) · Status: `active`
+`v0.12.0` · branch `main` · **120 curated problems** (+ **5** unranked Discovered Materials grand challenges, outside the CSS ranking; + **62,781** daily-mirrored Left to Solve items across all 32 programs) · **38 Lean 4 theorems + 23 witnesses/refutations across 7 domains (61 decls; 0 `sorry` in proof modules, while `lean/Challenge.lean` holds the 38 `sorry`-stated comparator specifications by design; 6 kernels + live negative rejection)** · author **Alexander S. Donahue** ([ORCID 0009-0006-8168-9648](https://orcid.org/0009-0006-8168-9648)) · Status: `active`
 
 > **Collatz moved (2026-12-08):** all Collatz working code — the Lean modules (68 theorems, 125 audited declarations there with the continued-fraction module), experiments, native engines and the full working dossier — now lives in the standalone repo **[`0thernes/collatz-conjecture`](https://github.com/0thernes/collatz-conjecture)**. This atlas keeps only the catalog entry ([`problems/collatz-conjecture/`](problems/collatz-conjecture/README.md), status **OPEN**).
 
@@ -34,8 +34,8 @@ The great open problems of mathematics are scattered across textbooks, survey
 papers, MathOverflow threads, Wikipedia, and private notes. **This atlas gathers
 120 of them into one rigorously organized, version-controlled, machine-readable
 corpus** — ranked from the hardest and oldest down to those closest to a
-resolution — paired with a daily full metadata mirror of **all 26 Left to Solve
-research programs (62,790 targets)**, a standalone Lean 4.35.0 formal core, and
+resolution — paired with a daily full metadata mirror of **all 32 Left to Solve
+research programs (62,781 targets)**, a standalone Lean 4.35.0 formal core, and
 automated epistemic integrity gates.
 
 For **every** problem you get a self-contained 7-section dossier:
@@ -48,7 +48,7 @@ For **every** problem you get a self-contained 7-section dossier:
 - 🧠 **`mathematicians.md`** — the top minds who shaped the problem
 - 🎯 **`status.md`** — the live mathematical frontier (updated through November 2026)
 - 🤖 **`rag/`** — deterministic chunked corpus (`3,984` unique chunks across `817,526` tokens) with zero-dependency BM25 retrieval
-- 🌐 **`data/external/` & `scripts/search_all_problems.py`** — daily full metadata mirror of **all 26 Left to Solve programs (62,790 targets across 27 `< 4 MB` shards, zero excerpts, carved out of CC BY 4.0)** with `solved_by_kind` disaggregation (review signals only; 0 Atlas statuses auto-changed) and unified offline search across both the 120 curated dossiers and all 62,790 mirrored items
+- 🌐 **`data/external/` & `scripts/search_all_problems.py`** — daily full metadata mirror of **all 32 Left to Solve programs (62,781 targets across 33 `< 4 MB` shards, zero excerpts, carved out of CC BY 4.0)** with `solved_by_kind` disaggregation (review signals only; 0 Atlas statuses auto-changed) and unified offline search across both the 120 curated dossiers and all 62,781 mirrored items
 - 🔬 **`lean/`** — standalone zero-Mathlib Lean 4.35.0 formal core (`autoImplicit = false`) proving **38 structural theorems** + **10 non-vacuity witnesses** + **13 adversarial false-variant refutations** (**61 audited declarations**, 11 zero-axiom, 47 choice-free) across **7 open-problem domains**: Erdős–Straus (5), **constructive Lonely Runner through $n = 3$** (8), Brocard $n \le 20$ (7), Primes/Twin Primes (4), Goldbach $4 \le n \le 100$ (3), **Complete Euclid–Euler even perfect number theorem & Euler $2p \mid (q-1)$** (7), and **exact Ramsey $R(3,3)=6$ and $R(3,4)=9$** (4) (0 `sorry`, 0 `admit`, 0 `native_decide` in proof modules; `lean/Challenge.lean` is the `sorry`-stated comparator specification; standard axioms only). The Collatz domain (68 theorems) moved to [`0thernes/collatz-conjecture`](https://github.com/0thernes/collatz-conjecture) on 2026-12-08. None settles an overarching open conjecture.
 - ⚡ **Collatz native engines** (catalytic C17/BMI2, Asymmetric Hydra, Operation Chimera, 5-language Operation Ouroboros polyglot, Rust cross-oracles, fuzzers) moved to [`0thernes/collatz-conjecture/dossier/native`](https://github.com/0thernes/collatz-conjecture/tree/main/dossier/native) on 2026-12-08, with their CI parity job.
 - 📄 **`paper/`** — publication-grade AMS-LaTeX white paper with running ORCID footers & embedded PDF metadata ([PDF](paper/Donahue_2026_unsolved_mathematics_atlas.pdf) + clean-room-verified `arxiv_submission.tar.gz`)
@@ -81,7 +81,7 @@ See [`REPLICATION.md`](REPLICATION.md) for full clean-clone replication commands
 ## Usage & Examples
 
 ```bash
-# Query top problems, filter by field/status, search all 62,790 mirrored Left to Solve items, or run BM25 retrieval
+# Query top problems, filter by field/status, search all 62,781 mirrored Left to Solve items, or run BM25 retrieval
 python examples/query_atlas.py --top 10
 python examples/query_atlas.py --field number-theory --status open
 python examples/query_atlas.py --search "positivity localization collatz"
@@ -256,7 +256,7 @@ by `scripts/build_indexes.py`):
 - 👤 [Originators index](docs/indexes/originators.md) — every mathematician → the problems they posed
 - ✅ [Verification dashboard](docs/indexes/verification.md) — provenance of all 2,782 citations (537 API-verified in exact 1-to-1 log bijection)
 - 📖 [Glossary](docs/glossary.md) — the recurring concepts that thread the dossiers
-- 🌐 [External research programs](docs/external/PROGRAMS.md) — daily full mirror of all 26 [Left to Solve](https://lefttosolve.com/programs) programs (62,790 targets across Erdős, OEIS, MathOverflow, arXiv Abstracts, Wikipedia, Millennium, Green's 100, Kourovka, …; metadata only, 27 `< 4 MB` shards, carved out of CC BY 4.0) with a `114/120` [Atlas crosswalk](docs/external/CROSSWALK.md) and unified offline search (`scripts/search_all_problems.py`); third-party data, review signals only, never auto-changes an Atlas status
+- 🌐 [External research programs](docs/external/PROGRAMS.md) — daily full mirror of all 32 [Left to Solve](https://lefttosolve.com/programs) programs (62,781 targets across Erdős, OEIS, MathOverflow, arXiv Abstracts, Wikipedia, Millennium, Green's 100, Kourovka, …; metadata only, 33 `< 4 MB` shards, carved out of CC BY 4.0) with a `110/120` [Atlas crosswalk](docs/external/CROSSWALK.md) and unified offline search (`scripts/search_all_problems.py`); third-party data, review signals only, never auto-changes an Atlas status
 - 🧪 [Discovered Materials grand challenges](docs/external/DISCOVERED_MATERIALS.md) — 5 unranked applied challenges (many-body theory, electronic structure, nonequilibrium dynamics, transport; USD 1,000,000 maximum prize pool; 30 API-verified citations). Not part of the CSS table above.
 
 ## Repository map

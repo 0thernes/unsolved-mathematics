@@ -3,7 +3,7 @@
 # Community proposals — Left to Solve program mirror
 
 > [!IMPORTANT]
-> **Third-party data, mirrored daily (all 25 programs / all items).** Counts, kinds and "solved here" flags come from
+> **Third-party data, mirrored daily (all 32 programs / all items).** Counts, kinds and "solved here" flags come from
 > [lefttosolve.com](https://lefttosolve.com/programs) (formal Lean statements from
 > [google-deepmind/formal-conjectures](https://github.com/google-deepmind/formal-conjectures), Apache-2.0; titles from
 > MathOverflow, Math StackExchange, OEIS and Wikipedia remain under their upstream CC BY-SA 4.0 / source licenses and
@@ -14,11 +14,42 @@
 
 [Program page](https://lefttosolve.com/programs/Community%20proposals) · Open problems proposed by contributors and accepted by a community vote (see /propose). Step one is a faithful Lean statement.
 
-Targets 2 · open 2 · solved by kind (site claim): `0` · kinds open/known/warmup/unformalized/other = 1/0/0/1/0 · snapshot `ca2073603948ef63` (`2026-12-09T07:47:22Z`).
+Targets 33 · card open 32 · mirrored open 20 · solved by kind (site claim): `open: 1` · kinds open/known/warmup/unformalized/other = 20/0/0/13/0 · snapshot `b22535355a35a5cf` (`2026-12-21T09:27:53Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
 
 Back to [all programs](../PROGRAMS.md).
 
 | # | Item id | Title | Kind | Fields | Prize | Site-solved flag |
 |---:|---|---|---|---|---|---|
-| 1 | [`dales-zelazko-conjecture`](https://lefttosolve.com/p/dales-zelazko-conjecture) | Dales–Żelazko conjecture | open | Functional Analysis, Group Theory, Harmonic Analysis |  |  |
-| 2 | [`quadratic-two-way-capacity-additive-gaussian-noise`](https://lefttosolve.com/p/quadratic-two-way-capacity-additive-gaussian-noise) | Quadratic two-way quantum capacity near the Gaussian entanglement-breaking threshold | unformalized | Information & Communication, Quantum Theory |  |  |
+| 1 | [`antichain-shadow-bounded-vc-dimension`](https://lefttosolve.com/p/antichain-shadow-bounded-vc-dimension) | Shadows of antichains with bounded VC-dimension | open | Combinatorics |  |  |
+| 2 | [`bsd-234446-second-derivative`](https://lefttosolve.com/p/bsd-234446-second-derivative) | Central second derivative of elliptic curve 234446.a1 | unformalized | Algebraic Geometry, Complex Analysis, Number Theory |  |  |
+| 3 | [`centered-hardy-littlewood-maximal-constant-dimension-two`](https://lefttosolve.com/p/centered-hardy-littlewood-maximal-constant-dimension-two) | Optimal weak-type (1,1) constant for the centered Hardy–Littlewood maximal operator on squares in ℝ² | unformalized | Analysis, Harmonic Analysis, Measure & Integration |  |  |
+| 4 | [`community-hadwigerdebrunner-s-three-of-four-piercing-problem`](https://lefttosolve.com/p/community-hadwigerdebrunner-s-three-of-four-piercing-problem) | Hadwiger–Debrunner's three-of-four piercing problem | open | Convex & Discrete Geometry |  |  |
+| 5 | [`dales-zelazko-conjecture`](https://lefttosolve.com/p/dales-zelazko-conjecture) | Dales–Żelazko conjecture | open | Functional Analysis, Group Theory, Harmonic Analysis |  | yes |
+| 6 | [`factorial-separation-from-perfect-powers`](https://lefttosolve.com/p/factorial-separation-from-perfect-powers) | Do factorials stay more than n away from perfect powers? | open | Number Theory |  |  |
+| 7 | [`independent-transversals-count-at-twice-maximum-degree`](https://lefttosolve.com/p/independent-transversals-count-at-twice-maximum-degree) | How many independent transversals must exist when parts have size twice the maximum degree? | open | Combinatorics, Graph Theory |  |  |
+| 8 | [`least-thirty-circle-packing-in-circle`](https://lefttosolve.com/p/least-thirty-circle-packing-in-circle) | Smallest circle containing 30 unit circles | open | Convex & Discrete Geometry |  |  |
+| 9 | [`minc-brualdi-cohesiveness-almost-all-ones-matrix`](https://lefttosolve.com/p/minc-brualdi-cohesiveness-almost-all-ones-matrix) | Cohesiveness of Brualdi's nearly all-ones matrix family | open | Combinatorics, Linear Algebra |  |  |
+| 10 | [`minc-gyires-permanent-ratio-inequality`](https://lefttosolve.com/p/minc-gyires-permanent-ratio-inequality) | Gyires's permanent ratio inequality for doubly stochastic matrices | open | Combinatorics, Linear Algebra |  |  |
+| 11 | [`minc-integer-regular-minimum-permanent`](https://lefttosolve.com/p/minc-integer-regular-minimum-permanent) | Integrality of the minimum permanent on constant-line-sum nonnegative integer matrices | open | Combinatorics, Linear Algebra |  |  |
+| 12 | [`minc-krauter-minimum-positive-sign-matrix-permanent`](https://lefttosolve.com/p/minc-krauter-minimum-positive-sign-matrix-permanent) | Kräuter's minimum positive permanent conjecture for sign matrices | unformalized | Combinatorics, Linear Algebra |  |  |
+| 13 | [`minc-lieb-permanental-dominance-conjecture`](https://lefttosolve.com/p/minc-lieb-permanental-dominance-conjecture) | Lieb's permanental dominance conjecture | open | Combinatorics, Linear Algebra, Representation Theory |  |  |
+| 14 | [`minc-lih-wang-permanent-convexity-inequality`](https://lefttosolve.com/p/minc-lih-wang-permanent-convexity-inequality) | Lih-Wang half-segment permanent convexity inequality | open | Combinatorics, Linear Algebra |  |  |
+| 15 | [`minc-marcus-block-permanent-inequality`](https://lefttosolve.com/p/minc-marcus-block-permanent-inequality) | Marcus's block-permanent inequality for Hermitian positive semidefinite matrices | open | Combinatorics, Linear Algebra |  |  |
+| 16 | [`minc-normalized-minimum-permanent-monotonicity`](https://lefttosolve.com/p/minc-normalized-minimum-permanent-monotonicity) | Minc's monotonicity conjecture for normalized minimum permanents | unformalized | Combinatorics, Linear Algebra |  |  |
+| 17 | [`minc-ryser-design-minimum-permanent`](https://lefttosolve.com/p/minc-ryser-design-minimum-permanent) | Ryser's symmetric-design minimum permanent conjecture | open | Combinatorics, Linear Algebra |  |  |
+| 18 | [`minc-wang-nonvanishing-hadamard-permanent`](https://lefttosolve.com/p/minc-wang-nonvanishing-hadamard-permanent) | Nonvanishing of the permanent of Hadamard matrices of order greater than two | unformalized | Combinatorics, Linear Algebra |  |  |
+| 19 | [`misere-octal-0552-0553-algebraic-periodicity`](https://lefttosolve.com/p/misere-octal-0552-0553-algebraic-periodicity) | Algebraic periodicity of misère octal games 0.552 and 0.553 | open | Combinatorics, Game Theory & Economics |  |  |
+| 20 | [`optimal-angles-higher-dimensional-spherical-codes`](https://lefttosolve.com/p/optimal-angles-higher-dimensional-spherical-codes) | Optimal minimum angles for spherical codes in four or more dimensions | unformalized | Convex & Discrete Geometry, Geometry |  |  |
+| 21 | [`packing-edge-colourings-maximum-degree-four`](https://lefttosolve.com/p/packing-edge-colourings-maximum-degree-four) | Matchings plus induced matchings for graphs of maximum degree four | unformalized | Combinatorics, Graph Theory |  |  |
+| 22 | [`perfect-power-products-of-signed-progressions`](https://lefttosolve.com/p/perfect-power-products-of-signed-progressions) | Perfect powers from products of consecutive terms of a coprime progression of integers of either sign | unformalized | Number Theory |  |  |
+| 23 | [`quadratic-two-way-capacity-additive-gaussian-noise`](https://lefttosolve.com/p/quadratic-two-way-capacity-additive-gaussian-noise) | Quadratic two-way quantum capacity near the Gaussian entanglement-breaking threshold | unformalized | Information & Communication, Quantum Theory |  |  |
+| 24 | [`ramsey-number-odd-linked-double-stars`](https://lefttosolve.com/p/ramsey-number-odd-linked-double-stars) | Ramsey numbers of odd-linked double stars | open | Combinatorics, Graph Theory |  |  |
+| 25 | [`restricted-perfect-numbers-exponent-threshold`](https://lefttosolve.com/p/restricted-perfect-numbers-exponent-threshold) | Are there perfect numbers for divisor sums restricted to high prime exponents? | open | Number Theory |  |  |
+| 26 | [`seven-symbol-superpermutation`](https://lefttosolve.com/p/seven-symbol-superpermutation) | Minimum length of a seven-symbol superpermutation (the Haruhi problem) | open | Combinatorics |  |  |
+| 27 | [`sharp-counting-progression-free-subsets`](https://lefttosolve.com/p/sharp-counting-progression-free-subsets) | Sharp counting of progression-free subsets at every interval length | open | Combinatorics, Number Theory |  |  |
+| 28 | [`single-far-field-sound-soft-obstacle`](https://lefttosolve.com/p/single-far-field-sound-soft-obstacle) | Determine a smooth sound-soft obstacle from one far-field pattern | unformalized | PDEs |  |  |
+| 29 | [`square-free-words-from-three-letter-lists`](https://lefttosolve.com/p/square-free-words-from-three-letter-lists) | Do identical three-letter lists minimize the number of square-free words? | open | Combinatorics |  |  |
+| 30 | [`squares-cube-and-power-of-eight-representation`](https://lefttosolve.com/p/squares-cube-and-power-of-eight-representation) | Is every positive integer a sum x²+2y²+z³+8ᵏ? (Sun) | unformalized | Number Theory |  |  |
+| 31 | [`three-consecutive-integral-fibonacci-means`](https://lefttosolve.com/p/three-consecutive-integral-fibonacci-means) | Three consecutive integral arithmetic means of Fibonacci numbers | open | Number Theory |  |  |
+| 32 | [`unique-maximum-open-neighbourhood-colouring-planar`](https://lefttosolve.com/p/unique-maximum-open-neighbourhood-colouring-planar) | Unique-maximum colourings of open neighbourhoods in planar graphs | unformalized | Combinatorics, Graph Theory |  |  |
+| 33 | [`unnormalized-sum-difference-exponent`](https://lefttosolve.com/p/unnormalized-sum-difference-exponent) | Optimal unnormalized sum-difference exponent for finite integer sets | unformalized | Combinatorics, Number Theory |  |  |

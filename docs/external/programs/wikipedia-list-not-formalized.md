@@ -3,7 +3,7 @@
 # Wikipedia list (not formalized) — Left to Solve program mirror
 
 > [!IMPORTANT]
-> **Third-party data, mirrored daily (all 25 programs / all items).** Counts, kinds and "solved here" flags come from
+> **Third-party data, mirrored daily (all 32 programs / all items).** Counts, kinds and "solved here" flags come from
 > [lefttosolve.com](https://lefttosolve.com/programs) (formal Lean statements from
 > [google-deepmind/formal-conjectures](https://github.com/google-deepmind/formal-conjectures), Apache-2.0; titles from
 > MathOverflow, Math StackExchange, OEIS and Wikipedia remain under their upstream CC BY-SA 4.0 / source licenses and
@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Wikipedia%20list%20%28not%20formalized%29) · Wikipedia's list of unsolved problems and list of conjectures: everything not yet stated in Lean. Step one is a faithful statement.
 
-Targets 323 · open 282 · solved by kind (site claim): `known: 22` · kinds open/known/warmup/unformalized/other = 275/32/0/16/0 · snapshot `ca2073603948ef63` (`2026-12-09T07:47:22Z`).
+Targets 323 · card open 281 · mirrored open 279 · solved by kind (site claim): `known: 30` · kinds open/known/warmup/unformalized/other = 279/37/0/7/0 · snapshot `b22535355a35a5cf` (`2026-12-21T09:27:53Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
 
 Back to [all programs](../PROGRAMS.md).
 
@@ -23,7 +23,7 @@ Back to [all programs](../PROGRAMS.md).
 | 1 | [`wp-1-3-2-3-conjecture`](https://lefttosolve.com/p/wp-1-3-2-3-conjecture) | 1/3–2/3 conjecture | open | Combinatorics |  |  |
 | 2 | [`wp-1-factorization-conjecture`](https://lefttosolve.com/p/wp-1-factorization-conjecture) | 1-factorization conjecture | open | Combinatorics |  |  |
 | 3 | [`wp-abundance-conjecture`](https://lefttosolve.com/p/wp-abundance-conjecture) | Abundance conjecture | open | Algebraic Geometry |  |  |
-| 4 | [`wp-advances-in-mathematics`](https://lefttosolve.com/p/wp-advances-in-mathematics) | Structure of Keisler's order | unformalized | Logic & Foundations |  |  |
+| 4 | [`wp-advances-in-mathematics`](https://lefttosolve.com/p/wp-advances-in-mathematics) | Structure of Keisler's order | open | Logic & Foundations |  |  |
 | 5 | [`wp-aec`](https://lefttosolve.com/p/wp-aec) | Shelah's eventual categoricity conjecture for abstract elementary classes | open | Logic & Foundations |  |  |
 | 6 | [`wp-agrawal-s-conjecture`](https://lefttosolve.com/p/wp-agrawal-s-conjecture) | Agrawal's conjecture | open | Number Theory |  |  |
 | 7 | [`wp-albertson-conjecture`](https://lefttosolve.com/p/wp-albertson-conjecture) | Albertson conjecture | open | Combinatorics |  |  |
@@ -71,7 +71,7 @@ Back to [all programs](../PROGRAMS.md).
 | 49 | [`wp-borel-conjecture`](https://lefttosolve.com/p/wp-borel-conjecture) | Borel conjecture | open | General Topology |  |  |
 | 50 | [`wp-borromean-rings`](https://lefttosolve.com/p/wp-borromean-rings) | Borromean rings | open | Geometry |  |  |
 | 51 | [`wp-bost-conjecture`](https://lefttosolve.com/p/wp-bost-conjecture) | Bost conjecture | open | General Algebra |  |  |
-| 52 | [`wp-brouwer-s-conjecture`](https://lefttosolve.com/p/wp-brouwer-s-conjecture) | Brouwer's conjecture | open | Combinatorics |  |  |
+| 52 | [`wp-brouwer-s-conjecture`](https://lefttosolve.com/p/wp-brouwer-s-conjecture) | Brouwer's conjecture | known | Combinatorics |  | yes |
 | 53 | [`wp-brumer-stark-conjecture`](https://lefttosolve.com/p/wp-brumer-stark-conjecture) | Brumer–Stark conjecture | open | Number Theory |  |  |
 | 54 | [`wp-can-a-discrete-logarithm-be-computed-in-polynomial-time`](https://lefttosolve.com/p/wp-can-a-discrete-logarithm-be-computed-in-polynomial-time) | Can a discrete logarithm be computed in polynomial time? | open | Number Theory |  |  |
 | 55 | [`wp-can-every-integer-be-written-as-a-sum-of-four-perfect-cubes`](https://lefttosolve.com/p/wp-can-every-integer-be-written-as-a-sum-of-four-perfect-cubes) | Can every integer be written as a sum of four perfect cubes? | open | Number Theory |  |  |
@@ -96,7 +96,7 @@ Back to [all programs](../PROGRAMS.md).
 | 74 | [`wp-conway-s-thrackle-conjecture-that-thrackles-cannot-have-more-edges-than-vertices`](https://lefttosolve.com/p/wp-conway-s-thrackle-conjecture-that-thrackles-cannot-have-more-edges-than-vertices) | Conway's thrackle conjecture that thrackles cannot have more edges than vertices | open | Combinatorics |  |  |
 | 75 | [`wp-covering-problem-of-rado`](https://lefttosolve.com/p/wp-covering-problem-of-rado) | Covering problem of Rado | open | Convex & Discrete Geometry |  |  |
 | 76 | [`wp-crossing-number`](https://lefttosolve.com/p/wp-crossing-number) | Rectilinear crossing number and halving lines | open | Convex & Discrete Geometry |  |  |
-| 77 | [`wp-cycle-double-cover-conjecture`](https://lefttosolve.com/p/wp-cycle-double-cover-conjecture) | Cycle double cover conjecture | open | Combinatorics |  |  |
+| 77 | [`wp-cycle-double-cover-conjecture`](https://lefttosolve.com/p/wp-cycle-double-cover-conjecture) | Cycle double cover conjecture | known | Combinatorics |  | yes |
 | 78 | [`wp-dade-s-conjecture`](https://lefttosolve.com/p/wp-dade-s-conjecture) | Dade's conjecture | open | Group Theory |  |  |
 | 79 | [`wp-danzer-set`](https://lefttosolve.com/p/wp-danzer-set) | Danzer set | open | Geometry |  |  |
 | 80 | [`wp-de-polignac-s-conjecture`](https://lefttosolve.com/p/wp-de-polignac-s-conjecture) | De Polignac's conjecture | open | Number Theory |  |  |
@@ -114,10 +114,10 @@ Back to [all programs](../PROGRAMS.md).
 | 92 | [`wp-do-any-odd-noncototients-exist`](https://lefttosolve.com/p/wp-do-any-odd-noncototients-exist) | Do any odd noncototients exist? | open | Number Theory |  |  |
 | 93 | [`wp-do-any-odd-weird-numbers-exist`](https://lefttosolve.com/p/wp-do-any-odd-weird-numbers-exist) | Do any odd weird numbers exist? | open | Number Theory |  |  |
 | 94 | [`wp-do-any-taxicab-5-2-n-exist-for-n-1`](https://lefttosolve.com/p/wp-do-any-taxicab-5-2-n-exist-for-n-1) | Do any Taxicab(5, 2, n) exist for n > 1? | open | Number Theory |  |  |
-| 95 | [`wp-do-the-henson-graphs-have-the-finite-model-property`](https://lefttosolve.com/p/wp-do-the-henson-graphs-have-the-finite-model-property) | Do the Henson graphs have the finite model property? | open | Logic & Foundations |  |  |
+| 95 | [`wp-do-the-henson-graphs-have-the-finite-model-property`](https://lefttosolve.com/p/wp-do-the-henson-graphs-have-the-finite-model-property) | Do the Henson graphs have the finite model property? | known | Logic & Foundations |  | yes |
 | 96 | [`wp-do-the-ulam-numbers-have-a-positive-density`](https://lefttosolve.com/p/wp-do-the-ulam-numbers-have-a-positive-density) | Do the Ulam numbers have a positive density? | open | Number Theory |  |  |
 | 97 | [`wp-does-a-moore-graph-with-girth-5-and-degree-57-exist`](https://lefttosolve.com/p/wp-does-a-moore-graph-with-girth-5-and-degree-57-exist) | Does a Moore graph with girth 5 and degree 57 exist? | open | Combinatorics |  |  |
-| 98 | [`wp-does-every-convex-polyhedron-have-rupert-s-property`](https://lefttosolve.com/p/wp-does-every-convex-polyhedron-have-rupert-s-property) | Does every convex polyhedron have Rupert's property? | known | Geometry |  |  |
+| 98 | [`wp-does-every-convex-polyhedron-have-rupert-s-property`](https://lefttosolve.com/p/wp-does-every-convex-polyhedron-have-rupert-s-property) | Does every convex polyhedron have Rupert's property? | known | Geometry |  | yes |
 | 99 | [`wp-does-every-rational-number-with-an-odd-denominator-have-an-odd-greedy-expansion`](https://lefttosolve.com/p/wp-does-every-rational-number-with-an-odd-denominator-have-an-odd-greedy-expansion) | Does every rational number with an odd denominator have an odd greedy expansion? | open | Number Theory |  |  |
 | 100 | [`wp-does-generalized-moonshine-exist`](https://lefttosolve.com/p/wp-does-generalized-moonshine-exist) | Does generalized moonshine exist? | unformalized | Group Theory |  |  |
 | 101 | [`wp-does-the-converse-of-wolstenholme-s-theorem-hold-for-all-natural-numbers`](https://lefttosolve.com/p/wp-does-the-converse-of-wolstenholme-s-theorem-hold-for-all-natural-numbers) | Does the converse of Wolstenholme's theorem hold for all natural numbers? | open | Number Theory |  |  |
@@ -125,7 +125,7 @@ Back to [all programs](../PROGRAMS.md).
 | 103 | [`wp-does-there-exist-a-jonsson-algebra-on`](https://lefttosolve.com/p/wp-does-there-exist-a-jonsson-algebra-on) | Does there exist a Jónsson algebra on ℵω? | open | Logic & Foundations |  |  |
 | 104 | [`wp-earth-moon-problem`](https://lefttosolve.com/p/wp-earth-moon-problem) | Earth–Moon problem | open | Combinatorics |  |  |
 | 105 | [`wp-eden-s-conjecture`](https://lefttosolve.com/p/wp-eden-s-conjecture) | Eden's conjecture | open | Dynamical Systems |  |  |
-| 106 | [`wp-ehrhart-s-volume-conjecture`](https://lefttosolve.com/p/wp-ehrhart-s-volume-conjecture) | Ehrhart's volume conjecture | known | Geometry |  |  |
+| 106 | [`wp-ehrhart-s-volume-conjecture`](https://lefttosolve.com/p/wp-ehrhart-s-volume-conjecture) | Ehrhart's volume conjecture | known | Geometry |  | yes |
 | 107 | [`wp-eilenberg-ganea-conjecture`](https://lefttosolve.com/p/wp-eilenberg-ganea-conjecture) | Eilenberg–Ganea conjecture | known | General Algebra |  | yes |
 | 108 | [`wp-erdos-faber-lovasz-conjecture-on-coloring-unions-of-cliques`](https://lefttosolve.com/p/wp-erdos-faber-lovasz-conjecture-on-coloring-unions-of-cliques) | Erdős–Faber–Lovász conjecture on coloring unions of cliques | open | Combinatorics |  |  |
 | 109 | [`wp-erdos-gyarfas-conjecture-on-cycles-with-power-of-two-lengths-in-cubic-graphs`](https://lefttosolve.com/p/wp-erdos-gyarfas-conjecture-on-cycles-with-power-of-two-lengths-in-cubic-graphs) | Erdős–Gyárfás conjecture on cycles with power-of-two lengths in cubic graphs | open | Combinatorics |  |  |
@@ -163,7 +163,7 @@ Back to [all programs](../PROGRAMS.md).
 | 141 | [`wp-gnrs-conjecture`](https://lefttosolve.com/p/wp-gnrs-conjecture) | GNRS conjecture | open | Combinatorics |  |  |
 | 142 | [`wp-gold-partition-conjecture`](https://lefttosolve.com/p/wp-gold-partition-conjecture) | Gold partition conjecture | open | Order Theory |  |  |
 | 143 | [`wp-goldberg-seymour-conjecture`](https://lefttosolve.com/p/wp-goldberg-seymour-conjecture) | Goldberg–Seymour conjecture | known | Combinatorics |  |  |
-| 144 | [`wp-goncharov-conjecture-on-the-cohomology-of-certain-motivic-complexes`](https://lefttosolve.com/p/wp-goncharov-conjecture-on-the-cohomology-of-certain-motivic-complexes) | Goncharov conjecture on the cohomology of certain motivic complexes. | unformalized | General Algebra |  |  |
+| 144 | [`wp-goncharov-conjecture-on-the-cohomology-of-certain-motivic-complexes`](https://lefttosolve.com/p/wp-goncharov-conjecture-on-the-cohomology-of-certain-motivic-complexes) | Goncharov conjecture on the cohomology of certain motivic complexes. | open | General Algebra |  |  |
 | 145 | [`wp-graham-s-pebbling-conjecture-on-the-pebbling-number-of-cartesian-products-of-gra`](https://lefttosolve.com/p/wp-graham-s-pebbling-conjecture-on-the-pebbling-number-of-cartesian-products-of-gra) | Graham's pebbling conjecture on the pebbling number of Cartesian products of graphs | open | Combinatorics |  |  |
 | 146 | [`wp-grand-riemann-hypothesis`](https://lefttosolve.com/p/wp-grand-riemann-hypothesis) | Grand Riemann hypothesis | open | Number Theory |  |  |
 | 147 | [`wp-green-s-conjecture`](https://lefttosolve.com/p/wp-green-s-conjecture) | Green's conjecture | open | General Algebra |  |  |
@@ -180,7 +180,7 @@ Back to [all programs](../PROGRAMS.md).
 | 158 | [`wp-hilbert-polya-conjecture`](https://lefttosolve.com/p/wp-hilbert-polya-conjecture) | Hilbert–Pólya conjecture | open | Number Theory |  |  |
 | 159 | [`wp-hilbert-s-12th-problem`](https://lefttosolve.com/p/wp-hilbert-s-12th-problem) | Hilbert's 12th problem | open | Number Theory |  |  |
 | 160 | [`wp-hilbert-s-9th-problem`](https://lefttosolve.com/p/wp-hilbert-s-9th-problem) | Hilbert's 9th problem | open | Number Theory |  |  |
-| 161 | [`wp-hilbert-s-fifteenth-problem`](https://lefttosolve.com/p/wp-hilbert-s-fifteenth-problem) | Hilbert's fifteenth problem | unformalized | General Algebra |  |  |
+| 161 | [`wp-hilbert-s-fifteenth-problem`](https://lefttosolve.com/p/wp-hilbert-s-fifteenth-problem) | Hilbert's fifteenth problem | open | General Algebra |  |  |
 | 162 | [`wp-hilbert-s-sixteenth-problem`](https://lefttosolve.com/p/wp-hilbert-s-sixteenth-problem) | Hilbert's sixteenth problem | open | General Algebra |  |  |
 | 163 | [`wp-hilbert-s-third-problem-for-non-euclidean-geometries`](https://lefttosolve.com/p/wp-hilbert-s-third-problem-for-non-euclidean-geometries) | Hilbert's third problem for non-Euclidean geometries | open | Geometry |  |  |
 | 164 | [`wp-hodge-conjecture`](https://lefttosolve.com/p/wp-hodge-conjecture) | Hodge conjecture | open | Algebraic Geometry |  |  |
@@ -190,7 +190,7 @@ Back to [all programs](../PROGRAMS.md).
 | 168 | [`wp-ibragimov-iosifescu-conjecture-for-mixing-sequences`](https://lefttosolve.com/p/wp-ibragimov-iosifescu-conjecture-for-mixing-sequences) | Ibragimov–Iosifescu conjecture for φ-mixing sequences | open | Probability |  |  |
 | 169 | [`wp-imbalance-conjecture`](https://lefttosolve.com/p/wp-imbalance-conjecture) | Imbalance conjecture | known | Combinatorics |  | yes |
 | 170 | [`wp-implicit-graph-conjecture`](https://lefttosolve.com/p/wp-implicit-graph-conjecture) | Implicit graph conjecture | known | Combinatorics |  | yes |
-| 171 | [`wp-improving-lower-and-upper-bounds-for-the-heilbronn-triangle-problem`](https://lefttosolve.com/p/wp-improving-lower-and-upper-bounds-for-the-heilbronn-triangle-problem) | Improving lower and upper bounds for the Heilbronn triangle problem. | unformalized | Convex & Discrete Geometry |  |  |
+| 171 | [`wp-improving-lower-and-upper-bounds-for-the-heilbronn-triangle-problem`](https://lefttosolve.com/p/wp-improving-lower-and-upper-bounds-for-the-heilbronn-triangle-problem) | Improving lower and upper bounds for the Heilbronn triangle problem. | open | Convex & Discrete Geometry |  |  |
 | 172 | [`wp-in-meissner-body`](https://lefttosolve.com/p/wp-in-meissner-body) | Bonnesen–Fenchel conjecture on Meissner bodies | open | Geometry |  |  |
 | 173 | [`wp-in-parallelohedron`](https://lefttosolve.com/p/wp-in-parallelohedron) | Voronoi's conjecture on parallelohedra | open | Geometry |  |  |
 | 174 | [`wp-is-509-203-the-lowest-riesel-number`](https://lefttosolve.com/p/wp-is-509-203-the-lowest-riesel-number) | Is 509,203 the lowest Riesel number? | open | Number Theory |  |  |
@@ -219,12 +219,12 @@ Back to [all programs](../PROGRAMS.md).
 | 197 | [`wp-lindelof-hypothesis-that-for-all-varepsilon-0-zeta-1-2-it-o-t-varepsilon`](https://lefttosolve.com/p/wp-lindelof-hypothesis-that-for-all-varepsilon-0-zeta-1-2-it-o-t-varepsilon) | Lindelöf hypothesis that for all ε > 0, ζ(1/2 + it) = o(t^ε) | open | Number Theory |  |  |
 | 198 | [`wp-lovasz-conjecture-on-hamiltonian-paths-in-symmetric-graphs`](https://lefttosolve.com/p/wp-lovasz-conjecture-on-hamiltonian-paths-in-symmetric-graphs) | Lovász conjecture on Hamiltonian paths in symmetric graphs | open | Combinatorics |  |  |
 | 199 | [`wp-lucas-wieferich-prime`](https://lefttosolve.com/p/wp-lucas-wieferich-prime) | Infinitely many Lucas–Wieferich primes for the pair (a, −1)? | open | Number Theory |  |  |
-| 200 | [`wp-lyapunov-function-lyapunov-s-second-method-for-stability`](https://lefttosolve.com/p/wp-lyapunov-function-lyapunov-s-second-method-for-stability) | Lyapunov function: Lyapunov's second method for stability | unformalized | Dynamical Systems |  |  |
+| 200 | [`wp-lyapunov-function-lyapunov-s-second-method-for-stability`](https://lefttosolve.com/p/wp-lyapunov-function-lyapunov-s-second-method-for-stability) | Lyapunov function: Lyapunov's second method for stability | open | Dynamical Systems |  |  |
 | 201 | [`wp-mahler-s-conjecture`](https://lefttosolve.com/p/wp-mahler-s-conjecture) | Mahler's conjecture | known | Geometry |  | yes |
 | 202 | [`wp-manin-conjecture`](https://lefttosolve.com/p/wp-manin-conjecture) | Manin conjecture | open | Number Theory |  |  |
 | 203 | [`wp-margulis`](https://lefttosolve.com/p/wp-margulis) | Margulis's measure classification conjecture | open | Dynamical Systems |  |  |
 | 204 | [`wp-marshall-hall-s-conjecture`](https://lefttosolve.com/p/wp-marshall-hall-s-conjecture) | Marshall Hall's conjecture | open | Number Theory |  |  |
-| 205 | [`wp-maulik-nekrasov-okounkov-pandharipande-conjecture`](https://lefttosolve.com/p/wp-maulik-nekrasov-okounkov-pandharipande-conjecture) | Maulik–Nekrasov–Okounkov–Pandharipande conjecture | unformalized | Algebraic Geometry |  |  |
+| 205 | [`wp-maulik-nekrasov-okounkov-pandharipande-conjecture`](https://lefttosolve.com/p/wp-maulik-nekrasov-okounkov-pandharipande-conjecture) | Maulik–Nekrasov–Okounkov–Pandharipande conjecture | open | Algebraic Geometry |  |  |
 | 206 | [`wp-mckay-conjecture`](https://lefttosolve.com/p/wp-mckay-conjecture) | McKay conjecture | known | Group Theory |  |  |
 | 207 | [`wp-mcmullen-problem-on-projectively-transforming-sets-of-points-into-convex-positio`](https://lefttosolve.com/p/wp-mcmullen-problem-on-projectively-transforming-sets-of-points-into-convex-positio) | McMullen problem on projectively transforming sets of points into convex position | open | Convex & Discrete Geometry |  |  |
 | 208 | [`wp-minimum-overlap-problem`](https://lefttosolve.com/p/wp-minimum-overlap-problem) | Minimum overlap problem | open | Number Theory |  |  |
@@ -263,7 +263,7 @@ Back to [all programs](../PROGRAMS.md).
 | 241 | [`wp-regularity-of-solutions-of-vlasov-maxwell-equations`](https://lefttosolve.com/p/wp-regularity-of-solutions-of-vlasov-maxwell-equations) | Regularity of solutions of Vlasov–Maxwell equations | open | Real Functions |  |  |
 | 242 | [`wp-reinhardt-cardinals`](https://lefttosolve.com/p/wp-reinhardt-cardinals) | Reinhardt cardinals | open | Logic & Foundations |  |  |
 | 243 | [`wp-reinhardt-s-conjecture`](https://lefttosolve.com/p/wp-reinhardt-s-conjecture) | Reinhardt's conjecture | open | Convex & Discrete Geometry |  |  |
-| 244 | [`wp-rendezvous-problem`](https://lefttosolve.com/p/wp-rendezvous-problem) | Rendezvous problem | open | Game Theory & Economics |  |  |
+| 244 | [`wp-rendezvous-problem`](https://lefttosolve.com/p/wp-rendezvous-problem) | Rendezvous problem | known | Game Theory & Economics |  | yes |
 | 245 | [`wp-representation`](https://lefttosolve.com/p/wp-representation) | Graphs needing more than ⌊n/2⌋ copies of each letter in a word-representant | open | Combinatorics |  |  |
 | 246 | [`wp-rokhlin-s`](https://lefttosolve.com/p/wp-rokhlin-s) | Rokhlin's multiple mixing problem | open | Dynamical Systems |  |  |
 | 247 | [`wp-rota-s-basis-conjecture`](https://lefttosolve.com/p/wp-rota-s-basis-conjecture) | Rota's basis conjecture | open | General Algebra |  |  |
@@ -290,7 +290,7 @@ Back to [all programs](../PROGRAMS.md).
 | 268 | [`wp-strongly-regular`](https://lefttosolve.com/p/wp-strongly-regular) | Strongly regular geodetic graphs | open | Combinatorics |  |  |
 | 269 | [`wp-sumner-s-conjecture`](https://lefttosolve.com/p/wp-sumner-s-conjecture) | Sumner's conjecture | open | Combinatorics |  |  |
 | 270 | [`wp-sunflower-conjecture`](https://lefttosolve.com/p/wp-sunflower-conjecture) | Sunflower conjecture | known | Combinatorics |  |  |
-| 271 | [`wp-superpermutation`](https://lefttosolve.com/p/wp-superpermutation) | Superpermutation | known | Combinatorics |  |  |
+| 271 | [`wp-superpermutation`](https://lefttosolve.com/p/wp-superpermutation) | Superpermutation | known | Combinatorics |  | yes |
 | 272 | [`wp-supersingular-primes`](https://lefttosolve.com/p/wp-supersingular-primes) | Lang–Trotter conjecture on supersingular primes | open | Number Theory |  |  |
 | 273 | [`wp-szpiro-s-conjecture`](https://lefttosolve.com/p/wp-szpiro-s-conjecture) | Szpiro's conjecture | open | Number Theory |  |  |
 | 274 | [`wp-szymanski-s-conjecture`](https://lefttosolve.com/p/wp-szymanski-s-conjecture) | Szymanski's conjecture | open | Combinatorics |  |  |
@@ -309,21 +309,21 @@ Back to [all programs](../PROGRAMS.md).
 | 287 | [`wp-uniform-boundedness-conjecture-for-rational-points`](https://lefttosolve.com/p/wp-uniform-boundedness-conjecture-for-rational-points) | Uniform boundedness conjecture for rational points | open | General Algebra |  |  |
 | 288 | [`wp-unique-games-conjecture`](https://lefttosolve.com/p/wp-unique-games-conjecture) | Unique games conjecture | known | Computational Complexity |  |  |
 | 289 | [`wp-uniqueness-conjecture-for-markov-numbers`](https://lefttosolve.com/p/wp-uniqueness-conjecture-for-markov-numbers) | Uniqueness conjecture for Markov numbers | open | Number Theory |  |  |
-| 290 | [`wp-universal-point-sets-of-subquadratic-size-for-planar-graphs`](https://lefttosolve.com/p/wp-universal-point-sets-of-subquadratic-size-for-planar-graphs) | Universal point sets of subquadratic size for planar graphs | open | Combinatorics |  |  |
+| 290 | [`wp-universal-point-sets-of-subquadratic-size-for-planar-graphs`](https://lefttosolve.com/p/wp-universal-point-sets-of-subquadratic-size-for-planar-graphs) | Universal point sets of subquadratic size for planar graphs | known | Combinatorics |  | yes |
 | 291 | [`wp-unknotting-problem`](https://lefttosolve.com/p/wp-unknotting-problem) | Unknotting problem | open | General Topology |  |  |
 | 292 | [`wp-values-of-g-k-and-g-k-in-waring-s-problem`](https://lefttosolve.com/p/wp-values-of-g-k-and-g-k-in-waring-s-problem) | Values of g(k) and G(k) in Waring's problem | open | Number Theory |  |  |
 | 293 | [`wp-values-of-the-hermite-constants-for-dimensions-other-than-1-8-and-24`](https://lefttosolve.com/p/wp-values-of-the-hermite-constants-for-dimensions-other-than-1-8-and-24) | Values of the Hermite constants for dimensions other than 1–8 and 24 | open | Geometry |  |  |
 | 294 | [`wp-values-of-the-van-der-waerden-numbers`](https://lefttosolve.com/p/wp-values-of-the-van-der-waerden-numbers) | Values of the Van der Waerden numbers | open | Combinatorics |  |  |
 | 295 | [`wp-varieties`](https://lefttosolve.com/p/wp-varieties) | Zariski multiplicity conjecture | open | Algebraic Geometry |  |  |
 | 296 | [`wp-vertex-coloring-game`](https://lefttosolve.com/p/wp-vertex-coloring-game) | Vertex coloring game | open | Combinatorics |  |  |
-| 297 | [`wp-virasoro-conjecture`](https://lefttosolve.com/p/wp-virasoro-conjecture) | Virasoro conjecture | unformalized | Algebraic Geometry |  |  |
+| 297 | [`wp-virasoro-conjecture`](https://lefttosolve.com/p/wp-virasoro-conjecture) | Virasoro conjecture | open | Algebraic Geometry |  |  |
 | 298 | [`wp-vitushkin-s-conjecture-on-compact-subsets-of-mathbb-c-with-analytic-capacity-0`](https://lefttosolve.com/p/wp-vitushkin-s-conjecture-on-compact-subsets-of-mathbb-c-with-analytic-capacity-0) | Vitushkin's conjecture on compact subsets of ℂ with analytic capacity 0 | open | Real Functions |  |  |
 | 299 | [`wp-vizing-s-conjecture-on-the-domination-number-of-cartesian-products-of-graphs`](https://lefttosolve.com/p/wp-vizing-s-conjecture-on-the-domination-number-of-cartesian-products-of-graphs) | Vizing's conjecture on the domination number of cartesian products of graphs | open | Combinatorics |  |  |
 | 300 | [`wp-vojta-s-conjecture`](https://lefttosolve.com/p/wp-vojta-s-conjecture) | Vojta's conjecture | open | Number Theory |  |  |
 | 301 | [`wp-volume-conjecture`](https://lefttosolve.com/p/wp-volume-conjecture) | Volume conjecture | open | General Topology |  |  |
 | 302 | [`wp-voronoi-diagram`](https://lefttosolve.com/p/wp-voronoi-diagram) | Voronoi's conjecture on translational tilings by convex polytopes | open | Geometry |  |  |
 | 303 | [`wp-walescki-s-theorem-for-hypergraphs`](https://lefttosolve.com/p/wp-walescki-s-theorem-for-hypergraphs) | Walescki's theorem for hypergraphs | open | Combinatorics |  |  |
-| 304 | [`wp-weaire-phelan-structure`](https://lefttosolve.com/p/wp-weaire-phelan-structure) | Kelvin problem | unformalized | Geometry |  |  |
+| 304 | [`wp-weaire-phelan-structure`](https://lefttosolve.com/p/wp-weaire-phelan-structure) | Kelvin problem | open | Geometry |  |  |
 | 305 | [`wp-weight-monodromy-conjecture`](https://lefttosolve.com/p/wp-weight-monodromy-conjecture) | Weight monodromy conjecture | open | Algebraic Geometry |  |  |
 | 306 | [`wp-weinstein-conjecture`](https://lefttosolve.com/p/wp-weinstein-conjecture) | Weinstein conjecture | open | Dynamical Systems |  |  |
 | 307 | [`wp-what-is-the-exact-value-of-landau-s-constants-including-bloch-s-constant`](https://lefttosolve.com/p/wp-what-is-the-exact-value-of-landau-s-constants-including-bloch-s-constant) | What is the exact value of Landau's constants, including Bloch's constant? | open | Real Functions |  |  |
@@ -342,4 +342,4 @@ Back to [all programs](../PROGRAMS.md).
 | 320 | [`wp-zariski-lipman-conjecture`](https://lefttosolve.com/p/wp-zariski-lipman-conjecture) | Zariski–Lipman conjecture | open | General Algebra |  |  |
 | 321 | [`wp-zauner-s-conjecture`](https://lefttosolve.com/p/wp-zauner-s-conjecture) | Zauner's conjecture | open | Operator Theory |  |  |
 | 322 | [`wp-zeeman-conjecture`](https://lefttosolve.com/p/wp-zeeman-conjecture) | Zeeman conjecture | open | General Topology |  |  |
-| 323 | [`wp-zilber-pink-conjecture`](https://lefttosolve.com/p/wp-zilber-pink-conjecture) | Zilber–Pink conjecture | unformalized | Number Theory |  |  |
+| 323 | [`wp-zilber-pink-conjecture`](https://lefttosolve.com/p/wp-zilber-pink-conjecture) | Zilber–Pink conjecture | open | Number Theory |  |  |

@@ -3,7 +3,7 @@
 # Related to the Millennium Prize problems — Left to Solve program mirror
 
 > [!IMPORTANT]
-> **Third-party data, mirrored daily (all 25 programs / all items).** Counts, kinds and "solved here" flags come from
+> **Third-party data, mirrored daily (all 32 programs / all items).** Counts, kinds and "solved here" flags come from
 > [lefttosolve.com](https://lefttosolve.com/programs) (formal Lean statements from
 > [google-deepmind/formal-conjectures](https://github.com/google-deepmind/formal-conjectures), Apache-2.0; titles from
 > MathOverflow, Math StackExchange, OEIS and Wikipedia remain under their upstream CC BY-SA 4.0 / source licenses and
@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Related%20to%20the%20Millennium%20Prize%20problems) · Conjectures next to the Clay Millennium Prize problems (NP ≠ coNP, P = BPP, the extended Riemann hypothesis, BSD over number fields, smooth Poincaré cases). They carry no Clay prize.
 
-Targets 15 · open 7 · solved by kind (site claim): `warmup: 2` · kinds open/known/warmup/unformalized/other = 7/6/2/0/0 · snapshot `ca2073603948ef63` (`2026-12-09T07:47:22Z`).
+Targets 15 · card open 7 · mirrored open 7 · solved by kind (site claim): `warmup: 2` · kinds open/known/warmup/unformalized/other = 7/6/2/0/0 · snapshot `b22535355a35a5cf` (`2026-12-21T09:27:53Z`).
 
 Back to [all programs](../PROGRAMS.md).
 
@@ -24,7 +24,7 @@ Back to [all programs](../PROGRAMS.md).
 | 2 | [`ComplexityTheory.P_eq_BPP`](https://lefttosolve.com/p/ComplexityTheory.P_eq_BPP) | P = BPP | open | Computer Science |  |  |
 | 3 | [`ComplexityTheory.P_subset_BPP`](https://lefttosolve.com/p/ComplexityTheory.P_subset_BPP) | Conjectures in Complexity Theory — P subset BPP | warmup | Computer Science |  | yes |
 | 4 | [`ComplexityTheory.coP_eq_P`](https://lefttosolve.com/p/ComplexityTheory.coP_eq_P) | Conjectures in Complexity Theory — coP eq P | warmup | Computer Science |  | yes |
-| 5 | [`ERH.extended_riemann_hypothesis`](https://lefttosolve.com/p/ERH.extended_riemann_hypothesis) | Extended Riemann Hypothesis (Dedekind zeta functions) | open | Number Theory |  |  |
+| 5 | [`ERH.extended_riemann_hypothesis`](https://lefttosolve.com/p/ERH.extended_riemann_hypothesis) | Riemann Hypothesis and its generalizations | open | Number Theory |  |  |
 | 6 | [`PoincareConjecture.poincare_conjecture.variants.dimension_four`](https://lefttosolve.com/p/PoincareConjecture.poincare_conjecture.variants.dimension_four) | PoincareConjecture — dimension four | known | General Topology, Manifolds |  |  |
 | 7 | [`PoincareConjecture.poincare_conjecture.variants.dimension_ge_five`](https://lefttosolve.com/p/PoincareConjecture.poincare_conjecture.variants.dimension_ge_five) | PoincareConjecture — dimension ge five | known | General Topology, Manifolds |  |  |
 | 8 | [`PoincareConjecture.poincare_conjecture.variants.dimension_two`](https://lefttosolve.com/p/PoincareConjecture.poincare_conjecture.variants.dimension_two) | PoincareConjecture — dimension two | known | General Topology, Manifolds |  |  |

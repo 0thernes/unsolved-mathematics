@@ -3,7 +3,7 @@
 # Open Problem Garden — Left to Solve program mirror
 
 > [!IMPORTANT]
-> **Third-party data, mirrored daily (all 25 programs / all items).** Counts, kinds and "solved here" flags come from
+> **Third-party data, mirrored daily (all 32 programs / all items).** Counts, kinds and "solved here" flags come from
 > [lefttosolve.com](https://lefttosolve.com/programs) (formal Lean statements from
 > [google-deepmind/formal-conjectures](https://github.com/google-deepmind/formal-conjectures), Apache-2.0; titles from
 > MathOverflow, Math StackExchange, OEIS and Wikipedia remain under their upstream CC BY-SA 4.0 / source licenses and
@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Open%20Problem%20Garden) · Problems from the Open Problem Garden wiki (graph theory, combinatorics, number theory…), not yet stated in Lean.
 
-Targets 316 · open 211 · solved by kind (site claim): `open: 9, known: 74` · kinds open/known/warmup/unformalized/other = 228/84/0/4/0 · snapshot `ca2073603948ef63` (`2026-12-09T07:47:22Z`).
+Targets 316 · card open 199 · mirrored open 221 · solved by kind (site claim): `open: 12, known: 84` · kinds open/known/warmup/unformalized/other = 221/94/0/1/0 · snapshot `b22535355a35a5cf` (`2026-12-21T09:27:53Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
 
 Back to [all programs](../PROGRAMS.md).
 
@@ -23,7 +23,7 @@ Back to [all programs](../PROGRAMS.md).
 | 1 | [`opg-2-accessibility-of-primes`](https://lefttosolve.com/p/opg-2-accessibility-of-primes) | 2-accessibility of primes | open | Combinatorics |  |  |
 | 2 | [`opg-3-accessibility-of-fibonacci-numbers`](https://lefttosolve.com/p/opg-3-accessibility-of-fibonacci-numbers) | 3-accessibility of Fibonacci numbers | known | Combinatorics |  | yes |
 | 3 | [`opg-3-colourability-of-arrangements-of-great-circles`](https://lefttosolve.com/p/opg-3-colourability-of-arrangements-of-great-circles) | 3-Colourability of Arrangements of Great Circles | open | Combinatorics |  |  |
-| 4 | [`opg-3-decomposition-conjecture`](https://lefttosolve.com/p/opg-3-decomposition-conjecture) | 3-Decomposition Conjecture | open | Combinatorics |  |  |
+| 4 | [`opg-3-decomposition-conjecture`](https://lefttosolve.com/p/opg-3-decomposition-conjecture) | 3-Decomposition Conjecture | known | Combinatorics |  | yes |
 | 5 | [`opg-3-edge-coloring-conjecture`](https://lefttosolve.com/p/opg-3-edge-coloring-conjecture) | 3-Edge-Coloring Conjecture | open | Combinatorics |  |  |
 | 6 | [`opg-3-flow-conjecture`](https://lefttosolve.com/p/opg-3-flow-conjecture) | 3-flow conjecture | open | Combinatorics |  |  |
 | 7 | [`opg-4-connected-graphs-are-not-uniquely-hamiltonian`](https://lefttosolve.com/p/opg-4-connected-graphs-are-not-uniquely-hamiltonian) | 4-connected graphs are not uniquely hamiltonian | open | Combinatorics |  |  |
@@ -37,7 +37,7 @@ Back to [all programs](../PROGRAMS.md).
 | 15 | [`opg-a-discrete-iteration-related-to-pierce-expansions`](https://lefttosolve.com/p/opg-a-discrete-iteration-related-to-pierce-expansions) | A discrete iteration related to Pierce expansions | open | Number Theory |  |  |
 | 16 | [`opg-a-funcoid-related-to-directed-topological-spaces`](https://lefttosolve.com/p/opg-a-funcoid-related-to-directed-topological-spaces) | A funcoid related to directed topological spaces | open | General Topology |  | yes |
 | 17 | [`opg-a-game-on-an-n-x-n-grid`](https://lefttosolve.com/p/opg-a-game-on-an-n-x-n-grid) | Square achievement game on an n x n grid | known | Combinatorics |  | yes |
-| 18 | [`opg-a-generalization-of-vizings-theorem`](https://lefttosolve.com/p/opg-a-generalization-of-vizings-theorem) | A generalization of Vizing's Theorem? | open | Combinatorics |  |  |
+| 18 | [`opg-a-generalization-of-vizings-theorem`](https://lefttosolve.com/p/opg-a-generalization-of-vizings-theorem) | A generalization of Vizing's Theorem? | open | Combinatorics |  | yes |
 | 19 | [`opg-a-gold-grabbing-game`](https://lefttosolve.com/p/opg-a-gold-grabbing-game) | A gold-grabbing game | open | Combinatorics |  |  |
 | 20 | [`opg-a-homomorphism-problem-for-flows`](https://lefttosolve.com/p/opg-a-homomorphism-problem-for-flows) | A homomorphism problem for flows | known | Combinatorics |  | yes |
 | 21 | [`opg-a-nowhere-zero-point-in-a-linear-mapping`](https://lefttosolve.com/p/opg-a-nowhere-zero-point-in-a-linear-mapping) | A nowhere-zero point in a linear mapping | open | Combinatorics |  |  |
@@ -51,7 +51,7 @@ Back to [all programs](../PROGRAMS.md).
 | 29 | [`opg-almost-all-non-hamiltonian-3-regular-graphs-are-1-connected`](https://lefttosolve.com/p/opg-almost-all-non-hamiltonian-3-regular-graphs-are-1-connected) | Almost all non-Hamiltonian 3-regular graphs are 1-connected | open | Combinatorics |  |  |
 | 30 | [`opg-another-conjecture-about-reloids-and-funcoids`](https://lefttosolve.com/p/opg-another-conjecture-about-reloids-and-funcoids) | Another conjecture about reloids and funcoids | known | General Topology |  | yes |
 | 31 | [`opg-antichains-in-the-cycle-continuous-order`](https://lefttosolve.com/p/opg-antichains-in-the-cycle-continuous-order) | Antichains in the cycle continuous order | known | Combinatorics |  | yes |
-| 32 | [`opg-antidirected-trees-in-digraphs`](https://lefttosolve.com/p/opg-antidirected-trees-in-digraphs) | Antidirected trees in digraphs | open | Combinatorics |  |  |
+| 32 | [`opg-antidirected-trees-in-digraphs`](https://lefttosolve.com/p/opg-antidirected-trees-in-digraphs) | Antidirected trees in digraphs | known | Combinatorics |  | yes |
 | 33 | [`opg-approximation-ratio-for-k-outerplanar-graphs`](https://lefttosolve.com/p/opg-approximation-ratio-for-k-outerplanar-graphs) | Approximation ratio for k-outerplanar graphs | open | Combinatorics |  |  |
 | 34 | [`opg-approximation-ratio-for-maximum-edge-disjoint-paths-problem`](https://lefttosolve.com/p/opg-approximation-ratio-for-maximum-edge-disjoint-paths-problem) | Approximation Ratio for Maximum Edge Disjoint Paths problem | known | Combinatorics |  |  |
 | 35 | [`opg-arc-disjoint-directed-cycles-in-regular-directed-graphs`](https://lefttosolve.com/p/opg-arc-disjoint-directed-cycles-in-regular-directed-graphs) | Arc-disjoint directed cycles in regular directed graphs | open | Combinatorics |  |  |
@@ -108,7 +108,7 @@ Back to [all programs](../PROGRAMS.md).
 | 86 | [`opg-cube-simplex-conjecture`](https://lefttosolve.com/p/opg-cube-simplex-conjecture) | Cube-Simplex conjecture | open | Geometry |  |  |
 | 87 | [`opg-cycle-double-covers-containing-predefined-2-regular-subgraphs`](https://lefttosolve.com/p/opg-cycle-double-covers-containing-predefined-2-regular-subgraphs) | Cycle Double Covers Containing Predefined 2-Regular Subgraphs | open | Combinatorics |  |  |
 | 88 | [`opg-cyclic-spanning-subdigraph-with-small-cyclomatic-number`](https://lefttosolve.com/p/opg-cyclic-spanning-subdigraph-with-small-cyclomatic-number) | Cyclic spanning subdigraph with small cyclomatic number | open | Combinatorics |  |  |
-| 89 | [`opg-d-urers-conjecture`](https://lefttosolve.com/p/opg-d-urers-conjecture) | Durer's Conjecture | open | Geometry |  |  |
+| 89 | [`opg-d-urers-conjecture`](https://lefttosolve.com/p/opg-d-urers-conjecture) | Durer's Conjecture | known | Geometry |  |  |
 | 90 | [`opg-decomposing-a-connected-graph-into-paths`](https://lefttosolve.com/p/opg-decomposing-a-connected-graph-into-paths) | Decomposing a connected graph into paths. | open | Combinatorics |  |  |
 | 91 | [`opg-decomposing-an-eulerian-graph-into-cycles`](https://lefttosolve.com/p/opg-decomposing-an-eulerian-graph-into-cycles) | Decomposing an eulerian graph into cycles. | open | Combinatorics |  |  |
 | 92 | [`opg-decomposing-an-eulerian-graph-into-cycles-with-no-two-consecutives-edges-on-a-pr`](https://lefttosolve.com/p/opg-decomposing-an-eulerian-graph-into-cycles-with-no-two-consecutives-edges-on-a-pr) | Decomposing an eulerian graph into cycles with no two consecutives edges on a prescribed eulerian tour. | known | Combinatorics |  | yes |
@@ -154,7 +154,7 @@ Back to [all programs](../PROGRAMS.md).
 | 132 | [`opg-fat-4-polytopes`](https://lefttosolve.com/p/opg-fat-4-polytopes) | Fat 4-polytopes | open | Geometry |  |  |
 | 133 | [`opg-finding-k-edge-outerplanar-graph-embeddings`](https://lefttosolve.com/p/opg-finding-k-edge-outerplanar-graph-embeddings) | Finding k-edge-outerplanar graph embeddings | open | Combinatorics |  |  |
 | 134 | [`opg-finite-satisfiability-of-positive-horn-logic-entailment`](https://lefttosolve.com/p/opg-finite-satisfiability-of-positive-horn-logic-entailment) | Finite entailment of Positive Horn logic | known | Logic & Foundations |  | yes |
-| 135 | [`opg-fixed-point-logic-with-counting`](https://lefttosolve.com/p/opg-fixed-point-logic-with-counting) | Fixed-point logic with counting | open | Logic & Foundations |  |  |
+| 135 | [`opg-fixed-point-logic-with-counting`](https://lefttosolve.com/p/opg-fixed-point-logic-with-counting) | Fixed-point logic with counting | known | Logic & Foundations |  | yes |
 | 136 | [`opg-forcing-a-2-regular-minor`](https://lefttosolve.com/p/opg-forcing-a-2-regular-minor) | Forcing a 2-regular minor | known | Combinatorics |  | yes |
 | 137 | [`opg-forcing-a-k-6-minor`](https://lefttosolve.com/p/opg-forcing-a-k-6-minor) | Forcing a K₆-minor | open | Combinatorics |  |  |
 | 138 | [`opg-fractional-hadwiger`](https://lefttosolve.com/p/opg-fractional-hadwiger) | Fractional Hadwiger | open | Combinatorics |  |  |
@@ -187,7 +187,7 @@ Back to [all programs](../PROGRAMS.md).
 | 165 | [`opg-hoand-reed-conjecture`](https://lefttosolve.com/p/opg-hoand-reed-conjecture) | Hoàng-Reed Conjecture | open | Combinatorics |  |  |
 | 166 | [`opg-inequality-for-square-summable-complex-series`](https://lefttosolve.com/p/opg-inequality-for-square-summable-complex-series) | Inequality for square summable complex series | known | Real Functions |  | yes |
 | 167 | [`opg-infinite-distributivity-of-meet-over-join-for-a-principal-funcoid`](https://lefttosolve.com/p/opg-infinite-distributivity-of-meet-over-join-for-a-principal-funcoid) | Infinite distributivity of meet over join for a principal funcoid | known | General Topology |  | yes |
-| 168 | [`opg-infinite-uniquely-hamiltonian-graphs`](https://lefttosolve.com/p/opg-infinite-uniquely-hamiltonian-graphs) | Infinite uniquely hamiltonian graphs | open | Combinatorics |  |  |
+| 168 | [`opg-infinite-uniquely-hamiltonian-graphs`](https://lefttosolve.com/p/opg-infinite-uniquely-hamiltonian-graphs) | Infinite uniquely hamiltonian graphs | open | Combinatorics |  | yes |
 | 169 | [`opg-intersecting-two-perfect-matchings`](https://lefttosolve.com/p/opg-intersecting-two-perfect-matchings) | The intersection of two perfect matchings | open | Combinatorics |  |  |
 | 170 | [`opg-inverse-of-an-integer-matrix`](https://lefttosolve.com/p/opg-inverse-of-an-integer-matrix) | Inverse of an integer matrix | known | General Algebra |  | yes |
 | 171 | [`opg-is-there-an-algorithm-to-determine-if-a-triangulated-4-manifold-is-combinatorial`](https://lefttosolve.com/p/opg-is-there-an-algorithm-to-determine-if-a-triangulated-4-manifold-is-combinatorial) | Is there an algorithm to determine if a triangulated 4-manifold is combinatorially equivalent to the 4-sphere? | open | General Topology |  |  |
@@ -219,8 +219,8 @@ Back to [all programs](../PROGRAMS.md).
 | 197 | [`opg-monochromatoc-reachability-in-arc-colored-digraphs`](https://lefttosolve.com/p/opg-monochromatoc-reachability-in-arc-colored-digraphs) | Monochromatic reachability in arc-colored digraphs | open | Combinatorics |  |  |
 | 198 | [`opg-monotone-4-term-arithmetic-progressions`](https://lefttosolve.com/p/opg-monotone-4-term-arithmetic-progressions) | Monotone 4-term Arithmetic Progressions | known | Combinatorics |  | yes |
 | 199 | [`opg-mso-alternation-hierarchy-over-pictures`](https://lefttosolve.com/p/opg-mso-alternation-hierarchy-over-pictures) | MSO alternation hierarchy over pictures | open | Logic & Foundations |  |  |
-| 200 | [`opg-multicolour-erdos-hajnal-conjecture`](https://lefttosolve.com/p/opg-multicolour-erdos-hajnal-conjecture) | Multicolour Erdős--Hajnal Conjecture | open | Combinatorics |  |  |
-| 201 | [`opg-nearly-spanning-regular-subgraphs`](https://lefttosolve.com/p/opg-nearly-spanning-regular-subgraphs) | Nearly spanning regular subgraphs | open | Combinatorics |  |  |
+| 200 | [`opg-multicolour-erdos-hajnal-conjecture`](https://lefttosolve.com/p/opg-multicolour-erdos-hajnal-conjecture) | Multicolour Erdős--Hajnal Conjecture | known | Combinatorics |  | yes |
+| 201 | [`opg-nearly-spanning-regular-subgraphs`](https://lefttosolve.com/p/opg-nearly-spanning-regular-subgraphs) | Nearly spanning regular subgraphs | known | Combinatorics |  | yes |
 | 202 | [`opg-negative-association-in-uniform-forests`](https://lefttosolve.com/p/opg-negative-association-in-uniform-forests) | Negative association in uniform forests | open | Combinatorics |  |  |
 | 203 | [`opg-non-edges-vs-feedback-edge-sets-in-digraphs`](https://lefttosolve.com/p/opg-non-edges-vs-feedback-edge-sets-in-digraphs) | Non-edges vs. feedback edge sets in digraphs | open | Combinatorics |  |  |
 | 204 | [`opg-number-of-cliques-in-minor-closed-classes`](https://lefttosolve.com/p/opg-number-of-cliques-in-minor-closed-classes) | Number of Cliques in Minor-Closed Classes | known | Combinatorics |  | yes |
@@ -240,29 +240,29 @@ Back to [all programs](../PROGRAMS.md).
 | 218 | [`opg-partition-of-a-cubic-3-connected-graphs-into-paths-of-length-2`](https://lefttosolve.com/p/opg-partition-of-a-cubic-3-connected-graphs-into-paths-of-length-2) | Partition of a cubic 3-connected graphs into paths of length 2. | open | Combinatorics |  |  |
 | 219 | [`opg-partitioning-edge-connectivity`](https://lefttosolve.com/p/opg-partitioning-edge-connectivity) | Partitioning edge-connectivity | open | Combinatorics |  |  |
 | 220 | [`opg-partitioning-planar-digraphs`](https://lefttosolve.com/p/opg-partitioning-planar-digraphs) | The Two Color Conjecture | open | Combinatorics |  |  |
-| 221 | [`opg-partitioning-the-projective-plane`](https://lefttosolve.com/p/opg-partitioning-the-projective-plane) | Partitioning the Projective Plane | open | Geometry |  |  |
+| 221 | [`opg-partitioning-the-projective-plane`](https://lefttosolve.com/p/opg-partitioning-the-projective-plane) | Partitioning the Projective Plane | known | Geometry |  | yes |
 | 222 | [`opg-partitionning-a-tournament-into-k-strongly-connected-subtournaments`](https://lefttosolve.com/p/opg-partitionning-a-tournament-into-k-strongly-connected-subtournaments) | Partitionning a tournament into k-strongly connected subtournaments. | known | Combinatorics |  | yes |
 | 223 | [`opg-pebbling-a-cartesian-product`](https://lefttosolve.com/p/opg-pebbling-a-cartesian-product) | Pebbling a cartesian product | open | Combinatorics |  |  |
 | 224 | [`opg-pentagon-problem`](https://lefttosolve.com/p/opg-pentagon-problem) | Pentagon problem | open | Combinatorics |  |  |
 | 225 | [`opg-point-sets-with-no-empty-pentagon`](https://lefttosolve.com/p/opg-point-sets-with-no-empty-pentagon) | Point sets with no empty pentagon | known | Geometry |  | yes |
-| 226 | [`opg-ptas-for-feedback-arc-set-in-tournaments`](https://lefttosolve.com/p/opg-ptas-for-feedback-arc-set-in-tournaments) | PTAS for feedback arc set in tournaments | known | Combinatorics |  |  |
+| 226 | [`opg-ptas-for-feedback-arc-set-in-tournaments`](https://lefttosolve.com/p/opg-ptas-for-feedback-arc-set-in-tournaments) | PTAS for feedback arc set in tournaments | known | Combinatorics |  | yes |
 | 227 | [`opg-quartic-rationally-derived-polynomials`](https://lefttosolve.com/p/opg-quartic-rationally-derived-polynomials) | Quartic rationally derived polynomials | open | Number Theory |  |  |
 | 228 | [`opg-rainbow-ap-4-in-an-almost-equinumerous-coloring`](https://lefttosolve.com/p/opg-rainbow-ap-4-in-an-almost-equinumerous-coloring) | Rainbow AP(4) in an almost equinumerous coloring | open | Combinatorics |  |  |
 | 229 | [`opg-ramsey-properties-of-cayley-graphs`](https://lefttosolve.com/p/opg-ramsey-properties-of-cayley-graphs) | Ramsey properties of Cayley graphs | open | Combinatorics |  |  |
 | 230 | [`opg-random-stable-roommates`](https://lefttosolve.com/p/opg-random-stable-roommates) | Random stable roommates | open | Combinatorics |  |  |
 | 231 | [`opg-rank-vs-genus`](https://lefttosolve.com/p/opg-rank-vs-genus) | Rank vs. Genus | known | General Topology |  |  |
 | 232 | [`opg-real-roots-of-the-flow-polynomial`](https://lefttosolve.com/p/opg-real-roots-of-the-flow-polynomial) | Real roots of the flow polynomial | known | Combinatorics |  | yes |
-| 233 | [`opg-realisation-problem-for-the-space-of-knots-in-the-3-sphere`](https://lefttosolve.com/p/opg-realisation-problem-for-the-space-of-knots-in-the-3-sphere) | Realisation problem for the space of knots in the 3-sphere | unformalized | General Topology |  |  |
+| 233 | [`opg-realisation-problem-for-the-space-of-knots-in-the-3-sphere`](https://lefttosolve.com/p/opg-realisation-problem-for-the-space-of-knots-in-the-3-sphere) | Realisation problem for the space of knots in the 3-sphere | open | General Topology |  |  |
 | 234 | [`opg-refuting-random-3sat-instances-on-o-n-clauses-weak-form`](https://lefttosolve.com/p/opg-refuting-random-3sat-instances-on-o-n-clauses-weak-form) | Refuting random 3SAT-instances on O(n) clauses (weak form) | open | Computer Science |  |  |
 | 235 | [`opg-rendezvous-on-a-line`](https://lefttosolve.com/p/opg-rendezvous-on-a-line) | Rendezvous on a line | open | Uncategorised |  |  |
-| 236 | [`opg-roller-coaster-permutations`](https://lefttosolve.com/p/opg-roller-coaster-permutations) | Roller Coaster permutations | open | Combinatorics |  |  |
+| 236 | [`opg-roller-coaster-permutations`](https://lefttosolve.com/p/opg-roller-coaster-permutations) | Roller Coaster permutations | open | Combinatorics |  | yes |
 | 237 | [`opg-rotas-unimodal-conjecture`](https://lefttosolve.com/p/opg-rotas-unimodal-conjecture) | Rota's unimodal conjecture | known | Combinatorics |  | yes |
 | 238 | [`opg-s-s-f-s-f-for-reloids`](https://lefttosolve.com/p/opg-s-s-f-s-f-for-reloids) | S(S(f)) = S(f) for reloids | known | General Topology |  | yes |
 | 239 | [`opg-saturated-k-sperner-systems-of-minimum-size`](https://lefttosolve.com/p/opg-saturated-k-sperner-systems-of-minimum-size) | Saturated k-Sperner Systems of Minimum Size | open | Combinatorics |  |  |
 | 240 | [`opg-saturation-in-the-hypercube`](https://lefttosolve.com/p/opg-saturation-in-the-hypercube) | Saturation in the Hypercube | open | Combinatorics |  |  |
 | 241 | [`opg-seagull-problem`](https://lefttosolve.com/p/opg-seagull-problem) | Seagull problem | open | Combinatorics |  |  |
 | 242 | [`opg-sets-with-distinct-subset-sums`](https://lefttosolve.com/p/opg-sets-with-distinct-subset-sums) | Sets with distinct subset sums | open | Number Theory |  |  |
-| 243 | [`opg-several-ways-to-apply-a-multivalued-multiargument-function-to-a-family-of-filter`](https://lefttosolve.com/p/opg-several-ways-to-apply-a-multivalued-multiargument-function-to-a-family-of-filter) | Several ways to apply a (multivalued) multiargument function to a family of filters | unformalized | General Topology |  |  |
+| 243 | [`opg-several-ways-to-apply-a-multivalued-multiargument-function-to-a-family-of-filter`](https://lefttosolve.com/p/opg-several-ways-to-apply-a-multivalued-multiargument-function-to-a-family-of-filter) | Several ways to apply a (multivalued) multiargument function to a family of filters | open | General Topology |  |  |
 | 244 | [`opg-seymours-r-graph-conjecture`](https://lefttosolve.com/p/opg-seymours-r-graph-conjecture) | Seymour's r-graph conjecture | known | Combinatorics |  |  |
 | 245 | [`opg-seymours-second-neighbourhood-conjecture`](https://lefttosolve.com/p/opg-seymours-second-neighbourhood-conjecture) | Seymour's Second Neighbourhood Conjecture | known | Combinatorics |  | yes |
 | 246 | [`opg-seymours-self-minor-conjecture`](https://lefttosolve.com/p/opg-seymours-self-minor-conjecture) | Seymour's self-minor conjecture | known | Combinatorics |  |  |
@@ -278,7 +278,7 @@ Back to [all programs](../PROGRAMS.md).
 | 256 | [`opg-something-like-picard-for-1-forms`](https://lefttosolve.com/p/opg-something-like-picard-for-1-forms) | Something like Picard for 1-forms | open | Real Functions |  |  |
 | 257 | [`opg-special-primes`](https://lefttosolve.com/p/opg-special-primes) | Special Primes | open | Number Theory |  |  |
 | 258 | [`opg-splitting-a-digraph-with-minimum-outdegree-constraints`](https://lefttosolve.com/p/opg-splitting-a-digraph-with-minimum-outdegree-constraints) | Splitting a digraph with minimum outdegree constraints | open | Combinatorics |  |  |
-| 259 | [`opg-stable-set-meeting-all-longest-directed-paths`](https://lefttosolve.com/p/opg-stable-set-meeting-all-longest-directed-paths) | Stable set meeting all longest directed paths. | open | Combinatorics |  |  |
+| 259 | [`opg-stable-set-meeting-all-longest-directed-paths`](https://lefttosolve.com/p/opg-stable-set-meeting-all-longest-directed-paths) | Stable set meeting all longest directed paths. | known | Combinatorics |  | yes |
 | 260 | [`opg-star-chromatic-index-of-complete-graphs`](https://lefttosolve.com/p/opg-star-chromatic-index-of-complete-graphs) | Star chromatic index of complete graphs | open | Combinatorics |  |  |
 | 261 | [`opg-star-chromatic-index-of-cubic-graphs`](https://lefttosolve.com/p/opg-star-chromatic-index-of-cubic-graphs) | Star chromatic index of cubic graphs | open | Combinatorics |  |  |
 | 262 | [`opg-strange-series`](https://lefttosolve.com/p/opg-strange-series) | The 3n+1 conjecture | open | Number Theory |  |  |
@@ -301,8 +301,8 @@ Back to [all programs](../PROGRAMS.md).
 | 279 | [`opg-the-bermond-thomassen-conjecture`](https://lefttosolve.com/p/opg-the-bermond-thomassen-conjecture) | The Bermond-Thomassen Conjecture | open | Combinatorics |  |  |
 | 280 | [`opg-the-borodin-kostochka-conjecture`](https://lefttosolve.com/p/opg-the-borodin-kostochka-conjecture) | The Borodin-Kostochka Conjecture | open | Combinatorics |  |  |
 | 281 | [`opg-the-circular-embedding-conjecture`](https://lefttosolve.com/p/opg-the-circular-embedding-conjecture) | The circular embedding conjecture | open | Combinatorics |  |  |
-| 282 | [`opg-the-crossing-number-of-the-complete-bipartite-graph`](https://lefttosolve.com/p/opg-the-crossing-number-of-the-complete-bipartite-graph) | The Crossing Number of the Complete Bipartite Graph | open | Combinatorics |  |  |
-| 283 | [`opg-the-crossing-number-of-the-hypercube`](https://lefttosolve.com/p/opg-the-crossing-number-of-the-hypercube) | The Crossing Number of the Hypercube | open | Combinatorics |  |  |
+| 282 | [`opg-the-crossing-number-of-the-complete-bipartite-graph`](https://lefttosolve.com/p/opg-the-crossing-number-of-the-complete-bipartite-graph) | The Crossing Number of the Complete Bipartite Graph | known | Combinatorics |  | yes |
+| 283 | [`opg-the-crossing-number-of-the-hypercube`](https://lefttosolve.com/p/opg-the-crossing-number-of-the-hypercube) | The Crossing Number of the Hypercube | known | Combinatorics |  | yes |
 | 284 | [`opg-the-double-cap-conjecture`](https://lefttosolve.com/p/opg-the-double-cap-conjecture) | The Double Cap Conjecture | known | Combinatorics |  | yes |
 | 285 | [`opg-the-large-sets-conjecture`](https://lefttosolve.com/p/opg-the-large-sets-conjecture) | The large sets conjecture | open | Combinatorics |  |  |
 | 286 | [`opg-the-permanent-conjecture`](https://lefttosolve.com/p/opg-the-permanent-conjecture) | The permanent conjecture | open | Combinatorics |  |  |
@@ -328,7 +328,7 @@ Back to [all programs](../PROGRAMS.md).
 | 306 | [`opg-waring-rank-of-determinant`](https://lefttosolve.com/p/opg-waring-rank-of-determinant) | Waring rank of determinant | open | General Algebra |  |  |
 | 307 | [`opg-weak-pentagon-problem`](https://lefttosolve.com/p/opg-weak-pentagon-problem) | Weak pentagon problem | open | Combinatorics |  |  |
 | 308 | [`opg-weak-saturation-of-the-cube-in-the-clique`](https://lefttosolve.com/p/opg-weak-saturation-of-the-cube-in-the-clique) | Weak saturation of the cube in the clique | open | Combinatorics |  |  |
-| 309 | [`opg-what-are-hyperfuncoids-isomorphic-to`](https://lefttosolve.com/p/opg-what-are-hyperfuncoids-isomorphic-to) | What are hyperfuncoids isomorphic to? | unformalized | General Topology |  |  |
+| 309 | [`opg-what-are-hyperfuncoids-isomorphic-to`](https://lefttosolve.com/p/opg-what-are-hyperfuncoids-isomorphic-to) | What are hyperfuncoids isomorphic to? | open | General Topology |  |  |
 | 310 | [`opg-what-is-the-homotopy-type-of-the-group-of-diffeomorphisms-of-the-4-sphere`](https://lefttosolve.com/p/opg-what-is-the-homotopy-type-of-the-group-of-diffeomorphisms-of-the-4-sphere) | What is the homotopy type of the group of diffeomorphisms of the 4-sphere? | open | General Topology |  |  |
 | 311 | [`opg-what-is-the-largest-graph-of-positive-curvature`](https://lefttosolve.com/p/opg-what-is-the-largest-graph-of-positive-curvature) | What is the largest graph of positive curvature? | known | Combinatorics |  |  |
 | 312 | [`opg-what-is-the-smallest-number-of-disjoint-spanning-trees-made-a-graph-hamiltonian`](https://lefttosolve.com/p/opg-what-is-the-smallest-number-of-disjoint-spanning-trees-made-a-graph-hamiltonian) | What is the smallest number of disjoint spanning trees made a graph Hamiltonian | known | Combinatorics |  | yes |

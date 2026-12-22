@@ -84,7 +84,7 @@
 {"fields": ["Number Theory"], "id": "OeisA167918.conjecture_infinite", "kind": "open", "prize": null, "solved": false, "title": "Smallest index k > n such that (pₖ+pₖ₊₁)/(pₙ+pₙ₊₁) is an integer ≥ 2 — conjecture infinite"}
 {"fields": ["Number Theory"], "id": "OeisA17666.conjecture", "kind": "open", "prize": null, "solved": false, "title": "Denominator of sum of reciprocals of divisors"}
 {"fields": ["Number Theory"], "id": "OeisA179524.conjecture1", "kind": "open", "prize": null, "solved": true, "title": "Central binomial sum a(n) = ∑_(k=0)ⁿ (-4)ᵏ C(n, k)² C(n-k, k)² — conjecture1"}
-{"fields": ["Number Theory"], "id": "OeisA179524.conjecture2", "kind": "open", "prize": null, "solved": false, "title": "Central binomial sum a(n) = ∑_(k=0)ⁿ (-4)ᵏ C(n, k)² C(n-k, k)² — conjecture2"}
+{"fields": ["Number Theory"], "id": "OeisA179524.conjecture2", "kind": "open", "prize": null, "solved": true, "title": "Central binomial sum a(n) = ∑_(k=0)ⁿ (-4)ᵏ C(n, k)² C(n-k, k)² — conjecture2"}
 {"fields": ["Number Theory"], "id": "OeisA179524.conjecture3", "kind": "open", "prize": null, "solved": true, "title": "Central binomial sum a(n) = ∑_(k=0)ⁿ (-4)ᵏ C(n, k)² C(n-k, k)² — conjecture3"}
 {"fields": ["Number Theory"], "id": "OeisA179524.conjecture4", "kind": "open", "prize": null, "solved": true, "title": "Central binomial sum a(n) = ∑_(k=0)ⁿ (-4)ᵏ C(n, k)² C(n-k, k)² — conjecture4"}
 {"fields": ["Number Theory"], "id": "OeisA179524.conjecture5", "kind": "open", "prize": null, "solved": true, "title": "Central binomial sum a(n) = ∑_(k=0)ⁿ (-4)ᵏ C(n, k)² C(n-k, k)² — conjecture5"}

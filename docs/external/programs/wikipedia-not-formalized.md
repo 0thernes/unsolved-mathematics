@@ -3,7 +3,7 @@
 # Wikipedia (not formalized) — Left to Solve program mirror
 
 > [!IMPORTANT]
-> **Third-party data, mirrored daily (all 25 programs / all items).** Counts, kinds and "solved here" flags come from
+> **Third-party data, mirrored daily (all 32 programs / all items).** Counts, kinds and "solved here" flags come from
 > [lefttosolve.com](https://lefttosolve.com/programs) (formal Lean statements from
 > [google-deepmind/formal-conjectures](https://github.com/google-deepmind/formal-conjectures), Apache-2.0; titles from
 > MathOverflow, Math StackExchange, OEIS and Wikipedia remain under their upstream CC BY-SA 4.0 / source licenses and
@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Wikipedia%20%28not%20formalized%29) · Open problems stated in research papers and books.
 
-Targets 60 · open 46 · solved by kind (site claim): `known: 7` · kinds open/known/warmup/unformalized/other = 45/9/0/6/0 · snapshot `ca2073603948ef63` (`2026-12-09T07:47:22Z`).
+Targets 60 · card open 50 · mirrored open 48 · solved by kind (site claim): `known: 8` · kinds open/known/warmup/unformalized/other = 48/10/0/2/0 · snapshot `b22535355a35a5cf` (`2026-12-21T09:27:53Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
 
 Back to [all programs](../PROGRAMS.md).
 
@@ -23,7 +23,7 @@ Back to [all programs](../PROGRAMS.md).
 | 1 | [`wpc-3sum-conjecture`](https://lefttosolve.com/p/wpc-3sum-conjecture) | 3SUM conjecture | open | Computational Complexity |  |  |
 | 2 | [`wpc-barendregt-geuvers-klop`](https://lefttosolve.com/p/wpc-barendregt-geuvers-klop) | Barendregt–Geuvers–Klop conjecture | known | Logic & Foundations |  | yes |
 | 3 | [`wpc-berman-hartmanis-conjecture`](https://lefttosolve.com/p/wpc-berman-hartmanis-conjecture) | Berman–Hartmanis conjecture | open | Computational Complexity |  |  |
-| 4 | [`wpc-bloch-kato-l-values`](https://lefttosolve.com/p/wpc-bloch-kato-l-values) | Bloch–Kato conjecture on special values of L-functions | unformalized | Number Theory |  |  |
+| 4 | [`wpc-bloch-kato-l-values`](https://lefttosolve.com/p/wpc-bloch-kato-l-values) | Bloch–Kato conjecture on special values of L-functions | open | Number Theory |  |  |
 | 5 | [`wpc-crouzeix-conjecture`](https://lefttosolve.com/p/wpc-crouzeix-conjecture) | Crouzeix's conjecture | known | Operator Theory |  | yes |
 | 6 | [`wpc-dixmier-unitarizability`](https://lefttosolve.com/p/wpc-dixmier-unitarizability) | Dixmier's unitarizability problem | known | Operator Theory |  | yes |
 | 7 | [`wpc-dynamic-optimality`](https://lefttosolve.com/p/wpc-dynamic-optimality) | Dynamic optimality conjecture for splay trees | open | Computer Science |  |  |
@@ -48,7 +48,7 @@ Back to [all programs](../PROGRAMS.md).
 | 26 | [`wpc-kalai-3d-conjecture`](https://lefttosolve.com/p/wpc-kalai-3d-conjecture) | Kalai's 3^d conjecture | open | Convex & Discrete Geometry |  |  |
 | 27 | [`wpc-komlos-conjecture`](https://lefttosolve.com/p/wpc-komlos-conjecture) | Komlós conjecture | known | Combinatorics |  | yes |
 | 28 | [`wpc-lang-trotter-conjecture`](https://lefttosolve.com/p/wpc-lang-trotter-conjecture) | Lang–Trotter conjecture (fixed trace) | open | Number Theory |  |  |
-| 29 | [`wpc-langlands-functoriality`](https://lefttosolve.com/p/wpc-langlands-functoriality) | Langlands functoriality conjecture | unformalized | Number Theory |  |  |
+| 29 | [`wpc-langlands-functoriality`](https://lefttosolve.com/p/wpc-langlands-functoriality) | Langlands functoriality conjecture | open | Number Theory |  |  |
 | 30 | [`wpc-list-edge-colouring-conjecture`](https://lefttosolve.com/p/wpc-list-edge-colouring-conjecture) | List edge-colouring conjecture | open | Combinatorics |  |  |
 | 31 | [`wpc-local-langlands`](https://lefttosolve.com/p/wpc-local-langlands) | Local Langlands conjecture for general reductive groups | open | Number Theory |  |  |
 | 32 | [`wpc-local-smoothing-conjecture`](https://lefttosolve.com/p/wpc-local-smoothing-conjecture) | Sogge's local smoothing conjecture | open | Harmonic Analysis |  |  |
@@ -68,15 +68,15 @@ Back to [all programs](../PROGRAMS.md).
 | 46 | [`wpc-restriction-conjecture`](https://lefttosolve.com/p/wpc-restriction-conjecture) | Stein's Fourier restriction conjecture | open | Harmonic Analysis |  |  |
 | 47 | [`wpc-sausage-conjecture`](https://lefttosolve.com/p/wpc-sausage-conjecture) | Fejes Tóth's sausage conjecture | open | Convex & Discrete Geometry |  |  |
 | 48 | [`wpc-schur-number-6`](https://lefttosolve.com/p/wpc-schur-number-6) | The Schur number S(6) | open | Combinatorics |  |  |
-| 49 | [`wpc-separating-words`](https://lefttosolve.com/p/wpc-separating-words) | Separating words problem | open | Computer Science |  |  |
+| 49 | [`wpc-separating-words`](https://lefttosolve.com/p/wpc-separating-words) | Separating words problem | known | Computer Science |  | yes |
 | 50 | [`wpc-sha-finite`](https://lefttosolve.com/p/wpc-sha-finite) | Finiteness of the Tate–Shafarevich group | open | Number Theory |  |  |
 | 51 | [`wpc-smale-6-central-configurations`](https://lefttosolve.com/p/wpc-smale-6-central-configurations) | Smale's 6th problem: finiteness of central configurations | open | Dynamical Systems |  |  |
 | 52 | [`wpc-smale-7-log-energy`](https://lefttosolve.com/p/wpc-smale-7-log-energy) | Smale's 7th problem: well-distributed points on the sphere | open | Approximation |  |  |
 | 53 | [`wpc-strong-cosmic-censorship`](https://lefttosolve.com/p/wpc-strong-cosmic-censorship) | Strong cosmic censorship conjecture (Christodoulou's formulation) | unformalized | Differential Geometry |  |  |
-| 54 | [`wpc-syz-conjecture`](https://lefttosolve.com/p/wpc-syz-conjecture) | Strominger–Yau–Zaslow (SYZ) conjecture | unformalized | Differential Geometry |  |  |
+| 54 | [`wpc-syz-conjecture`](https://lefttosolve.com/p/wpc-syz-conjecture) | Strominger–Yau–Zaslow (SYZ) conjecture | open | Differential Geometry |  |  |
 | 55 | [`wpc-thomas-yau-conjecture`](https://lefttosolve.com/p/wpc-thomas-yau-conjecture) | Thomas–Yau conjecture | unformalized | Differential Geometry |  |  |
 | 56 | [`wpc-vp-vs-vnp`](https://lefttosolve.com/p/wpc-vp-vs-vnp) | VP versus VNP (Valiant's conjecture) | known | Computational Complexity |  |  |
-| 57 | [`wpc-weak-cosmic-censorship`](https://lefttosolve.com/p/wpc-weak-cosmic-censorship) | Weak cosmic censorship conjecture | unformalized | Differential Geometry |  |  |
+| 57 | [`wpc-weak-cosmic-censorship`](https://lefttosolve.com/p/wpc-weak-cosmic-censorship) | Weak cosmic censorship conjecture | open | Differential Geometry |  |  |
 | 58 | [`wpc-x-plus-y-sorting`](https://lefttosolve.com/p/wpc-x-plus-y-sorting) | X + Y sorting | open | Computer Science |  |  |
 | 59 | [`wpc-yang-mills-existence-and-mass-gap`](https://lefttosolve.com/p/wpc-yang-mills-existence-and-mass-gap) | Yang–Mills existence and mass gap | open | Quantum Theory |  |  |
 | 60 | [`wpc-zeta-5-irrational`](https://lefttosolve.com/p/wpc-zeta-5-irrational) | Is ζ(5) irrational? | open | Number Theory |  |  |

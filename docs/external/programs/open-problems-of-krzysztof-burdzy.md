@@ -3,7 +3,7 @@
 # Open problems of Krzysztof Burdzy — Left to Solve program mirror
 
 > [!IMPORTANT]
-> **Third-party data, mirrored daily (all 25 programs / all items).** Counts, kinds and "solved here" flags come from
+> **Third-party data, mirrored daily (all 32 programs / all items).** Counts, kinds and "solved here" flags come from
 > [lefttosolve.com](https://lefttosolve.com/programs) (formal Lean statements from
 > [google-deepmind/formal-conjectures](https://github.com/google-deepmind/formal-conjectures), Apache-2.0; titles from
 > MathOverflow, Math StackExchange, OEIS and Wikipedia remain under their upstream CC BY-SA 4.0 / source licenses and
@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Open%20problems%20of%20Krzysztof%20Burdzy) · Open problems stated in research papers and books.
 
-Targets 11 · open 10 · solved by kind (site claim): `open: 1` · kinds open/known/warmup/unformalized/other = 10/0/0/1/0 · snapshot `ca2073603948ef63` (`2026-12-09T07:47:22Z`).
+Targets 11 · card open 10 · mirrored open 11 · solved by kind (site claim): `open: 1` · kinds open/known/warmup/unformalized/other = 11/0/0/0/0 · snapshot `b22535355a35a5cf` (`2026-12-21T09:27:53Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
 
 Back to [all programs](../PROGRAMS.md).
 
@@ -24,7 +24,7 @@ Back to [all programs](../PROGRAMS.md).
 | 2 | [`burdzy-brownian-trace-inner-points-totally-disconnected`](https://lefttosolve.com/p/burdzy-brownian-trace-inner-points-totally-disconnected) | Is the set of trace points off all complementary boundaries of planar Brownian motion totally disconnected? | open | General Topology, Probability |  |  |
 | 3 | [`burdzy-concatenated-bounded-brownian-pieces`](https://lefttosolve.com/p/burdzy-concatenated-bounded-brownian-pieces) | Do concatenated bounded Brownian pieces form a two-sided Brownian motion? | open | Probability |  |  |
 | 4 | [`burdzy-efficient-coupling-acute-triangles`](https://lefttosolve.com/p/burdzy-efficient-coupling-acute-triangles) | Efficient couplings of reflected Brownian motion in acute triangles | open | PDEs, Probability |  |  |
-| 5 | [`burdzy-exit-directions-sphere-hemisphere`](https://lefttosolve.com/p/burdzy-exit-directions-sphere-hemisphere) | Asymptotic directions of Brownian motion at its exit time: sphere or hemisphere? (d ≥ 3) | unformalized | Potential Theory, Probability |  |  |
+| 5 | [`burdzy-exit-directions-sphere-hemisphere`](https://lefttosolve.com/p/burdzy-exit-directions-sphere-hemisphere) | Asymptotic directions of Brownian motion at its exit time: sphere or hemisphere? (d ≥ 3) | open | Potential Theory, Probability |  |  |
 | 6 | [`burdzy-fleming-viot-lipschitz-nonextinction`](https://lefttosolve.com/p/burdzy-fleming-viot-lipschitz-nonextinction) | Non-extinction of the Brownian Fleming–Viot particle system in every bounded Lipschitz domain | open | Probability |  |  |
 | 7 | [`burdzy-kendall-shy-couplings-rigid`](https://lefttosolve.com/p/burdzy-kendall-shy-couplings-rigid) | Are shy couplings of reflected Brownian motion necessarily rigid? | open | Probability |  |  |
 | 8 | [`burdzy-percolation-dimension-planar-brownian-trace`](https://lefttosolve.com/p/burdzy-percolation-dimension-planar-brownian-trace) | Percolation dimension of the planar Brownian trace | open | Measure & Integration, Probability |  |  |

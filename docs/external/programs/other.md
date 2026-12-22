@@ -3,7 +3,7 @@
 # Other — Left to Solve program mirror
 
 > [!IMPORTANT]
-> **Third-party data, mirrored daily (all 25 programs / all items).** Counts, kinds and "solved here" flags come from
+> **Third-party data, mirrored daily (all 32 programs / all items).** Counts, kinds and "solved here" flags come from
 > [lefttosolve.com](https://lefttosolve.com/programs) (formal Lean statements from
 > [google-deepmind/formal-conjectures](https://github.com/google-deepmind/formal-conjectures), Apache-2.0; titles from
 > MathOverflow, Math StackExchange, OEIS and Wikipedia remain under their upstream CC BY-SA 4.0 / source licenses and
@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Other) · Open problems stated in research papers and books.
 
-Targets 29 · open 13 · solved by kind (site claim): `open: 2, known: 12` · kinds open/known/warmup/unformalized/other = 15/14/0/0/0 · snapshot `ca2073603948ef63` (`2026-12-09T07:47:22Z`).
+Targets 29 · card open 13 · mirrored open 15 · solved by kind (site claim): `open: 2, known: 14` · kinds open/known/warmup/unformalized/other = 15/14/0/0/0 · snapshot `b22535355a35a5cf` (`2026-12-21T09:27:53Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
 
 Back to [all programs](../PROGRAMS.md).
 
@@ -29,9 +29,9 @@ Back to [all programs](../PROGRAMS.md).
 | 7 | [`EquationalTheories_677_255.Finite.Equation677_implies_Equation255`](https://lefttosolve.com/p/EquationalTheories_677_255.Finite.Equation677_implies_Equation255) | Equational Theories, Problem 8.1. | open | General Algebra |  |  |
 | 8 | [`Gerstenhaber.finrank_adjoin_pair_le`](https://lefttosolve.com/p/Gerstenhaber.finrank_adjoin_pair_le) | Gerstenhaber's theorem | known | Associative Rings, Linear Algebra |  | yes |
 | 9 | [`Gerstenhaber.finrank_adjoin_triple_le`](https://lefttosolve.com/p/Gerstenhaber.finrank_adjoin_triple_le) | The Gerstenhaber problem | known | Associative Rings, Linear Algebra |  | yes |
-| 10 | [`HyperbolicGroupsResiduallyFinite.hyperbolic_exists_finiteIndex_ne_top`](https://lefttosolve.com/p/HyperbolicGroupsResiduallyFinite.hyperbolic_exists_finiteIndex_ne_top) | Residual finiteness of hyperbolic groups — hyperbolic exists finiteIndex ne top | known | Group Theory |  |  |
+| 10 | [`HyperbolicGroupsResiduallyFinite.hyperbolic_exists_finiteIndex_ne_top`](https://lefttosolve.com/p/HyperbolicGroupsResiduallyFinite.hyperbolic_exists_finiteIndex_ne_top) | Residual finiteness of hyperbolic groups — hyperbolic exists finiteIndex ne top | known | Group Theory |  | yes |
 | 11 | [`HyperbolicGroupsResiduallyFinite.hyperbolic_residuallyFinite`](https://lefttosolve.com/p/HyperbolicGroupsResiduallyFinite.hyperbolic_residuallyFinite) | Residual finiteness of hyperbolic groups — hyperbolic residuallyFinite | known | Group Theory |  | yes |
-| 12 | [`HyperbolicGroupsResiduallyFinite.hyperbolic_residuallyFinite_iff_exists_finiteIndex_ne_top`](https://lefttosolve.com/p/HyperbolicGroupsResiduallyFinite.hyperbolic_residuallyFinite_iff_exists_finiteIndex_ne_top) | Residual finiteness of hyperbolic groups — hyperbolic residuallyFinite iff exists finiteIndex ne top | known | Group Theory |  |  |
+| 12 | [`HyperbolicGroupsResiduallyFinite.hyperbolic_residuallyFinite_iff_exists_finiteIndex_ne_top`](https://lefttosolve.com/p/HyperbolicGroupsResiduallyFinite.hyperbolic_residuallyFinite_iff_exists_finiteIndex_ne_top) | Residual finiteness of hyperbolic groups — hyperbolic residuallyFinite iff exists finiteIndex ne top | known | Group Theory |  | yes |
 | 13 | [`Rule30.centerColumn_frequency_half`](https://lefttosolve.com/p/Rule30.centerColumn_frequency_half) | Rule 30 Prize, Problem 2 (equal frequency). | open | Computer Science, Dynamical Systems |  |  |
 | 14 | [`Rule30.centerColumn_not_eventually_periodic`](https://lefttosolve.com/p/Rule30.centerColumn_not_eventually_periodic) | Rule 30 Prize, Problem 1 (non-periodicity). | open | Computer Science, Dynamical Systems |  |  |
 | 15 | [`SmarandacheWellinPrime.conjecture`](https://lefttosolve.com/p/SmarandacheWellinPrime.conjecture) | Smarandache–Wellin primes | open | Number Theory |  |  |

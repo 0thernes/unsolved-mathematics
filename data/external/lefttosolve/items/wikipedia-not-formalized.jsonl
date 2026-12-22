@@ -1,7 +1,7 @@
 {"fields": ["Computational Complexity"], "id": "wpc-3sum-conjecture", "kind": "open", "prize": null, "solved": false, "title": "3SUM conjecture"}
 {"fields": ["Logic & Foundations"], "id": "wpc-barendregt-geuvers-klop", "kind": "known", "prize": null, "solved": true, "title": "Barendregt–Geuvers–Klop conjecture"}
 {"fields": ["Computational Complexity"], "id": "wpc-berman-hartmanis-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Berman–Hartmanis conjecture"}
-{"fields": ["Number Theory"], "id": "wpc-bloch-kato-l-values", "kind": "unformalized", "prize": null, "solved": false, "title": "Bloch–Kato conjecture on special values of L-functions"}
+{"fields": ["Number Theory"], "id": "wpc-bloch-kato-l-values", "kind": "open", "prize": null, "solved": false, "title": "Bloch–Kato conjecture on special values of L-functions"}
 {"fields": ["Operator Theory"], "id": "wpc-crouzeix-conjecture", "kind": "known", "prize": null, "solved": true, "title": "Crouzeix's conjecture"}
 {"fields": ["Operator Theory"], "id": "wpc-dixmier-unitarizability", "kind": "known", "prize": null, "solved": true, "title": "Dixmier's unitarizability problem"}
 {"fields": ["Computer Science"], "id": "wpc-dynamic-optimality", "kind": "open", "prize": null, "solved": false, "title": "Dynamic optimality conjecture for splay trees"}
@@ -26,7 +26,7 @@
 {"fields": ["Convex & Discrete Geometry"], "id": "wpc-kalai-3d-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Kalai's 3^d conjecture"}
 {"fields": ["Combinatorics"], "id": "wpc-komlos-conjecture", "kind": "known", "prize": null, "solved": true, "title": "Komlós conjecture"}
 {"fields": ["Number Theory"], "id": "wpc-lang-trotter-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Lang–Trotter conjecture (fixed trace)"}
-{"fields": ["Number Theory"], "id": "wpc-langlands-functoriality", "kind": "unformalized", "prize": null, "solved": false, "title": "Langlands functoriality conjecture"}
+{"fields": ["Number Theory"], "id": "wpc-langlands-functoriality", "kind": "open", "prize": null, "solved": false, "title": "Langlands functoriality conjecture"}
 {"fields": ["Combinatorics"], "id": "wpc-list-edge-colouring-conjecture", "kind": "open", "prize": null, "solved": false, "title": "List edge-colouring conjecture"}
 {"fields": ["Number Theory"], "id": "wpc-local-langlands", "kind": "open", "prize": null, "solved": false, "title": "Local Langlands conjecture for general reductive groups"}
 {"fields": ["Harmonic Analysis"], "id": "wpc-local-smoothing-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Sogge's local smoothing conjecture"}
@@ -46,15 +46,15 @@
 {"fields": ["Harmonic Analysis"], "id": "wpc-restriction-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Stein's Fourier restriction conjecture"}
 {"fields": ["Convex & Discrete Geometry"], "id": "wpc-sausage-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Fejes Tóth's sausage conjecture"}
 {"fields": ["Combinatorics"], "id": "wpc-schur-number-6", "kind": "open", "prize": null, "solved": false, "title": "The Schur number S(6)"}
-{"fields": ["Computer Science"], "id": "wpc-separating-words", "kind": "open", "prize": null, "solved": false, "title": "Separating words problem"}
+{"fields": ["Computer Science"], "id": "wpc-separating-words", "kind": "known", "prize": null, "solved": true, "title": "Separating words problem"}
 {"fields": ["Number Theory"], "id": "wpc-sha-finite", "kind": "open", "prize": null, "solved": false, "title": "Finiteness of the Tate–Shafarevich group"}
 {"fields": ["Dynamical Systems"], "id": "wpc-smale-6-central-configurations", "kind": "open", "prize": null, "solved": false, "title": "Smale's 6th problem: finiteness of central configurations"}
 {"fields": ["Approximation"], "id": "wpc-smale-7-log-energy", "kind": "open", "prize": null, "solved": false, "title": "Smale's 7th problem: well-distributed points on the sphere"}
 {"fields": ["Differential Geometry"], "id": "wpc-strong-cosmic-censorship", "kind": "unformalized", "prize": null, "solved": false, "title": "Strong cosmic censorship conjecture (Christodoulou's formulation)"}
-{"fields": ["Differential Geometry"], "id": "wpc-syz-conjecture", "kind": "unformalized", "prize": null, "solved": false, "title": "Strominger–Yau–Zaslow (SYZ) conjecture"}
+{"fields": ["Differential Geometry"], "id": "wpc-syz-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Strominger–Yau–Zaslow (SYZ) conjecture"}
 {"fields": ["Differential Geometry"], "id": "wpc-thomas-yau-conjecture", "kind": "unformalized", "prize": null, "solved": false, "title": "Thomas–Yau conjecture"}
 {"fields": ["Computational Complexity"], "id": "wpc-vp-vs-vnp", "kind": "known", "prize": null, "solved": false, "title": "VP versus VNP (Valiant's conjecture)"}
-{"fields": ["Differential Geometry"], "id": "wpc-weak-cosmic-censorship", "kind": "unformalized", "prize": null, "solved": false, "title": "Weak cosmic censorship conjecture"}
+{"fields": ["Differential Geometry"], "id": "wpc-weak-cosmic-censorship", "kind": "open", "prize": null, "solved": false, "title": "Weak cosmic censorship conjecture"}
 {"fields": ["Computer Science"], "id": "wpc-x-plus-y-sorting", "kind": "open", "prize": null, "solved": false, "title": "X + Y sorting"}
 {"fields": ["Quantum Theory"], "id": "wpc-yang-mills-existence-and-mass-gap", "kind": "open", "prize": null, "solved": false, "title": "Yang–Mills existence and mass gap"}
 {"fields": ["Number Theory"], "id": "wpc-zeta-5-irrational", "kind": "open", "prize": null, "solved": false, "title": "Is ζ(5) irrational?"}

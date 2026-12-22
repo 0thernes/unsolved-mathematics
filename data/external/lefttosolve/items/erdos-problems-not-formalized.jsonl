@@ -17,7 +17,7 @@
 {"fields": ["Real Functions"], "id": "erdos-1151", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 1151"}
 {"fields": ["Combinatorics"], "id": "erdos-1155", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 1155"}
 {"fields": ["Combinatorics"], "id": "erdos-1156", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 1156"}
-{"fields": ["Combinatorics"], "id": "erdos-1163", "kind": "unformalized", "prize": null, "solved": false, "title": "Erdős Problem 1163"}
+{"fields": ["Combinatorics"], "id": "erdos-1163", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 1163"}
 {"fields": ["Combinatorics"], "id": "erdos-117", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 117"}
 {"fields": ["Combinatorics", "Logic & Foundations"], "id": "erdos-1170", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 1170"}
 {"fields": ["Combinatorics", "Logic & Foundations"], "id": "erdos-1172", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 1172"}
@@ -27,7 +27,7 @@
 {"fields": ["Geometry"], "id": "erdos-1208", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 1208"}
 {"fields": ["Number Theory"], "id": "erdos-1212", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 1212"}
 {"fields": ["Combinatorics", "Logic & Foundations"], "id": "erdos-1218", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 1218"}
-{"fields": ["Number Theory"], "id": "erdos-122", "kind": "unformalized", "prize": null, "solved": false, "title": "Erdős Problem 122"}
+{"fields": ["Number Theory"], "id": "erdos-122", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 122"}
 {"fields": ["Combinatorics", "Logic & Foundations"], "id": "erdos-1220", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 1220"}
 {"fields": ["Combinatorics"], "id": "erdos-129", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 129"}
 {"fields": ["Combinatorics"], "id": "erdos-130", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 130"}
@@ -51,9 +51,8 @@
 {"fields": ["Number Theory"], "id": "erdos-301", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 301"}
 {"fields": ["Number Theory"], "id": "erdos-306", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 306"}
 {"fields": ["Number Theory"], "id": "erdos-327", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 327"}
-{"fields": ["Number Theory"], "id": "erdos-334", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 334"}
 {"fields": ["Combinatorics", "Number Theory"], "id": "erdos-335", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 335"}
-{"fields": ["Number Theory"], "id": "erdos-336", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 336"}
+{"fields": ["Number Theory"], "id": "erdos-336", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 336"}
 {"fields": ["Number Theory"], "id": "erdos-341", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 341"}
 {"fields": ["Number Theory"], "id": "erdos-371", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 371"}
 {"fields": ["Number Theory"], "id": "erdos-374", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 374"}
@@ -61,7 +60,7 @@
 {"fields": ["Number Theory"], "id": "erdos-411", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 411"}
 {"fields": ["Number Theory"], "id": "erdos-415", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 415"}
 {"fields": ["Number Theory"], "id": "erdos-431", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 431"}
-{"fields": ["Number Theory"], "id": "erdos-432", "kind": "unformalized", "prize": null, "solved": false, "title": "Erdős Problem 432"}
+{"fields": ["Number Theory"], "id": "erdos-432", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 432"}
 {"fields": ["Number Theory"], "id": "erdos-451", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 451"}
 {"fields": ["Number Theory"], "id": "erdos-460", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 460"}
 {"fields": ["Number Theory"], "id": "erdos-468", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 468"}
@@ -73,7 +72,7 @@
 {"fields": ["Probability", "Real Functions"], "id": "erdos-524", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 524"}
 {"fields": ["Geometry"], "id": "erdos-528", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 528"}
 {"fields": ["Geometry", "Probability"], "id": "erdos-529", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 529"}
-{"fields": ["Number Theory"], "id": "erdos-530", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 530"}
+{"fields": ["Number Theory"], "id": "erdos-530", "kind": "open", "prize": null, "solved": true, "title": "Erdős Problem 530"}
 {"fields": ["Combinatorics", "Number Theory"], "id": "erdos-531", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 531"}
 {"fields": ["Combinatorics"], "id": "erdos-550", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 550"}
 {"fields": ["Combinatorics"], "id": "erdos-558", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 558"}

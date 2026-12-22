@@ -40,7 +40,7 @@ jobs:
       - name: Offline integrity, shard size (<5 MB A24) & view re-check
         run: |
           python scripts/sync_external_programs.py --check
-          python -c "import pathlib; big=[str(p) for p in pathlib.Path('data/external').rglob('*') if p.is_file() and p.stat().st_size >= 5*1024*1024]; assert not big, big; print('PASS: all data/external files < 5 MB (Build Standard A24)')"
+          python -c "import pathlib; big=[(str(p), p.stat().st_size) for p in pathlib.Path('data/external').rglob('*') if p.is_file() and p.stat().st_size >= 5*1024*1024]; assert not big, big; print('PASS: all data/external files < 5 MB (Build Standard A24)')"
 
       - name: Commit straight to main when data changed
         id: commit
