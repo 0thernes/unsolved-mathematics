@@ -3,7 +3,7 @@
 # Papers — Left to Solve program mirror
 
 > [!IMPORTANT]
-> **Third-party data, mirrored daily (all 32 programs / all items).** Counts, kinds and "solved here" flags come from
+> **Third-party data, mirrored daily (all 33 programs / all items).** Counts, kinds and "solved here" flags come from
 > [lefttosolve.com](https://lefttosolve.com/programs) (formal Lean statements from
 > [google-deepmind/formal-conjectures](https://github.com/google-deepmind/formal-conjectures), Apache-2.0; titles from
 > MathOverflow, Math StackExchange, OEIS and Wikipedia remain under their upstream CC BY-SA 4.0 / source licenses and
@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Papers) · Open problems stated in research papers and books.
 
-Targets 180 · card open 70 · mirrored open 74 · solved by kind (site claim): `open: 3, known: 79, warmup: 5` · kinds open/known/warmup/unformalized/other = 74/101/5/0/0 · snapshot `b22535355a35a5cf` (`2026-12-21T09:27:53Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
+Targets 180 · card open 70 · mirrored open 74 · solved by kind (site claim): `open: 3, known: 82, warmup: 5` · kinds open/known/warmup/unformalized/other = 74/101/5/0/0 · snapshot `3f742de58019402a` (`2026-12-23T07:46:10Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
 
 Back to [all programs](../PROGRAMS.md).
 
@@ -133,9 +133,9 @@ Back to [all programs](../PROGRAMS.md).
 | 111 | [`OneTwoThreeConjecture.one_two_three_conjecture`](https://lefttosolve.com/p/OneTwoThreeConjecture.one_two_three_conjecture) | The 1-2-3 conjecture (Karoński–Łuczak–Thomason 2004), proved by Keusch (2024). | known | Combinatorics |  | yes |
 | 112 | [`PartitionParity.ahlgren.even`](https://lefttosolve.com/p/PartitionParity.ahlgren.even) | Parities of partition numbers — even | known | Number Theory |  | yes |
 | 113 | [`PartitionParity.ahlgren.odd`](https://lefttosolve.com/p/PartitionParity.ahlgren.odd) | Parities of partition numbers — odd | known | Number Theory |  |  |
-| 114 | [`PartitionParity.bellaiche_green_soundararajan.odd`](https://lefttosolve.com/p/PartitionParity.bellaiche_green_soundararajan.odd) | Parities of partition numbers — odd | known | Number Theory |  |  |
+| 114 | [`PartitionParity.bellaiche_green_soundararajan.odd`](https://lefttosolve.com/p/PartitionParity.bellaiche_green_soundararajan.odd) | Parities of partition numbers — odd | known | Number Theory |  | yes |
 | 115 | [`PartitionParity.bellaiche_nicolas.even`](https://lefttosolve.com/p/PartitionParity.bellaiche_nicolas.even) | Parities of partition numbers — even | known | Number Theory |  | yes |
-| 116 | [`PartitionParity.bellaiche_nicolas.even_explicit`](https://lefttosolve.com/p/PartitionParity.bellaiche_nicolas.even_explicit) | Parities of partition numbers — even explicit | known | Number Theory |  |  |
+| 116 | [`PartitionParity.bellaiche_nicolas.even_explicit`](https://lefttosolve.com/p/PartitionParity.bellaiche_nicolas.even_explicit) | Parities of partition numbers — even explicit | known | Number Theory |  | yes |
 | 117 | [`PartitionParity.bellaiche_nicolas.odd_explicit`](https://lefttosolve.com/p/PartitionParity.bellaiche_nicolas.odd_explicit) | Parities of partition numbers — odd explicit | known | Number Theory |  |  |
 | 118 | [`PartitionParity.classNumber_eq_ncard_reducedForms`](https://lefttosolve.com/p/PartitionParity.classNumber_eq_ncard_reducedForms) | Parities of partition numbers — classNumber eq ncard reducedForms | known | Number Theory |  | yes |
 | 119 | [`PartitionParity.kolberg`](https://lefttosolve.com/p/PartitionParity.kolberg) | Parities of partition numbers — kolberg | known | Number Theory |  | yes |
@@ -145,7 +145,7 @@ Back to [all programs](../PROGRAMS.md).
 | 123 | [`PartitionParity.parkin_shanks`](https://lefttosolve.com/p/PartitionParity.parkin_shanks) | Parities of partition numbers — parkin shanks | open | Number Theory |  |  |
 | 124 | [`PartitionParity.subbarao.even`](https://lefttosolve.com/p/PartitionParity.subbarao.even) | Parities of partition numbers — even | known | Number Theory |  | yes |
 | 125 | [`PartitionParity.subbarao.odd`](https://lefttosolve.com/p/PartitionParity.subbarao.odd) | Parities of partition numbers — odd | known | Number Theory |  |  |
-| 126 | [`PartitionParity.zheng.odd`](https://lefttosolve.com/p/PartitionParity.zheng.odd) | Parities of partition numbers — odd | known | Number Theory |  |  |
+| 126 | [`PartitionParity.zheng.odd`](https://lefttosolve.com/p/PartitionParity.zheng.odd) | Parities of partition numbers — odd | known | Number Theory |  | yes |
 | 127 | [`PfisterPythagorasNumber.pfister_problem`](https://lefttosolve.com/p/PfisterPythagorasNumber.pfister_problem) | Pfister's problem | open | Algebraic Geometry, Field Theory, Number Theory |  |  |
 | 128 | [`PfisterPythagorasNumber.pfister_problem.variants.eq_two_pow`](https://lefttosolve.com/p/PfisterPythagorasNumber.pfister_problem.variants.eq_two_pow) | Pfister's problem on the Pythagoras number of ℝ(X₁, …, Xₙ) — eq two pow | open | Algebraic Geometry, Field Theory, Number Theory |  |  |
 | 129 | [`PfisterPythagorasNumber.pfister_problem.variants.lower_bound`](https://lefttosolve.com/p/PfisterPythagorasNumber.pfister_problem.variants.lower_bound) | Pfister's problem on the Pythagoras number of ℝ(X₁, …, Xₙ) — lower bound | known | Algebraic Geometry, Field Theory, Number Theory |  | yes |

@@ -3,7 +3,7 @@
 # OEIS conjectures (not formalized) — Left to Solve program mirror
 
 > [!IMPORTANT]
-> **Third-party data, mirrored daily (all 32 programs / all items).** Counts, kinds and "solved here" flags come from
+> **Third-party data, mirrored daily (all 33 programs / all items).** Counts, kinds and "solved here" flags come from
 > [lefttosolve.com](https://lefttosolve.com/programs) (formal Lean statements from
 > [google-deepmind/formal-conjectures](https://github.com/google-deepmind/formal-conjectures), Apache-2.0; titles from
 > MathOverflow, Math StackExchange, OEIS and Wikipedia remain under their upstream CC BY-SA 4.0 / source licenses and
@@ -14,11 +14,11 @@
 
 [Program page](https://lefttosolve.com/programs/OEIS%20conjectures%20%28not%20formalized%29) · Conjectures stated in the On-Line Encyclopedia of Integer Sequences that are not marked proved or refuted. Often testable by computation first.
 
-Targets 18,445 · card open 6,916 · mirrored open 13,632 · solved by kind (site claim): `open: 3166, known: 4780` · kinds open/known/warmup/unformalized/other = 13632/4799/0/14/0 · snapshot `b22535355a35a5cf` (`2026-12-21T09:27:53Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
+Targets 18,446 · card open 6,889 · mirrored open 13,598 · solved by kind (site claim): `open: 3166, known: 4819` · kinds open/known/warmup/unformalized/other = 13598/4837/0/11/0 · snapshot `3f742de58019402a` (`2026-12-23T07:46:10Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
 
 Back to [all programs](../PROGRAMS.md).
 
-This program contains **18,445** mirrored items stored across **1** JSONL shard(s) under `data/external/lefttosolve/items/` (each strictly < 5 MB). Search all items locally with `python scripts/search_all_problems.py --program "OEIS conjectures (not formalized)" --query "<term>"`.
+This program contains **18,446** mirrored items stored across **1** JSONL shard(s) under `data/external/lefttosolve/items/` (each strictly < 5 MB). Search all items locally with `python scripts/search_all_problems.py --program "OEIS conjectures (not formalized)" --query "<term>"`.
 
 ## JSONL Shards
 
@@ -28,7 +28,7 @@ This program contains **18,445** mirrored items stored across **1** JSONL shard(
 
 | Field | Items |
 |---|---:|
-| Number Theory | 15,581 |
+| Number Theory | 15,582 |
 | Combinatorics | 1,909 |
 | General Algebra | 539 |
 | Geometry | 416 |
@@ -76,14 +76,14 @@ This program contains **18,445** mirrored items stored across **1** JSONL shard(
 | 37 | [`oeis-a000332`](https://lefttosolve.com/p/oeis-a000332) | A000332: Binomial coefficient binomial(n,4) = n(n-1)(n-2)(n-3)/24. | known | Combinatorics |
 | 38 | [`oeis-a000350`](https://lefttosolve.com/p/oeis-a000350) | A000350: Numbers m such that Fibonacci(m) ends with m. | known | Number Theory |
 | 39 | [`oeis-a000364`](https://lefttosolve.com/p/oeis-a000364) | A000364: Euler (or secant or "Zig") numbers: e.g.f. (even powers only) sec(x) = 1/cos(x). | known | Number Theory |
-| 40 | [`oeis-a000382`](https://lefttosolve.com/p/oeis-a000382) | A000382: Restricted permutations. | open | Combinatorics |
-| 41 | [`oeis-a000392`](https://lefttosolve.com/p/oeis-a000392) | A000392: Stirling numbers of second kind S(n,3). | known | Number Theory |
-| 42 | [`oeis-a000425`](https://lefttosolve.com/p/oeis-a000425) | A000425: Coefficients of ménage hit polynomials. | open | General Algebra |
-| 43 | [`oeis-a000436`](https://lefttosolve.com/p/oeis-a000436) | A000436: Generalized Euler numbers c(3,n). | known | Number Theory |
-| 44 | [`oeis-a000464`](https://lefttosolve.com/p/oeis-a000464) | A000464: Expansion of e.g.f. sin(x)/cos(2x). | known | Number Theory |
-| 45 | [`oeis-a000483`](https://lefttosolve.com/p/oeis-a000483) | A000483: Associated Stirling numbers: second-order reciprocal Stirling numbers (Fekete) a(n) = [[n, 3]]. The number of 3-orbit permutations | known | Combinatorics |
-| 46 | [`oeis-a000521`](https://lefttosolve.com/p/oeis-a000521) | A000521: Coefficients of modular function j as power series in q = e^(2 Pi i t). Another name is the elliptic modular invariant J(tau). | open | Number Theory |
-| 47 | [`oeis-a000522`](https://lefttosolve.com/p/oeis-a000522) | A000522: Total number of ordered k-tuples (k=0..n) of distinct elements from an n-element set: a(n) = Sum_(k=0..n) n!/k!. | open | Number Theory |
-| 48 | [`oeis-a000531`](https://lefttosolve.com/p/oeis-a000531) | A000531: Maximum number of (2n + 1)-sided cyclic polygons with specified side lengths. | open | Geometry |
-| 49 | [`oeis-a000579`](https://lefttosolve.com/p/oeis-a000579) | A000579: Figurate numbers or binomial coefficients C(n,6). | known | Combinatorics |
-| 50 | [`oeis-a000629`](https://lefttosolve.com/p/oeis-a000629) | A000629: Number of necklaces of partitions of n+1 labeled beads. | known | Combinatorics |
+| 40 | [`oeis-a000373`](https://lefttosolve.com/p/oeis-a000373) | A000373: Conjectured dimension of a module associated with the free commutative Moufang loop with n generators. | known | Number Theory |
+| 41 | [`oeis-a000382`](https://lefttosolve.com/p/oeis-a000382) | A000382: Restricted permutations. | open | Combinatorics |
+| 42 | [`oeis-a000392`](https://lefttosolve.com/p/oeis-a000392) | A000392: Stirling numbers of second kind S(n,3). | known | Number Theory |
+| 43 | [`oeis-a000425`](https://lefttosolve.com/p/oeis-a000425) | A000425: Coefficients of ménage hit polynomials. | open | General Algebra |
+| 44 | [`oeis-a000436`](https://lefttosolve.com/p/oeis-a000436) | A000436: Generalized Euler numbers c(3,n). | known | Number Theory |
+| 45 | [`oeis-a000464`](https://lefttosolve.com/p/oeis-a000464) | A000464: Expansion of e.g.f. sin(x)/cos(2x). | known | Number Theory |
+| 46 | [`oeis-a000483`](https://lefttosolve.com/p/oeis-a000483) | A000483: Associated Stirling numbers: second-order reciprocal Stirling numbers (Fekete) a(n) = [[n, 3]]. The number of 3-orbit permutations | known | Combinatorics |
+| 47 | [`oeis-a000521`](https://lefttosolve.com/p/oeis-a000521) | A000521: Coefficients of modular function j as power series in q = e^(2 Pi i t). Another name is the elliptic modular invariant J(tau). | open | Number Theory |
+| 48 | [`oeis-a000522`](https://lefttosolve.com/p/oeis-a000522) | A000522: Total number of ordered k-tuples (k=0..n) of distinct elements from an n-element set: a(n) = Sum_(k=0..n) n!/k!. | open | Number Theory |
+| 49 | [`oeis-a000531`](https://lefttosolve.com/p/oeis-a000531) | A000531: Maximum number of (2n + 1)-sided cyclic polygons with specified side lengths. | open | Geometry |
+| 50 | [`oeis-a000579`](https://lefttosolve.com/p/oeis-a000579) | A000579: Figurate numbers or binomial coefficients C(n,6). | known | Combinatorics |

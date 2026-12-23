@@ -299,7 +299,7 @@
 {"fields": ["Complex Analysis"], "id": "Erdos116.erdos_116.variants.polya", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 116 — polya"}
 {"fields": ["Complex Analysis"], "id": "Erdos116.erdos_116.variants.upper", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 116 — upper"}
 {"fields": ["Group Theory"], "id": "Erdos1160.erdos_1160", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 1160"}
-{"fields": ["Group Theory"], "id": "Erdos1160.erdos_1160.variants.sum", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 1160 — sum"}
+{"fields": ["Group Theory"], "id": "Erdos1160.erdos_1160.variants.sum", "kind": "known", "prize": null, "solved": false, "title": "Erdős Problem 1160 — sum"}
 {"fields": ["Combinatorics", "Group Theory"], "id": "Erdos1162.erdos_1162", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 1162"}
 {"fields": ["Combinatorics", "Group Theory"], "id": "Erdos1162.erdos_1162.variants.pyber", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 1162 — pyber"}
 {"fields": ["Combinatorics", "Group Theory"], "id": "Erdos1162.erdos_1162.variants.roney_dougal_tracey", "kind": "known", "prize": null, "solved": false, "title": "Erdős Problem 1162 — roney dougal tracey"}
@@ -1125,7 +1125,7 @@
 {"fields": ["Geometry"], "id": "Erdos507.erdos_507.upper", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 507 — upper"}
 {"fields": ["Geometry"], "id": "Erdos507.erdos_507.variants.lower_erdos", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 507 — lower erdos"}
 {"fields": ["Geometry"], "id": "Erdos507.erdos_507.variants.lower_kps82", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 507 — lower kps82"}
-{"fields": ["Geometry"], "id": "Erdos507.erdos_507.variants.upper_cpz24", "kind": "known", "prize": null, "solved": false, "title": "Erdős Problem 507 — upper cpz24"}
+{"fields": ["Geometry"], "id": "Erdos507.erdos_507.variants.upper_cpz24", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 507 — upper cpz24"}
 {"fields": ["Geometry"], "id": "Erdos507.erdos_507.variants.upper_trivial", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 507 — upper trivial"}
 {"fields": ["Convex & Discrete Geometry"], "id": "Erdos508.HadwigerNelsonAtLeastFive", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 508 — HadwigerNelsonAtLeastFive"}
 {"fields": ["Convex & Discrete Geometry"], "id": "Erdos508.HadwigerNelsonProblem", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 508 — HadwigerNelsonProblem"}
@@ -1331,7 +1331,7 @@
 {"fields": ["Combinatorics"], "id": "Erdos629.erdos_629.variants.radhakrishnan_srinivasan", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 629 — radhakrishnan srinivasan"}
 {"fields": ["Combinatorics", "Geometry"], "id": "Erdos633.IsCuttable.sq", "kind": "warmup", "prize": "$25", "solved": true, "title": "Erdős Problem 633 — sq"}
 {"fields": ["Combinatorics", "Geometry"], "id": "Erdos633.IsSimiliCuttable.of_ne_zero_two_three_five", "kind": "known", "prize": "$25", "solved": true, "title": "Erdős Problem 633 — of ne zero two three five"}
-{"fields": ["Combinatorics", "Geometry"], "id": "Erdos633.erdos_633", "kind": "known", "prize": "$25", "solved": false, "title": "Erdős Problem 633 — erdos 633"}
+{"fields": ["Combinatorics", "Geometry"], "id": "Erdos633.erdos_633", "kind": "known", "prize": "$25", "solved": true, "title": "Erdős Problem 633 — erdos 633"}
 {"fields": ["Combinatorics", "Geometry"], "id": "Erdos633.exists_isSimiliCuttable_iff_ne_zero_two_three_five", "kind": "known", "prize": "$25", "solved": true, "title": "Erdős Problem 633 — exists isSimiliCuttable iff ne zero two three five"}
 {"fields": ["Combinatorics"], "id": "Erdos636.erdos_636.variants.best_possible", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 636 — best possible"}
 {"fields": ["Combinatorics"], "id": "Erdos636.erdos_636.variants.erdos_faudree_sos", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 636 — erdos faudree sos"}

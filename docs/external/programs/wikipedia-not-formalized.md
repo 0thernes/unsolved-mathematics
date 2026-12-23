@@ -3,7 +3,7 @@
 # Wikipedia (not formalized) — Left to Solve program mirror
 
 > [!IMPORTANT]
-> **Third-party data, mirrored daily (all 32 programs / all items).** Counts, kinds and "solved here" flags come from
+> **Third-party data, mirrored daily (all 33 programs / all items).** Counts, kinds and "solved here" flags come from
 > [lefttosolve.com](https://lefttosolve.com/programs) (formal Lean statements from
 > [google-deepmind/formal-conjectures](https://github.com/google-deepmind/formal-conjectures), Apache-2.0; titles from
 > MathOverflow, Math StackExchange, OEIS and Wikipedia remain under their upstream CC BY-SA 4.0 / source licenses and
@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Wikipedia%20%28not%20formalized%29) · Open problems stated in research papers and books.
 
-Targets 60 · card open 50 · mirrored open 48 · solved by kind (site claim): `known: 8` · kinds open/known/warmup/unformalized/other = 48/10/0/2/0 · snapshot `b22535355a35a5cf` (`2026-12-21T09:27:53Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
+Targets 60 · card open 47 · mirrored open 49 · solved by kind (site claim): `known: 8` · kinds open/known/warmup/unformalized/other = 49/10/0/1/0 · snapshot `3f742de58019402a` (`2026-12-23T07:46:10Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
 
 Back to [all programs](../PROGRAMS.md).
 
@@ -72,7 +72,7 @@ Back to [all programs](../PROGRAMS.md).
 | 50 | [`wpc-sha-finite`](https://lefttosolve.com/p/wpc-sha-finite) | Finiteness of the Tate–Shafarevich group | open | Number Theory |  |  |
 | 51 | [`wpc-smale-6-central-configurations`](https://lefttosolve.com/p/wpc-smale-6-central-configurations) | Smale's 6th problem: finiteness of central configurations | open | Dynamical Systems |  |  |
 | 52 | [`wpc-smale-7-log-energy`](https://lefttosolve.com/p/wpc-smale-7-log-energy) | Smale's 7th problem: well-distributed points on the sphere | open | Approximation |  |  |
-| 53 | [`wpc-strong-cosmic-censorship`](https://lefttosolve.com/p/wpc-strong-cosmic-censorship) | Strong cosmic censorship conjecture (Christodoulou's formulation) | unformalized | Differential Geometry |  |  |
+| 53 | [`wpc-strong-cosmic-censorship`](https://lefttosolve.com/p/wpc-strong-cosmic-censorship) | Strong cosmic censorship conjecture (Christodoulou's formulation) | open | Differential Geometry |  |  |
 | 54 | [`wpc-syz-conjecture`](https://lefttosolve.com/p/wpc-syz-conjecture) | Strominger–Yau–Zaslow (SYZ) conjecture | open | Differential Geometry |  |  |
 | 55 | [`wpc-thomas-yau-conjecture`](https://lefttosolve.com/p/wpc-thomas-yau-conjecture) | Thomas–Yau conjecture | unformalized | Differential Geometry |  |  |
 | 56 | [`wpc-vp-vs-vnp`](https://lefttosolve.com/p/wpc-vp-vs-vnp) | VP versus VNP (Valiant's conjecture) | known | Computational Complexity |  |  |

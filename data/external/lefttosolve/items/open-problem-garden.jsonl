@@ -148,7 +148,7 @@
 {"fields": ["Combinatorics"], "id": "opg-goldbergs-conjecture", "kind": "known", "prize": null, "solved": false, "title": "Goldberg's conjecture"}
 {"fields": ["Combinatorics"], "id": "opg-good-edge-labelings", "kind": "known", "prize": null, "solved": true, "title": "Good Edge Labelings"}
 {"fields": ["Combinatorics"], "id": "opg-grahams-conjecture-on-tree-reconstruction", "kind": "open", "prize": null, "solved": false, "title": "Graham's conjecture on tree reconstruction"}
-{"fields": ["General Topology"], "id": "opg-graph-product-of-multifuncoids", "kind": "unformalized", "prize": null, "solved": false, "title": "Graph product of multifuncoids"}
+{"fields": ["General Topology"], "id": "opg-graph-product-of-multifuncoids", "kind": "open", "prize": null, "solved": false, "title": "Graph product of multifuncoids"}
 {"fields": ["Combinatorics"], "id": "opg-graphs-with-a-forbidden-induced-tree-are-chi-bounded", "kind": "open", "prize": null, "solved": false, "title": "Graphs with a forbidden induced tree are chi-bounded"}
 {"fields": ["Group Theory"], "id": "opg-growth-of-finitely-presented-groups", "kind": "open", "prize": null, "solved": false, "title": "Growth of finitely presented groups"}
 {"fields": ["Combinatorics"], "id": "opg-grunbaums-conjecture", "kind": "known", "prize": null, "solved": true, "title": "Grunbaum's Conjecture"}

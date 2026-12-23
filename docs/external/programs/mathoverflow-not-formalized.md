@@ -3,7 +3,7 @@
 # MathOverflow (not formalized) — Left to Solve program mirror
 
 > [!IMPORTANT]
-> **Third-party data, mirrored daily (all 32 programs / all items).** Counts, kinds and "solved here" flags come from
+> **Third-party data, mirrored daily (all 33 programs / all items).** Counts, kinds and "solved here" flags come from
 > [lefttosolve.com](https://lefttosolve.com/programs) (formal Lean statements from
 > [google-deepmind/formal-conjectures](https://github.com/google-deepmind/formal-conjectures), Apache-2.0; titles from
 > MathOverflow, Math StackExchange, OEIS and Wikipedia remain under their upstream CC BY-SA 4.0 / source licenses and
@@ -14,11 +14,11 @@
 
 [Program page](https://lefttosolve.com/programs/MathOverflow%20%28not%20formalized%29) · Open questions asked by research mathematicians on MathOverflow, still without an accepted answer.
 
-Targets 35,760 · card open 14,364 · mirrored open 26,756 · solved by kind (site claim): `open: 391, known: 1671` · kinds open/known/warmup/unformalized/other = 26756/1712/0/7292/0 · snapshot `b22535355a35a5cf` (`2026-12-21T09:27:53Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
+Targets 35,764 · card open 13,241 · mirrored open 27,473 · solved by kind (site claim): `open: 391, known: 1734` · kinds open/known/warmup/unformalized/other = 27473/1778/0/6513/0 · snapshot `3f742de58019402a` (`2026-12-23T07:46:10Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
 
 Back to [all programs](../PROGRAMS.md).
 
-This program contains **35,760** mirrored items stored across **2** JSONL shard(s) under `data/external/lefttosolve/items/` (each strictly < 5 MB). Search all items locally with `python scripts/search_all_problems.py --program "MathOverflow (not formalized)" --query "<term>"`.
+This program contains **35,764** mirrored items stored across **2** JSONL shard(s) under `data/external/lefttosolve/items/` (each strictly < 5 MB). Search all items locally with `python scripts/search_all_problems.py --program "MathOverflow (not formalized)" --query "<term>"`.
 
 ## JSONL Shards
 
@@ -36,11 +36,11 @@ This program contains **35,760** mirrored items stored across **2** JSONL shard(
 | Combinatorics | 3,445 |
 | Operator Theory | 2,908 |
 | Logic & Foundations | 2,767 |
-| Differential Geometry | 2,719 |
+| Differential Geometry | 2,721 |
 | Probability | 2,549 |
-| Harmonic Analysis | 2,437 |
+| Harmonic Analysis | 2,438 |
 | Uncategorised | 2,314 |
-| Group Theory | 1,907 |
+| Group Theory | 1,908 |
 | Convex & Discrete Geometry | 1,617 |
 | Real Functions | 1,392 |
 | Dynamical Systems | 631 |
@@ -92,7 +92,7 @@ This program contains **35,760** mirrored items stored across **2** JSONL shard(
 | 39 | [`mo-100854`](https://lefttosolve.com/p/mo-100854) | Is there a concrete description of relative jet spaces that invokes neither internal Hom nor individual generators? | open | Algebraic Geometry |
 | 40 | [`mo-100857`](https://lefttosolve.com/p/mo-100857) | Is the "Toeplitz algebra" the representation ring of a Hopf algebra related to SU(2)? | open | General Algebra |
 | 41 | [`mo-100869`](https://lefttosolve.com/p/mo-100869) | Existence of the universal family for the Hilbert scheme of plane curves | open | Algebraic Geometry |
-| 42 | [`mo-100874`](https://lefttosolve.com/p/mo-100874) | On π₁ of surface of general type | unformalized | Algebraic Geometry, General Algebra |
+| 42 | [`mo-100874`](https://lefttosolve.com/p/mo-100874) | On π₁ of surface of general type | open | Algebraic Geometry, General Algebra |
 | 43 | [`mo-100876`](https://lefttosolve.com/p/mo-100876) | Proof of the existence of hyperimmune-free degrees | open | Logic & Foundations |
 | 44 | [`mo-100880`](https://lefttosolve.com/p/mo-100880) | Versions of Helly's Theorem for Unbounded Parallelpipeds | open | Algebraic Geometry, Convex & Discrete Geometry |
 | 45 | [`mo-100903`](https://lefttosolve.com/p/mo-100903) | Where does directed random walk hit the boundary of a region? | open | Probability |

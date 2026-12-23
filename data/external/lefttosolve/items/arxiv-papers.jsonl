@@ -25,7 +25,7 @@
 {"fields": ["Combinatorics", "Game Theory & Economics", "Probability"], "id": "Arxiv.1701.08900.second_moment", "kind": "known", "prize": null, "solved": true, "title": "Pittel's second-moment conjecture for nearly balanced markets — second moment"}
 {"fields": ["Combinatorics", "Game Theory & Economics", "Probability"], "id": "Arxiv.1701.08900.second_moment_one_extra_worker", "kind": "open", "prize": null, "solved": true, "title": "Pittel's second-moment conjecture for nearly balanced markets — second moment one extra worker"}
 {"fields": ["Combinatorics"], "id": "Arxiv.2001.02665.kotzig_conjecture_large", "kind": "known", "prize": null, "solved": true, "title": "Ringel's Conjecture and Kotzig's Conjecture for large n — kotzig conjecture large"}
-{"fields": ["Combinatorics"], "id": "Arxiv.2001.02665.ringel_conjecture_large", "kind": "known", "prize": null, "solved": false, "title": "Ringel's Conjecture and Kotzig's Conjecture for large n — ringel conjecture large"}
+{"fields": ["Combinatorics"], "id": "Arxiv.2001.02665.ringel_conjecture_large", "kind": "known", "prize": null, "solved": true, "title": "Ringel's Conjecture and Kotzig's Conjecture for large n — ringel conjecture large"}
 {"fields": ["Combinatorics", "Information & Communication", "Number Theory"], "id": "Arxiv.2104.00502.barker_conjecture", "kind": "known", "prize": null, "solved": true, "title": "Barker sequences"}
 {"fields": ["Combinatorics"], "id": "Arxiv.2107.00295.independentDominationEven", "kind": "known", "prize": null, "solved": true, "title": "Conjecture 1.6 (Even case)."}
 {"fields": ["Combinatorics"], "id": "Arxiv.2107.00295.independentDominationOdd", "kind": "known", "prize": null, "solved": true, "title": "Conjecture 1.6 (Odd case)."}

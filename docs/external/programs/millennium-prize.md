@@ -3,7 +3,7 @@
 # Millennium Prize — Left to Solve program mirror
 
 > [!IMPORTANT]
-> **Third-party data, mirrored daily (all 32 programs / all items).** Counts, kinds and "solved here" flags come from
+> **Third-party data, mirrored daily (all 33 programs / all items).** Counts, kinds and "solved here" flags come from
 > [lefttosolve.com](https://lefttosolve.com/programs) (formal Lean statements from
 > [google-deepmind/formal-conjectures](https://github.com/google-deepmind/formal-conjectures), Apache-2.0; titles from
 > MathOverflow, Math StackExchange, OEIS and Wikipedia remain under their upstream CC BY-SA 4.0 / source licenses and
@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Millennium%20Prize) · The Clay Millennium Prize problems that can be stated in Lean today.
 
-Targets 6 · card open 5 · mirrored open 5 · solved by kind (site claim): `0` · kinds open/known/warmup/unformalized/other = 5/1/0/0/0 · snapshot `b22535355a35a5cf` (`2026-12-21T09:27:53Z`).
+Targets 6 · card open 5 · mirrored open 5 · solved by kind (site claim): `0` · kinds open/known/warmup/unformalized/other = 5/1/0/0/0 · snapshot `3f742de58019402a` (`2026-12-23T07:46:10Z`).
 
 Back to [all programs](../PROGRAMS.md).
 

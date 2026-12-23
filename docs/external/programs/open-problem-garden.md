@@ -3,7 +3,7 @@
 # Open Problem Garden — Left to Solve program mirror
 
 > [!IMPORTANT]
-> **Third-party data, mirrored daily (all 32 programs / all items).** Counts, kinds and "solved here" flags come from
+> **Third-party data, mirrored daily (all 33 programs / all items).** Counts, kinds and "solved here" flags come from
 > [lefttosolve.com](https://lefttosolve.com/programs) (formal Lean statements from
 > [google-deepmind/formal-conjectures](https://github.com/google-deepmind/formal-conjectures), Apache-2.0; titles from
 > MathOverflow, Math StackExchange, OEIS and Wikipedia remain under their upstream CC BY-SA 4.0 / source licenses and
@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Open%20Problem%20Garden) · Problems from the Open Problem Garden wiki (graph theory, combinatorics, number theory…), not yet stated in Lean.
 
-Targets 316 · card open 199 · mirrored open 221 · solved by kind (site claim): `open: 12, known: 84` · kinds open/known/warmup/unformalized/other = 221/94/0/1/0 · snapshot `b22535355a35a5cf` (`2026-12-21T09:27:53Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
+Targets 316 · card open 194 · mirrored open 222 · solved by kind (site claim): `open: 12, known: 84` · kinds open/known/warmup/unformalized/other = 222/94/0/0/0 · snapshot `3f742de58019402a` (`2026-12-23T07:46:10Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
 
 Back to [all programs](../PROGRAMS.md).
 
@@ -170,7 +170,7 @@ Back to [all programs](../PROGRAMS.md).
 | 148 | [`opg-goldbergs-conjecture`](https://lefttosolve.com/p/opg-goldbergs-conjecture) | Goldberg's conjecture | known | Combinatorics |  |  |
 | 149 | [`opg-good-edge-labelings`](https://lefttosolve.com/p/opg-good-edge-labelings) | Good Edge Labelings | known | Combinatorics |  | yes |
 | 150 | [`opg-grahams-conjecture-on-tree-reconstruction`](https://lefttosolve.com/p/opg-grahams-conjecture-on-tree-reconstruction) | Graham's conjecture on tree reconstruction | open | Combinatorics |  |  |
-| 151 | [`opg-graph-product-of-multifuncoids`](https://lefttosolve.com/p/opg-graph-product-of-multifuncoids) | Graph product of multifuncoids | unformalized | General Topology |  |  |
+| 151 | [`opg-graph-product-of-multifuncoids`](https://lefttosolve.com/p/opg-graph-product-of-multifuncoids) | Graph product of multifuncoids | open | General Topology |  |  |
 | 152 | [`opg-graphs-with-a-forbidden-induced-tree-are-chi-bounded`](https://lefttosolve.com/p/opg-graphs-with-a-forbidden-induced-tree-are-chi-bounded) | Graphs with a forbidden induced tree are chi-bounded | open | Combinatorics |  |  |
 | 153 | [`opg-growth-of-finitely-presented-groups`](https://lefttosolve.com/p/opg-growth-of-finitely-presented-groups) | Growth of finitely presented groups | open | Group Theory |  |  |
 | 154 | [`opg-grunbaums-conjecture`](https://lefttosolve.com/p/opg-grunbaums-conjecture) | Grunbaum's Conjecture | known | Combinatorics |  | yes |

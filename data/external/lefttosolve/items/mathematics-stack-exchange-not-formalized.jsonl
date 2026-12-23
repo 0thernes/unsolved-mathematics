@@ -33,7 +33,7 @@
 {"fields": ["Number Theory"], "id": "mse-1464339", "kind": "open", "prize": null, "solved": false, "title": "Up to which value is Rassias' conjecture verified?"}
 {"fields": ["Number Theory"], "id": "mse-1477788", "kind": "open", "prize": null, "solved": false, "title": "Classifying Diophantine Equations"}
 {"fields": ["Number Theory"], "id": "mse-1482881", "kind": "open", "prize": null, "solved": false, "title": "Limit superior, limit inferior and a series involging ∑_(k∤ n)k, where 1≤ k≤ n"}
-{"fields": ["Number Theory"], "id": "mse-1494496", "kind": "unformalized", "prize": null, "solved": false, "title": "Is it possible for extremely ingenious but elementary proofs for famous problems to exist?"}
+{"fields": ["Number Theory"], "id": "mse-1494496", "kind": "open", "prize": null, "solved": false, "title": "Is it possible for extremely ingenious but elementary proofs for famous problems to exist?"}
 {"fields": ["General Algebra"], "id": "mse-1542692", "kind": "open", "prize": null, "solved": false, "title": "Covering unit square"}
 {"fields": ["General Topology"], "id": "mse-1558028", "kind": "open", "prize": null, "solved": false, "title": "Does a group homomorphism up to homotopy induce a map between classifying spaces?"}
 {"fields": ["Number Theory"], "id": "mse-158293", "kind": "open", "prize": null, "solved": false, "title": "Density of odd numbers in a sequence relating base 2 and base 3 expansion"}
@@ -55,7 +55,7 @@
 {"fields": ["Logic & Foundations", "Number Theory"], "id": "mse-1855226", "kind": "open", "prize": null, "solved": false, "title": "Is there a finite list of identites in the language of (ℕ,0,1,+,×,gcd,lcm) that generates all the others?"}
 {"fields": ["Number Theory"], "id": "mse-1861380", "kind": "open", "prize": null, "solved": false, "title": "Does every power of two arise as the difference of two primes?"}
 {"fields": ["Number Theory"], "id": "mse-1870482", "kind": "known", "prize": null, "solved": true, "title": "If |G|=p³q² then Φ(G) is cyclic for primes p≠ q."}
-{"fields": ["General Algebra"], "id": "mse-191023", "kind": "unformalized", "prize": null, "solved": false, "title": "Strict positivity on the diagonal of a particular integral kernel: A question from Simon's Schrödinger Semigroups"}
+{"fields": ["General Algebra"], "id": "mse-191023", "kind": "open", "prize": null, "solved": false, "title": "Strict positivity on the diagonal of a particular integral kernel: A question from Simon's Schrödinger Semigroups"}
 {"fields": ["Real Functions"], "id": "mse-1911440", "kind": "known", "prize": null, "solved": true, "title": "Strong Counterexample to MVT on Q"}
 {"fields": ["Number Theory"], "id": "mse-1940934", "kind": "open", "prize": null, "solved": true, "title": "Sₙ=∑ⁿ_(k=1) (-1)^(Ω(qₖ))·qₖ change sign infinitely many times?"}
 {"fields": ["Real Functions"], "id": "mse-1955917", "kind": "known", "prize": null, "solved": true, "title": "I conjecture 3(a^ab^bc^c)^((1)/(a+b+c))≥ (a^ab^b)^((1)/(a+b))+(b^bc^c)^((1)/(b+c))+(c^ca^a)^((1)/(c+a))"}
@@ -91,7 +91,7 @@
 {"fields": ["Number Theory"], "id": "mse-2279379", "kind": "unformalized", "prize": null, "solved": false, "title": "What is the latest verified research on the 3x+1 Problem?"}
 {"fields": ["Game Theory & Economics"], "id": "mse-2280024", "kind": "open", "prize": null, "solved": false, "title": "Is there a known optimal strategy for Go Fish?"}
 {"fields": ["Logic & Foundations", "Number Theory"], "id": "mse-2285471", "kind": "open", "prize": null, "solved": false, "title": "Does Chaitin's constant have infinitely many prime prefixes?"}
-{"fields": ["Number Theory"], "id": "mse-229733", "kind": "unformalized", "prize": null, "solved": false, "title": "Which side has winning strategy in Go?"}
+{"fields": ["Number Theory"], "id": "mse-229733", "kind": "open", "prize": null, "solved": false, "title": "Which side has winning strategy in Go?"}
 {"fields": ["Algebraic Geometry"], "id": "mse-2302051", "kind": "unformalized", "prize": null, "solved": false, "title": "The Classifying Topos of Local Rings and Algebraic Geometry"}
 {"fields": ["General Algebra"], "id": "mse-2304557", "kind": "open", "prize": null, "solved": false, "title": "A Matrix With Eigenvalues Equal to The Golden Ratio and the Golden Conjugate"}
 {"fields": ["Number Theory"], "id": "mse-2306090", "kind": "open", "prize": null, "solved": true, "title": "A conjectured continued fraction related to a 2F1 hypergeometric function (and a formula for π)"}

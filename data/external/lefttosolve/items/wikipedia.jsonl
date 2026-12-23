@@ -25,7 +25,7 @@
 {"fields": ["Combinatorics"], "id": "AlonSaksSeymourConjecture.alon_saks_seymour_conjecture.variants.graham_pollak", "kind": "known", "prize": null, "solved": true, "title": "The Graham–Pollak theorem (1971)."}
 {"fields": ["Combinatorics"], "id": "AlonSaksSeymourConjecture.alon_saks_seymour_conjecture.variants.huang_sudakov", "kind": "known", "prize": null, "solved": true, "title": "Huang–Sudakov (2012): a polynomial separation."}
 {"fields": ["Combinatorics"], "id": "AlspachConjecture.alspach_conjecture", "kind": "known", "prize": null, "solved": true, "title": "Alspach's conjecture (1981), proved by Bryant, Horsley and Pettersson (2014)."}
-{"fields": ["Combinatorics"], "id": "AlspachConjecture.alspach_conjecture.variants.even", "kind": "known", "prize": null, "solved": false, "title": "The even case (Bryant–Horsley–Pettersson 2014)."}
+{"fields": ["Combinatorics"], "id": "AlspachConjecture.alspach_conjecture.variants.even", "kind": "known", "prize": null, "solved": true, "title": "The even case (Bryant–Horsley–Pettersson 2014)."}
 {"fields": ["Combinatorics"], "id": "AlspachConjecture.alspach_conjecture.variants.long_cycles", "kind": "known", "prize": null, "solved": true, "title": "Alspach's conjecture on cycle decompositions of complete graphs (1981; proved 2014) — long cycles"}
 {"fields": ["Combinatorics"], "id": "AlspachConjecture.alspach_conjecture.variants.oberwolfach", "kind": "open", "prize": null, "solved": false, "title": "The Oberwolfach problem (Ringel 1967)."}
 {"fields": ["Number Theory"], "id": "AmicableNumbers.infinitely_many_amicable", "kind": "open", "prize": null, "solved": false, "title": "Infinitely many amicable numbers conjecture."}
@@ -56,7 +56,7 @@
 {"fields": ["Number Theory"], "id": "BetrothedNumbers.infinitely_many_betrothed", "kind": "open", "prize": null, "solved": false, "title": "Infinitude of betrothed numbers conjecture."}
 {"fields": ["Number Theory"], "id": "BetrothedNumbers.same_parity_betrothed", "kind": "open", "prize": null, "solved": false, "title": "Same parity betrothed numbers conjecture."}
 {"fields": ["General Topology", "Manifolds"], "id": "BingBorsuk.bing_borsuk_conjecture", "kind": "open", "prize": null, "solved": false, "title": "The Bing-Borsuk Conjecture"}
-{"fields": ["Complex Analysis"], "id": "Bloch.blochConstant_exact_value", "kind": "open", "prize": null, "solved": false, "title": "Bloch and Landau constants — blochConstant exact value"}
+{"fields": ["Complex Analysis"], "id": "Bloch.blochConstant_exact_value", "kind": "known", "prize": null, "solved": false, "title": "Bloch and Landau constants — blochConstant exact value"}
 {"fields": ["Complex Analysis"], "id": "Bloch.blochConstant_lower_bound", "kind": "known", "prize": null, "solved": true, "title": "Bloch and Landau constants — blochConstant lower bound"}
 {"fields": ["Complex Analysis"], "id": "Bloch.blochConstant_upper_bound", "kind": "known", "prize": null, "solved": true, "title": "Bloch and Landau constants — blochConstant upper bound"}
 {"fields": ["Complex Analysis"], "id": "Bloch.landauConstant_exact_value", "kind": "open", "prize": null, "solved": false, "title": "Bloch and Landau constants — landauConstant exact value"}
@@ -322,7 +322,7 @@
 {"fields": ["Number Theory"], "id": "LonelyRunnerConjecture.lonely_runner_conjecture.variants.tao_2017", "kind": "known", "prize": null, "solved": true, "title": "Theorem 1.3 (Tao, 2017; arXiv:1701.02048)."}
 {"fields": ["Combinatorics"], "id": "LovaszConjecture.lovasz_conjecture", "kind": "open", "prize": null, "solved": false, "title": "Lovász's conjecture (1970)."}
 {"fields": ["Combinatorics"], "id": "LovaszConjecture.lovasz_conjecture.variants.babai", "kind": "known", "prize": null, "solved": true, "title": "Babai (1979): long cycles in vertex-transitive graphs."}
-{"fields": ["Combinatorics"], "id": "LovaszConjecture.lovasz_conjecture.variants.dense", "kind": "known", "prize": null, "solved": false, "title": "Christofides–Hladký–Máthé (2014): Hamiltonian-path corollary of the dense case."}
+{"fields": ["Combinatorics"], "id": "LovaszConjecture.lovasz_conjecture.variants.dense", "kind": "known", "prize": null, "solved": true, "title": "Christofides–Hladký–Máthé (2014): Hamiltonian-path corollary of the dense case."}
 {"fields": ["Combinatorics"], "id": "LovaszPlummerConjecture.sheehan_conjecture", "kind": "open", "prize": null, "solved": false, "title": "Sheehan's conjecture (1977)."}
 {"fields": ["Combinatorics"], "id": "LovaszPlummerConjecture.sheehan_conjecture.variants.thomassen", "kind": "known", "prize": null, "solved": true, "title": "Thomassen (1998): regular graphs of large degree."}
 {"fields": ["Number Theory"], "id": "LychrelNumbers.isLychrel10_196", "kind": "open", "prize": null, "solved": false, "title": "Lychrel numbers in base 10"}
@@ -545,7 +545,7 @@
 {"fields": ["Combinatorics"], "id": "SumnerUniversalTournamentConjecture.sumner_conjecture.variants.large_n", "kind": "known", "prize": null, "solved": false, "title": "Kühn–Mycroft–Osthus (2011): the conjecture holds for all sufficiently large n."}
 {"fields": ["Combinatorics"], "id": "SumnerUniversalTournamentConjecture.sumner_conjecture.variants.sharp", "kind": "known", "prize": null, "solved": true, "title": "The bound 2n - 2 would be sharp."}
 {"fields": ["Number Theory"], "id": "Superperfect.twoFivePerfect", "kind": "open", "prize": null, "solved": false, "title": "(m,k)-perfect numbers"}
-{"fields": ["Field Theory", "Logic & Foundations", "Number Theory"], "id": "TarskiExponentialFunctionProblem.isDecidable_completeTheory_realExp_of_realSchanuelConjecture", "kind": "known", "prize": null, "solved": false, "title": "Macintyre–Wilkie"}
+{"fields": ["Field Theory", "Logic & Foundations", "Number Theory"], "id": "TarskiExponentialFunctionProblem.isDecidable_completeTheory_realExp_of_realSchanuelConjecture", "kind": "known", "prize": null, "solved": true, "title": "Macintyre–Wilkie"}
 {"fields": ["Field Theory", "Logic & Foundations"], "id": "TarskiExponentialFunctionProblem.isDecidable_completeTheory_real_orderedField", "kind": "known", "prize": null, "solved": true, "title": "Tarski's theorem."}
 {"fields": ["Field Theory", "Logic & Foundations"], "id": "TarskiExponentialFunctionProblem.tarski_exponential_function_problem", "kind": "open", "prize": null, "solved": false, "title": "Tarski's exponential function problem."}
 {"fields": ["Number Theory"], "id": "Taxicab.taxicab_for_5_2_2", "kind": "open", "prize": null, "solved": false, "title": "Taxicab numbers — taxicab for 5 2 2"}
@@ -576,8 +576,8 @@
 {"fields": ["Number Theory", "Special Functions"], "id": "Transcendental.transcendental_eulerMascheroniConstant_or_gompertzConstant", "kind": "known", "prize": null, "solved": true, "title": "Open questions on transcendence of numbers — transcendental eulerMascheroniConstant or gompertzConstant"}
 {"fields": ["Special Functions"], "id": "Transcendental.transcendental_gamma_one_div", "kind": "open", "prize": null, "solved": false, "title": "Open questions on transcendence of numbers — transcendental gamma one div"}
 {"fields": ["Special Functions"], "id": "Transcendental.transcendental_gamma_one_div_four", "kind": "known", "prize": null, "solved": true, "title": "Open questions on transcendence of numbers — transcendental gamma one div four"}
-{"fields": ["Special Functions"], "id": "Transcendental.transcendental_gamma_one_div_six", "kind": "known", "prize": null, "solved": false, "title": "Open questions on transcendence of numbers — transcendental gamma one div six"}
-{"fields": ["Special Functions"], "id": "Transcendental.transcendental_gamma_one_div_three", "kind": "known", "prize": null, "solved": false, "title": "Open questions on transcendence of numbers — transcendental gamma one div three"}
+{"fields": ["Special Functions"], "id": "Transcendental.transcendental_gamma_one_div_six", "kind": "known", "prize": null, "solved": true, "title": "Open questions on transcendence of numbers — transcendental gamma one div six"}
+{"fields": ["Special Functions"], "id": "Transcendental.transcendental_gamma_one_div_three", "kind": "known", "prize": null, "solved": true, "title": "Open questions on transcendence of numbers — transcendental gamma one div three"}
 {"fields": ["Special Functions"], "id": "Transcendental.transcendental_gamma_one_div_two", "kind": "known", "prize": null, "solved": true, "title": "Open questions on transcendence of numbers — transcendental gamma one div two"}
 {"fields": ["Special Functions"], "id": "Transcendental.transcendental_gompertzConstant", "kind": "open", "prize": null, "solved": false, "title": "Open questions on transcendence of numbers — transcendental gompertzConstant"}
 {"fields": ["Combinatorics"], "id": "TuzaConjecture.tuza_conjecture", "kind": "open", "prize": null, "solved": false, "title": "Tuza's conjecture"}

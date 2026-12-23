@@ -3,7 +3,7 @@
 # Erdős Problems — Left to Solve program mirror
 
 > [!IMPORTANT]
-> **Third-party data, mirrored daily (all 32 programs / all items).** Counts, kinds and "solved here" flags come from
+> **Third-party data, mirrored daily (all 33 programs / all items).** Counts, kinds and "solved here" flags come from
 > [lefttosolve.com](https://lefttosolve.com/programs) (formal Lean statements from
 > [google-deepmind/formal-conjectures](https://github.com/google-deepmind/formal-conjectures), Apache-2.0; titles from
 > MathOverflow, Math StackExchange, OEIS and Wikipedia remain under their upstream CC BY-SA 4.0 / source licenses and
@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Erd%C5%91s%20Problems) · Paul Erdős's problems, many with cash prizes, as catalogued on erdosproblems.com by Thomas Bloom.
 
-Targets 2,068 · card open 682 · mirrored open 717 · solved by kind (site claim): `open: 11, known: 1264, warmup: 14` · kinds open/known/warmup/unformalized/other = 717/1337/14/0/0 · snapshot `b22535355a35a5cf` (`2026-12-21T09:27:53Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
+Targets 2,068 · card open 670 · mirrored open 716 · solved by kind (site claim): `open: 11, known: 1266, warmup: 14` · kinds open/known/warmup/unformalized/other = 716/1338/14/0/0 · snapshot `3f742de58019402a` (`2026-12-23T07:46:10Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
 
 Back to [all programs](../PROGRAMS.md).
 
@@ -321,7 +321,7 @@ Back to [all programs](../PROGRAMS.md).
 | 299 | [`Erdos116.erdos_116.variants.polya`](https://lefttosolve.com/p/Erdos116.erdos_116.variants.polya) | Erdős Problem 116 — polya | known | Complex Analysis |  | yes |
 | 300 | [`Erdos116.erdos_116.variants.upper`](https://lefttosolve.com/p/Erdos116.erdos_116.variants.upper) | Erdős Problem 116 — upper | known | Complex Analysis |  | yes |
 | 301 | [`Erdos1160.erdos_1160`](https://lefttosolve.com/p/Erdos1160.erdos_1160) | Erdős Problem 1160 | open | Group Theory |  |  |
-| 302 | [`Erdos1160.erdos_1160.variants.sum`](https://lefttosolve.com/p/Erdos1160.erdos_1160.variants.sum) | Erdős Problem 1160 — sum | open | Group Theory |  |  |
+| 302 | [`Erdos1160.erdos_1160.variants.sum`](https://lefttosolve.com/p/Erdos1160.erdos_1160.variants.sum) | Erdős Problem 1160 — sum | known | Group Theory |  |  |
 | 303 | [`Erdos1162.erdos_1162`](https://lefttosolve.com/p/Erdos1162.erdos_1162) | Erdős Problem 1162 | open | Combinatorics, Group Theory |  |  |
 | 304 | [`Erdos1162.erdos_1162.variants.pyber`](https://lefttosolve.com/p/Erdos1162.erdos_1162.variants.pyber) | Erdős Problem 1162 — pyber | known | Combinatorics, Group Theory |  | yes |
 | 305 | [`Erdos1162.erdos_1162.variants.roney_dougal_tracey`](https://lefttosolve.com/p/Erdos1162.erdos_1162.variants.roney_dougal_tracey) | Erdős Problem 1162 — roney dougal tracey | known | Combinatorics, Group Theory |  |  |
@@ -1147,7 +1147,7 @@ Back to [all programs](../PROGRAMS.md).
 | 1125 | [`Erdos507.erdos_507.upper`](https://lefttosolve.com/p/Erdos507.erdos_507.upper) | Erdős Problem 507 — upper | open | Geometry |  |  |
 | 1126 | [`Erdos507.erdos_507.variants.lower_erdos`](https://lefttosolve.com/p/Erdos507.erdos_507.variants.lower_erdos) | Erdős Problem 507 — lower erdos | known | Geometry |  | yes |
 | 1127 | [`Erdos507.erdos_507.variants.lower_kps82`](https://lefttosolve.com/p/Erdos507.erdos_507.variants.lower_kps82) | Erdős Problem 507 — lower kps82 | known | Geometry |  | yes |
-| 1128 | [`Erdos507.erdos_507.variants.upper_cpz24`](https://lefttosolve.com/p/Erdos507.erdos_507.variants.upper_cpz24) | Erdős Problem 507 — upper cpz24 | known | Geometry |  |  |
+| 1128 | [`Erdos507.erdos_507.variants.upper_cpz24`](https://lefttosolve.com/p/Erdos507.erdos_507.variants.upper_cpz24) | Erdős Problem 507 — upper cpz24 | known | Geometry |  | yes |
 | 1129 | [`Erdos507.erdos_507.variants.upper_trivial`](https://lefttosolve.com/p/Erdos507.erdos_507.variants.upper_trivial) | Erdős Problem 507 — upper trivial | known | Geometry |  | yes |
 | 1130 | [`Erdos508.HadwigerNelsonAtLeastFive`](https://lefttosolve.com/p/Erdos508.HadwigerNelsonAtLeastFive) | Erdős Problem 508 — HadwigerNelsonAtLeastFive | known | Convex & Discrete Geometry |  | yes |
 | 1131 | [`Erdos508.HadwigerNelsonProblem`](https://lefttosolve.com/p/Erdos508.HadwigerNelsonProblem) | Erdős Problem 508 — HadwigerNelsonProblem | open | Convex & Discrete Geometry |  |  |
@@ -1353,7 +1353,7 @@ Back to [all programs](../PROGRAMS.md).
 | 1331 | [`Erdos629.erdos_629.variants.radhakrishnan_srinivasan`](https://lefttosolve.com/p/Erdos629.erdos_629.variants.radhakrishnan_srinivasan) | Erdős Problem 629 — radhakrishnan srinivasan | known | Combinatorics |  | yes |
 | 1332 | [`Erdos633.IsCuttable.sq`](https://lefttosolve.com/p/Erdos633.IsCuttable.sq) | Erdős Problem 633 — sq | warmup | Combinatorics, Geometry | $25 | yes |
 | 1333 | [`Erdos633.IsSimiliCuttable.of_ne_zero_two_three_five`](https://lefttosolve.com/p/Erdos633.IsSimiliCuttable.of_ne_zero_two_three_five) | Erdős Problem 633 — of ne zero two three five | known | Combinatorics, Geometry | $25 | yes |
-| 1334 | [`Erdos633.erdos_633`](https://lefttosolve.com/p/Erdos633.erdos_633) | Erdős Problem 633 — erdos 633 | known | Combinatorics, Geometry | $25 |  |
+| 1334 | [`Erdos633.erdos_633`](https://lefttosolve.com/p/Erdos633.erdos_633) | Erdős Problem 633 — erdos 633 | known | Combinatorics, Geometry | $25 | yes |
 | 1335 | [`Erdos633.exists_isSimiliCuttable_iff_ne_zero_two_three_five`](https://lefttosolve.com/p/Erdos633.exists_isSimiliCuttable_iff_ne_zero_two_three_five) | Erdős Problem 633 — exists isSimiliCuttable iff ne zero two three five | known | Combinatorics, Geometry | $25 | yes |
 | 1336 | [`Erdos636.erdos_636.variants.best_possible`](https://lefttosolve.com/p/Erdos636.erdos_636.variants.best_possible) | Erdős Problem 636 — best possible | known | Combinatorics |  | yes |
 | 1337 | [`Erdos636.erdos_636.variants.erdos_faudree_sos`](https://lefttosolve.com/p/Erdos636.erdos_636.variants.erdos_faudree_sos) | Erdős Problem 636 — erdos faudree sos | known | Combinatorics |  | yes |

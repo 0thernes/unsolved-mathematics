@@ -3,7 +3,7 @@
 # Mathematics Stack Exchange (not formalized) — Left to Solve program mirror
 
 > [!IMPORTANT]
-> **Third-party data, mirrored daily (all 32 programs / all items).** Counts, kinds and "solved here" flags come from
+> **Third-party data, mirrored daily (all 33 programs / all items).** Counts, kinds and "solved here" flags come from
 > [lefttosolve.com](https://lefttosolve.com/programs) (formal Lean statements from
 > [google-deepmind/formal-conjectures](https://github.com/google-deepmind/formal-conjectures), Apache-2.0; titles from
 > MathOverflow, Math StackExchange, OEIS and Wikipedia remain under their upstream CC BY-SA 4.0 / source licenses and
@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Mathematics%20Stack%20Exchange%20%28not%20formalized%29) · Open questions from Mathematics Stack Exchange, still without an accepted answer.
 
-Targets 394 · card open 241 · mirrored open 276 · solved by kind (site claim): `open: 21, known: 82` · kinds open/known/warmup/unformalized/other = 276/89/0/29/0 · snapshot `b22535355a35a5cf` (`2026-12-21T09:27:53Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
+Targets 394 · card open 240 · mirrored open 279 · solved by kind (site claim): `open: 21, known: 82` · kinds open/known/warmup/unformalized/other = 279/89/0/26/0 · snapshot `3f742de58019402a` (`2026-12-23T07:46:10Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
 
 Back to [all programs](../PROGRAMS.md).
 
@@ -55,7 +55,7 @@ Back to [all programs](../PROGRAMS.md).
 | 33 | [`mse-1464339`](https://lefttosolve.com/p/mse-1464339) | Up to which value is Rassias' conjecture verified? | open | Number Theory |  |  |
 | 34 | [`mse-1477788`](https://lefttosolve.com/p/mse-1477788) | Classifying Diophantine Equations | open | Number Theory |  |  |
 | 35 | [`mse-1482881`](https://lefttosolve.com/p/mse-1482881) | Limit superior, limit inferior and a series involging ∑_(k∤ n)k, where 1≤ k≤ n | open | Number Theory |  |  |
-| 36 | [`mse-1494496`](https://lefttosolve.com/p/mse-1494496) | Is it possible for extremely ingenious but elementary proofs for famous problems to exist? | unformalized | Number Theory |  |  |
+| 36 | [`mse-1494496`](https://lefttosolve.com/p/mse-1494496) | Is it possible for extremely ingenious but elementary proofs for famous problems to exist? | open | Number Theory |  |  |
 | 37 | [`mse-1542692`](https://lefttosolve.com/p/mse-1542692) | Covering unit square | open | General Algebra |  |  |
 | 38 | [`mse-1558028`](https://lefttosolve.com/p/mse-1558028) | Does a group homomorphism up to homotopy induce a map between classifying spaces? | open | General Topology |  |  |
 | 39 | [`mse-158293`](https://lefttosolve.com/p/mse-158293) | Density of odd numbers in a sequence relating base 2 and base 3 expansion | open | Number Theory |  |  |
@@ -77,7 +77,7 @@ Back to [all programs](../PROGRAMS.md).
 | 55 | [`mse-1855226`](https://lefttosolve.com/p/mse-1855226) | Is there a finite list of identites in the language of (ℕ,0,1,+,×,gcd,lcm) that generates all the others? | open | Logic & Foundations, Number Theory |  |  |
 | 56 | [`mse-1861380`](https://lefttosolve.com/p/mse-1861380) | Does every power of two arise as the difference of two primes? | open | Number Theory |  |  |
 | 57 | [`mse-1870482`](https://lefttosolve.com/p/mse-1870482) | If \|G\|=p³q² then Φ(G) is cyclic for primes p≠ q. | known | Number Theory |  | yes |
-| 58 | [`mse-191023`](https://lefttosolve.com/p/mse-191023) | Strict positivity on the diagonal of a particular integral kernel: A question from Simon's Schrödinger Semigroups | unformalized | General Algebra |  |  |
+| 58 | [`mse-191023`](https://lefttosolve.com/p/mse-191023) | Strict positivity on the diagonal of a particular integral kernel: A question from Simon's Schrödinger Semigroups | open | General Algebra |  |  |
 | 59 | [`mse-1911440`](https://lefttosolve.com/p/mse-1911440) | Strong Counterexample to MVT on Q | known | Real Functions |  | yes |
 | 60 | [`mse-1940934`](https://lefttosolve.com/p/mse-1940934) | Sₙ=∑ⁿ_(k=1) (-1)^(Ω(qₖ))·qₖ change sign infinitely many times? | open | Number Theory |  | yes |
 | 61 | [`mse-1955917`](https://lefttosolve.com/p/mse-1955917) | I conjecture 3(a^ab^bc^c)^((1)/(a+b+c))≥ (a^ab^b)^((1)/(a+b))+(b^bc^c)^((1)/(b+c))+(c^ca^a)^((1)/(c+a)) | known | Real Functions |  | yes |
@@ -113,7 +113,7 @@ Back to [all programs](../PROGRAMS.md).
 | 91 | [`mse-2279379`](https://lefttosolve.com/p/mse-2279379) | What is the latest verified research on the 3x+1 Problem? | unformalized | Number Theory |  |  |
 | 92 | [`mse-2280024`](https://lefttosolve.com/p/mse-2280024) | Is there a known optimal strategy for Go Fish? | open | Game Theory & Economics |  |  |
 | 93 | [`mse-2285471`](https://lefttosolve.com/p/mse-2285471) | Does Chaitin's constant have infinitely many prime prefixes? | open | Logic & Foundations, Number Theory |  |  |
-| 94 | [`mse-229733`](https://lefttosolve.com/p/mse-229733) | Which side has winning strategy in Go? | unformalized | Number Theory |  |  |
+| 94 | [`mse-229733`](https://lefttosolve.com/p/mse-229733) | Which side has winning strategy in Go? | open | Number Theory |  |  |
 | 95 | [`mse-2302051`](https://lefttosolve.com/p/mse-2302051) | The Classifying Topos of Local Rings and Algebraic Geometry | unformalized | Algebraic Geometry |  |  |
 | 96 | [`mse-2304557`](https://lefttosolve.com/p/mse-2304557) | A Matrix With Eigenvalues Equal to The Golden Ratio and the Golden Conjugate | open | General Algebra |  |  |
 | 97 | [`mse-2306090`](https://lefttosolve.com/p/mse-2306090) | A conjectured continued fraction related to a 2F1 hypergeometric function (and a formula for π) | open | Number Theory |  | yes |

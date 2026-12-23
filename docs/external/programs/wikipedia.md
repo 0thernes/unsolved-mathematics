@@ -3,7 +3,7 @@
 # Wikipedia — Left to Solve program mirror
 
 > [!IMPORTANT]
-> **Third-party data, mirrored daily (all 32 programs / all items).** Counts, kinds and "solved here" flags come from
+> **Third-party data, mirrored daily (all 33 programs / all items).** Counts, kinds and "solved here" flags come from
 > [lefttosolve.com](https://lefttosolve.com/programs) (formal Lean statements from
 > [google-deepmind/formal-conjectures](https://github.com/google-deepmind/formal-conjectures), Apache-2.0; titles from
 > MathOverflow, Math StackExchange, OEIS and Wikipedia remain under their upstream CC BY-SA 4.0 / source licenses and
@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Wikipedia) · Problems from Wikipedia's list of unsolved problems in mathematics.
 
-Targets 614 · card open 314 · mirrored open 318 · solved by kind (site claim): `open: 2, known: 236, warmup: 5` · kinds open/known/warmup/unformalized/other = 318/291/5/0/0 · snapshot `b22535355a35a5cf` (`2026-12-21T09:27:53Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
+Targets 614 · card open 312 · mirrored open 317 · solved by kind (site claim): `open: 2, known: 241, warmup: 5` · kinds open/known/warmup/unformalized/other = 317/292/5/0/0 · snapshot `3f742de58019402a` (`2026-12-23T07:46:10Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
 
 Back to [all programs](../PROGRAMS.md).
 
@@ -47,7 +47,7 @@ Back to [all programs](../PROGRAMS.md).
 | 25 | [`AlonSaksSeymourConjecture.alon_saks_seymour_conjecture.variants.graham_pollak`](https://lefttosolve.com/p/AlonSaksSeymourConjecture.alon_saks_seymour_conjecture.variants.graham_pollak) | The Graham–Pollak theorem (1971). | known | Combinatorics |  | yes |
 | 26 | [`AlonSaksSeymourConjecture.alon_saks_seymour_conjecture.variants.huang_sudakov`](https://lefttosolve.com/p/AlonSaksSeymourConjecture.alon_saks_seymour_conjecture.variants.huang_sudakov) | Huang–Sudakov (2012): a polynomial separation. | known | Combinatorics |  | yes |
 | 27 | [`AlspachConjecture.alspach_conjecture`](https://lefttosolve.com/p/AlspachConjecture.alspach_conjecture) | Alspach's conjecture (1981), proved by Bryant, Horsley and Pettersson (2014). | known | Combinatorics |  | yes |
-| 28 | [`AlspachConjecture.alspach_conjecture.variants.even`](https://lefttosolve.com/p/AlspachConjecture.alspach_conjecture.variants.even) | The even case (Bryant–Horsley–Pettersson 2014). | known | Combinatorics |  |  |
+| 28 | [`AlspachConjecture.alspach_conjecture.variants.even`](https://lefttosolve.com/p/AlspachConjecture.alspach_conjecture.variants.even) | The even case (Bryant–Horsley–Pettersson 2014). | known | Combinatorics |  | yes |
 | 29 | [`AlspachConjecture.alspach_conjecture.variants.long_cycles`](https://lefttosolve.com/p/AlspachConjecture.alspach_conjecture.variants.long_cycles) | Alspach's conjecture on cycle decompositions of complete graphs (1981; proved 2014) — long cycles | known | Combinatorics |  | yes |
 | 30 | [`AlspachConjecture.alspach_conjecture.variants.oberwolfach`](https://lefttosolve.com/p/AlspachConjecture.alspach_conjecture.variants.oberwolfach) | The Oberwolfach problem (Ringel 1967). | open | Combinatorics |  |  |
 | 31 | [`AmicableNumbers.infinitely_many_amicable`](https://lefttosolve.com/p/AmicableNumbers.infinitely_many_amicable) | Infinitely many amicable numbers conjecture. | open | Number Theory |  |  |
@@ -78,7 +78,7 @@ Back to [all programs](../PROGRAMS.md).
 | 56 | [`BetrothedNumbers.infinitely_many_betrothed`](https://lefttosolve.com/p/BetrothedNumbers.infinitely_many_betrothed) | Infinitude of betrothed numbers conjecture. | open | Number Theory |  |  |
 | 57 | [`BetrothedNumbers.same_parity_betrothed`](https://lefttosolve.com/p/BetrothedNumbers.same_parity_betrothed) | Same parity betrothed numbers conjecture. | open | Number Theory |  |  |
 | 58 | [`BingBorsuk.bing_borsuk_conjecture`](https://lefttosolve.com/p/BingBorsuk.bing_borsuk_conjecture) | The Bing-Borsuk Conjecture | open | General Topology, Manifolds |  |  |
-| 59 | [`Bloch.blochConstant_exact_value`](https://lefttosolve.com/p/Bloch.blochConstant_exact_value) | Bloch and Landau constants — blochConstant exact value | open | Complex Analysis |  |  |
+| 59 | [`Bloch.blochConstant_exact_value`](https://lefttosolve.com/p/Bloch.blochConstant_exact_value) | Bloch and Landau constants — blochConstant exact value | known | Complex Analysis |  |  |
 | 60 | [`Bloch.blochConstant_lower_bound`](https://lefttosolve.com/p/Bloch.blochConstant_lower_bound) | Bloch and Landau constants — blochConstant lower bound | known | Complex Analysis |  | yes |
 | 61 | [`Bloch.blochConstant_upper_bound`](https://lefttosolve.com/p/Bloch.blochConstant_upper_bound) | Bloch and Landau constants — blochConstant upper bound | known | Complex Analysis |  | yes |
 | 62 | [`Bloch.landauConstant_exact_value`](https://lefttosolve.com/p/Bloch.landauConstant_exact_value) | Bloch and Landau constants — landauConstant exact value | open | Complex Analysis |  |  |
@@ -344,7 +344,7 @@ Back to [all programs](../PROGRAMS.md).
 | 322 | [`LonelyRunnerConjecture.lonely_runner_conjecture.variants.tao_2017`](https://lefttosolve.com/p/LonelyRunnerConjecture.lonely_runner_conjecture.variants.tao_2017) | Theorem 1.3 (Tao, 2017; arXiv:1701.02048). | known | Number Theory |  | yes |
 | 323 | [`LovaszConjecture.lovasz_conjecture`](https://lefttosolve.com/p/LovaszConjecture.lovasz_conjecture) | Lovász's conjecture (1970). | open | Combinatorics |  |  |
 | 324 | [`LovaszConjecture.lovasz_conjecture.variants.babai`](https://lefttosolve.com/p/LovaszConjecture.lovasz_conjecture.variants.babai) | Babai (1979): long cycles in vertex-transitive graphs. | known | Combinatorics |  | yes |
-| 325 | [`LovaszConjecture.lovasz_conjecture.variants.dense`](https://lefttosolve.com/p/LovaszConjecture.lovasz_conjecture.variants.dense) | Christofides–Hladký–Máthé (2014): Hamiltonian-path corollary of the dense case. | known | Combinatorics |  |  |
+| 325 | [`LovaszConjecture.lovasz_conjecture.variants.dense`](https://lefttosolve.com/p/LovaszConjecture.lovasz_conjecture.variants.dense) | Christofides–Hladký–Máthé (2014): Hamiltonian-path corollary of the dense case. | known | Combinatorics |  | yes |
 | 326 | [`LovaszPlummerConjecture.sheehan_conjecture`](https://lefttosolve.com/p/LovaszPlummerConjecture.sheehan_conjecture) | Sheehan's conjecture (1977). | open | Combinatorics |  |  |
 | 327 | [`LovaszPlummerConjecture.sheehan_conjecture.variants.thomassen`](https://lefttosolve.com/p/LovaszPlummerConjecture.sheehan_conjecture.variants.thomassen) | Thomassen (1998): regular graphs of large degree. | known | Combinatorics |  | yes |
 | 328 | [`LychrelNumbers.isLychrel10_196`](https://lefttosolve.com/p/LychrelNumbers.isLychrel10_196) | Lychrel numbers in base 10 | open | Number Theory |  |  |
@@ -567,7 +567,7 @@ Back to [all programs](../PROGRAMS.md).
 | 545 | [`SumnerUniversalTournamentConjecture.sumner_conjecture.variants.large_n`](https://lefttosolve.com/p/SumnerUniversalTournamentConjecture.sumner_conjecture.variants.large_n) | Kühn–Mycroft–Osthus (2011): the conjecture holds for all sufficiently large n. | known | Combinatorics |  |  |
 | 546 | [`SumnerUniversalTournamentConjecture.sumner_conjecture.variants.sharp`](https://lefttosolve.com/p/SumnerUniversalTournamentConjecture.sumner_conjecture.variants.sharp) | The bound 2n - 2 would be sharp. | known | Combinatorics |  | yes |
 | 547 | [`Superperfect.twoFivePerfect`](https://lefttosolve.com/p/Superperfect.twoFivePerfect) | (m,k)-perfect numbers | open | Number Theory |  |  |
-| 548 | [`TarskiExponentialFunctionProblem.isDecidable_completeTheory_realExp_of_realSchanuelConjecture`](https://lefttosolve.com/p/TarskiExponentialFunctionProblem.isDecidable_completeTheory_realExp_of_realSchanuelConjecture) | Macintyre–Wilkie | known | Field Theory, Logic & Foundations, Number Theory |  |  |
+| 548 | [`TarskiExponentialFunctionProblem.isDecidable_completeTheory_realExp_of_realSchanuelConjecture`](https://lefttosolve.com/p/TarskiExponentialFunctionProblem.isDecidable_completeTheory_realExp_of_realSchanuelConjecture) | Macintyre–Wilkie | known | Field Theory, Logic & Foundations, Number Theory |  | yes |
 | 549 | [`TarskiExponentialFunctionProblem.isDecidable_completeTheory_real_orderedField`](https://lefttosolve.com/p/TarskiExponentialFunctionProblem.isDecidable_completeTheory_real_orderedField) | Tarski's theorem. | known | Field Theory, Logic & Foundations |  | yes |
 | 550 | [`TarskiExponentialFunctionProblem.tarski_exponential_function_problem`](https://lefttosolve.com/p/TarskiExponentialFunctionProblem.tarski_exponential_function_problem) | Tarski's exponential function problem. | open | Field Theory, Logic & Foundations |  |  |
 | 551 | [`Taxicab.taxicab_for_5_2_2`](https://lefttosolve.com/p/Taxicab.taxicab_for_5_2_2) | Taxicab numbers — taxicab for 5 2 2 | open | Number Theory |  |  |
@@ -598,8 +598,8 @@ Back to [all programs](../PROGRAMS.md).
 | 576 | [`Transcendental.transcendental_eulerMascheroniConstant_or_gompertzConstant`](https://lefttosolve.com/p/Transcendental.transcendental_eulerMascheroniConstant_or_gompertzConstant) | Open questions on transcendence of numbers — transcendental eulerMascheroniConstant or gompertzConstant | known | Number Theory, Special Functions |  | yes |
 | 577 | [`Transcendental.transcendental_gamma_one_div`](https://lefttosolve.com/p/Transcendental.transcendental_gamma_one_div) | Open questions on transcendence of numbers — transcendental gamma one div | open | Special Functions |  |  |
 | 578 | [`Transcendental.transcendental_gamma_one_div_four`](https://lefttosolve.com/p/Transcendental.transcendental_gamma_one_div_four) | Open questions on transcendence of numbers — transcendental gamma one div four | known | Special Functions |  | yes |
-| 579 | [`Transcendental.transcendental_gamma_one_div_six`](https://lefttosolve.com/p/Transcendental.transcendental_gamma_one_div_six) | Open questions on transcendence of numbers — transcendental gamma one div six | known | Special Functions |  |  |
-| 580 | [`Transcendental.transcendental_gamma_one_div_three`](https://lefttosolve.com/p/Transcendental.transcendental_gamma_one_div_three) | Open questions on transcendence of numbers — transcendental gamma one div three | known | Special Functions |  |  |
+| 579 | [`Transcendental.transcendental_gamma_one_div_six`](https://lefttosolve.com/p/Transcendental.transcendental_gamma_one_div_six) | Open questions on transcendence of numbers — transcendental gamma one div six | known | Special Functions |  | yes |
+| 580 | [`Transcendental.transcendental_gamma_one_div_three`](https://lefttosolve.com/p/Transcendental.transcendental_gamma_one_div_three) | Open questions on transcendence of numbers — transcendental gamma one div three | known | Special Functions |  | yes |
 | 581 | [`Transcendental.transcendental_gamma_one_div_two`](https://lefttosolve.com/p/Transcendental.transcendental_gamma_one_div_two) | Open questions on transcendence of numbers — transcendental gamma one div two | known | Special Functions |  | yes |
 | 582 | [`Transcendental.transcendental_gompertzConstant`](https://lefttosolve.com/p/Transcendental.transcendental_gompertzConstant) | Open questions on transcendence of numbers — transcendental gompertzConstant | open | Special Functions |  |  |
 | 583 | [`TuzaConjecture.tuza_conjecture`](https://lefttosolve.com/p/TuzaConjecture.tuza_conjecture) | Tuza's conjecture | open | Combinatorics |  |  |

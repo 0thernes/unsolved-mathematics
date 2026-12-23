@@ -20,7 +20,7 @@
 {"fields": ["Combinatorics"], "id": "erdos-1163", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 1163"}
 {"fields": ["Combinatorics"], "id": "erdos-117", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 117"}
 {"fields": ["Combinatorics", "Logic & Foundations"], "id": "erdos-1170", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 1170"}
-{"fields": ["Combinatorics", "Logic & Foundations"], "id": "erdos-1172", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 1172"}
+{"fields": ["Combinatorics", "Logic & Foundations"], "id": "erdos-1172", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 1172"}
 {"fields": ["Number Theory"], "id": "erdos-1181", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 1181"}
 {"fields": ["Number Theory"], "id": "erdos-1188", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 1188"}
 {"fields": ["Number Theory"], "id": "erdos-1200", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 1200"}

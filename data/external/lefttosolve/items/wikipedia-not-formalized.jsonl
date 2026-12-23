@@ -50,7 +50,7 @@
 {"fields": ["Number Theory"], "id": "wpc-sha-finite", "kind": "open", "prize": null, "solved": false, "title": "Finiteness of the Tate–Shafarevich group"}
 {"fields": ["Dynamical Systems"], "id": "wpc-smale-6-central-configurations", "kind": "open", "prize": null, "solved": false, "title": "Smale's 6th problem: finiteness of central configurations"}
 {"fields": ["Approximation"], "id": "wpc-smale-7-log-energy", "kind": "open", "prize": null, "solved": false, "title": "Smale's 7th problem: well-distributed points on the sphere"}
-{"fields": ["Differential Geometry"], "id": "wpc-strong-cosmic-censorship", "kind": "unformalized", "prize": null, "solved": false, "title": "Strong cosmic censorship conjecture (Christodoulou's formulation)"}
+{"fields": ["Differential Geometry"], "id": "wpc-strong-cosmic-censorship", "kind": "open", "prize": null, "solved": false, "title": "Strong cosmic censorship conjecture (Christodoulou's formulation)"}
 {"fields": ["Differential Geometry"], "id": "wpc-syz-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Strominger–Yau–Zaslow (SYZ) conjecture"}
 {"fields": ["Differential Geometry"], "id": "wpc-thomas-yau-conjecture", "kind": "unformalized", "prize": null, "solved": false, "title": "Thomas–Yau conjecture"}
 {"fields": ["Computational Complexity"], "id": "wpc-vp-vs-vnp", "kind": "known", "prize": null, "solved": false, "title": "VP versus VNP (Valiant's conjecture)"}

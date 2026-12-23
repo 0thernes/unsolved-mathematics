@@ -111,9 +111,9 @@
 {"fields": ["Combinatorics"], "id": "OneTwoThreeConjecture.one_two_three_conjecture", "kind": "known", "prize": null, "solved": true, "title": "The 1-2-3 conjecture (Karoński–Łuczak–Thomason 2004), proved by Keusch (2024)."}
 {"fields": ["Number Theory"], "id": "PartitionParity.ahlgren.even", "kind": "known", "prize": null, "solved": true, "title": "Parities of partition numbers — even"}
 {"fields": ["Number Theory"], "id": "PartitionParity.ahlgren.odd", "kind": "known", "prize": null, "solved": false, "title": "Parities of partition numbers — odd"}
-{"fields": ["Number Theory"], "id": "PartitionParity.bellaiche_green_soundararajan.odd", "kind": "known", "prize": null, "solved": false, "title": "Parities of partition numbers — odd"}
+{"fields": ["Number Theory"], "id": "PartitionParity.bellaiche_green_soundararajan.odd", "kind": "known", "prize": null, "solved": true, "title": "Parities of partition numbers — odd"}
 {"fields": ["Number Theory"], "id": "PartitionParity.bellaiche_nicolas.even", "kind": "known", "prize": null, "solved": true, "title": "Parities of partition numbers — even"}
-{"fields": ["Number Theory"], "id": "PartitionParity.bellaiche_nicolas.even_explicit", "kind": "known", "prize": null, "solved": false, "title": "Parities of partition numbers — even explicit"}
+{"fields": ["Number Theory"], "id": "PartitionParity.bellaiche_nicolas.even_explicit", "kind": "known", "prize": null, "solved": true, "title": "Parities of partition numbers — even explicit"}
 {"fields": ["Number Theory"], "id": "PartitionParity.bellaiche_nicolas.odd_explicit", "kind": "known", "prize": null, "solved": false, "title": "Parities of partition numbers — odd explicit"}
 {"fields": ["Number Theory"], "id": "PartitionParity.classNumber_eq_ncard_reducedForms", "kind": "known", "prize": null, "solved": true, "title": "Parities of partition numbers — classNumber eq ncard reducedForms"}
 {"fields": ["Number Theory"], "id": "PartitionParity.kolberg", "kind": "known", "prize": null, "solved": true, "title": "Parities of partition numbers — kolberg"}
@@ -123,7 +123,7 @@
 {"fields": ["Number Theory"], "id": "PartitionParity.parkin_shanks", "kind": "open", "prize": null, "solved": false, "title": "Parities of partition numbers — parkin shanks"}
 {"fields": ["Number Theory"], "id": "PartitionParity.subbarao.even", "kind": "known", "prize": null, "solved": true, "title": "Parities of partition numbers — even"}
 {"fields": ["Number Theory"], "id": "PartitionParity.subbarao.odd", "kind": "known", "prize": null, "solved": false, "title": "Parities of partition numbers — odd"}
-{"fields": ["Number Theory"], "id": "PartitionParity.zheng.odd", "kind": "known", "prize": null, "solved": false, "title": "Parities of partition numbers — odd"}
+{"fields": ["Number Theory"], "id": "PartitionParity.zheng.odd", "kind": "known", "prize": null, "solved": true, "title": "Parities of partition numbers — odd"}
 {"fields": ["Algebraic Geometry", "Field Theory", "Number Theory"], "id": "PfisterPythagorasNumber.pfister_problem", "kind": "open", "prize": null, "solved": false, "title": "Pfister's problem"}
 {"fields": ["Algebraic Geometry", "Field Theory", "Number Theory"], "id": "PfisterPythagorasNumber.pfister_problem.variants.eq_two_pow", "kind": "open", "prize": null, "solved": false, "title": "Pfister's problem on the Pythagoras number of ℝ(X₁, …, Xₙ) — eq two pow"}
 {"fields": ["Algebraic Geometry", "Field Theory", "Number Theory"], "id": "PfisterPythagorasNumber.pfister_problem.variants.lower_bound", "kind": "known", "prize": null, "solved": true, "title": "Pfister's problem on the Pythagoras number of ℝ(X₁, …, Xₙ) — lower bound"}
