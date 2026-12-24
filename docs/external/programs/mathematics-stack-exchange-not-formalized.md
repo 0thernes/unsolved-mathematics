@@ -3,7 +3,7 @@
 # Mathematics Stack Exchange (not formalized) — Left to Solve program mirror
 
 > [!IMPORTANT]
-> **Third-party data, mirrored daily (all 33 programs / all items).** Counts, kinds and "solved here" flags come from
+> **Third-party data, mirrored daily (all 35 programs / all items).** Counts, kinds and "solved here" flags come from
 > [lefttosolve.com](https://lefttosolve.com/programs) (formal Lean statements from
 > [google-deepmind/formal-conjectures](https://github.com/google-deepmind/formal-conjectures), Apache-2.0; titles from
 > MathOverflow, Math StackExchange, OEIS and Wikipedia remain under their upstream CC BY-SA 4.0 / source licenses and
@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Mathematics%20Stack%20Exchange%20%28not%20formalized%29) · Open questions from Mathematics Stack Exchange, still without an accepted answer.
 
-Targets 394 · card open 240 · mirrored open 279 · solved by kind (site claim): `open: 21, known: 82` · kinds open/known/warmup/unformalized/other = 279/89/0/26/0 · snapshot `3f742de58019402a` (`2026-12-23T07:46:10Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
+Targets 394 · card open 235 · mirrored open 279 · solved by kind (site claim): `open: 21, known: 84` · kinds open/known/warmup/unformalized/other = 279/91/0/24/0 · snapshot `0df2e30cf1dff8e5` (`2026-12-24T07:43:48Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
 
 Back to [all programs](../PROGRAMS.md).
 
@@ -71,7 +71,7 @@ Back to [all programs](../PROGRAMS.md).
 | 49 | [`mse-1795112`](https://lefttosolve.com/p/mse-1795112) | Would an integral defined using partitions of an interval into infinitely many intervals make sense? | open | Measure & Integration, Real Functions |  |  |
 | 50 | [`mse-1803721`](https://lefttosolve.com/p/mse-1803721) | A very difficult Diophantine problem n² \| 3ⁿ+2ⁿ+1 | open | Number Theory |  |  |
 | 51 | [`mse-1804411`](https://lefttosolve.com/p/mse-1804411) | Conjecture about Rabin-Miller pseudo prime test | known | Number Theory |  | yes |
-| 52 | [`mse-1817572`](https://lefttosolve.com/p/mse-1817572) | Classification of irreducible (g,K)-modules for other g than sl2 | unformalized | Group Theory, Harmonic Analysis |  |  |
+| 52 | [`mse-1817572`](https://lefttosolve.com/p/mse-1817572) | Classification of irreducible (g,K)-modules for other g than sl2 | open | Group Theory, Harmonic Analysis |  |  |
 | 53 | [`mse-1838931`](https://lefttosolve.com/p/mse-1838931) | Conjecture about primes and the factorial: for all primes p>5, must there exist a prime q<p such that q≡ m!pmod p for some 2<m<p? | open | Number Theory |  |  |
 | 54 | [`mse-1854187`](https://lefttosolve.com/p/mse-1854187) | For any x∈ ℕ does there exist m∈ ℕ such that 2x+1+2m, 2x+1+4m are both prime? | open | Number Theory |  |  |
 | 55 | [`mse-1855226`](https://lefttosolve.com/p/mse-1855226) | Is there a finite list of identites in the language of (ℕ,0,1,+,×,gcd,lcm) that generates all the others? | open | Logic & Foundations, Number Theory |  |  |
@@ -239,7 +239,7 @@ Back to [all programs](../PROGRAMS.md).
 | 217 | [`mse-3767162`](https://lefttosolve.com/p/mse-3767162) | Is it an open problem? (Sums of squares) | known | Number Theory |  | yes |
 | 218 | [`mse-3775949`](https://lefttosolve.com/p/mse-3775949) | What are the currently conjectures around symmetric group? | unformalized | General Algebra |  |  |
 | 219 | [`mse-3779447`](https://lefttosolve.com/p/mse-3779447) | Does the equation σ(σ(x²))=2xσ(x) have any odd solutions? | open | Number Theory |  |  |
-| 220 | [`mse-380216`](https://lefttosolve.com/p/mse-380216) | The classifying space of a gauge group | unformalized | General Topology, Group Theory |  |  |
+| 220 | [`mse-380216`](https://lefttosolve.com/p/mse-380216) | The classifying space of a gauge group | open | General Topology, Group Theory |  |  |
 | 221 | [`mse-380643`](https://lefttosolve.com/p/mse-380643) | Is "P vs NP" problem solved? | open | Number Theory |  |  |
 | 222 | [`mse-3821760`](https://lefttosolve.com/p/mse-3821760) | A Fundamental Theorem of Algebra type Result | known | Number Theory |  | yes |
 | 223 | [`mse-3834247`](https://lefttosolve.com/p/mse-3834247) | A Question Regarding Euler's Phi Function and Composite N | known | Number Theory |  | yes |
@@ -386,7 +386,7 @@ Back to [all programs](../PROGRAMS.md).
 | 364 | [`mse-5154430`](https://lefttosolve.com/p/mse-5154430) | Are there any known counterexamples or heuristics for a prime in (n², n² + ⌊(n+1)/2⌋] for n ≠ 5? | open | Number Theory |  |  |
 | 365 | [`mse-537719`](https://lefttosolve.com/p/mse-537719) | A characterization of Henselian rings | open | Algebraic Geometry, Commutative Algebra |  | yes |
 | 366 | [`mse-548549`](https://lefttosolve.com/p/mse-548549) | When is a number like "ddd...ddd"+1 (where d is a digit) a perfect square or a prime? | open | Number Theory |  |  |
-| 367 | [`mse-550021`](https://lefttosolve.com/p/mse-550021) | Characterization of Convex Polygons | open | Geometry |  |  |
+| 367 | [`mse-550021`](https://lefttosolve.com/p/mse-550021) | Characterization of Convex Polygons | known | Geometry |  | yes |
 | 368 | [`mse-604121`](https://lefttosolve.com/p/mse-604121) | qsin q is small | open | Number Theory |  |  |
 | 369 | [`mse-608898`](https://lefttosolve.com/p/mse-608898) | A light beam enters a closed room. What is the maximal number of reflections? | open | Number Theory |  |  |
 | 370 | [`mse-622434`](https://lefttosolve.com/p/mse-622434) | Perfect cuboid cube | known | Number Theory |  | yes |
@@ -406,7 +406,7 @@ Back to [all programs](../PROGRAMS.md).
 | 384 | [`mse-872918`](https://lefttosolve.com/p/mse-872918) | Mathematical conjectures believed to be false | open | Number Theory |  |  |
 | 385 | [`mse-882559`](https://lefttosolve.com/p/mse-882559) | On the indivisibility of odd perfect numbers by small numbers | open | Number Theory |  |  |
 | 386 | [`mse-886041`](https://lefttosolve.com/p/mse-886041) | Conjecture---Identity for Sieve of Eratosthenes collisions. | open | Number Theory |  | yes |
-| 387 | [`mse-8921`](https://lefttosolve.com/p/mse-8921) | A conjecture of parallelogram inside convex and central symmetric curve | open | Number Theory |  |  |
+| 387 | [`mse-8921`](https://lefttosolve.com/p/mse-8921) | A conjecture of parallelogram inside convex and central symmetric curve | known | Number Theory |  | yes |
 | 388 | [`mse-89895`](https://lefttosolve.com/p/mse-89895) | Panel structure on epi F | open | Number Theory |  |  |
 | 389 | [`mse-903936`](https://lefttosolve.com/p/mse-903936) | Problem solving: project crashing time | open | Number Theory |  |  |
 | 390 | [`mse-922134`](https://lefttosolve.com/p/mse-922134) | Is it true that γ_(⌊logΓ(x)⌋)∼ 2π x? | open | Number Theory, Special Functions |  |  |

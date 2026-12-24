@@ -365,7 +365,7 @@
 {"fields": ["Number Theory"], "id": "OeisA280831.conjecture", "kind": "open", "prize": null, "solved": false, "title": "Zhi-Wei Sun's 1680-Conjecture (A280831)"}
 {"fields": ["Number Theory"], "id": "OeisA280864.conjecture", "kind": "open", "prize": null, "solved": false, "title": "The cup-of-coffee sequence"}
 {"fields": ["Number Theory"], "id": "OeisA281976.conjecture", "kind": "open", "prize": null, "solved": false, "title": "Zhi-Wei Sun's Conjecture (A281976)"}
-{"fields": ["Number Theory"], "id": "OeisA287616.conjecture", "kind": "known", "prize": null, "solved": false, "title": "Zhi-Wei Sun's Conjecture (A287616)"}
+{"fields": ["Number Theory"], "id": "OeisA287616.conjecture", "kind": "known", "prize": null, "solved": true, "title": "Zhi-Wei Sun's Conjecture (A287616)"}
 {"fields": ["Number Theory"], "id": "OeisA303656.conjecture", "kind": "open", "prize": null, "solved": false, "title": "Zhi-Wei Sun's Conjecture (A303656)"}
 {"fields": ["Number Theory"], "id": "OeisA308734.conjecture", "kind": "open", "prize": null, "solved": false, "title": "Zhi-Wei Sun's Four-Square Conjecture (A308734)"}
 {"fields": ["Number Theory"], "id": "OeisA331631.conjecture", "kind": "known", "prize": null, "solved": true, "title": "Tripling until the seed's digits reappear"}

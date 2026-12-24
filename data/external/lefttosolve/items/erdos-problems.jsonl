@@ -10,7 +10,7 @@
 {"fields": ["Number Theory"], "id": "Erdos1000.erdos_1000.variants.liminf_eq_zero", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 1000 — liminf eq zero"}
 {"fields": ["Number Theory"], "id": "Erdos1000.erdos_1000.variants.limsup_eq_one", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 1000 — limsup eq one"}
 {"fields": ["Number Theory"], "id": "Erdos1000.erdos_1000.variants.not_tendsto_zero", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 1000 — not tendsto zero"}
-{"fields": ["Number Theory"], "id": "Erdos1002.erdos_1002", "kind": "known", "prize": null, "solved": false, "title": "Erdős Problem 1002"}
+{"fields": ["Number Theory"], "id": "Erdos1002.erdos_1002", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 1002"}
 {"fields": ["Number Theory"], "id": "Erdos1002.erdos_1002.variants.kesten", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 1002 — kesten"}
 {"fields": ["Number Theory"], "id": "Erdos1003.erdos_1003", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 1003"}
 {"fields": ["Number Theory"], "id": "Erdos1003.erdos_1003.variants.Icc", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 1003 — Icc"}
@@ -541,7 +541,7 @@
 {"fields": ["Combinatorics", "Geometry"], "id": "Erdos189.erdos_189.variants.square", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 189 — square"}
 {"fields": ["Combinatorics"], "id": "Erdos19.erdos_19", "kind": "open", "prize": "$500", "solved": false, "title": "Erdős Problem 19"}
 {"fields": ["Combinatorics"], "id": "Erdos19.erdos_19.variants.kahn", "kind": "known", "prize": "$500", "solved": true, "title": "Erdős Problem 19 — kahn"}
-{"fields": ["Combinatorics"], "id": "Erdos19.erdos_19.variants.large_n", "kind": "known", "prize": "$500", "solved": false, "title": "Erdős Problem 19 — large n"}
+{"fields": ["Combinatorics"], "id": "Erdos19.erdos_19.variants.large_n", "kind": "known", "prize": "$500", "solved": true, "title": "Erdős Problem 19 — large n"}
 {"fields": ["Combinatorics"], "id": "Erdos19.erdos_19.variants.lt_ten", "kind": "known", "prize": "$500", "solved": true, "title": "Erdős Problem 19 — lt ten"}
 {"fields": ["Combinatorics"], "id": "Erdos191.erdos_191.variants.conlon_fox_sudakov", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 191 — conlon fox sudakov"}
 {"fields": ["Combinatorics"], "id": "Erdos191.erdos_191.variants.rodl_upper", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 191 — rodl upper"}
@@ -573,8 +573,8 @@
 {"fields": ["Combinatorics", "Geometry"], "id": "Erdos210.erdos_210.parts.ii", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 210 — ii"}
 {"fields": ["Combinatorics", "Geometry"], "id": "Erdos210.erdos_210.variants.csima_sawyer", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 210 — csima sawyer"}
 {"fields": ["Combinatorics", "Geometry"], "id": "Erdos210.erdos_210.variants.even_upper_bound", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 210 — even upper bound"}
-{"fields": ["Combinatorics", "Geometry"], "id": "Erdos210.erdos_210.variants.green_tao", "kind": "known", "prize": null, "solved": false, "title": "Erdős Problem 210 — green tao"}
-{"fields": ["Combinatorics", "Geometry"], "id": "Erdos210.erdos_210.variants.green_tao_odd", "kind": "known", "prize": null, "solved": false, "title": "Erdős Problem 210 — green tao odd"}
+{"fields": ["Combinatorics", "Geometry"], "id": "Erdos210.erdos_210.variants.green_tao", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 210 — green tao"}
+{"fields": ["Combinatorics", "Geometry"], "id": "Erdos210.erdos_210.variants.green_tao_odd", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 210 — green tao odd"}
 {"fields": ["Combinatorics", "Geometry"], "id": "Erdos210.erdos_210.variants.seven", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 210 — seven"}
 {"fields": ["Combinatorics", "Convex & Discrete Geometry"], "id": "Erdos211.erdos_211.variants.one_sixth", "kind": "open", "prize": "$100", "solved": true, "title": "Erdős Problem 211 — one sixth"}
 {"fields": ["Combinatorics", "Convex & Discrete Geometry"], "id": "Erdos211.erdos_211.variants.sharpness", "kind": "known", "prize": "$100", "solved": true, "title": "Erdős Problem 211 — sharpness"}
@@ -1341,7 +1341,7 @@
 {"fields": ["Combinatorics"], "id": "Erdos642.erdos_642", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 642"}
 {"fields": ["Combinatorics"], "id": "Erdos642.erdos_642.variants.upper_bound_n_log_pow_eight", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 642 — upper bound n log pow eight"}
 {"fields": ["Combinatorics"], "id": "Erdos642.erdos_642.variants.upper_bound_n_pow_three_halves", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 642 — upper bound n pow three halves"}
-{"fields": ["Combinatorics"], "id": "Erdos643.erdos_643.parts.i", "kind": "known", "prize": null, "solved": false, "title": "Erdős Problem 643 — i"}
+{"fields": ["Combinatorics"], "id": "Erdos643.erdos_643.parts.i", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 643 — i"}
 {"fields": ["Combinatorics"], "id": "Erdos643.erdos_643.parts.ii", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 643 — ii"}
 {"fields": ["Combinatorics"], "id": "Erdos643.erdos_643.variants.exact_t_ge_four", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 643 — exact t ge four"}
 {"fields": ["Combinatorics"], "id": "Erdos644.erdos_644.parts.i", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 644 — i"}
@@ -1404,8 +1404,8 @@
 {"fields": ["Convex & Discrete Geometry"], "id": "Erdos669.erdos_669.variants.k_two", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 669 — k two"}
 {"fields": ["Convex & Discrete Geometry"], "id": "Erdos669.erdos_669.variants.limit_le", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 669 — limit le"}
 {"fields": ["Convex & Discrete Geometry"], "id": "Erdos669.erdos_669.variants.upper_bound", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 669 — upper bound"}
-{"fields": ["Number Theory"], "id": "Erdos67.erdos_67", "kind": "known", "prize": "$500", "solved": false, "title": "The Erdős discrepancy problem"}
-{"fields": ["Number Theory"], "id": "Erdos67.erdos_67.variants.complex", "kind": "known", "prize": "$500", "solved": false, "title": "The Erdős discrepancy problem (complex variant)"}
+{"fields": ["Number Theory"], "id": "Erdos67.erdos_67", "kind": "known", "prize": "$500", "solved": true, "title": "The Erdős discrepancy problem"}
+{"fields": ["Number Theory"], "id": "Erdos67.erdos_67.variants.complex", "kind": "known", "prize": "$500", "solved": true, "title": "The Erdős discrepancy problem (complex variant)"}
 {"fields": ["Convex & Discrete Geometry"], "id": "Erdos670.erdos_670", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 670"}
 {"fields": ["Convex & Discrete Geometry"], "id": "Erdos670.erdos_670.variants.dim_one", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 670 — dim one"}
 {"fields": ["Convex & Discrete Geometry"], "id": "Erdos670.erdos_670.variants.uniform_in_dim", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 670 — uniform in dim"}
@@ -1511,7 +1511,7 @@
 {"fields": ["Combinatorics"], "id": "Erdos719.erdos_719", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 719"}
 {"fields": ["Combinatorics", "Number Theory"], "id": "Erdos721.erdos_721.lower_bound", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 721 — lower bound"}
 {"fields": ["Combinatorics", "Number Theory"], "id": "Erdos721.erdos_721.upper_bound", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 721 — upper bound"}
-{"fields": ["Combinatorics"], "id": "Erdos722.erdos_722", "kind": "known", "prize": null, "solved": false, "title": "Erdős Problem 722"}
+{"fields": ["Combinatorics"], "id": "Erdos722.erdos_722", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 722"}
 {"fields": ["Combinatorics"], "id": "Erdos723.erdos_723", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 723: The prime power conjecture."}
 {"fields": ["Combinatorics"], "id": "Erdos723.erdos_723.variants.bruck_ryser", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 723: The prime power conjecture. — bruck ryser"}
 {"fields": ["Combinatorics"], "id": "Erdos723.erdos_723.variants.eq_12", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 723: The prime power conjecture. — eq 12"}

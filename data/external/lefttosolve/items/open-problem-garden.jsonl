@@ -273,7 +273,7 @@
 {"fields": ["Combinatorics"], "id": "opg-switching-reconstruction-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Switching reconstruction conjecture"}
 {"fields": ["Combinatorics"], "id": "opg-switching-reconstruction-of-digraphs", "kind": "open", "prize": null, "solved": true, "title": "Switching reconstruction of digraphs"}
 {"fields": ["Logic & Foundations"], "id": "opg-termination-of-the-sixth-goodstein-sequence", "kind": "known", "prize": null, "solved": true, "title": "Termination of the sixth Goodstein Sequence"}
-{"fields": ["Geometry"], "id": "opg-textbf-convex-fair-partitions-of-convex-polygons", "kind": "known", "prize": null, "solved": false, "title": "Convex 'Fair' Partitions Of Convex Polygons"}
+{"fields": ["Geometry"], "id": "opg-textbf-convex-fair-partitions-of-convex-polygons", "kind": "known", "prize": null, "solved": true, "title": "Convex 'Fair' Partitions Of Convex Polygons"}
 {"fields": ["General Topology"], "id": "opg-the-4x5-chessboard-complex-is-the-complement-of-a-link-which-link", "kind": "open", "prize": null, "solved": false, "title": "The 4x5 chessboard complex is the complement of a link, which link?"}
 {"fields": ["Combinatorics"], "id": "opg-the-additive-basis-conjecture", "kind": "open", "prize": null, "solved": false, "title": "The additive basis conjecture"}
 {"fields": ["Combinatorics"], "id": "opg-the-bermond-thomassen-conjecture", "kind": "open", "prize": null, "solved": false, "title": "The Bermond-Thomassen Conjecture"}

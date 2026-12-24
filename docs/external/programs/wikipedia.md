@@ -3,7 +3,7 @@
 # Wikipedia — Left to Solve program mirror
 
 > [!IMPORTANT]
-> **Third-party data, mirrored daily (all 33 programs / all items).** Counts, kinds and "solved here" flags come from
+> **Third-party data, mirrored daily (all 35 programs / all items).** Counts, kinds and "solved here" flags come from
 > [lefttosolve.com](https://lefttosolve.com/programs) (formal Lean statements from
 > [google-deepmind/formal-conjectures](https://github.com/google-deepmind/formal-conjectures), Apache-2.0; titles from
 > MathOverflow, Math StackExchange, OEIS and Wikipedia remain under their upstream CC BY-SA 4.0 / source licenses and
@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Wikipedia) · Problems from Wikipedia's list of unsolved problems in mathematics.
 
-Targets 614 · card open 312 · mirrored open 317 · solved by kind (site claim): `open: 2, known: 241, warmup: 5` · kinds open/known/warmup/unformalized/other = 317/292/5/0/0 · snapshot `3f742de58019402a` (`2026-12-23T07:46:10Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
+Targets 614 · card open 312 · mirrored open 317 · solved by kind (site claim): `open: 2, known: 244, warmup: 5` · kinds open/known/warmup/unformalized/other = 317/292/5/0/0 · snapshot `0df2e30cf1dff8e5` (`2026-12-24T07:43:48Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
 
 Back to [all programs](../PROGRAMS.md).
 
@@ -555,8 +555,8 @@ Back to [all programs](../PROGRAMS.md).
 | 533 | [`SquarePacking.seventeen_square_packing_in_square_bound`](https://lefttosolve.com/p/SquarePacking.seventeen_square_packing_in_square_bound) | Packing — seventeen square packing in square bound | known | Geometry |  | yes |
 | 534 | [`SquarePacking.three_square_packing_in_circle_bound`](https://lefttosolve.com/p/SquarePacking.three_square_packing_in_circle_bound) | Packing — three square packing in circle bound | known | Geometry |  | yes |
 | 535 | [`SquarePacking.twenty_one_circle_packing_in_square_bound`](https://lefttosolve.com/p/SquarePacking.twenty_one_circle_packing_in_square_bound) | Packing — twenty one circle packing in square bound | known | Geometry |  | yes |
-| 536 | [`SteinerSystems.infinitely_many_steiner_t4`](https://lefttosolve.com/p/SteinerSystems.infinitely_many_steiner_t4) | There are infinitely many Steiner systems with t = 4. | known | Combinatorics |  |  |
-| 537 | [`SteinerSystems.infinitely_many_steiner_t5`](https://lefttosolve.com/p/SteinerSystems.infinitely_many_steiner_t5) | There are infinitely many Steiner systems with t = 5. | known | Combinatorics |  |  |
+| 536 | [`SteinerSystems.infinitely_many_steiner_t4`](https://lefttosolve.com/p/SteinerSystems.infinitely_many_steiner_t4) | There are infinitely many Steiner systems with t = 4. | known | Combinatorics |  | yes |
+| 537 | [`SteinerSystems.infinitely_many_steiner_t5`](https://lefttosolve.com/p/SteinerSystems.infinitely_many_steiner_t5) | There are infinitely many Steiner systems with t = 5. | known | Combinatorics |  | yes |
 | 538 | [`SteinerSystems.large_steiner_systems`](https://lefttosolve.com/p/SteinerSystems.large_steiner_systems) | Steiner Systems | open | Combinatorics |  |  |
 | 539 | [`SteinerSystems.steiner_system_5_8_24`](https://lefttosolve.com/p/SteinerSystems.steiner_system_5_8_24) | Existence of S(5, 8, 24) | known | Combinatorics |  | yes |
 | 540 | [`SternPrime.isSternPrime_iff`](https://lefttosolve.com/p/SternPrime.isSternPrime_iff) | Stern Primes — isSternPrime iff | open | Number Theory |  |  |
@@ -580,7 +580,7 @@ Back to [all programs](../PROGRAMS.md).
 | 558 | [`TotalColoringConjecture.total_coloring_conjecture`](https://lefttosolve.com/p/TotalColoringConjecture.total_coloring_conjecture) | The total colouring conjecture (Behzad 1965, Vizing 1968). | open | Combinatorics |  |  |
 | 559 | [`TotalColoringConjecture.total_coloring_conjecture.variants.complete_graph`](https://lefttosolve.com/p/TotalColoringConjecture.total_coloring_conjecture.variants.complete_graph) | Complete graphs. | known | Combinatorics |  | yes |
 | 560 | [`TotalColoringConjecture.total_coloring_conjecture.variants.maxDegree_le_five`](https://lefttosolve.com/p/TotalColoringConjecture.total_coloring_conjecture.variants.maxDegree_le_five) | The total colouring conjecture (Behzad 1965, Vizing 1968) — maxDegree le five | known | Combinatorics |  | yes |
-| 561 | [`TotalColoringConjecture.total_coloring_conjecture.variants.molloy_reed`](https://lefttosolve.com/p/TotalColoringConjecture.total_coloring_conjecture.variants.molloy_reed) | Molloy–Reed (1998): χ''(G) ≤ Δ(G) + C for an absolute constant C. | known | Combinatorics |  |  |
+| 561 | [`TotalColoringConjecture.total_coloring_conjecture.variants.molloy_reed`](https://lefttosolve.com/p/TotalColoringConjecture.total_coloring_conjecture.variants.molloy_reed) | Molloy–Reed (1998): χ''(G) ≤ Δ(G) + C for an absolute constant C. | known | Combinatorics |  | yes |
 | 562 | [`Transcendental.exp_add_pi_transcendental`](https://lefttosolve.com/p/Transcendental.exp_add_pi_transcendental) | Open questions on transcendence of numbers — exp add pi transcendental | open | Number Theory, Special Functions |  |  |
 | 563 | [`Transcendental.exp_exp_transcendental`](https://lefttosolve.com/p/Transcendental.exp_exp_transcendental) | Open questions on transcendence of numbers — exp exp transcendental | open | Number Theory, Special Functions |  |  |
 | 564 | [`Transcendental.exp_mul_pi_transcendental`](https://lefttosolve.com/p/Transcendental.exp_mul_pi_transcendental) | Open questions on transcendence of numbers — exp mul pi transcendental | open | Number Theory, Special Functions |  |  |

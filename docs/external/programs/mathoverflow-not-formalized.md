@@ -3,7 +3,7 @@
 # MathOverflow (not formalized) — Left to Solve program mirror
 
 > [!IMPORTANT]
-> **Third-party data, mirrored daily (all 33 programs / all items).** Counts, kinds and "solved here" flags come from
+> **Third-party data, mirrored daily (all 35 programs / all items).** Counts, kinds and "solved here" flags come from
 > [lefttosolve.com](https://lefttosolve.com/programs) (formal Lean statements from
 > [google-deepmind/formal-conjectures](https://github.com/google-deepmind/formal-conjectures), Apache-2.0; titles from
 > MathOverflow, Math StackExchange, OEIS and Wikipedia remain under their upstream CC BY-SA 4.0 / source licenses and
@@ -14,11 +14,11 @@
 
 [Program page](https://lefttosolve.com/programs/MathOverflow%20%28not%20formalized%29) · Open questions asked by research mathematicians on MathOverflow, still without an accepted answer.
 
-Targets 35,764 · card open 13,241 · mirrored open 27,473 · solved by kind (site claim): `open: 391, known: 1734` · kinds open/known/warmup/unformalized/other = 27473/1778/0/6513/0 · snapshot `3f742de58019402a` (`2026-12-23T07:46:10Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
+Targets 35,768 · card open 12,457 · mirrored open 27,961 · solved by kind (site claim): `open: 391, known: 1833` · kinds open/known/warmup/unformalized/other = 27961/1949/0/5858/0 · snapshot `0df2e30cf1dff8e5` (`2026-12-24T07:43:48Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
 
 Back to [all programs](../PROGRAMS.md).
 
-This program contains **35,764** mirrored items stored across **2** JSONL shard(s) under `data/external/lefttosolve/items/` (each strictly < 5 MB). Search all items locally with `python scripts/search_all_problems.py --program "MathOverflow (not formalized)" --query "<term>"`.
+This program contains **35,768** mirrored items stored across **2** JSONL shard(s) under `data/external/lefttosolve/items/` (each strictly < 5 MB). Search all items locally with `python scripts/search_all_problems.py --program "MathOverflow (not formalized)" --query "<term>"`.
 
 ## JSONL Shards
 
@@ -29,13 +29,13 @@ This program contains **35,764** mirrored items stored across **2** JSONL shard(
 
 | Field | Items |
 |---|---:|
-| General Algebra | 8,810 |
+| General Algebra | 8,811 |
 | Algebraic Geometry | 6,138 |
-| Number Theory | 4,662 |
-| General Topology | 4,247 |
-| Combinatorics | 3,445 |
+| Number Theory | 4,663 |
+| General Topology | 4,248 |
+| Combinatorics | 3,446 |
 | Operator Theory | 2,908 |
-| Logic & Foundations | 2,767 |
+| Logic & Foundations | 2,768 |
 | Differential Geometry | 2,721 |
 | Probability | 2,549 |
 | Harmonic Analysis | 2,438 |
@@ -98,6 +98,6 @@ This program contains **35,764** mirrored items stored across **2** JSONL shard(
 | 45 | [`mo-100903`](https://lefttosolve.com/p/mo-100903) | Where does directed random walk hit the boundary of a region? | open | Probability |
 | 46 | [`mo-100941`](https://lefttosolve.com/p/mo-100941) | Bonnesen's inequality for non-simple curves | open | Uncategorised |
 | 47 | [`mo-100962`](https://lefttosolve.com/p/mo-100962) | Actions of the discrete Heisenberg group by formal power series of two variables | open | Dynamical Systems, Group Theory |
-| 48 | [`mo-100972`](https://lefttosolve.com/p/mo-100972) | Cohomologies of polyvector fields of a toric variety. | unformalized | Algebraic Geometry |
+| 48 | [`mo-100972`](https://lefttosolve.com/p/mo-100972) | Cohomologies of polyvector fields of a toric variety. | open | Algebraic Geometry |
 | 49 | [`mo-100975`](https://lefttosolve.com/p/mo-100975) | What relates to measure spaces as topological spaces relate to metric spaces ? | open | General Topology |
-| 50 | [`mo-100977`](https://lefttosolve.com/p/mo-100977) | How does one understand geometric CFT in terms of modularity? | unformalized | Algebraic Geometry, Number Theory |
+| 50 | [`mo-100977`](https://lefttosolve.com/p/mo-100977) | How does one understand geometric CFT in terms of modularity? | open | Algebraic Geometry, Number Theory |

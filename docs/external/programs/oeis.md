@@ -3,7 +3,7 @@
 # OEIS — Left to Solve program mirror
 
 > [!IMPORTANT]
-> **Third-party data, mirrored daily (all 33 programs / all items).** Counts, kinds and "solved here" flags come from
+> **Third-party data, mirrored daily (all 35 programs / all items).** Counts, kinds and "solved here" flags come from
 > [lefttosolve.com](https://lefttosolve.com/programs) (formal Lean statements from
 > [google-deepmind/formal-conjectures](https://github.com/google-deepmind/formal-conjectures), Apache-2.0; titles from
 > MathOverflow, Math StackExchange, OEIS and Wikipedia remain under their upstream CC BY-SA 4.0 / source licenses and
@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/OEIS) · Conjectures attached to sequences in the On-Line Encyclopedia of Integer Sequences. Often numerically explorable.
 
-Targets 461 · card open 337 · mirrored open 353 · solved by kind (site claim): `open: 16, known: 60, warmup: 42` · kinds open/known/warmup/unformalized/other = 353/66/42/0/0 · snapshot `3f742de58019402a` (`2026-12-23T07:46:10Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
+Targets 461 · card open 337 · mirrored open 353 · solved by kind (site claim): `open: 16, known: 61, warmup: 42` · kinds open/known/warmup/unformalized/other = 353/66/42/0/0 · snapshot `0df2e30cf1dff8e5` (`2026-12-24T07:43:48Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
 
 Back to [all programs](../PROGRAMS.md).
 
@@ -387,7 +387,7 @@ Back to [all programs](../PROGRAMS.md).
 | 365 | [`OeisA280831.conjecture`](https://lefttosolve.com/p/OeisA280831.conjecture) | Zhi-Wei Sun's 1680-Conjecture (A280831) | open | Number Theory |  |  |
 | 366 | [`OeisA280864.conjecture`](https://lefttosolve.com/p/OeisA280864.conjecture) | The cup-of-coffee sequence | open | Number Theory |  |  |
 | 367 | [`OeisA281976.conjecture`](https://lefttosolve.com/p/OeisA281976.conjecture) | Zhi-Wei Sun's Conjecture (A281976) | open | Number Theory |  |  |
-| 368 | [`OeisA287616.conjecture`](https://lefttosolve.com/p/OeisA287616.conjecture) | Zhi-Wei Sun's Conjecture (A287616) | known | Number Theory |  |  |
+| 368 | [`OeisA287616.conjecture`](https://lefttosolve.com/p/OeisA287616.conjecture) | Zhi-Wei Sun's Conjecture (A287616) | known | Number Theory |  | yes |
 | 369 | [`OeisA303656.conjecture`](https://lefttosolve.com/p/OeisA303656.conjecture) | Zhi-Wei Sun's Conjecture (A303656) | open | Number Theory |  |  |
 | 370 | [`OeisA308734.conjecture`](https://lefttosolve.com/p/OeisA308734.conjecture) | Zhi-Wei Sun's Four-Square Conjecture (A308734) | open | Number Theory |  |  |
 | 371 | [`OeisA331631.conjecture`](https://lefttosolve.com/p/OeisA331631.conjecture) | Tripling until the seed's digits reappear | known | Number Theory |  | yes |

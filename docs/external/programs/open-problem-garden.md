@@ -3,7 +3,7 @@
 # Open Problem Garden — Left to Solve program mirror
 
 > [!IMPORTANT]
-> **Third-party data, mirrored daily (all 33 programs / all items).** Counts, kinds and "solved here" flags come from
+> **Third-party data, mirrored daily (all 35 programs / all items).** Counts, kinds and "solved here" flags come from
 > [lefttosolve.com](https://lefttosolve.com/programs) (formal Lean statements from
 > [google-deepmind/formal-conjectures](https://github.com/google-deepmind/formal-conjectures), Apache-2.0; titles from
 > MathOverflow, Math StackExchange, OEIS and Wikipedia remain under their upstream CC BY-SA 4.0 / source licenses and
@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Open%20Problem%20Garden) · Problems from the Open Problem Garden wiki (graph theory, combinatorics, number theory…), not yet stated in Lean.
 
-Targets 316 · card open 194 · mirrored open 222 · solved by kind (site claim): `open: 12, known: 84` · kinds open/known/warmup/unformalized/other = 222/94/0/0/0 · snapshot `3f742de58019402a` (`2026-12-23T07:46:10Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
+Targets 316 · card open 191 · mirrored open 222 · solved by kind (site claim): `open: 12, known: 85` · kinds open/known/warmup/unformalized/other = 222/94/0/0/0 · snapshot `0df2e30cf1dff8e5` (`2026-12-24T07:43:48Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
 
 Back to [all programs](../PROGRAMS.md).
 
@@ -295,7 +295,7 @@ Back to [all programs](../PROGRAMS.md).
 | 273 | [`opg-switching-reconstruction-conjecture`](https://lefttosolve.com/p/opg-switching-reconstruction-conjecture) | Switching reconstruction conjecture | open | Combinatorics |  |  |
 | 274 | [`opg-switching-reconstruction-of-digraphs`](https://lefttosolve.com/p/opg-switching-reconstruction-of-digraphs) | Switching reconstruction of digraphs | open | Combinatorics |  | yes |
 | 275 | [`opg-termination-of-the-sixth-goodstein-sequence`](https://lefttosolve.com/p/opg-termination-of-the-sixth-goodstein-sequence) | Termination of the sixth Goodstein Sequence | known | Logic & Foundations |  | yes |
-| 276 | [`opg-textbf-convex-fair-partitions-of-convex-polygons`](https://lefttosolve.com/p/opg-textbf-convex-fair-partitions-of-convex-polygons) | Convex 'Fair' Partitions Of Convex Polygons | known | Geometry |  |  |
+| 276 | [`opg-textbf-convex-fair-partitions-of-convex-polygons`](https://lefttosolve.com/p/opg-textbf-convex-fair-partitions-of-convex-polygons) | Convex 'Fair' Partitions Of Convex Polygons | known | Geometry |  | yes |
 | 277 | [`opg-the-4x5-chessboard-complex-is-the-complement-of-a-link-which-link`](https://lefttosolve.com/p/opg-the-4x5-chessboard-complex-is-the-complement-of-a-link-which-link) | The 4x5 chessboard complex is the complement of a link, which link? | open | General Topology |  |  |
 | 278 | [`opg-the-additive-basis-conjecture`](https://lefttosolve.com/p/opg-the-additive-basis-conjecture) | The additive basis conjecture | open | Combinatorics |  |  |
 | 279 | [`opg-the-bermond-thomassen-conjecture`](https://lefttosolve.com/p/opg-the-bermond-thomassen-conjecture) | The Bermond-Thomassen Conjecture | open | Combinatorics |  |  |

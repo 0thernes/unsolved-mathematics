@@ -49,7 +49,7 @@
 {"fields": ["Measure & Integration", "Real Functions"], "id": "mse-1795112", "kind": "open", "prize": null, "solved": false, "title": "Would an integral defined using partitions of an interval into infinitely many intervals make sense?"}
 {"fields": ["Number Theory"], "id": "mse-1803721", "kind": "open", "prize": null, "solved": false, "title": "A very difficult Diophantine problem n² | 3ⁿ+2ⁿ+1"}
 {"fields": ["Number Theory"], "id": "mse-1804411", "kind": "known", "prize": null, "solved": true, "title": "Conjecture about Rabin-Miller pseudo prime test"}
-{"fields": ["Group Theory", "Harmonic Analysis"], "id": "mse-1817572", "kind": "unformalized", "prize": null, "solved": false, "title": "Classification of irreducible (g,K)-modules for other g than sl2"}
+{"fields": ["Group Theory", "Harmonic Analysis"], "id": "mse-1817572", "kind": "open", "prize": null, "solved": false, "title": "Classification of irreducible (g,K)-modules for other g than sl2"}
 {"fields": ["Number Theory"], "id": "mse-1838931", "kind": "open", "prize": null, "solved": false, "title": "Conjecture about primes and the factorial: for all primes p>5, must there exist a prime q<p such that q≡ m!pmod p for some 2<m<p?"}
 {"fields": ["Number Theory"], "id": "mse-1854187", "kind": "open", "prize": null, "solved": false, "title": "For any x∈ ℕ does there exist m∈ ℕ such that 2x+1+2m, 2x+1+4m are both prime?"}
 {"fields": ["Logic & Foundations", "Number Theory"], "id": "mse-1855226", "kind": "open", "prize": null, "solved": false, "title": "Is there a finite list of identites in the language of (ℕ,0,1,+,×,gcd,lcm) that generates all the others?"}
@@ -217,7 +217,7 @@
 {"fields": ["Number Theory"], "id": "mse-3767162", "kind": "known", "prize": null, "solved": true, "title": "Is it an open problem? (Sums of squares)"}
 {"fields": ["General Algebra"], "id": "mse-3775949", "kind": "unformalized", "prize": null, "solved": false, "title": "What are the currently conjectures around symmetric group?"}
 {"fields": ["Number Theory"], "id": "mse-3779447", "kind": "open", "prize": null, "solved": false, "title": "Does the equation σ(σ(x²))=2xσ(x) have any odd solutions?"}
-{"fields": ["General Topology", "Group Theory"], "id": "mse-380216", "kind": "unformalized", "prize": null, "solved": false, "title": "The classifying space of a gauge group"}
+{"fields": ["General Topology", "Group Theory"], "id": "mse-380216", "kind": "open", "prize": null, "solved": false, "title": "The classifying space of a gauge group"}
 {"fields": ["Number Theory"], "id": "mse-380643", "kind": "open", "prize": null, "solved": false, "title": "Is \"P vs NP\" problem solved?"}
 {"fields": ["Number Theory"], "id": "mse-3821760", "kind": "known", "prize": null, "solved": true, "title": "A Fundamental Theorem of Algebra type Result"}
 {"fields": ["Number Theory"], "id": "mse-3834247", "kind": "known", "prize": null, "solved": true, "title": "A Question Regarding Euler's Phi Function and Composite N"}
@@ -364,7 +364,7 @@
 {"fields": ["Number Theory"], "id": "mse-5154430", "kind": "open", "prize": null, "solved": false, "title": "Are there any known counterexamples or heuristics for a prime in (n², n² + ⌊(n+1)/2⌋] for n ≠ 5?"}
 {"fields": ["Algebraic Geometry", "Commutative Algebra"], "id": "mse-537719", "kind": "open", "prize": null, "solved": true, "title": "A characterization of Henselian rings"}
 {"fields": ["Number Theory"], "id": "mse-548549", "kind": "open", "prize": null, "solved": false, "title": "When is a number like \"ddd...ddd\"+1 (where d is a digit) a perfect square or a prime?"}
-{"fields": ["Geometry"], "id": "mse-550021", "kind": "open", "prize": null, "solved": false, "title": "Characterization of Convex Polygons"}
+{"fields": ["Geometry"], "id": "mse-550021", "kind": "known", "prize": null, "solved": true, "title": "Characterization of Convex Polygons"}
 {"fields": ["Number Theory"], "id": "mse-604121", "kind": "open", "prize": null, "solved": false, "title": "qsin q is small"}
 {"fields": ["Number Theory"], "id": "mse-608898", "kind": "open", "prize": null, "solved": false, "title": "A light beam enters a closed room. What is the maximal number of reflections?"}
 {"fields": ["Number Theory"], "id": "mse-622434", "kind": "known", "prize": null, "solved": true, "title": "Perfect cuboid cube"}
@@ -384,7 +384,7 @@
 {"fields": ["Number Theory"], "id": "mse-872918", "kind": "open", "prize": null, "solved": false, "title": "Mathematical conjectures believed to be false"}
 {"fields": ["Number Theory"], "id": "mse-882559", "kind": "open", "prize": null, "solved": false, "title": "On the indivisibility of odd perfect numbers by small numbers"}
 {"fields": ["Number Theory"], "id": "mse-886041", "kind": "open", "prize": null, "solved": true, "title": "Conjecture---Identity for Sieve of Eratosthenes collisions."}
-{"fields": ["Number Theory"], "id": "mse-8921", "kind": "open", "prize": null, "solved": false, "title": "A conjecture of parallelogram inside convex and central symmetric curve"}
+{"fields": ["Number Theory"], "id": "mse-8921", "kind": "known", "prize": null, "solved": true, "title": "A conjecture of parallelogram inside convex and central symmetric curve"}
 {"fields": ["Number Theory"], "id": "mse-89895", "kind": "open", "prize": null, "solved": false, "title": "Panel structure on epi F"}
 {"fields": ["Number Theory"], "id": "mse-903936", "kind": "open", "prize": null, "solved": false, "title": "Problem solving: project crashing time"}
 {"fields": ["Number Theory", "Special Functions"], "id": "mse-922134", "kind": "open", "prize": null, "solved": false, "title": "Is it true that γ_(⌊logΓ(x)⌋)∼ 2π x?"}

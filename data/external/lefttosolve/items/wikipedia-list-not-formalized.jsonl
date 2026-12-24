@@ -97,7 +97,6 @@
 {"fields": ["Combinatorics"], "id": "wp-does-a-moore-graph-with-girth-5-and-degree-57-exist", "kind": "open", "prize": null, "solved": false, "title": "Does a Moore graph with girth 5 and degree 57 exist?"}
 {"fields": ["Geometry"], "id": "wp-does-every-convex-polyhedron-have-rupert-s-property", "kind": "known", "prize": null, "solved": true, "title": "Does every convex polyhedron have Rupert's property?"}
 {"fields": ["Number Theory"], "id": "wp-does-every-rational-number-with-an-odd-denominator-have-an-odd-greedy-expansion", "kind": "open", "prize": null, "solved": false, "title": "Does every rational number with an odd denominator have an odd greedy expansion?"}
-{"fields": ["Group Theory"], "id": "wp-does-generalized-moonshine-exist", "kind": "unformalized", "prize": null, "solved": false, "title": "Does generalized moonshine exist?"}
 {"fields": ["Number Theory"], "id": "wp-does-the-converse-of-wolstenholme-s-theorem-hold-for-all-natural-numbers", "kind": "open", "prize": null, "solved": false, "title": "Does the converse of Wolstenholme's theorem hold for all natural numbers?"}
 {"fields": ["Logic & Foundations"], "id": "wp-does-the-partition-principle-pp-imply-the-axiom-of-choice-ac", "kind": "open", "prize": null, "solved": false, "title": "Does the partition principle (PP) imply the axiom of choice (AC)?"}
 {"fields": ["Logic & Foundations"], "id": "wp-does-there-exist-a-jonsson-algebra-on", "kind": "open", "prize": null, "solved": false, "title": "Does there exist a Jónsson algebra on ℵω?"}
@@ -245,7 +244,7 @@
 {"fields": ["Combinatorics"], "id": "wp-representation", "kind": "open", "prize": null, "solved": false, "title": "Graphs needing more than ⌊n/2⌋ copies of each letter in a word-representant"}
 {"fields": ["Dynamical Systems"], "id": "wp-rokhlin-s", "kind": "open", "prize": null, "solved": false, "title": "Rokhlin's multiple mixing problem"}
 {"fields": ["General Algebra"], "id": "wp-rota-s-basis-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Rota's basis conjecture"}
-{"fields": ["Combinatorics"], "id": "wp-ryser-s-conjecture", "kind": "known", "prize": null, "solved": false, "title": "Ryser's conjecture"}
+{"fields": ["Combinatorics"], "id": "wp-ryser-s-conjecture", "kind": "known", "prize": null, "solved": true, "title": "Ryser's conjecture"}
 {"fields": ["General Algebra"], "id": "wp-ryser-s-conjecture-on-circulant-hadamard-matrices", "kind": "known", "prize": null, "solved": true, "title": "Ryser's conjecture on circulant Hadamard matrices"}
 {"fields": ["Topological Entropy"], "id": "wp-sarnak-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Sarnak conjecture"}
 {"fields": ["Combinatorics"], "id": "wp-second-neighborhood-problem", "kind": "known", "prize": null, "solved": true, "title": "Second neighborhood problem"}

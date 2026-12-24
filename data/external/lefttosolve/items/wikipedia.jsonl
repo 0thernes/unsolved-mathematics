@@ -533,8 +533,8 @@
 {"fields": ["Geometry"], "id": "SquarePacking.seventeen_square_packing_in_square_bound", "kind": "known", "prize": null, "solved": true, "title": "Packing — seventeen square packing in square bound"}
 {"fields": ["Geometry"], "id": "SquarePacking.three_square_packing_in_circle_bound", "kind": "known", "prize": null, "solved": true, "title": "Packing — three square packing in circle bound"}
 {"fields": ["Geometry"], "id": "SquarePacking.twenty_one_circle_packing_in_square_bound", "kind": "known", "prize": null, "solved": true, "title": "Packing — twenty one circle packing in square bound"}
-{"fields": ["Combinatorics"], "id": "SteinerSystems.infinitely_many_steiner_t4", "kind": "known", "prize": null, "solved": false, "title": "There are infinitely many Steiner systems with t = 4."}
-{"fields": ["Combinatorics"], "id": "SteinerSystems.infinitely_many_steiner_t5", "kind": "known", "prize": null, "solved": false, "title": "There are infinitely many Steiner systems with t = 5."}
+{"fields": ["Combinatorics"], "id": "SteinerSystems.infinitely_many_steiner_t4", "kind": "known", "prize": null, "solved": true, "title": "There are infinitely many Steiner systems with t = 4."}
+{"fields": ["Combinatorics"], "id": "SteinerSystems.infinitely_many_steiner_t5", "kind": "known", "prize": null, "solved": true, "title": "There are infinitely many Steiner systems with t = 5."}
 {"fields": ["Combinatorics"], "id": "SteinerSystems.large_steiner_systems", "kind": "open", "prize": null, "solved": false, "title": "Steiner Systems"}
 {"fields": ["Combinatorics"], "id": "SteinerSystems.steiner_system_5_8_24", "kind": "known", "prize": null, "solved": true, "title": "Existence of S(5, 8, 24)"}
 {"fields": ["Number Theory"], "id": "SternPrime.isSternPrime_iff", "kind": "open", "prize": null, "solved": false, "title": "Stern Primes — isSternPrime iff"}
@@ -558,7 +558,7 @@
 {"fields": ["Combinatorics"], "id": "TotalColoringConjecture.total_coloring_conjecture", "kind": "open", "prize": null, "solved": false, "title": "The total colouring conjecture (Behzad 1965, Vizing 1968)."}
 {"fields": ["Combinatorics"], "id": "TotalColoringConjecture.total_coloring_conjecture.variants.complete_graph", "kind": "known", "prize": null, "solved": true, "title": "Complete graphs."}
 {"fields": ["Combinatorics"], "id": "TotalColoringConjecture.total_coloring_conjecture.variants.maxDegree_le_five", "kind": "known", "prize": null, "solved": true, "title": "The total colouring conjecture (Behzad 1965, Vizing 1968) — maxDegree le five"}
-{"fields": ["Combinatorics"], "id": "TotalColoringConjecture.total_coloring_conjecture.variants.molloy_reed", "kind": "known", "prize": null, "solved": false, "title": "Molloy–Reed (1998): χ''(G) ≤ Δ(G) + C for an absolute constant C."}
+{"fields": ["Combinatorics"], "id": "TotalColoringConjecture.total_coloring_conjecture.variants.molloy_reed", "kind": "known", "prize": null, "solved": true, "title": "Molloy–Reed (1998): χ''(G) ≤ Δ(G) + C for an absolute constant C."}
 {"fields": ["Number Theory", "Special Functions"], "id": "Transcendental.exp_add_pi_transcendental", "kind": "open", "prize": null, "solved": false, "title": "Open questions on transcendence of numbers — exp add pi transcendental"}
 {"fields": ["Number Theory", "Special Functions"], "id": "Transcendental.exp_exp_transcendental", "kind": "open", "prize": null, "solved": false, "title": "Open questions on transcendence of numbers — exp exp transcendental"}
 {"fields": ["Number Theory", "Special Functions"], "id": "Transcendental.exp_mul_pi_transcendental", "kind": "open", "prize": null, "solved": false, "title": "Open questions on transcendence of numbers — exp mul pi transcendental"}

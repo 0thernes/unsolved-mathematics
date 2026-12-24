@@ -3,7 +3,7 @@
 # Green's 100 Open Problems — Left to Solve program mirror
 
 > [!IMPORTANT]
-> **Third-party data, mirrored daily (all 33 programs / all items).** Counts, kinds and "solved here" flags come from
+> **Third-party data, mirrored daily (all 35 programs / all items).** Counts, kinds and "solved here" flags come from
 > [lefttosolve.com](https://lefttosolve.com/programs) (formal Lean statements from
 > [google-deepmind/formal-conjectures](https://github.com/google-deepmind/formal-conjectures), Apache-2.0; titles from
 > MathOverflow, Math StackExchange, OEIS and Wikipedia remain under their upstream CC BY-SA 4.0 / source licenses and
@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Green%27s%20100%20Open%20Problems) · Ben Green's list of 100 open problems in additive combinatorics and related areas.
 
-Targets 283 · card open 97 · mirrored open 110 · solved by kind (site claim): `known: 160` · kinds open/known/warmup/unformalized/other = 110/173/0/0/0 · snapshot `3f742de58019402a` (`2026-12-23T07:46:10Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
+Targets 283 · card open 95 · mirrored open 109 · solved by kind (site claim): `known: 161` · kinds open/known/warmup/unformalized/other = 109/174/0/0/0 · snapshot `0df2e30cf1dff8e5` (`2026-12-24T07:43:48Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
 
 Back to [all programs](../PROGRAMS.md).
 
@@ -269,7 +269,7 @@ Back to [all programs](../PROGRAMS.md).
 | 247 | [`Green84.green_84`](https://lefttosolve.com/p/Green84.green_84) | Ben Green's Open Problem 84 | known | Combinatorics, Harmonic Analysis |  | yes |
 | 248 | [`Green84.green_84.variants.bbmst`](https://lefttosolve.com/p/Green84.green_84.variants.bbmst) | Flat Littlewood polynomials exist. | known | Combinatorics, Complex Analysis, Harmonic Analysis |  | yes |
 | 249 | [`Green84.green_84.variants.golay`](https://lefttosolve.com/p/Green84.green_84.variants.golay) | Ben Green's Open Problem 84 — golay | known | Combinatorics, Harmonic Analysis |  | yes |
-| 250 | [`Green84.green_84.variants.littlewood`](https://lefttosolve.com/p/Green84.green_84.variants.littlewood) | Ben Green's Open Problem 84 — littlewood | open | Combinatorics, Complex Analysis, Harmonic Analysis |  |  |
+| 250 | [`Green84.green_84.variants.littlewood`](https://lefttosolve.com/p/Green84.green_84.variants.littlewood) | Ben Green's Open Problem 84 — littlewood | known | Combinatorics, Complex Analysis, Harmonic Analysis |  | yes |
 | 251 | [`Green84.green_84.variants.ultraflat_mod`](https://lefttosolve.com/p/Green84.green_84.variants.ultraflat_mod) | Ben Green's Open Problem 84 — ultraflat mod | known | Combinatorics, Harmonic Analysis, Number Theory |  | yes |
 | 252 | [`Green85.green_85`](https://lefttosolve.com/p/Green85.green_85) | Green's Open Problem 85 — green 85 | known | Convex & Discrete Geometry, Measure & Integration |  | yes |
 | 253 | [`Green85.green_85_loose`](https://lefttosolve.com/p/Green85.green_85_loose) | Green's Open Problem 85 — green 85 loose | known | Convex & Discrete Geometry, Measure & Integration |  | yes |

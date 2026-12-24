@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "last_changed_utc": "2026-12-23T07:46:10Z",
-  "content_sha256": "3f742de58019402a422c7c3d23b515a31f18c4c59699151ec998ad61baab407a",
+  "last_changed_utc": "2026-12-24T07:43:48Z",
+  "content_sha256": "0df2e30cf1dff8e544b8aab041f5aff5ac224fd2944ffa1dc10536790f705d1b",
   "source": {
     "site": "https://lefttosolve.com",
     "programs_page": "https://lefttosolve.com/programs",
@@ -16,17 +16,17 @@
   },
   "catalog_stats": {
     "catalog": {
-      "open": 46287,
-      "known": 9572,
+      "open": 47192,
+      "known": 9755,
       "warmup": 82,
-      "unformalized": 6886
+      "unformalized": 6792
     },
-    "total": 62827,
-    "contributors": 6936,
-    "solved_count": 77612,
+    "total": 63821,
+    "contributors": 6977,
+    "solved_count": 82095,
     "solved_polarity_counts": {
-      "disproof": 6471,
-      "proof": 71141
+      "disproof": 6578,
+      "proof": 75517
     },
     "dropped_fields": [
       "solved",
@@ -64,21 +64,21 @@
     "license_carve_out": "data/external/lefttosolve/ is carved out of this repository's CC BY 4.0 data license; see THIRD_PARTY_NOTICES.md and LICENSE."
   },
   "totals": {
-    "programs": 33,
-    "api_total": 62827,
-    "sum_card_targets": 62827,
-    "sum_api_totals": 62827,
-    "mirrored_items": 62827,
+    "programs": 35,
+    "api_total": 63821,
+    "sum_card_targets": 63821,
+    "sum_api_totals": 63821,
+    "mirrored_items": 63821,
     "kinds": {
-      "open": 46287,
-      "known": 9572,
+      "open": 47192,
+      "known": 9755,
       "warmup": 82,
-      "unformalized": 6886,
+      "unformalized": 6792,
       "other": 0
     },
     "solved_by_kind": {
       "open": 3919,
-      "known": 9294,
+      "known": 9420,
       "warmup": 82,
       "unformalized": 0,
       "other": 0
@@ -91,27 +91,27 @@
       "slug": "mathoverflow-not-formalized",
       "url": "https://lefttosolve.com/programs/MathOverflow%20%28not%20formalized%29",
       "description": "Open questions asked by research mathematicians on MathOverflow, still without an accepted answer.",
-      "targets": 35764,
-      "open": 13241,
-      "solved_here": 22479,
-      "api_total": 35764,
+      "targets": 35768,
+      "open": 12457,
+      "solved_here": 23195,
+      "api_total": 35768,
       "kinds": {
-        "open": 27473,
-        "known": 1778,
+        "open": 27961,
+        "known": 1949,
         "warmup": 0,
-        "unformalized": 6513,
+        "unformalized": 5858,
         "other": 0
       },
       "solved_by_kind": {
         "open": 391,
-        "known": 1734,
+        "known": 1833,
         "warmup": 0,
         "unformalized": 0,
         "other": 0
       },
-      "solved_flag_count": 2125,
+      "solved_flag_count": 2224,
       "mirrored": true,
-      "mirrored_count": 35764,
+      "mirrored_count": 35768,
       "shards": [
         "mathoverflow-not-formalized.part-001.jsonl",
         "mathoverflow-not-formalized.part-002.jsonl"
@@ -123,24 +123,24 @@
       "url": "https://lefttosolve.com/programs/OEIS%20conjectures%20%28not%20formalized%29",
       "description": "Conjectures stated in the On-Line Encyclopedia of Integer Sequences that are not marked proved or refuted. Often testable by computation first.",
       "targets": 18446,
-      "open": 6889,
-      "solved_here": 11539,
+      "open": 6870,
+      "solved_here": 11559,
       "api_total": 18446,
       "kinds": {
-        "open": 13598,
-        "known": 4837,
+        "open": 13592,
+        "known": 4846,
         "warmup": 0,
-        "unformalized": 11,
+        "unformalized": 8,
         "other": 0
       },
       "solved_by_kind": {
         "open": 3166,
-        "known": 4819,
+        "known": 4829,
         "warmup": 0,
         "unformalized": 0,
         "other": 0
       },
-      "solved_flag_count": 7985,
+      "solved_flag_count": 7995,
       "mirrored": true,
       "mirrored_count": 18446,
       "shards": [
@@ -153,14 +153,14 @@
       "url": "https://lefttosolve.com/programs/arXiv%20abstracts%20%28not%20formalized%29",
       "description": "Open problems stated in research papers and books.",
       "targets": 3367,
-      "open": 2342,
-      "solved_here": 1020,
+      "open": 2308,
+      "solved_here": 1054,
       "api_total": 3367,
       "kinds": {
-        "open": 2542,
+        "open": 2598,
         "known": 540,
         "warmup": 0,
-        "unformalized": 285,
+        "unformalized": 229,
         "other": 0
       },
       "solved_by_kind": {
@@ -183,8 +183,8 @@
       "url": "https://lefttosolve.com/programs/Erd%C5%91s%20Problems",
       "description": "Paul Erdős's problems, many with cash prizes, as catalogued on erdosproblems.com by Thomas Bloom.",
       "targets": 2068,
-      "open": 670,
-      "solved_here": 1327,
+      "open": 662,
+      "solved_here": 1342,
       "api_total": 2068,
       "kinds": {
         "open": 716,
@@ -195,12 +195,12 @@
       },
       "solved_by_kind": {
         "open": 11,
-        "known": 1266,
+        "known": 1274,
         "warmup": 14,
         "unformalized": 0,
         "other": 0
       },
-      "solved_flag_count": 1291,
+      "solved_flag_count": 1299,
       "mirrored": true,
       "mirrored_count": 2068,
       "shards": [
@@ -214,7 +214,7 @@
       "description": "Problems from Wikipedia's list of unsolved problems in mathematics.",
       "targets": 614,
       "open": 312,
-      "solved_here": 250,
+      "solved_here": 254,
       "api_total": 614,
       "kinds": {
         "open": 317,
@@ -225,16 +225,46 @@
       },
       "solved_by_kind": {
         "open": 2,
-        "known": 241,
+        "known": 244,
         "warmup": 5,
         "unformalized": 0,
         "other": 0
       },
-      "solved_flag_count": 248,
+      "solved_flag_count": 251,
       "mirrored": true,
       "mirrored_count": 614,
       "shards": [
         "wikipedia.jsonl"
+      ]
+    },
+    {
+      "name": "Community proposals",
+      "slug": "community-proposals",
+      "url": "https://lefttosolve.com/programs/Community%20proposals",
+      "description": "Open problems proposed by contributors and accepted by a community vote (see /propose). Step one is a faithful Lean statement.",
+      "targets": 483,
+      "open": 403,
+      "solved_here": 80,
+      "api_total": 483,
+      "kinds": {
+        "open": 246,
+        "known": 0,
+        "warmup": 0,
+        "unformalized": 237,
+        "other": 0
+      },
+      "solved_by_kind": {
+        "open": 1,
+        "known": 0,
+        "warmup": 0,
+        "unformalized": 0,
+        "other": 0
+      },
+      "solved_flag_count": 1,
+      "mirrored": true,
+      "mirrored_count": 483,
+      "shards": [
+        "community-proposals.jsonl"
       ]
     },
     {
@@ -244,7 +274,7 @@
       "description": "Conjectures attached to sequences in the On-Line Encyclopedia of Integer Sequences. Often numerically explorable.",
       "targets": 461,
       "open": 337,
-      "solved_here": 118,
+      "solved_here": 119,
       "api_total": 461,
       "kinds": {
         "open": 353,
@@ -255,16 +285,46 @@
       },
       "solved_by_kind": {
         "open": 16,
-        "known": 60,
+        "known": 61,
         "warmup": 42,
         "unformalized": 0,
         "other": 0
       },
-      "solved_flag_count": 118,
+      "solved_flag_count": 119,
       "mirrored": true,
       "mirrored_count": 461,
       "shards": [
         "oeis.jsonl"
+      ]
+    },
+    {
+      "name": "Computer science (Lean)",
+      "slug": "computer-science-lean",
+      "url": "https://lefttosolve.com/programs/Computer%20science%20%28Lean%29",
+      "description": "Computer-science problems whose answer is checked as a Lean proof (see /cs). Step one is a faithful Lean statement, then the proof.",
+      "targets": 453,
+      "open": 447,
+      "solved_here": 6,
+      "api_total": 453,
+      "kinds": {
+        "open": 148,
+        "known": 0,
+        "warmup": 0,
+        "unformalized": 305,
+        "other": 0
+      },
+      "solved_by_kind": {
+        "open": 0,
+        "known": 0,
+        "warmup": 0,
+        "unformalized": 0,
+        "other": 0
+      },
+      "solved_flag_count": 0,
+      "mirrored": true,
+      "mirrored_count": 453,
+      "shards": [
+        "computer-science-lean.jsonl"
       ]
     },
     {
@@ -273,24 +333,24 @@
       "url": "https://lefttosolve.com/programs/Mathematics%20Stack%20Exchange%20%28not%20formalized%29",
       "description": "Open questions from Mathematics Stack Exchange, still without an accepted answer.",
       "targets": 394,
-      "open": 240,
-      "solved_here": 147,
+      "open": 235,
+      "solved_here": 152,
       "api_total": 394,
       "kinds": {
         "open": 279,
-        "known": 89,
+        "known": 91,
         "warmup": 0,
-        "unformalized": 26,
+        "unformalized": 24,
         "other": 0
       },
       "solved_by_kind": {
         "open": 21,
-        "known": 82,
+        "known": 84,
         "warmup": 0,
         "unformalized": 0,
         "other": 0
       },
-      "solved_flag_count": 103,
+      "solved_flag_count": 105,
       "mirrored": true,
       "mirrored_count": 394,
       "shards": [
@@ -302,27 +362,27 @@
       "slug": "wikipedia-list-not-formalized",
       "url": "https://lefttosolve.com/programs/Wikipedia%20list%20%28not%20formalized%29",
       "description": "Wikipedia's list of unsolved problems and list of conjectures: everything not yet stated in Lean. Step one is a faithful statement.",
-      "targets": 323,
-      "open": 273,
-      "solved_here": 43,
-      "api_total": 323,
+      "targets": 322,
+      "open": 272,
+      "solved_here": 44,
+      "api_total": 322,
       "kinds": {
         "open": 279,
         "known": 37,
         "warmup": 0,
-        "unformalized": 7,
+        "unformalized": 6,
         "other": 0
       },
       "solved_by_kind": {
         "open": 0,
-        "known": 30,
+        "known": 31,
         "warmup": 0,
         "unformalized": 0,
         "other": 0
       },
-      "solved_flag_count": 30,
+      "solved_flag_count": 31,
       "mirrored": true,
-      "mirrored_count": 323,
+      "mirrored_count": 322,
       "shards": [
         "wikipedia-list-not-formalized.jsonl"
       ]
@@ -333,8 +393,8 @@
       "url": "https://lefttosolve.com/programs/Open%20Problem%20Garden",
       "description": "Problems from the Open Problem Garden wiki (graph theory, combinatorics, number theory…), not yet stated in Lean.",
       "targets": 316,
-      "open": 194,
-      "solved_here": 112,
+      "open": 191,
+      "solved_here": 116,
       "api_total": 316,
       "kinds": {
         "open": 222,
@@ -345,12 +405,12 @@
       },
       "solved_by_kind": {
         "open": 12,
-        "known": 84,
+        "known": 85,
         "warmup": 0,
         "unformalized": 0,
         "other": 0
       },
-      "solved_flag_count": 96,
+      "solved_flag_count": 97,
       "mirrored": true,
       "mirrored_count": 316,
       "shards": [
@@ -363,24 +423,24 @@
       "url": "https://lefttosolve.com/programs/Green%27s%20100%20Open%20Problems",
       "description": "Ben Green's list of 100 open problems in additive combinatorics and related areas.",
       "targets": 283,
-      "open": 97,
-      "solved_here": 173,
+      "open": 95,
+      "solved_here": 175,
       "api_total": 283,
       "kinds": {
-        "open": 110,
-        "known": 173,
+        "open": 109,
+        "known": 174,
         "warmup": 0,
         "unformalized": 0,
         "other": 0
       },
       "solved_by_kind": {
         "open": 0,
-        "known": 160,
+        "known": 161,
         "warmup": 0,
         "unformalized": 0,
         "other": 0
       },
-      "solved_flag_count": 160,
+      "solved_flag_count": 161,
       "mirrored": true,
       "mirrored_count": 283,
       "shards": [
@@ -393,8 +453,8 @@
       "url": "https://lefttosolve.com/programs/Papers",
       "description": "Open problems stated in research papers and books.",
       "targets": 180,
-      "open": 70,
-      "solved_here": 90,
+      "open": 69,
+      "solved_here": 92,
       "api_total": 180,
       "kinds": {
         "open": 74,
@@ -454,7 +514,7 @@
       "description": "Open problems stated in research papers and books.",
       "targets": 105,
       "open": 30,
-      "solved_here": 70,
+      "solved_here": 71,
       "api_total": 105,
       "kinds": {
         "open": 36,
@@ -475,6 +535,36 @@
       "mirrored_count": 105,
       "shards": [
         "arxiv-papers.jsonl"
+      ]
+    },
+    {
+      "name": "Chemistry (Lean)",
+      "slug": "chemistry-lean",
+      "url": "https://lefttosolve.com/programs/Chemistry%20%28Lean%29",
+      "description": "Chemistry problems whose answer is checked as a Lean proof (see /chemistry). Step one is a faithful Lean statement, then the proof.",
+      "targets": 104,
+      "open": 102,
+      "solved_here": 2,
+      "api_total": 104,
+      "kinds": {
+        "open": 3,
+        "known": 0,
+        "warmup": 0,
+        "unformalized": 101,
+        "other": 0
+      },
+      "solved_by_kind": {
+        "open": 0,
+        "known": 0,
+        "warmup": 0,
+        "unformalized": 0,
+        "other": 0
+      },
+      "solved_flag_count": 0,
+      "mirrored": true,
+      "mirrored_count": 104,
+      "shards": [
+        "chemistry-lean.jsonl"
       ]
     },
     {
@@ -505,36 +595,6 @@
       "mirrored_count": 60,
       "shards": [
         "wikipedia-not-formalized.jsonl"
-      ]
-    },
-    {
-      "name": "Community proposals",
-      "slug": "community-proposals",
-      "url": "https://lefttosolve.com/programs/Community%20proposals",
-      "description": "Open problems proposed by contributors and accepted by a community vote (see /propose). Step one is a faithful Lean statement.",
-      "targets": 54,
-      "open": 45,
-      "solved_here": 9,
-      "api_total": 54,
-      "kinds": {
-        "open": 31,
-        "known": 0,
-        "warmup": 0,
-        "unformalized": 23,
-        "other": 0
-      },
-      "solved_by_kind": {
-        "open": 1,
-        "known": 0,
-        "warmup": 0,
-        "unformalized": 0,
-        "other": 0
-      },
-      "solved_flag_count": 1,
-      "mirrored": true,
-      "mirrored_count": 54,
-      "shards": [
-        "community-proposals.jsonl"
       ]
     },
     {
@@ -658,6 +718,36 @@
       ]
     },
     {
+      "name": "Physics (Lean)",
+      "slug": "physics-lean",
+      "url": "https://lefttosolve.com/programs/Physics%20%28Lean%29",
+      "description": "Physics problems whose answer is checked as a Lean proof (see /physics). Step one is a faithful Lean statement, then the proof.",
+      "targets": 25,
+      "open": 25,
+      "solved_here": 0,
+      "api_total": 25,
+      "kinds": {
+        "open": 2,
+        "known": 0,
+        "warmup": 0,
+        "unformalized": 23,
+        "other": 0
+      },
+      "solved_by_kind": {
+        "open": 0,
+        "known": 0,
+        "warmup": 0,
+        "unformalized": 0,
+        "other": 0
+      },
+      "solved_flag_count": 0,
+      "mirrored": true,
+      "mirrored_count": 25,
+      "shards": [
+        "physics-lean.jsonl"
+      ]
+    },
+    {
       "name": "AI Science Tracker (Marcello Pichini)",
       "slug": "ai-science-tracker-marcello-pichini",
       "url": "https://lefttosolve.com/programs/AI%20Science%20Tracker%20%28Marcello%20Pichini%29",
@@ -748,36 +838,6 @@
       ]
     },
     {
-      "name": "Physics (Lean)",
-      "slug": "physics-lean",
-      "url": "https://lefttosolve.com/programs/Physics%20%28Lean%29",
-      "description": "Physics problems whose answer is checked as a Lean proof (see /physics). Step one is a faithful Lean statement, then the proof.",
-      "targets": 20,
-      "open": 20,
-      "solved_here": 0,
-      "api_total": 20,
-      "kinds": {
-        "open": 0,
-        "known": 0,
-        "warmup": 0,
-        "unformalized": 20,
-        "other": 0
-      },
-      "solved_by_kind": {
-        "open": 0,
-        "known": 0,
-        "warmup": 0,
-        "unformalized": 0,
-        "other": 0
-      },
-      "solved_flag_count": 0,
-      "mirrored": true,
-      "mirrored_count": 20,
-      "shards": [
-        "physics-lean.jsonl"
-      ]
-    },
-    {
       "name": "Related to the Millennium Prize problems",
       "slug": "related-to-the-millennium-prize-problems",
       "url": "https://lefttosolve.com/programs/Related%20to%20the%20Millennium%20Prize%20problems",
@@ -843,8 +903,8 @@
       "url": "https://lefttosolve.com/programs/Open%20problems%20of%20Krzysztof%20Burdzy",
       "description": "Open problems stated in research papers and books.",
       "targets": 11,
-      "open": 7,
-      "solved_here": 4,
+      "open": 6,
+      "solved_here": 5,
       "api_total": 11,
       "kinds": {
         "open": 11,

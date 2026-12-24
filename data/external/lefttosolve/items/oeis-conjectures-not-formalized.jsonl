@@ -264,7 +264,7 @@
 {"fields": ["Number Theory"], "id": "oeis-a004123", "kind": "known", "prize": null, "solved": true, "title": "A004123: Number of generalized weak orders on n points."}
 {"fields": ["Number Theory"], "id": "oeis-a004125", "kind": "known", "prize": null, "solved": true, "title": "A004125: Sum of remainders of n mod k, for k = 1, 2, 3,..., n."}
 {"fields": ["Number Theory"], "id": "oeis-a004129", "kind": "known", "prize": null, "solved": true, "title": "A004129: Postage stamp problem: largest m such that there exists an n-subset S of nonnegative integers such that 1,...,m can be expressed a"}
-{"fields": ["Combinatorics"], "id": "oeis-a004137", "kind": "open", "prize": null, "solved": false, "title": "A004137: Maximal number of edges in a graceful graph on n nodes."}
+{"fields": ["Combinatorics"], "id": "oeis-a004137", "kind": "known", "prize": null, "solved": true, "title": "A004137: Maximal number of edges in a graceful graph on n nodes."}
 {"fields": ["Number Theory"], "id": "oeis-a004138", "kind": "known", "prize": null, "solved": true, "title": "A004138: From a counter moving problem."}
 {"fields": ["Number Theory"], "id": "oeis-a004152", "kind": "open", "prize": null, "solved": false, "title": "A004152: Sum of digits of n!."}
 {"fields": ["Number Theory"], "id": "oeis-a004171", "kind": "open", "prize": null, "solved": false, "title": "A004171: a(n) = 2^(2n+1)."}
@@ -2703,7 +2703,7 @@
 {"fields": ["Number Theory"], "id": "oeis-a088734", "kind": "open", "prize": null, "solved": false, "title": "A088734: First primes in p^p - 2m where p is prime and m = 1,2.."}
 {"fields": ["Number Theory"], "id": "oeis-a088753", "kind": "open", "prize": null, "solved": false, "title": "A088753: Numbers k such that the Reverse and Add! trajectory of k (presumably) does not reach a palindrome (with the exception of k itself)"}
 {"fields": ["Number Theory"], "id": "oeis-a088783", "kind": "open", "prize": null, "solved": false, "title": "A088783: Numbers n such that 10nᵏ + 1 is composite for all k > 0."}
-{"fields": ["Number Theory"], "id": "oeis-a088827", "kind": "open", "prize": null, "solved": false, "title": "A088827: Even numbers with odd abundance: even squares or two times squares."}
+{"fields": ["Number Theory"], "id": "oeis-a088827", "kind": "known", "prize": null, "solved": true, "title": "A088827: Even numbers with odd abundance: even squares or two times squares."}
 {"fields": ["Number Theory"], "id": "oeis-a088862", "kind": "open", "prize": null, "solved": true, "title": "A088862: Smallest number with exactly n prime factors (possibly with repetitions) such that in binary representation the divisors >1 form a"}
 {"fields": ["Number Theory"], "id": "oeis-a088883", "kind": "known", "prize": null, "solved": true, "title": "A088883: Primes which when concatenated with their reverse and incremented by 2 yield a new prime."}
 {"fields": ["Number Theory"], "id": "oeis-a088884", "kind": "open", "prize": null, "solved": true, "title": "A088884: Primes which when concatenated with their reverse and decremented by 2 yield a new prime."}
@@ -4365,7 +4365,7 @@
 {"fields": ["Number Theory"], "id": "oeis-a138320", "kind": "known", "prize": null, "solved": true, "title": "A138320: Numerators of the difference between the squarefree totient analogs of the harmonic numbers and the harmonic numbers: Fn-Hn."}
 {"fields": ["Number Theory"], "id": "oeis-a138321", "kind": "open", "prize": null, "solved": false, "title": "A138321: Denominators of the difference between the squarefree totient analogs of the harmonic numbers and the harmonic numbers: Fn - Hn."}
 {"fields": ["Number Theory"], "id": "oeis-a138349", "kind": "open", "prize": null, "solved": false, "title": "A138349: Moment sequence of tr(A) in USp(4)."}
-{"fields": ["Number Theory"], "id": "oeis-a138350", "kind": "open", "prize": null, "solved": false, "title": "A138350: Moment sequence of tr(A²) in USp(4)."}
+{"fields": ["Number Theory"], "id": "oeis-a138350", "kind": "known", "prize": null, "solved": true, "title": "A138350: Moment sequence of tr(A²) in USp(4)."}
 {"fields": ["General Algebra"], "id": "oeis-a138356", "kind": "open", "prize": null, "solved": false, "title": "A138356: Moment sequence of t² coefficient in det(tI-A) for random matrix A in USp(4)."}
 {"fields": ["Number Theory"], "id": "oeis-a138365", "kind": "known", "prize": null, "solved": true, "title": "A138365: a(n) = A006190(n) A006190(n+2)."}
 {"fields": ["Number Theory"], "id": "oeis-a138413", "kind": "open", "prize": null, "solved": true, "title": "A138413: A bisection of A000957."}
@@ -8520,7 +8520,7 @@
 {"fields": ["Number Theory"], "id": "oeis-a237612", "kind": "open", "prize": null, "solved": false, "title": "A237612: Least positive integer k such that A000720(kn) is a square, or 0 if such a number k does not exist."}
 {"fields": ["Number Theory"], "id": "oeis-a237614", "kind": "open", "prize": null, "solved": false, "title": "A237614: Least positive integer k with A000720(kn) divisible by n, or 0 if such a number k does not exist."}
 {"fields": ["Number Theory"], "id": "oeis-a237615", "kind": "open", "prize": null, "solved": false, "title": "A237615: a(n) = |0 < k < n: k² + k - 1 and pi(kn) are both prime|, where pi(.) is given by A000720."}
-{"fields": ["Number Theory"], "id": "oeis-a237628", "kind": "unformalized", "prize": null, "solved": false, "title": "A237628: a(n) is the smallest product of prime numbers such that all numbers from 6 and 2n can be written as the sum of two prime factors ("}
+{"fields": ["Number Theory"], "id": "oeis-a237628", "kind": "open", "prize": null, "solved": false, "title": "A237628: a(n) is the smallest product of prime numbers such that all numbers from 6 and 2n can be written as the sum of two prime factors ("}
 {"fields": ["Number Theory"], "id": "oeis-a237643", "kind": "open", "prize": null, "solved": false, "title": "A237643: Least positive integer m such that A000720(kn): k = 1,..., m contains a complete system of residues modulo n, or 0 if such a n"}
 {"fields": ["Number Theory"], "id": "oeis-a237656", "kind": "open", "prize": null, "solved": false, "title": "A237656: Least positive integer m such that A000720(k²): k = 1,..., m contains a complete system of residues modulo n, or 0 if such a n"}
 {"fields": ["Number Theory"], "id": "oeis-a237657", "kind": "open", "prize": null, "solved": false, "title": "A237657: a(n) = |n < m < 2n: pi(m) and pi(m²) are both prime|, where pi(.) is given by A000720."}
@@ -8531,7 +8531,7 @@
 {"fields": ["Number Theory"], "id": "oeis-a237671", "kind": "open", "prize": null, "solved": false, "title": "A237671: Let mn denote the number which is obtained from n-base representation of m if its digits are written in nondecreasing order; then"}
 {"fields": ["Combinatorics"], "id": "oeis-a237685", "kind": "known", "prize": null, "solved": true, "title": "A237685: Number of partitions of n having depth 1; see Comments."}
 {"fields": ["Number Theory"], "id": "oeis-a237687", "kind": "open", "prize": null, "solved": false, "title": "A237687: Primes p with pi(p), pi(pi(p)) and pi(p²) all prime, where pi(.) is given by A000720."}
-{"fields": ["Number Theory"], "id": "oeis-a237695", "kind": "known", "prize": null, "solved": false, "title": "A237695: Maximum length of a +- 1 sequence of discrepancy n."}
+{"fields": ["Number Theory"], "id": "oeis-a237695", "kind": "known", "prize": null, "solved": true, "title": "A237695: Maximum length of a +- 1 sequence of discrepancy n."}
 {"fields": ["Number Theory"], "id": "oeis-a237705", "kind": "open", "prize": null, "solved": false, "title": "A237705: Number of primes p < n with pi(n-p) prime, where pi(.) is given by A000720."}
 {"fields": ["Number Theory"], "id": "oeis-a237706", "kind": "open", "prize": null, "solved": false, "title": "A237706: Number of primes p < n with pi(n-p) a square, where pi(.) is given by A000720."}
 {"fields": ["Number Theory"], "id": "oeis-a237710", "kind": "open", "prize": null, "solved": false, "title": "A237710: Least prime p < n with pi(n-p) a square, or 0 if such a prime p does not exist."}
@@ -8815,7 +8815,7 @@
 {"fields": ["Geometry"], "id": "oeis-a242396", "kind": "open", "prize": null, "solved": true, "title": "A242396: Number of rows of equilateral triangles (sides length = 1) that intersect the circumference of a circle of radius n centered at (0"}
 {"fields": ["Number Theory"], "id": "oeis-a242425", "kind": "open", "prize": null, "solved": false, "title": "A242425: Number of squares k² < prime(n) with k²p == 1 (mod prime(n)) for some prime p < prime(n)."}
 {"fields": ["General Algebra"], "id": "oeis-a242429", "kind": "open", "prize": null, "solved": true, "title": "A242429: Length of longest chain of nonempty proper subsemigroups of the monoid of partial injective order-preserving functions of a chain"}
-{"fields": ["Number Theory"], "id": "oeis-a242433", "kind": "open", "prize": null, "solved": false, "title": "A242433: Decimal expansion of one of the Pell-Stevenhagen constants."}
+{"fields": ["Number Theory"], "id": "oeis-a242433", "kind": "known", "prize": null, "solved": false, "title": "A242433: Decimal expansion of one of the Pell-Stevenhagen constants."}
 {"fields": ["Number Theory"], "id": "oeis-a242441", "kind": "open", "prize": null, "solved": false, "title": "A242441: Numbers n such that there are no integer k < sqrt(n) and prime p < n with k²p == 1 (mod n)."}
 {"fields": ["Number Theory"], "id": "oeis-a242442", "kind": "open", "prize": null, "solved": false, "title": "A242442: Number of ways of writing n, a positive integer, as an unordered sum of a triangular number (A000217), an odd square (A016754) and"}
 {"fields": ["Number Theory"], "id": "oeis-a242444", "kind": "open", "prize": null, "solved": false, "title": "A242444: Number of squares k² < n with k²p == 1 (mod n) for some prime p < n."}
@@ -8958,7 +8958,7 @@
 {"fields": ["Number Theory"], "id": "oeis-a245396", "kind": "open", "prize": null, "solved": false, "title": "A245396: Largest prime not exceeding prime(n)^(1 + 1/n)."}
 {"fields": ["Number Theory"], "id": "oeis-a245526", "kind": "known", "prize": null, "solved": true, "title": "A245526: Unique integer r with -prime(n)/2 < r <= prime(n)/2 such that L(2n) == r (mod prime(n)), where L(k) denotes the Lucas number A000"}
 {"fields": ["Number Theory"], "id": "oeis-a245569", "kind": "open", "prize": null, "solved": false, "title": "A245569: Numbers n such that binomial(2ⁿ-1,n) is squarefree."}
-{"fields": ["Number Theory"], "id": "oeis-a245595", "kind": "known", "prize": null, "solved": false, "title": "A245595: Unique integer r with -prime(n)/2 < r <= prime(n)/2 such that S(n) == r (mod prime(n)), where S(n) is the large Schroeder number A"}
+{"fields": ["Number Theory"], "id": "oeis-a245595", "kind": "known", "prize": null, "solved": true, "title": "A245595: Unique integer r with -prime(n)/2 < r <= prime(n)/2 such that S(n) == r (mod prime(n)), where S(n) is the large Schroeder number A"}
 {"fields": ["Number Theory"], "id": "oeis-a245615", "kind": "open", "prize": null, "solved": false, "title": "A245615: Sum_(lpf(j)=11, 11<j<=11prime(n))(-1)^(A000120(j)+1), where lpf=least prime factor."}
 {"fields": ["Number Theory"], "id": "oeis-a245621", "kind": "open", "prize": null, "solved": false, "title": "A245621: Sequence of distinct least nonnegative numbers such that the average of the first n terms is a cube."}
 {"fields": ["Number Theory"], "id": "oeis-a245626", "kind": "open", "prize": null, "solved": false, "title": "A245626: a(n)= 1 (respectively, a(n)= 3) if up to 2ⁿ the number of A245622-terms is more (respectively, less) than the number of A245623-t"}
@@ -9774,7 +9774,7 @@
 {"fields": ["Number Theory"], "id": "oeis-a259057", "kind": "open", "prize": null, "solved": true, "title": "A259057: One-third of the even-indexed entries of A259056."}
 {"fields": ["Number Theory"], "id": "oeis-a259084", "kind": "open", "prize": null, "solved": false, "title": "A259084: a(n) = largest k such that the decimal representation of prime(n)ᵏ does not contain the digit 0."}
 {"fields": ["Number Theory"], "id": "oeis-a259145", "kind": "known", "prize": null, "solved": true, "title": "A259145: Numbers k such that k² - phi(k) is prime, where phi() is A000010."}
-{"fields": ["Number Theory"], "id": "oeis-a259148", "kind": "open", "prize": null, "solved": false, "title": "A259148: Decimal expansion of phi(exp(-Pi)), where phi(q) = Product_(n>=1) (1-qⁿ) is the Euler modular function."}
+{"fields": ["Number Theory"], "id": "oeis-a259148", "kind": "known", "prize": null, "solved": true, "title": "A259148: Decimal expansion of phi(exp(-Pi)), where phi(q) = Product_(n>=1) (1-qⁿ) is the Euler modular function."}
 {"fields": ["Number Theory"], "id": "oeis-a259207", "kind": "open", "prize": null, "solved": false, "title": "A259207: 5x + 1 sequence beginning at 5."}
 {"fields": ["Number Theory"], "id": "oeis-a259215", "kind": "known", "prize": null, "solved": true, "title": "A259215: Number of (n+1) X (1+1) 0..1 arrays with each 2 X 2 subblock having clockwise pattern 0000 0011 or 0101."}
 {"fields": ["Number Theory"], "id": "oeis-a259226", "kind": "open", "prize": null, "solved": true, "title": "A259226: Numbers n such that A157480(n) = A259232(n)."}
@@ -11161,7 +11161,7 @@
 {"fields": ["Number Theory"], "id": "oeis-a274332", "kind": "open", "prize": null, "solved": false, "title": "A274332: Team size n for which there exists a balanced tournament for 2n+1 players so that in 2n+1 matches each player plays exactly n-1 ti"}
 {"fields": ["Number Theory"], "id": "oeis-a274334", "kind": "open", "prize": null, "solved": false, "title": "A274334: Numbers whose cube is the sum of 4 positive cubes."}
 {"fields": ["Number Theory"], "id": "oeis-a274377", "kind": "known", "prize": null, "solved": true, "title": "A274377: E.g.f. satisfies: A(x)^A(x) = exp(2x) A(-x)^A(-x)."}
-{"fields": ["Number Theory"], "id": "oeis-a274397", "kind": "open", "prize": null, "solved": false, "title": "A274397: Positive integers m such that sigma(m) is divisible by 5."}
+{"fields": ["Number Theory"], "id": "oeis-a274397", "kind": "known", "prize": null, "solved": true, "title": "A274397: Positive integers m such that sigma(m) is divisible by 5."}
 {"fields": ["Number Theory"], "id": "oeis-a274479", "kind": "known", "prize": null, "solved": true, "title": "A274479: G.f. satisfies: A(x)² = A(x²/(1 - 2x - 4x²))."}
 {"fields": ["Number Theory"], "id": "oeis-a274504", "kind": "open", "prize": null, "solved": true, "title": "A274504: Primes with Kronecker symbol (p|14) != 1."}
 {"fields": ["Number Theory"], "id": "oeis-a274507", "kind": "open", "prize": null, "solved": false, "title": "A274507: Primes one more than the sum over a pair of prime numbers that differ by 8."}
@@ -12286,7 +12286,7 @@
 {"fields": ["Number Theory"], "id": "oeis-a287132", "kind": "open", "prize": null, "solved": false, "title": "A287132: Decimal representation of the diagonal from the origin to the corner of the n-th stage of growth of the two-dimensional cellular a"}
 {"fields": ["Number Theory"], "id": "oeis-a287164", "kind": "open", "prize": null, "solved": false, "title": "A287164: Primes having a unique partition into three squares."}
 {"fields": ["Number Theory"], "id": "oeis-a287183", "kind": "known", "prize": null, "solved": true, "title": "A287183: Positions of 0 in A288106; complement of A287184."}
-{"fields": ["Number Theory"], "id": "oeis-a287184", "kind": "open", "prize": null, "solved": false, "title": "A287184: Positions of 1 in A288106; complement of A287183."}
+{"fields": ["Number Theory"], "id": "oeis-a287184", "kind": "known", "prize": null, "solved": true, "title": "A287184: Positions of 1 in A288106; complement of A287183."}
 {"fields": ["Number Theory"], "id": "oeis-a287185", "kind": "known", "prize": null, "solved": true, "title": "A287185: a(n) = 3a(n-2) + a(n-3) + a(n-5) - 3a(n-6) - a(n-7), where a(0) = 2, a(1) = 4, a(2) = 7, a(3) = 14, a(4) = 25, a(5) = 47, a(6) ="}
 {"fields": ["Number Theory"], "id": "oeis-a287186", "kind": "open", "prize": null, "solved": false, "title": "A287186: Positions of 1 in A287457; complement of A287519."}
 {"fields": ["Number Theory"], "id": "oeis-a287190", "kind": "open", "prize": null, "solved": false, "title": "A287190: Binary representation of the diagonal from the corner to the origin of the n-th stage of growth of the two-dimensional cellular au"}
@@ -13593,7 +13593,7 @@
 {"fields": ["Combinatorics"], "id": "oeis-a308758", "kind": "known", "prize": null, "solved": true, "title": "A308758: Sum of the third largest parts of the partitions of n into 4 parts."}
 {"fields": ["Combinatorics"], "id": "oeis-a308759", "kind": "known", "prize": null, "solved": true, "title": "A308759: Sum of the second largest parts of the partitions of n into 4 parts."}
 {"fields": ["Combinatorics"], "id": "oeis-a308760", "kind": "known", "prize": null, "solved": true, "title": "A308760: Sum of the largest parts of the partitions of n into 4 parts."}
-{"fields": ["Number Theory"], "id": "oeis-a308766", "kind": "open", "prize": null, "solved": false, "title": "A308766: Numbers k such that the minimal mark in a length k sparse ruler is round(sqrt(9 + 12k)/2) + 1."}
+{"fields": ["Number Theory"], "id": "oeis-a308766", "kind": "known", "prize": null, "solved": true, "title": "A308766: Numbers k such that the minimal mark in a length k sparse ruler is round(sqrt(9 + 12k)/2) + 1."}
 {"fields": ["Combinatorics"], "id": "oeis-a308775", "kind": "open", "prize": null, "solved": false, "title": "A308775: Sum of all the parts in the partitions of n into 4 parts."}
 {"fields": ["Combinatorics"], "id": "oeis-a308815", "kind": "known", "prize": null, "solved": true, "title": "A308815: a(n) = 16ⁿSum_(i=0..n) 2ⁱbinomial(n, i)Catalan(2n-i)."}
 {"fields": ["Number Theory"], "id": "oeis-a308816", "kind": "open", "prize": null, "solved": false, "title": "A308816: Primes r such that there exist primes p, q with p² - 2q² = r."}
@@ -14268,7 +14268,7 @@
 {"fields": ["Number Theory"], "id": "oeis-a321856", "kind": "known", "prize": null, "solved": true, "title": "A321856: Number of primes of the form 3m + 2 <= n minus number of primes of the form 3m + 1 <= n."}
 {"fields": ["Number Theory"], "id": "oeis-a321857", "kind": "known", "prize": null, "solved": true, "title": "A321857: a(n) = Pi(5,2)(n) + Pi(5,3)(n) - Pi(5,1)(n) - Pi(5,4)(n) where Pi(a,b)(x) denotes the number of primes in the arithmetic progressi"}
 {"fields": ["Number Theory"], "id": "oeis-a321858", "kind": "open", "prize": null, "solved": false, "title": "A321858: a(n) = Pi(12,5)(n) + Pi(12,7)(n) - Pi(12,1)(n) - Pi(12,11)(n) where Pi(a,b)(x) denotes the number of primes in the arithmetic prog"}
-{"fields": ["Number Theory"], "id": "oeis-a321859", "kind": "open", "prize": null, "solved": false, "title": "A321859: Number of primes congruent to 3, 5, 6 modulo 7 and <= n minus number of primes congruent to 1, 2, 4 modulo 7 and <= n."}
+{"fields": ["Number Theory"], "id": "oeis-a321859", "kind": "known", "prize": null, "solved": true, "title": "A321859: Number of primes congruent to 3, 5, 6 modulo 7 and <= n minus number of primes congruent to 1, 2, 4 modulo 7 and <= n."}
 {"fields": ["Number Theory"], "id": "oeis-a321861", "kind": "open", "prize": null, "solved": false, "title": "A321861: a(n) = A071838(prime(n))."}
 {"fields": ["Number Theory"], "id": "oeis-a321862", "kind": "open", "prize": null, "solved": false, "title": "A321862: a(n) = A321857(prime(n))."}
 {"fields": ["Number Theory"], "id": "oeis-a321883", "kind": "open", "prize": null, "solved": false, "title": "A321883: Nonnegative integers n for which n! + 1 is not a square."}
@@ -17235,7 +17235,7 @@
 {"fields": ["Number Theory"], "id": "oeis-a377903", "kind": "open", "prize": null, "solved": false, "title": "A377903: Indices of records in A302656."}
 {"fields": ["Number Theory"], "id": "oeis-a377992", "kind": "known", "prize": null, "solved": true, "title": "A377992: Irregular triangle giving on row n all antiderivatives of A024451(n), for n >= 2."}
 {"fields": ["Number Theory"], "id": "oeis-a378018", "kind": "open", "prize": null, "solved": false, "title": "A378018: Primes p which can be written as p = (A060735(k) +- next largest prime factor not in A060735(k)) for some k."}
-{"fields": ["Number Theory"], "id": "oeis-a378125", "kind": "unformalized", "prize": null, "solved": false, "title": "A378125: Triangle T(n, k) read by rows. Let m be a nonzero rational number then T(n, m mod (n+1)) is the n-th coefficient in the Hasse-Weil"}
+{"fields": ["Number Theory"], "id": "oeis-a378125", "kind": "open", "prize": null, "solved": false, "title": "A378125: Triangle T(n, k) read by rows. Let m be a nonzero rational number then T(n, m mod (n+1)) is the n-th coefficient in the Hasse-Weil"}
 {"fields": ["Number Theory"], "id": "oeis-a378143", "kind": "open", "prize": null, "solved": false, "title": "A378143: a(n) is the smallest prime of the form (2p)^(2ⁿ) + 1 for some prime p."}
 {"fields": ["Combinatorics"], "id": "oeis-a378145", "kind": "open", "prize": null, "solved": true, "title": "A378145: Riordan triangle (1 + x C(x), x C(x)), where C(x) is g.f. of A000108."}
 {"fields": ["Combinatorics"], "id": "oeis-a378174", "kind": "known", "prize": null, "solved": true, "title": "A378174: Maximum number of clues in an n X n crossword puzzle where each word is at least 4 letters long and the puzzle has 180-degree rota"}
@@ -17548,7 +17548,7 @@
 {"fields": ["Number Theory"], "id": "oeis-a384149", "kind": "known", "prize": null, "solved": true, "title": "A384149: Irregular triangle T(n, k) in which row n gives the 2-densely-aggregated composition of sigma(n)."}
 {"fields": ["Combinatorics"], "id": "oeis-a384162", "kind": "open", "prize": null, "solved": false, "title": "A384162: Number of length n words over an n-ary alphabet such that a single letter in every run of letters is marked."}
 {"fields": ["Number Theory"], "id": "oeis-a384184", "kind": "open", "prize": null, "solved": true, "title": "A384184: Order of the permutation of 0,...,n-1 formed by successively swapping elements at i and 2i mod n, for i = 0,...,n-1."}
-{"fields": ["Number Theory"], "id": "oeis-a384193", "kind": "unformalized", "prize": null, "solved": false, "title": "A384193: Slice of elementary triangular automaton rule 210, starting from a lone 1 cell."}
+{"fields": ["Number Theory"], "id": "oeis-a384193", "kind": "open", "prize": null, "solved": false, "title": "A384193: Slice of elementary triangular automaton rule 210, starting from a lone 1 cell."}
 {"fields": ["Number Theory"], "id": "oeis-a384195", "kind": "open", "prize": null, "solved": false, "title": "A384195: a(n) = tau(n+1) - tau(n-1), where tau(n) = A000005(n), the number of divisors of n."}
 {"fields": ["Number Theory"], "id": "oeis-a384225", "kind": "known", "prize": null, "solved": true, "title": "A384225: Irregular triangle read by rows: T(n,k) is the number of odd numbers in the k-th 2-dense sublist of divisors of n, with n >= 1, k"}
 {"fields": ["Number Theory"], "id": "oeis-a384228", "kind": "open", "prize": null, "solved": false, "title": "A384228: Numbers k such that 128 3ᵏ - 1 is prime."}

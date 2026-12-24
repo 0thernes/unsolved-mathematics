@@ -3,7 +3,7 @@
 # Related to the Millennium Prize problems — Left to Solve program mirror
 
 > [!IMPORTANT]
-> **Third-party data, mirrored daily (all 33 programs / all items).** Counts, kinds and "solved here" flags come from
+> **Third-party data, mirrored daily (all 35 programs / all items).** Counts, kinds and "solved here" flags come from
 > [lefttosolve.com](https://lefttosolve.com/programs) (formal Lean statements from
 > [google-deepmind/formal-conjectures](https://github.com/google-deepmind/formal-conjectures), Apache-2.0; titles from
 > MathOverflow, Math StackExchange, OEIS and Wikipedia remain under their upstream CC BY-SA 4.0 / source licenses and
@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Related%20to%20the%20Millennium%20Prize%20problems) · Conjectures next to the Clay Millennium Prize problems (NP ≠ coNP, P = BPP, the extended Riemann hypothesis, BSD over number fields, smooth Poincaré cases). They carry no Clay prize.
 
-Targets 15 · card open 7 · mirrored open 7 · solved by kind (site claim): `warmup: 2` · kinds open/known/warmup/unformalized/other = 7/6/2/0/0 · snapshot `3f742de58019402a` (`2026-12-23T07:46:10Z`).
+Targets 15 · card open 7 · mirrored open 7 · solved by kind (site claim): `warmup: 2` · kinds open/known/warmup/unformalized/other = 7/6/2/0/0 · snapshot `0df2e30cf1dff8e5` (`2026-12-24T07:43:48Z`).
 
 Back to [all programs](../PROGRAMS.md).
 
