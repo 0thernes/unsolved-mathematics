@@ -12,9 +12,9 @@
 > never misread as solved open conjectures. This Atlas has **not** verified external claims, and nothing in this mirror
 > modifies `data/problems.yaml`. Not affiliated with Left to Solve.
 
-[Program page](https://lefttosolve.com/programs/Papers) · Open problems stated in research papers and books.
+[Program page](https://lefttosolve.com/programs/Papers) · 
 
-Targets 180 · card open 69 · mirrored open 74 · solved by kind (site claim): `open: 3, known: 82, warmup: 5` · kinds open/known/warmup/unformalized/other = 74/101/5/0/0 · snapshot `0df2e30cf1dff8e5` (`2026-12-24T07:43:48Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
+Targets 180 · card open 69 · mirrored open 74 · solved by kind (site claim): `open: 3, known: 84, warmup: 5` · kinds open/known/warmup/unformalized/other = 74/101/5/0/0 · snapshot `68c98aed5faf78d9` (`2026-12-26T11:15:40Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
 
 Back to [all programs](../PROGRAMS.md).
 
@@ -161,11 +161,11 @@ Back to [all programs](../PROGRAMS.md).
 | 139 | [`ReedOmegaDeltaChi.reed_omega_delta_chi_conjecture_for_finite_graphs`](https://lefttosolve.com/p/ReedOmegaDeltaChi.reed_omega_delta_chi_conjecture_for_finite_graphs) | Reed's omega, delta, and chi conjecture — reed omega delta chi conjecture for finite graphs | open | Combinatorics |  |  |
 | 140 | [`RiemannHypothesis.beurling_nyman_criterion`](https://lefttosolve.com/p/RiemannHypothesis.beurling_nyman_criterion) | Beurling-Nyman Criterion | known | Measure & Integration, Number Theory |  | yes |
 | 141 | [`RiemannHypothesis.beurling_nyman_criterion_rhs`](https://lefttosolve.com/p/RiemannHypothesis.beurling_nyman_criterion_rhs) | RiemannHypothesis | known | Measure & Integration, Number Theory |  |  |
-| 142 | [`RiemannHypothesis.lagarias_criterion`](https://lefttosolve.com/p/RiemannHypothesis.lagarias_criterion) | Lagarias' Criterion | known | Number Theory |  |  |
+| 142 | [`RiemannHypothesis.lagarias_criterion`](https://lefttosolve.com/p/RiemannHypothesis.lagarias_criterion) | Lagarias' Criterion | known | Number Theory |  | yes |
 | 143 | [`RiemannHypothesis.lagarias_criterion_rhs`](https://lefttosolve.com/p/RiemannHypothesis.lagarias_criterion_rhs) | RiemannHypothesis | known | Number Theory |  |  |
 | 144 | [`RiemannHypothesis.li_criterion`](https://lefttosolve.com/p/RiemannHypothesis.li_criterion) | Li's Criterion | known | Number Theory |  | yes |
 | 145 | [`RiemannHypothesis.li_criterion_rhs`](https://lefttosolve.com/p/RiemannHypothesis.li_criterion_rhs) | RiemannHypothesis | known | Number Theory |  |  |
-| 146 | [`RiemannHypothesis.robin_criterion`](https://lefttosolve.com/p/RiemannHypothesis.robin_criterion) | Robin's Criterion | known | Number Theory |  |  |
+| 146 | [`RiemannHypothesis.robin_criterion`](https://lefttosolve.com/p/RiemannHypothesis.robin_criterion) | Robin's Criterion | known | Number Theory |  | yes |
 | 147 | [`RiemannHypothesis.robin_criterion_rhs`](https://lefttosolve.com/p/RiemannHypothesis.robin_criterion_rhs) | RiemannHypothesis | known | Number Theory |  |  |
 | 148 | [`RiemannHypothesis.weil_positivity_criterion`](https://lefttosolve.com/p/RiemannHypothesis.weil_positivity_criterion) | Weil's Positivity Criterion | known | Functional Analysis, Number Theory |  | yes |
 | 149 | [`RiemannHypothesis.weil_positivity_criterion_rhs`](https://lefttosolve.com/p/RiemannHypothesis.weil_positivity_criterion_rhs) | RiemannHypothesis | known | Functional Analysis, Number Theory |  |  |

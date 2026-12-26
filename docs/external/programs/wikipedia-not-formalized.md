@@ -12,9 +12,9 @@
 > never misread as solved open conjectures. This Atlas has **not** verified external claims, and nothing in this mirror
 > modifies `data/problems.yaml`. Not affiliated with Left to Solve.
 
-[Program page](https://lefttosolve.com/programs/Wikipedia%20%28not%20formalized%29) · Open problems stated in research papers and books.
+[Program page](https://lefttosolve.com/programs/Wikipedia%20%28not%20formalized%29) · 
 
-Targets 60 · card open 47 · mirrored open 49 · solved by kind (site claim): `known: 8` · kinds open/known/warmup/unformalized/other = 49/10/0/1/0 · snapshot `0df2e30cf1dff8e5` (`2026-12-24T07:43:48Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
+Targets 60 · card open 47 · mirrored open 49 · solved by kind (site claim): `known: 8` · kinds open/known/warmup/unformalized/other = 49/10/0/1/0 · snapshot `68c98aed5faf78d9` (`2026-12-26T11:15:40Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
 
 Back to [all programs](../PROGRAMS.md).
 
@@ -78,5 +78,5 @@ Back to [all programs](../PROGRAMS.md).
 | 56 | [`wpc-vp-vs-vnp`](https://lefttosolve.com/p/wpc-vp-vs-vnp) | VP versus VNP (Valiant's conjecture) | known | Computational Complexity |  |  |
 | 57 | [`wpc-weak-cosmic-censorship`](https://lefttosolve.com/p/wpc-weak-cosmic-censorship) | Weak cosmic censorship conjecture | open | Differential Geometry |  |  |
 | 58 | [`wpc-x-plus-y-sorting`](https://lefttosolve.com/p/wpc-x-plus-y-sorting) | X + Y sorting | open | Computer Science |  |  |
-| 59 | [`wpc-yang-mills-existence-and-mass-gap`](https://lefttosolve.com/p/wpc-yang-mills-existence-and-mass-gap) | Yang–Mills existence and mass gap | open | Quantum Theory |  |  |
+| 59 | [`wpc-yang-mills-existence-and-mass-gap`](https://lefttosolve.com/p/wpc-yang-mills-existence-and-mass-gap) | Yang–Mills existence and mass gap | open | Quantum Theory | $1,000,000 |  |
 | 60 | [`wpc-zeta-5-irrational`](https://lefttosolve.com/p/wpc-zeta-5-irrational) | Is ζ(5) irrational? | open | Number Theory |  |  |

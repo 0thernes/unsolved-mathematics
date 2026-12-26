@@ -2,7 +2,7 @@
 {"fields": ["Number Theory"], "id": "mse-1022617", "kind": "open", "prize": null, "solved": false, "title": "A similar, but hopefully easier problem than Gilbreath's conjecture"}
 {"fields": ["Combinatorics"], "id": "mse-104012", "kind": "open", "prize": null, "solved": false, "title": "Cube nets hexomino tilings."}
 {"fields": ["Number Theory"], "id": "mse-1054560", "kind": "known", "prize": null, "solved": true, "title": "Dickson's (and Bunyakovsky's) conjecture with compositeness constraints"}
-{"fields": ["General Algebra"], "id": "mse-1061115", "kind": "open", "prize": null, "solved": false, "title": "On the problem of polynomial bijection from ℚ×ℚ to ℚ"}
+{"fields": ["General Algebra"], "id": "mse-1061115", "kind": "open", "prize": null, "solved": false, "title": "On the problem of polynomial bijection from ℚ× ℚ to ℚ"}
 {"fields": ["Number Theory"], "id": "mse-1065941", "kind": "open", "prize": null, "solved": false, "title": "Two conjectures regarding φ(n)"}
 {"fields": ["Number Theory"], "id": "mse-107395", "kind": "unformalized", "prize": null, "solved": false, "title": "Open problems with practical outcome in a visible future?"}
 {"fields": ["Number Theory"], "id": "mse-1088563", "kind": "open", "prize": null, "solved": false, "title": "On p^(log_q n), where p and q are distinct primes"}
@@ -15,8 +15,8 @@
 {"fields": ["Number Theory"], "id": "mse-123994", "kind": "open", "prize": null, "solved": false, "title": "Triplets based equation"}
 {"fields": ["General Algebra"], "id": "mse-1244240", "kind": "unformalized", "prize": null, "solved": false, "title": "Comparing Category Theory and Model Theory for Master's Thesis."}
 {"fields": ["Real Functions", "Sequences & Series"], "id": "mse-1250537", "kind": "open", "prize": null, "solved": false, "title": "A conjecture about “equiharmonic numbers” of Flajolet via Doron Zeilberger"}
-{"fields": ["Number Theory"], "id": "mse-1259182", "kind": "unformalized", "prize": null, "solved": false, "title": "Open problems in Banach spaces? universal spaces"}
-{"fields": ["Number Theory", "Sequences & Series"], "id": "mse-1264972", "kind": "open", "prize": null, "solved": false, "title": "Is it true that ∑_(n=0)^(∞)(1)/(n²+2an+b)∈ Bbb Q ⇔ ∃ k∈ Bbb N⁺ such that a²-b=k² ?"}
+{"fields": ["Number Theory"], "id": "mse-1259182", "kind": "open", "prize": null, "solved": false, "title": "Open problems in Banach spaces? universal spaces"}
+{"fields": ["Number Theory", "Sequences & Series"], "id": "mse-1264972", "kind": "open", "prize": null, "solved": false, "title": "Is it true that ∑_(n=0)^(∞)(1)/(n²+2an+b)∈ ℚ ⇔ ∃ k∈ ℕ⁺ such that a²-b=k² ?"}
 {"fields": ["PDEs", "Real Functions"], "id": "mse-1285815", "kind": "known", "prize": null, "solved": true, "title": "prove or disprove an inequality on bounds of derivatives for radial functions"}
 {"fields": ["General Algebra"], "id": "mse-1294014", "kind": "known", "prize": null, "solved": true, "title": "Is it possible to show that a particular theorem or its negation is provable, without knowing which of the two is true?"}
 {"fields": ["Real Functions"], "id": "mse-1348354", "kind": "open", "prize": null, "solved": false, "title": "What steps have been taken so far to solve Brocard's Problem?"}
@@ -28,7 +28,7 @@
 {"fields": ["Number Theory"], "id": "mse-1414857", "kind": "known", "prize": null, "solved": true, "title": "Would this proof strategy work for proving the lonely runner conjecture?"}
 {"fields": ["Number Theory"], "id": "mse-1416221", "kind": "open", "prize": null, "solved": false, "title": "Conjectured new primality test for Mersenne numbers"}
 {"fields": ["Number Theory"], "id": "mse-1426354", "kind": "open", "prize": null, "solved": false, "title": "A mixture with ingredients of two equivalences with Riemann Hypothesis"}
-{"fields": ["Number Theory"], "id": "mse-1457065", "kind": "unformalized", "prize": null, "solved": false, "title": "What does the Grothendieck's period conjecture mean?"}
+{"fields": ["Number Theory"], "id": "mse-1457065", "kind": "open", "prize": null, "solved": false, "title": "What does the Grothendieck's period conjecture mean?"}
 {"fields": ["Probability"], "id": "mse-1463216", "kind": "open", "prize": null, "solved": false, "title": "Asymptotic value of card drawing game"}
 {"fields": ["Number Theory"], "id": "mse-1464339", "kind": "open", "prize": null, "solved": false, "title": "Up to which value is Rassias' conjecture verified?"}
 {"fields": ["Number Theory"], "id": "mse-1477788", "kind": "open", "prize": null, "solved": false, "title": "Classifying Diophantine Equations"}
@@ -43,14 +43,14 @@
 {"fields": ["General Algebra"], "id": "mse-1696714", "kind": "known", "prize": null, "solved": true, "title": "If |G₁|=|G₂|<∞ and |G₁'|<|G₂'|, then |Z(G₁)|≥ |Z(G₂)|? where G' is the commutator subgroup of G."}
 {"fields": ["Number Theory"], "id": "mse-1697145", "kind": "open", "prize": null, "solved": false, "title": "Are there infinitely many primes in any sequence determined by a k that is not a Sierpinski number?"}
 {"fields": ["Number Theory"], "id": "mse-1726236", "kind": "open", "prize": null, "solved": false, "title": "How close are we to knowing the rate of convergence to 0 of ∏_(p≤ x)(1-1/p)⁻¹-e^γlog x ?"}
-{"fields": ["Number Theory"], "id": "mse-1730882", "kind": "unformalized", "prize": null, "solved": false, "title": "Open problems in Galois theory (other than the IGP)"}
+{"fields": ["Number Theory"], "id": "mse-1730882", "kind": "open", "prize": null, "solved": false, "title": "Open problems in Galois theory (other than the IGP)"}
 {"fields": ["Number Theory"], "id": "mse-1731766", "kind": "known", "prize": null, "solved": true, "title": "A question about lonely runner conjecture"}
 {"fields": ["Sequences & Series"], "id": "mse-1737737", "kind": "open", "prize": null, "solved": false, "title": "Is there a way to write this recurrence relation in faster-to-program manner?"}
 {"fields": ["Measure & Integration", "Real Functions"], "id": "mse-1795112", "kind": "open", "prize": null, "solved": false, "title": "Would an integral defined using partitions of an interval into infinitely many intervals make sense?"}
 {"fields": ["Number Theory"], "id": "mse-1803721", "kind": "open", "prize": null, "solved": false, "title": "A very difficult Diophantine problem n² | 3ⁿ+2ⁿ+1"}
 {"fields": ["Number Theory"], "id": "mse-1804411", "kind": "known", "prize": null, "solved": true, "title": "Conjecture about Rabin-Miller pseudo prime test"}
 {"fields": ["Group Theory", "Harmonic Analysis"], "id": "mse-1817572", "kind": "open", "prize": null, "solved": false, "title": "Classification of irreducible (g,K)-modules for other g than sl2"}
-{"fields": ["Number Theory"], "id": "mse-1838931", "kind": "open", "prize": null, "solved": false, "title": "Conjecture about primes and the factorial: for all primes p>5, must there exist a prime q<p such that q≡ m!pmod p for some 2<m<p?"}
+{"fields": ["Number Theory"], "id": "mse-1838931", "kind": "open", "prize": null, "solved": false, "title": "Conjecture about primes and the factorial: for all primes p>5, must there exist a prime q<p such that q≡ m! (mod p) for some 2<m<p?"}
 {"fields": ["Number Theory"], "id": "mse-1854187", "kind": "open", "prize": null, "solved": false, "title": "For any x∈ ℕ does there exist m∈ ℕ such that 2x+1+2m, 2x+1+4m are both prime?"}
 {"fields": ["Logic & Foundations", "Number Theory"], "id": "mse-1855226", "kind": "open", "prize": null, "solved": false, "title": "Is there a finite list of identites in the language of (ℕ,0,1,+,×,gcd,lcm) that generates all the others?"}
 {"fields": ["Number Theory"], "id": "mse-1861380", "kind": "open", "prize": null, "solved": false, "title": "Does every power of two arise as the difference of two primes?"}
@@ -74,7 +74,7 @@
 {"fields": ["Number Theory", "Real Functions"], "id": "mse-2069657", "kind": "open", "prize": null, "solved": false, "title": "Complete this table of formulas for ₂F₁(a,b;c;u) =v with algebraic numbers u,v and a+b=c?"}
 {"fields": ["Combinatorics"], "id": "mse-2076778", "kind": "open", "prize": null, "solved": false, "title": "Sequential square plane-tiling patches"}
 {"fields": ["Number Theory"], "id": "mse-2077302", "kind": "open", "prize": null, "solved": false, "title": "Property of Solutions to Two Correlated Optimization Problems"}
-{"fields": ["Combinatorics"], "id": "mse-2084716", "kind": "open", "prize": null, "solved": false, "title": "Connecting ∑limits _(n=0)^∞(n! (2n)!)/((3n+2)!) and ∑limits _(n=1)^∞(1)/(n C(3n, n))"}
+{"fields": ["Combinatorics"], "id": "mse-2084716", "kind": "open", "prize": null, "solved": false, "title": "Connecting ∑_(n=0)^∞ (n! (2n)!)/((3n+2)!) and ∑_(n=1)^∞ (1)/(n C(3n, n))"}
 {"fields": ["Number Theory"], "id": "mse-209470", "kind": "open", "prize": null, "solved": false, "title": "Asymptotic FLT ⇒FLT using ABC Conjecture"}
 {"fields": ["Algebraic Geometry", "Number Theory"], "id": "mse-2136608", "kind": "known", "prize": null, "solved": true, "title": "Is there an analogue of Galois Theory for multivariate polynomials?"}
 {"fields": ["Number Theory"], "id": "mse-214319", "kind": "open", "prize": null, "solved": false, "title": "When is ⌊ (7ⁿ)/(2ⁿ) ⌋ mod 2ⁿ ≠ 0 ?"}
@@ -88,11 +88,11 @@
 {"fields": ["Number Theory"], "id": "mse-2269073", "kind": "known", "prize": null, "solved": true, "title": "Analog of Cramer's conjecture for primes in a residue class"}
 {"fields": ["Number Theory"], "id": "mse-2270159", "kind": "known", "prize": null, "solved": true, "title": "Set conjectures concerning the asymptotic behaviour of erratic arithmetic functions, related to the Möbius function and the Liouville function"}
 {"fields": ["Number Theory"], "id": "mse-2271294", "kind": "known", "prize": null, "solved": false, "title": "Is the Traveling Salesman Problem with Precedence Constraints NP-hard?"}
-{"fields": ["Number Theory"], "id": "mse-2279379", "kind": "unformalized", "prize": null, "solved": false, "title": "What is the latest verified research on the 3x+1 Problem?"}
+{"fields": ["Number Theory"], "id": "mse-2279379", "kind": "open", "prize": null, "solved": false, "title": "What is the latest verified research on the 3x+1 Problem?"}
 {"fields": ["Game Theory & Economics"], "id": "mse-2280024", "kind": "open", "prize": null, "solved": false, "title": "Is there a known optimal strategy for Go Fish?"}
 {"fields": ["Logic & Foundations", "Number Theory"], "id": "mse-2285471", "kind": "open", "prize": null, "solved": false, "title": "Does Chaitin's constant have infinitely many prime prefixes?"}
 {"fields": ["Number Theory"], "id": "mse-229733", "kind": "open", "prize": null, "solved": false, "title": "Which side has winning strategy in Go?"}
-{"fields": ["Algebraic Geometry"], "id": "mse-2302051", "kind": "unformalized", "prize": null, "solved": false, "title": "The Classifying Topos of Local Rings and Algebraic Geometry"}
+{"fields": ["Algebraic Geometry"], "id": "mse-2302051", "kind": "open", "prize": null, "solved": false, "title": "The Classifying Topos of Local Rings and Algebraic Geometry"}
 {"fields": ["General Algebra"], "id": "mse-2304557", "kind": "open", "prize": null, "solved": false, "title": "A Matrix With Eigenvalues Equal to The Golden Ratio and the Golden Conjugate"}
 {"fields": ["Number Theory"], "id": "mse-2306090", "kind": "open", "prize": null, "solved": true, "title": "A conjectured continued fraction related to a 2F1 hypergeometric function (and a formula for π)"}
 {"fields": ["Game Theory & Economics", "Probability"], "id": "mse-2335075", "kind": "open", "prize": null, "solved": false, "title": "Are there any solvers to Chance Constrained Programming Problems?"}
@@ -148,7 +148,7 @@
 {"fields": ["General Topology", "Linear Algebra"], "id": "mse-2986503", "kind": "open", "prize": null, "solved": true, "title": "Does there exist a continuous path between two sets of oriented basis for a vector space out of a collection of subspaces?"}
 {"fields": ["Geometry", "Sequences & Series"], "id": "mse-2993076", "kind": "open", "prize": null, "solved": false, "title": "A conjecture about the connection between a Penrose tiling and the Fibonacci word fractal"}
 {"fields": ["Category Theory", "Group Theory"], "id": "mse-2994725", "kind": "open", "prize": null, "solved": false, "title": "Is there a categorification of \"(virtually) solvable\"?"}
-{"fields": ["Real Functions"], "id": "mse-3040258", "kind": "known", "prize": null, "solved": false, "title": "Is there any two variable function which has no representation of the form ∑limits _(n=1)^(∞) fₙ(x)gₙ(y)?"}
+{"fields": ["Real Functions"], "id": "mse-3040258", "kind": "known", "prize": null, "solved": false, "title": "Is there any two variable function which has no representation of the form ∑_(n=1)^(∞) fₙ(x)gₙ(y)?"}
 {"fields": ["Algebraic Geometry", "Number Theory"], "id": "mse-3043380", "kind": "open", "prize": null, "solved": false, "title": "Is there a substitution which transforms every Fermat curve into an elliptic curve?"}
 {"fields": ["Combinatorics", "Group Theory"], "id": "mse-3070332", "kind": "open", "prize": null, "solved": false, "title": "Can Erdős-Turán 5/8 theorem be generalised that way?"}
 {"fields": ["Combinatorics"], "id": "mse-3089560", "kind": "open", "prize": null, "solved": false, "title": "Does the Graceful tree conjecture refer to all or only some trees?"}
@@ -164,16 +164,16 @@
 {"fields": ["Number Theory"], "id": "mse-3197125", "kind": "known", "prize": null, "solved": true, "title": "Are 2, 3 the only prime numbers that don't have the digit 1 and are palindromes whose squares are also palindromes?"}
 {"fields": ["Number Theory"], "id": "mse-3198101", "kind": "open", "prize": null, "solved": false, "title": "Pairs of palindromic primes without 1 and have a palindromic product"}
 {"fields": ["Real Functions"], "id": "mse-3200433", "kind": "open", "prize": null, "solved": false, "title": "New results on Identical Binomial Coefficient?"}
-{"fields": ["Number Theory"], "id": "mse-3202090", "kind": "open", "prize": null, "solved": false, "title": "Prove there is only one solution to the Diophantine equation pⁿ - p = q^m - q where p and q are odd primes pgt q"}
-{"fields": ["Number Theory"], "id": "mse-3206134", "kind": "open", "prize": null, "solved": false, "title": "Can the product of n positive integers, where n gt 5 in A.P. be a palindrome?"}
+{"fields": ["Number Theory"], "id": "mse-3202090", "kind": "open", "prize": null, "solved": false, "title": "Prove there is only one solution to the Diophantine equation pⁿ - p = q^m - q where p and q are odd primes p> q"}
+{"fields": ["Number Theory"], "id": "mse-3206134", "kind": "open", "prize": null, "solved": false, "title": "Can the product of n positive integers, where n > 5 in A.P. be a palindrome?"}
 {"fields": ["Number Theory"], "id": "mse-3219050", "kind": "open", "prize": null, "solved": false, "title": "Are 3, 9 the only natural numbers n for which both 2ⁿ-n and 2ⁿ+n are prime?"}
 {"fields": ["Number Theory"], "id": "mse-3230707", "kind": "open", "prize": null, "solved": false, "title": "Is there a maximum number of consecutive sexy prime pair sums that are all divisible by 10?"}
-{"fields": ["Number Theory"], "id": "mse-3241568", "kind": "known", "prize": null, "solved": true, "title": "An asymptotic series for small ∏_(k=n)^∞sinc(2⁻ᵏπ), n→∞"}
-{"fields": ["Measure & Integration", "Special Functions"], "id": "mse-3257042", "kind": "open", "prize": null, "solved": false, "title": "Is there an identity between the Clausen function rm Cl₈(frac π3) and ∑_(n=1)^∞ frac 1n⁹ binom 2nn?"}
+{"fields": ["Number Theory"], "id": "mse-3241568", "kind": "known", "prize": null, "solved": true, "title": "An asymptotic series for small ∏_(k=n)^∞ sinc(2⁻ᵏπ), n→∞"}
+{"fields": ["Measure & Integration", "Special Functions"], "id": "mse-3257042", "kind": "open", "prize": null, "solved": false, "title": "Is there an identity between the Clausen function $\\rm{Cl}_8\\left(\\frac\\pi3\\right)$ and $\\sum_{n=1}^\\infty \\frac{1}{n^9\\,\\binom {2n}n}$?"}
 {"fields": ["Number Theory"], "id": "mse-3257373", "kind": "open", "prize": null, "solved": false, "title": "Is ⌊ ζ(-n) ⌋ only prime for n=23?"}
 {"fields": ["Number Theory"], "id": "mse-3261953", "kind": "open", "prize": null, "solved": false, "title": "Refinement of Bertrand's Postulate"}
 {"fields": ["Number Theory"], "id": "mse-3268475", "kind": "open", "prize": null, "solved": false, "title": "Collatz conjecture, Tao-Collatz remainder and mod n."}
-{"fields": ["Number Theory"], "id": "mse-3271457", "kind": "open", "prize": null, "solved": false, "title": "Conjectures on the primality of ∑limits _(i=1)ⁿ pᵢ^(pᵢ) and ∑limits _(i=1)ⁿ (-1)ⁱpᵢ^(pᵢ)"}
+{"fields": ["Number Theory"], "id": "mse-3271457", "kind": "open", "prize": null, "solved": false, "title": "Conjectures on the primality of ∑_(i=1)ⁿ pᵢ^(pᵢ) and ∑_(i=1)ⁿ (-1)ⁱpᵢ^(pᵢ)"}
 {"fields": ["Number Theory"], "id": "mse-3283519", "kind": "open", "prize": null, "solved": false, "title": "Conjectured formula for the Fabius function"}
 {"fields": ["Number Theory"], "id": "mse-3286093", "kind": "open", "prize": null, "solved": false, "title": "Conjecture: No positive integer can be written as a^b+b^a in more than one way"}
 {"fields": ["Number Theory"], "id": "mse-3290080", "kind": "known", "prize": null, "solved": true, "title": "Conjecture: Is the identity 2⁵-5²=2+5 unique?"}
@@ -184,7 +184,7 @@
 {"fields": ["General Algebra"], "id": "mse-3371305", "kind": "known", "prize": null, "solved": true, "title": "Given n, exist k such that 2ᵏ contains n as string."}
 {"fields": ["Number Theory"], "id": "mse-3385196", "kind": "open", "prize": null, "solved": false, "title": "A generalization of the abc-conjecture?"}
 {"fields": ["Number Theory"], "id": "mse-3398377", "kind": "open", "prize": null, "solved": false, "title": "Proof verification upper bound on the Mondrian Art Problem"}
-{"fields": ["Probability", "Real Functions"], "id": "mse-3400484", "kind": "open", "prize": null, "solved": true, "title": "Is it true that φ(μ)=μ F(μ)²-∫_(μ)^overline vF(v)[1-F(v)]dv≥ 0?"}
+{"fields": ["Probability", "Real Functions"], "id": "mse-3400484", "kind": "open", "prize": null, "solved": true, "title": "Is it true that φ(μ)=μ F(μ)²-∫_(μ)^(v̄)F(v)[1-F(v)]dv≥ 0?"}
 {"fields": ["Commutative Algebra"], "id": "mse-3459480", "kind": "open", "prize": null, "solved": true, "title": "Is there a notion of polynomial ring in \"one half variable\"?"}
 {"fields": ["Number Theory"], "id": "mse-3477463", "kind": "unformalized", "prize": null, "solved": false, "title": "2'nd Law of thermodynamics in a relativistic gas?"}
 {"fields": ["Number Theory"], "id": "mse-3506375", "kind": "open", "prize": null, "solved": false, "title": "Are there any known Collatz-like results?"}
@@ -195,8 +195,8 @@
 {"fields": ["Number Theory"], "id": "mse-3563821", "kind": "open", "prize": null, "solved": false, "title": "Possible relationship between non-divisors of odd perfect numbers and coefficients of corresponding cyclotomic polynomials?"}
 {"fields": ["Commutative Algebra", "Group Theory"], "id": "mse-3566033", "kind": "open", "prize": null, "solved": true, "title": "Is there an example of a Baer ring R for which R/J(R) is not Baer?"}
 {"fields": ["Combinatorics"], "id": "mse-3566870", "kind": "open", "prize": null, "solved": false, "title": "Improvement on the concept of separating families for the union-closed sets conjecture?"}
-{"fields": ["Probability"], "id": "mse-3578846", "kind": "known", "prize": null, "solved": true, "title": "Is there a well-defined uniform' distribution on C([0, 1])?"}
-{"fields": ["Number Theory"], "id": "mse-3587363", "kind": "open", "prize": null, "solved": false, "title": "For any k gt 3, if n!+k is a perfect power then does there exist any ngt k?"}
+{"fields": ["Probability"], "id": "mse-3578846", "kind": "known", "prize": null, "solved": true, "title": "Is there a well-defined ‘uniform' distribution on C([0, 1])?"}
+{"fields": ["Number Theory"], "id": "mse-3587363", "kind": "open", "prize": null, "solved": false, "title": "For any k > 3, if n!+k is a perfect power then does there exist any n> k?"}
 {"fields": ["General Algebra"], "id": "mse-3589121", "kind": "open", "prize": null, "solved": false, "title": "Pattern in Number of Conjugacy Classes of p-groups"}
 {"fields": ["General Topology"], "id": "mse-359158", "kind": "open", "prize": null, "solved": false, "title": "How to classify principal bundles over a 2 dimensional surface?"}
 {"fields": ["Number Theory"], "id": "mse-3611711", "kind": "unformalized", "prize": null, "solved": false, "title": "Open problems in Functions of One Complex Variable?"}
@@ -204,14 +204,14 @@
 {"fields": ["Combinatorics"], "id": "mse-3626640", "kind": "known", "prize": null, "solved": false, "title": "How were the five large solutions to the Fermat-Catalan conjecture found?"}
 {"fields": ["Number Theory"], "id": "mse-3626667", "kind": "open", "prize": null, "solved": false, "title": "If qᵏ n² is an odd perfect number with special prime q, then k ≠ 1 (MSE version)"}
 {"fields": ["Number Theory"], "id": "mse-3630788", "kind": "unformalized", "prize": null, "solved": false, "title": "Open questions in Probability"}
-{"fields": ["Number Theory"], "id": "mse-3676029", "kind": "unformalized", "prize": null, "solved": false, "title": "Interpretation and Implications of the Abundance Conjecture"}
+{"fields": ["Number Theory"], "id": "mse-3676029", "kind": "open", "prize": null, "solved": false, "title": "Interpretation and Implications of the Abundance Conjecture"}
 {"fields": ["Number Theory"], "id": "mse-3679252", "kind": "known", "prize": null, "solved": true, "title": "Closed Nowhere dense is frentier of an open set"}
 {"fields": ["Number Theory"], "id": "mse-3683851", "kind": "open", "prize": null, "solved": false, "title": "Grimm's Weak Conjecture"}
 {"fields": ["Combinatorics"], "id": "mse-3692582", "kind": "open", "prize": null, "solved": false, "title": "What is the current status of the snark theorem?"}
 {"fields": ["General Algebra"], "id": "mse-3707101", "kind": "open", "prize": null, "solved": false, "title": "Searching for unsolved problems in the field of stability"}
 {"fields": ["Number Theory"], "id": "mse-3707157", "kind": "known", "prize": null, "solved": true, "title": "To prove the existence of solution(s) of (a)/(b+c)+(b)/(a+c)+(c)/(a+b)=4"}
 {"fields": ["Number Theory"], "id": "mse-3709724", "kind": "known", "prize": null, "solved": true, "title": "Conjectured upper bound (Γ(x+n))/(Γ(x)) and limit at infinity"}
-{"fields": ["Number Theory"], "id": "mse-3713941", "kind": "unformalized", "prize": null, "solved": false, "title": "Current Open Problems Similar to the Basel Problem?"}
+{"fields": ["Number Theory"], "id": "mse-3713941", "kind": "open", "prize": null, "solved": false, "title": "Current Open Problems Similar to the Basel Problem?"}
 {"fields": ["Number Theory"], "id": "mse-3720724", "kind": "open", "prize": null, "solved": false, "title": "Conjecture on the sum of prime factors"}
 {"fields": ["Number Theory"], "id": "mse-3754342", "kind": "open", "prize": null, "solved": false, "title": "Conjecture about rational numbers"}
 {"fields": ["Number Theory"], "id": "mse-3767162", "kind": "known", "prize": null, "solved": true, "title": "Is it an open problem? (Sums of squares)"}
@@ -225,8 +225,8 @@
 {"fields": ["Number Theory"], "id": "mse-3839696", "kind": "open", "prize": null, "solved": false, "title": "Van der Pol's identity for the sum of divisors and a quartic polynomial equation for odd perfect numbers"}
 {"fields": ["Algebraic Geometry", "Commutative Algebra"], "id": "mse-384902", "kind": "open", "prize": null, "solved": false, "title": "Classification of local Artin (commutative) rings which are finite over an algebraically closed field"}
 {"fields": ["Logic & Foundations", "Number Theory"], "id": "mse-3867716", "kind": "open", "prize": null, "solved": false, "title": "Open problems that can be stated in Presburger arithmetic"}
-{"fields": ["Number Theory"], "id": "mse-3880570", "kind": "unformalized", "prize": null, "solved": false, "title": "Open questions in algebraic geometry that need insights from computations"}
-{"fields": ["Number Theory"], "id": "mse-3897185", "kind": "open", "prize": null, "solved": false, "title": "Is X = (n-1)ⁿ + n always composite for n ≥ 4 ∈ Bbb Z?"}
+{"fields": ["Number Theory"], "id": "mse-3880570", "kind": "open", "prize": null, "solved": false, "title": "Open questions in algebraic geometry that need insights from computations"}
+{"fields": ["Number Theory"], "id": "mse-3897185", "kind": "open", "prize": null, "solved": false, "title": "Is X = (n-1)ⁿ + n always composite for n ≥ 4 ∈ ℤ?"}
 {"fields": ["Commutative Algebra", "Group Theory"], "id": "mse-391917", "kind": "open", "prize": null, "solved": false, "title": "Is there a general algorithm to find a primitive element of a given finite extension (with a finite number of intermediate fields)?)"}
 {"fields": ["Group Theory"], "id": "mse-3925067", "kind": "open", "prize": null, "solved": false, "title": "Is there a group G for which Aut(G) ≃ (ℝ,+)?"}
 {"fields": ["Number Theory"], "id": "mse-4013811", "kind": "open", "prize": null, "solved": false, "title": "A combinatorial sieve for a specific setup"}
@@ -241,7 +241,7 @@
 {"fields": ["Geometry"], "id": "mse-4173323", "kind": "open", "prize": null, "solved": false, "title": "Is there an ellipse with rational major and minor axes which has a \"simple\" closed form perimeter?"}
 {"fields": ["Number Theory", "Sequences & Series"], "id": "mse-4185558", "kind": "open", "prize": null, "solved": false, "title": "Is there any \"nice\" representation for algebraic numbers of degree 3 (or higher)?"}
 {"fields": ["Number Theory"], "id": "mse-419004", "kind": "open", "prize": null, "solved": false, "title": "Are there infinitely many semi primes of the form x² + 2x for integral x?"}
-{"fields": ["Probability", "Sequences & Series"], "id": "mse-4190405", "kind": "open", "prize": null, "solved": true, "title": "Asymptotic behavior of recurrence xₙ₊₁=mbox Stdev(x₁,…,xₙ)"}
+{"fields": ["Probability", "Sequences & Series"], "id": "mse-4190405", "kind": "open", "prize": null, "solved": true, "title": "Asymptotic behavior of recurrence xₙ₊₁=Stdev(x₁,…,xₙ)"}
 {"fields": ["Number Theory"], "id": "mse-4191460", "kind": "open", "prize": null, "solved": false, "title": "Does this \"improvement\" to I(m) < 2, if pᵏ m² is an odd perfect number with special prime p, work?"}
 {"fields": ["Geometry"], "id": "mse-4191843", "kind": "open", "prize": null, "solved": false, "title": "Another 6 points circle associated with a triangle?"}
 {"fields": ["Number Theory"], "id": "mse-4226512", "kind": "open", "prize": null, "solved": false, "title": "What's the link between de Bruijn-Newman constant and RH"}
@@ -257,7 +257,7 @@
 {"fields": ["Number Theory"], "id": "mse-437110", "kind": "open", "prize": null, "solved": false, "title": "Odd perfect squares whose decimal representation consist only of 1's and 0's"}
 {"fields": ["Number Theory"], "id": "mse-4373284", "kind": "open", "prize": null, "solved": false, "title": "Conjecture: between any two consecutive squares, there are integers matching each of 2p, 3p, and 4p; also, more terms with higher degrees"}
 {"fields": ["Real Functions", "Sequences & Series"], "id": "mse-4385468", "kind": "known", "prize": null, "solved": true, "title": "Does there exist any p >0 such that (1)/(n^p sin(n)) → 0,n→+∞?"}
-{"fields": ["Number Theory"], "id": "mse-4398439", "kind": "known", "prize": null, "solved": true, "title": "(Dis)prove (4(3√2-4))/(a+b+c+d)+∑limits _(cyc)frac 1√ a≥3√2 for positive a, b, c, d with ∑_(cyc)frac 11+a=2"}
+{"fields": ["Number Theory"], "id": "mse-4398439", "kind": "known", "prize": null, "solved": true, "title": "(Dis)prove (4(3√2-4))/(a+b+c+d)+∑_(cyc)(1)/(√ a)≥3√2 for positive a, b, c, d with ∑_(cyc)(1)/(1+a)=2"}
 {"fields": ["Commutative Algebra", "Real Functions"], "id": "mse-4399939", "kind": "known", "prize": null, "solved": true, "title": "Prove or disprove that the power of positive term polynomial will be eventually single peak"}
 {"fields": ["General Algebra"], "id": "mse-440720", "kind": "open", "prize": null, "solved": false, "title": "Throw a die three times, and get maximum number of different sums."}
 {"fields": ["Measure & Integration"], "id": "mse-4439933", "kind": "known", "prize": null, "solved": true, "title": "Is there a generalized solution to the \"Freshman's dream\" of derivatives equation?"}
@@ -279,7 +279,7 @@
 {"fields": ["Number Theory"], "id": "mse-4571438", "kind": "open", "prize": null, "solved": false, "title": "Coman's Last Conjecture stating that every prime q ≥ 11 can be written as 3 · (p₁-1) + p₂, where both p₁ and p₂ are prime numbers."}
 {"fields": ["Number Theory"], "id": "mse-4632595", "kind": "open", "prize": null, "solved": false, "title": "Conjecture about difference of Fibonacci numbers and primes"}
 {"fields": ["Group Theory", "Linear Algebra"], "id": "mse-4636083", "kind": "known", "prize": null, "solved": true, "title": "Is there a subgroup of the general linear group isomorphic to the general linear group?"}
-{"fields": ["Number Theory"], "id": "mse-4644698", "kind": "open", "prize": null, "solved": false, "title": "Every twin prime average x gt 6 is the sum of two twin prime averages (Code checked up to x ≤ 1,000,000)."}
+{"fields": ["Number Theory"], "id": "mse-4644698", "kind": "open", "prize": null, "solved": false, "title": "Every twin prime average x > 6 is the sum of two twin prime averages (Code checked up to x ≤ 1,000,000)."}
 {"fields": ["Number Theory"], "id": "mse-4649148", "kind": "open", "prize": null, "solved": false, "title": "Are there an infinity of consecutive primes that have no common digit?"}
 {"fields": ["Combinatorics"], "id": "mse-4655227", "kind": "open", "prize": null, "solved": false, "title": "Marjorie Senechal (2011): \"The question of packing tetrahedra is still unsolved\" Is it still unsolved?"}
 {"fields": ["Number Theory"], "id": "mse-468037", "kind": "open", "prize": null, "solved": false, "title": "Can an odd perfect number be divisible by 101?"}
@@ -292,7 +292,7 @@
 {"fields": ["Number Theory"], "id": "mse-4767550", "kind": "open", "prize": null, "solved": false, "title": "A Number-theoretic Generalization of the Union-closed Sets Conjecture"}
 {"fields": ["Geometry"], "id": "mse-4769164", "kind": "open", "prize": null, "solved": false, "title": "Is there a metric on the plane for which (unit) circles are triangles?"}
 {"fields": ["Combinatorics"], "id": "mse-4781908", "kind": "known", "prize": null, "solved": false, "title": "Is there an algorithm for this variant of the dominating set problem?"}
-{"fields": ["Dynamical Systems", "Sequences & Series"], "id": "mse-4781942", "kind": "open", "prize": null, "solved": false, "title": "Conjecture: If a₁∈ℤ and aₙ=sec (aₙ₋₁) then the proportion of positive terms approaches (1)/(√(2π)) as n→∞."}
+{"fields": ["Dynamical Systems", "Sequences & Series"], "id": "mse-4781942", "kind": "open", "prize": null, "solved": false, "title": "Conjecture: If a₁∈ ℤ and aₙ=sec (aₙ₋₁) then the proportion of positive terms approaches (1)/(√(2π)) as n→∞."}
 {"fields": ["Number Theory"], "id": "mse-4782732", "kind": "known", "prize": null, "solved": false, "title": "Is the weak Goldbach conjecture proved?"}
 {"fields": ["Combinatorics"], "id": "mse-4804070", "kind": "known", "prize": null, "solved": true, "title": "Does My Conjecture on Selecting 'Special Nodes' in TSP Matrices to Eliminate 97-99% of Edges Hold Potential for Polynomial Time Solutions?"}
 {"fields": ["Combinatorics"], "id": "mse-4805933", "kind": "open", "prize": null, "solved": false, "title": "Galois theory in combinatorics"}
@@ -302,21 +302,21 @@
 {"fields": ["Combinatorics"], "id": "mse-4848183", "kind": "open", "prize": null, "solved": false, "title": "Minimum number of edges for a tree that joins the 27 nodes of a 3 × 3 × 3 regular grid"}
 {"fields": ["Complex Analysis", "Special Functions"], "id": "mse-4857428", "kind": "open", "prize": null, "solved": false, "title": "Is there a rotation formula for the gamma function: Γ(e^(iθ) z) = Γ(z)· F_z(θ), 0≤ θ <2π?"}
 {"fields": ["Number Theory"], "id": "mse-4877902", "kind": "open", "prize": null, "solved": false, "title": "Are there infinitely many primes that are a highly composite number ± 1?"}
-{"fields": ["Number Theory"], "id": "mse-4887134", "kind": "open", "prize": null, "solved": false, "title": "Is N=3· 2ᵏ+1 prime if and only if 2^(N-1)≡ 1 pmod N?"}
+{"fields": ["Number Theory"], "id": "mse-4887134", "kind": "open", "prize": null, "solved": false, "title": "Is N=3· 2ᵏ+1 prime if and only if 2^(N-1)≡ 1 (mod N)?"}
 {"fields": ["Number Theory"], "id": "mse-4891945", "kind": "open", "prize": null, "solved": false, "title": "How do you find constants in an k-Tuple conjectures?"}
 {"fields": ["Geometry"], "id": "mse-4893052", "kind": "known", "prize": null, "solved": true, "title": "Conjecture: Two different random triangles (both based on random points on a circle) have the same distribution of side length ratios."}
 {"fields": ["Functional Analysis", "General Topology"], "id": "mse-490449", "kind": "known", "prize": null, "solved": true, "title": "What are some characterizations of the strong and total variation topologies on measures?"}
 {"fields": ["Number Theory"], "id": "mse-4906692", "kind": "open", "prize": null, "solved": false, "title": "The convergence of the Flint Hills series vs the convergence of lim_(n→∞)(1)/(n³sin²(n))"}
-{"fields": ["General Topology", "Real Functions"], "id": "mse-4912917", "kind": "known", "prize": null, "solved": true, "title": "Is there a path-connected, \"anti-convex\" subset of ℝ² containing (ℝsmallsetminus ℚ)²?"}
+{"fields": ["General Topology", "Real Functions"], "id": "mse-4912917", "kind": "known", "prize": null, "solved": true, "title": "Is there a path-connected, \"anti-convex\" subset of ℝ² containing (ℝ∖ ℚ)²?"}
 {"fields": ["Number Theory"], "id": "mse-4930059", "kind": "known", "prize": null, "solved": true, "title": "For each integer k, does there exist a k-tuple of primes, (pₙ)_(n=1)ᵏ, s.t. for each n, pₙ₊₁=2pₙ- 1 or pₙ₊₁ =2pₙ+1?"}
-{"fields": ["Combinatorics"], "id": "mse-4932316", "kind": "unformalized", "prize": null, "solved": false, "title": "The n-th number open problems"}
+{"fields": ["Combinatorics"], "id": "mse-4932316", "kind": "open", "prize": null, "solved": false, "title": "The n-th number open problems"}
 {"fields": ["Number Theory"], "id": "mse-4932367", "kind": "open", "prize": null, "solved": false, "title": "Implications of having access to the Busy Beaver oracle"}
 {"fields": ["Combinatorics"], "id": "mse-4934709", "kind": "open", "prize": null, "solved": false, "title": "The 27 dots problem"}
 {"fields": ["Geometry", "Sequences & Series"], "id": "mse-4937560", "kind": "open", "prize": null, "solved": false, "title": "Does the Sequence formed by Intersecting Angle Bisector in a Pentagon converges?"}
 {"fields": ["Combinatorics"], "id": "mse-4941096", "kind": "open", "prize": null, "solved": false, "title": "Is there a digraph with these 3 properties?"}
-{"fields": ["General Topology"], "id": "mse-4945262", "kind": "unformalized", "prize": null, "solved": false, "title": "Is there a \"nice\" description of Bousfield localisation at H ℤ?"}
+{"fields": ["General Topology"], "id": "mse-4945262", "kind": "open", "prize": null, "solved": false, "title": "Is there a \"nice\" description of Bousfield localisation at H ℤ?"}
 {"fields": ["Number Theory"], "id": "mse-4946715", "kind": "open", "prize": null, "solved": false, "title": "Collatz sequence but multiplying by a large odd number rather than 3. What is the simplest way to prove that a sequence goes off to infinity?"}
-{"fields": ["Number Theory"], "id": "mse-4948667", "kind": "known", "prize": null, "solved": true, "title": "T/F: If α∈ℝ_(>1) is not Pisot, then {⌊αⁿ⌋:n∈ℕ} contains infinitely many odd and even integers"}
+{"fields": ["Number Theory"], "id": "mse-4948667", "kind": "known", "prize": null, "solved": true, "title": "T/F: If α∈ ℝ_(>1) is not Pisot, then {⌊αⁿ⌋:n∈ ℕ} contains infinitely many odd and even integers"}
 {"fields": ["Functional Analysis", "Real Functions"], "id": "mse-4948679", "kind": "known", "prize": null, "solved": true, "title": "Is there a Log-Sobolev inequality for Lebesgue measure on [0,1] on compact subsets of ℝⁿ?"}
 {"fields": ["Number Theory"], "id": "mse-49627", "kind": "open", "prize": null, "solved": false, "title": "Weak version of Fortune's conjecture"}
 {"fields": ["Complex Analysis", "PDEs"], "id": "mse-4968637", "kind": "known", "prize": null, "solved": true, "title": "Do there exist 4th+ order ODEs whose solutions are closed under composition?"}
@@ -329,7 +329,7 @@
 {"fields": ["Number Theory"], "id": "mse-5008052", "kind": "open", "prize": null, "solved": false, "title": "Is it known that all primes can be expressed as a square number minus a prime number?"}
 {"fields": ["Number Theory"], "id": "mse-5011086", "kind": "open", "prize": null, "solved": false, "title": "Is there a formula to generate all n - step odd numbers that all reduce to 1?"}
 {"fields": ["Commutative Algebra", "Group Theory"], "id": "mse-5011183", "kind": "known", "prize": null, "solved": true, "title": "Is there a ring whose unit group is the p-Prüfer group?"}
-{"fields": ["Commutative Algebra", "Real Functions"], "id": "mse-5025318", "kind": "open", "prize": null, "solved": true, "title": "Is there a surjective polynomial function ℕ²→ℤ²?"}
+{"fields": ["Commutative Algebra", "Real Functions"], "id": "mse-5025318", "kind": "open", "prize": null, "solved": true, "title": "Is there a surjective polynomial function ℕ²→ ℤ²?"}
 {"fields": ["Number Theory"], "id": "mse-5038841", "kind": "open", "prize": null, "solved": false, "title": "Is this \"easier\" Collatz conjecture (in particular, it is the Collatz conjecture with an additional rule) provable by elementary means?"}
 {"fields": ["Number Theory"], "id": "mse-5042058", "kind": "known", "prize": null, "solved": true, "title": "Are there infinitely many primes of the form p + q + 1 where p and q are (not necessarily distinct) primes?"}
 {"fields": ["Group Theory", "Linear Algebra"], "id": "mse-5042704", "kind": "open", "prize": null, "solved": false, "title": "Is there a standard algorithm to recover a representation of U(n) from its character?"}
@@ -347,7 +347,7 @@
 {"fields": ["Real Functions"], "id": "mse-5112273", "kind": "known", "prize": null, "solved": true, "title": "Do there exist α, β ∈ (0, π/2) that are distinct rational multiples of π such that (sin α)/(sin β) is rational?"}
 {"fields": ["Number Theory"], "id": "mse-5113277", "kind": "open", "prize": null, "solved": false, "title": "What is the physical sense of \"no blowups\" in Navier-Stokes?"}
 {"fields": ["Number Theory"], "id": "mse-511378", "kind": "open", "prize": null, "solved": false, "title": "Apery's constant"}
-{"fields": ["Number Theory"], "id": "mse-5116875", "kind": "unformalized", "prize": null, "solved": false, "title": "Exotic Smooth/PL Structures on Projective Spaces"}
+{"fields": ["Number Theory"], "id": "mse-5116875", "kind": "open", "prize": null, "solved": false, "title": "Exotic Smooth/PL Structures on Projective Spaces"}
 {"fields": ["Number Theory"], "id": "mse-511808", "kind": "known", "prize": null, "solved": true, "title": "Using the Brun Sieve to show very weak approximation to twin prime conjecture"}
 {"fields": ["Commutative Algebra", "Complex Analysis"], "id": "mse-5120935", "kind": "known", "prize": null, "solved": true, "title": "Behavior of polynomial roots when removing a single term."}
 {"fields": ["Logic & Foundations"], "id": "mse-5124478", "kind": "open", "prize": null, "solved": false, "title": "Is there a classification of ℵ₀-categorical varieties?"}
@@ -385,7 +385,7 @@
 {"fields": ["Number Theory"], "id": "mse-882559", "kind": "open", "prize": null, "solved": false, "title": "On the indivisibility of odd perfect numbers by small numbers"}
 {"fields": ["Number Theory"], "id": "mse-886041", "kind": "open", "prize": null, "solved": true, "title": "Conjecture---Identity for Sieve of Eratosthenes collisions."}
 {"fields": ["Number Theory"], "id": "mse-8921", "kind": "known", "prize": null, "solved": true, "title": "A conjecture of parallelogram inside convex and central symmetric curve"}
-{"fields": ["Number Theory"], "id": "mse-89895", "kind": "open", "prize": null, "solved": false, "title": "Panel structure on epi F"}
+{"fields": ["Number Theory"], "id": "mse-89895", "kind": "open", "prize": null, "solved": false, "title": "Panel structure on epi F**"}
 {"fields": ["Number Theory"], "id": "mse-903936", "kind": "open", "prize": null, "solved": false, "title": "Problem solving: project crashing time"}
 {"fields": ["Number Theory", "Special Functions"], "id": "mse-922134", "kind": "open", "prize": null, "solved": false, "title": "Is it true that γ_(⌊logΓ(x)⌋)∼ 2π x?"}
 {"fields": ["Number Theory"], "id": "mse-948616", "kind": "known", "prize": null, "solved": true, "title": "A variation of Fermat's little theorem in the form a^(n-d)≡ a (mod p)."}

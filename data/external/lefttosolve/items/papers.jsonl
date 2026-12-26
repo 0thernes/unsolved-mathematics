@@ -139,11 +139,11 @@
 {"fields": ["Combinatorics"], "id": "ReedOmegaDeltaChi.reed_omega_delta_chi_conjecture_for_finite_graphs", "kind": "open", "prize": null, "solved": false, "title": "Reed's omega, delta, and chi conjecture — reed omega delta chi conjecture for finite graphs"}
 {"fields": ["Measure & Integration", "Number Theory"], "id": "RiemannHypothesis.beurling_nyman_criterion", "kind": "known", "prize": null, "solved": true, "title": "Beurling-Nyman Criterion"}
 {"fields": ["Measure & Integration", "Number Theory"], "id": "RiemannHypothesis.beurling_nyman_criterion_rhs", "kind": "known", "prize": null, "solved": false, "title": "RiemannHypothesis"}
-{"fields": ["Number Theory"], "id": "RiemannHypothesis.lagarias_criterion", "kind": "known", "prize": null, "solved": false, "title": "Lagarias' Criterion"}
+{"fields": ["Number Theory"], "id": "RiemannHypothesis.lagarias_criterion", "kind": "known", "prize": null, "solved": true, "title": "Lagarias' Criterion"}
 {"fields": ["Number Theory"], "id": "RiemannHypothesis.lagarias_criterion_rhs", "kind": "known", "prize": null, "solved": false, "title": "RiemannHypothesis"}
 {"fields": ["Number Theory"], "id": "RiemannHypothesis.li_criterion", "kind": "known", "prize": null, "solved": true, "title": "Li's Criterion"}
 {"fields": ["Number Theory"], "id": "RiemannHypothesis.li_criterion_rhs", "kind": "known", "prize": null, "solved": false, "title": "RiemannHypothesis"}
-{"fields": ["Number Theory"], "id": "RiemannHypothesis.robin_criterion", "kind": "known", "prize": null, "solved": false, "title": "Robin's Criterion"}
+{"fields": ["Number Theory"], "id": "RiemannHypothesis.robin_criterion", "kind": "known", "prize": null, "solved": true, "title": "Robin's Criterion"}
 {"fields": ["Number Theory"], "id": "RiemannHypothesis.robin_criterion_rhs", "kind": "known", "prize": null, "solved": false, "title": "RiemannHypothesis"}
 {"fields": ["Functional Analysis", "Number Theory"], "id": "RiemannHypothesis.weil_positivity_criterion", "kind": "known", "prize": null, "solved": true, "title": "Weil's Positivity Criterion"}
 {"fields": ["Functional Analysis", "Number Theory"], "id": "RiemannHypothesis.weil_positivity_criterion_rhs", "kind": "known", "prize": null, "solved": false, "title": "RiemannHypothesis"}

@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Hilbert%27s%20Problems) · What remains open of Hilbert's 1900 list.
 
-Targets 8 · card open 2 · mirrored open 2 · solved by kind (site claim): `known: 4` · kinds open/known/warmup/unformalized/other = 2/6/0/0/0 · snapshot `0df2e30cf1dff8e5` (`2026-12-24T07:43:48Z`).
+Targets 8 · card open 2 · mirrored open 2 · solved by kind (site claim): `known: 5` · kinds open/known/warmup/unformalized/other = 2/6/0/0/0 · snapshot `68c98aed5faf78d9` (`2026-12-26T11:15:40Z`).
 
 Back to [all programs](../PROGRAMS.md).
 
@@ -23,7 +23,7 @@ Back to [all programs](../PROGRAMS.md).
 | 1 | [`Hilbert17.f_not_sum_of_squares`](https://lefttosolve.com/p/Hilbert17.f_not_sum_of_squares) | Hilbert's 17th problem — f not sum of squares | known | Field Theory |  | yes |
 | 2 | [`Hilbert17.hilbert_17th_problem`](https://lefttosolve.com/p/Hilbert17.hilbert_17th_problem) | Hilbert's 17th problem — hilbert 17th problem | known | Field Theory |  | yes |
 | 3 | [`Hilbert17.hilbert_17th_problem_poly`](https://lefttosolve.com/p/Hilbert17.hilbert_17th_problem_poly) | Hilbert's 17th problem — hilbert 17th problem poly | known | Field Theory |  | yes |
-| 4 | [`Hilbert5.hilbert_fifth_problem`](https://lefttosolve.com/p/Hilbert5.hilbert_fifth_problem) | Hilbert's fifth problem | known | Manifolds, Topological Groups |  |  |
+| 4 | [`Hilbert5.hilbert_fifth_problem`](https://lefttosolve.com/p/Hilbert5.hilbert_fifth_problem) | Hilbert's fifth problem | known | Manifolds, Topological Groups |  | yes |
 | 5 | [`Hilbert5.hilbert_smith_conjecture`](https://lefttosolve.com/p/Hilbert5.hilbert_smith_conjecture) | Hilbert–Smith conjecture | open | Global Analysis, Manifolds, Topological Groups |  |  |
 | 6 | [`Hilbert5.hilbert_smith_conjecture.variants.dimension_three`](https://lefttosolve.com/p/Hilbert5.hilbert_smith_conjecture.variants.dimension_three) | Pardon's theorem | known | Global Analysis, Manifolds, Topological Groups |  |  |
 | 7 | [`Hilbert5.hilbert_smith_conjecture.variants.riemannian`](https://lefttosolve.com/p/Hilbert5.hilbert_smith_conjecture.variants.riemannian) | Hilbert's Fifth Problem and the Hilbert–Smith Conjecture — riemannian | known | Differential Geometry, Global Analysis, Manifolds, Topological Groups |  | yes |

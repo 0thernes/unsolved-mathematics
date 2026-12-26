@@ -27,7 +27,7 @@
 {"fields": ["Number Theory"], "id": "OeisA109905.conjecture", "kind": "open", "prize": null, "solved": false, "title": "Conjectures associated with A109905"}
 {"fields": ["Number Theory"], "id": "OeisA109908.conjecture", "kind": "open", "prize": null, "solved": false, "title": "Conjectures associated with A109908"}
 {"fields": ["Number Theory"], "id": "OeisA109909.conjecture", "kind": "open", "prize": null, "solved": false, "title": "Conjectures associated with A109909"}
-{"fields": ["Number Theory"], "id": "OeisA110475.conjecture", "kind": "open", "prize": null, "solved": false, "title": "Number of symbols '' and '^' to write the canonical prime factorization of n"}
+{"fields": ["Number Theory"], "id": "OeisA110475.conjecture", "kind": "open", "prize": null, "solved": false, "title": "Number of symbols '*' and '^' to write the canonical prime factorization of n"}
 {"fields": ["Number Theory"], "id": "OeisA110566.conjecture", "kind": "open", "prize": null, "solved": true, "title": "a(n) = lcm{1,2,…,n}/denom(H(n))"}
 {"fields": ["Number Theory"], "id": "OeisA110835.conjecture", "kind": "open", "prize": null, "solved": false, "title": "Smallest m > 0 such that there are no primes between nm and n(m+1) inclusive."}
 {"fields": ["Number Theory"], "id": "OeisA110854.conjecture", "kind": "open", "prize": null, "solved": false, "title": "Conjectures associated with A110854"}
@@ -66,7 +66,7 @@
 {"fields": ["Number Theory"], "id": "OeisA153330.conjecture2", "kind": "open", "prize": null, "solved": false, "title": "Collatz step differences — conjecture2"}
 {"fields": ["Number Theory"], "id": "OeisA153330.conjecture3", "kind": "open", "prize": null, "solved": false, "title": "Collatz step differences — conjecture3"}
 {"fields": ["Number Theory"], "id": "OeisA153330.conjecture4", "kind": "open", "prize": null, "solved": false, "title": "Collatz step differences — conjecture4"}
-{"fields": ["Number Theory"], "id": "OeisA157237.conjecture", "kind": "open", "prize": null, "solved": true, "title": "Representations as p + 2^x + 11 · 2^y with p ≡ 1 pmod 6"}
+{"fields": ["Number Theory"], "id": "OeisA157237.conjecture", "kind": "open", "prize": null, "solved": true, "title": "Representations as p + 2^x + 11 · 2^y with p ≡ 1 (mod 6)"}
 {"fields": ["Combinatorics", "Number Theory"], "id": "OeisA158110.a_0", "kind": "warmup", "prize": null, "solved": true, "title": "Exponentials of ∑_(n ≥ 1) q^(n^m) xⁿ / n — a 0"}
 {"fields": ["Combinatorics", "Number Theory"], "id": "OeisA158110.a_1", "kind": "warmup", "prize": null, "solved": true, "title": "Exponentials of ∑_(n ≥ 1) q^(n^m) xⁿ / n — a 1"}
 {"fields": ["Combinatorics", "Number Theory"], "id": "OeisA158110.a_2", "kind": "warmup", "prize": null, "solved": true, "title": "Exponentials of ∑_(n ≥ 1) q^(n^m) xⁿ / n — a 2"}
@@ -292,7 +292,7 @@
 {"fields": ["Number Theory"], "id": "OeisA237720.conjecture_1", "kind": "open", "prize": null, "solved": false, "title": "Number of primes p ≤ (n+1)/2 with ⌊√(n-p)⌋ prime — conjecture 1"}
 {"fields": ["Number Theory"], "id": "OeisA237720.conjecture_2", "kind": "open", "prize": null, "solved": false, "title": "Number of primes p ≤ (n+1)/2 with ⌊√(n-p)⌋ prime — conjecture 2"}
 {"fields": ["Number Theory"], "id": "OeisA237720.conjecture_3", "kind": "open", "prize": null, "solved": false, "title": "Number of primes p ≤ (n+1)/2 with ⌊√(n-p)⌋ prime — conjecture 3"}
-{"fields": ["Number Theory"], "id": "OeisA238224.conjecture", "kind": "open", "prize": null, "solved": false, "title": "Pairs {j, k} with 0 < j < k ≤ n, k ≡ 1 pmod j, and π(jn) | π(kn)"}
+{"fields": ["Number Theory"], "id": "OeisA238224.conjecture", "kind": "open", "prize": null, "solved": false, "title": "Pairs {j, k} with 0 < j < k ≤ n, k ≡ 1 (mod j), and π(jn) | π(kn)"}
 {"fields": ["Number Theory"], "id": "OeisA238281.conjecture_1", "kind": "open", "prize": null, "solved": false, "title": "Equal prime counts in adjacent intervals (kn, (k+1)n) and ((k+1)n, (k+2)n) — conjecture 1"}
 {"fields": ["Number Theory"], "id": "OeisA238281.conjecture_2", "kind": "known", "prize": null, "solved": true, "title": "Equal prime counts in adjacent intervals (kn, (k+1)n) and ((k+1)n, (k+2)n) — conjecture 2"}
 {"fields": ["Number Theory"], "id": "OeisA238281.conjecture_3", "kind": "open", "prize": null, "solved": false, "title": "Equal prime counts in adjacent intervals (kn, (k+1)n) and ((k+1)n, (k+2)n) — conjecture 3"}
@@ -373,7 +373,7 @@
 {"fields": ["Number Theory"], "id": "OeisA34693.a_unbounded", "kind": "open", "prize": null, "solved": false, "title": "Smallest number k such that kn + 1 is prime — a unbounded"}
 {"fields": ["Number Theory"], "id": "OeisA34693.exists_k", "kind": "open", "prize": null, "solved": false, "title": "Smallest number k such that kn + 1 is prime — exists k"}
 {"fields": ["Number Theory"], "id": "OeisA34693.exists_k_stronger", "kind": "open", "prize": null, "solved": false, "title": "Smallest number k such that kn + 1 is prime — exists k stronger"}
-{"fields": ["Number Theory"], "id": "OeisA34694.conjecture", "kind": "open", "prize": null, "solved": false, "title": "Smallest prime ≡ 1 pmod n"}
+{"fields": ["Number Theory"], "id": "OeisA34694.conjecture", "kind": "open", "prize": null, "solved": false, "title": "Smallest prime ≡ 1 (mod n)"}
 {"fields": ["Number Theory"], "id": "OeisA357513.general_supercongruence", "kind": "known", "prize": null, "solved": true, "title": "Numerator of a sum involving binomial coefficients"}
 {"fields": ["Number Theory"], "id": "OeisA358684.a_7", "kind": "warmup", "prize": null, "solved": true, "title": "Factor bounds for Fermat numbers"}
 {"fields": ["Number Theory"], "id": "OeisA368630.a_1", "kind": "warmup", "prize": null, "solved": true, "title": "A self-compositional exponential generating function — a 1"}
@@ -458,4 +458,4 @@
 {"fields": ["Number Theory"], "id": "OeisA92243.conjecture5", "kind": "open", "prize": null, "solved": false, "title": "Tug of war score between prime gap increases and decreases — conjecture5"}
 {"fields": ["Number Theory"], "id": "OeisA93818.conjecture", "kind": "open", "prize": null, "solved": false, "title": "gcd(numerator(Hₙ), n!)"}
 {"fields": ["Number Theory"], "id": "OeisA945.every_prime_occurs", "kind": "open", "prize": null, "solved": false, "title": "Euclid-Mullin sequence"}
-{"fields": ["Number Theory"], "id": "OeisA96535.conjecture", "kind": "open", "prize": null, "solved": false, "title": "Recurrence a(n) = (a(n-1) + a(n-2)) pmod n"}
+{"fields": ["Number Theory"], "id": "OeisA96535.conjecture", "kind": "open", "prize": null, "solved": false, "title": "Recurrence a(n) = (a(n-1) + a(n-2)) (mod n)"}

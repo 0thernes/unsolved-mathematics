@@ -1,6 +1,6 @@
-{"fields": ["Computer Science"], "id": "ComplexityTheory.P_ne_NP", "kind": "open", "prize": null, "solved": false, "title": "P ≠ NP"}
-{"fields": ["PDEs"], "id": "NavierStokes.navier_stokes_existence_and_smoothness_R3", "kind": "open", "prize": null, "solved": false, "title": "Existence And Smoothness Of The Navier–Stokes Equation — navier stokes existence and smoothness R3"}
-{"fields": ["PDEs"], "id": "NavierStokes.navier_stokes_existence_and_smoothness_periodic", "kind": "open", "prize": null, "solved": false, "title": "Existence And Smoothness Of The Navier–Stokes Equation — navier stokes existence and smoothness periodic"}
+{"fields": ["Computer Science"], "id": "ComplexityTheory.P_ne_NP", "kind": "open", "prize": "$1,000,000", "solved": false, "title": "P ≠ NP"}
+{"fields": ["PDEs"], "id": "NavierStokes.navier_stokes_existence_and_smoothness_R3", "kind": "open", "prize": "$1,000,000", "solved": false, "title": "Existence And Smoothness Of The Navier–Stokes Equation — navier stokes existence and smoothness R3"}
+{"fields": ["PDEs"], "id": "NavierStokes.navier_stokes_existence_and_smoothness_periodic", "kind": "open", "prize": "$1,000,000", "solved": false, "title": "Existence And Smoothness Of The Navier–Stokes Equation — navier stokes existence and smoothness periodic"}
 {"fields": ["General Topology", "Manifolds"], "id": "PoincareConjecture.poincare_conjecture", "kind": "known", "prize": null, "solved": false, "title": "PoincareConjecture"}
-{"fields": ["Algebraic Geometry", "Number Theory"], "id": "WeierstrassCurve.Affine.Rat.strongBSD", "kind": "open", "prize": null, "solved": false, "title": "The Birch and Swinnerton-Dyer (BSD) Conjecture — strongBSD"}
-{"fields": ["Algebraic Geometry", "Number Theory"], "id": "WeierstrassCurve.Affine.Rat.weakBSD", "kind": "open", "prize": null, "solved": false, "title": "The Birch and Swinnerton-Dyer (BSD) Conjecture — weakBSD"}
+{"fields": ["Algebraic Geometry", "Number Theory"], "id": "WeierstrassCurve.Affine.Rat.strongBSD", "kind": "open", "prize": "$1,000,000", "solved": false, "title": "The Birch and Swinnerton-Dyer (BSD) Conjecture — strongBSD"}
+{"fields": ["Algebraic Geometry", "Number Theory"], "id": "WeierstrassCurve.Affine.Rat.weakBSD", "kind": "open", "prize": "$1,000,000", "solved": false, "title": "The Birch and Swinnerton-Dyer (BSD) Conjecture — weakBSD"}

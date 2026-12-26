@@ -14,14 +14,14 @@
 
 [Program page](https://lefttosolve.com/programs/MathOverflow) · Questions from MathOverflow that are still open.
 
-Targets 21 · card open 8 · mirrored open 8 · solved by kind (site claim): `known: 13` · kinds open/known/warmup/unformalized/other = 8/13/0/0/0 · snapshot `0df2e30cf1dff8e5` (`2026-12-24T07:43:48Z`).
+Targets 21 · card open 8 · mirrored open 8 · solved by kind (site claim): `known: 13` · kinds open/known/warmup/unformalized/other = 8/13/0/0/0 · snapshot `68c98aed5faf78d9` (`2026-12-26T11:15:40Z`).
 
 Back to [all programs](../PROGRAMS.md).
 
 | # | Item id | Title | Kind | Fields | Prize | Site-solved flag |
 |---:|---|---|---|---|---|---|
-| 1 | [`MathOverflow434111.restricted_prime_number_theorem`](https://lefttosolve.com/p/MathOverflow434111.restricted_prime_number_theorem) | Are prime numbers among sums of prime numbers distributed as frac n2ln(n)? | open | Number Theory |  |  |
-| 2 | [`MathOverflow434111.restricted_prime_number_theorem.variants.even_subsequence`](https://lefttosolve.com/p/MathOverflow434111.restricted_prime_number_theorem.variants.even_subsequence) | Are prime numbers among sums of prime numbers distributed as frac n2ln(n)? — even subsequence | open | Number Theory |  |  |
+| 1 | [`MathOverflow434111.restricted_prime_number_theorem`](https://lefttosolve.com/p/MathOverflow434111.restricted_prime_number_theorem) | Are prime numbers among sums of prime numbers distributed as (n)/(2ln(n))? | open | Number Theory |  |  |
+| 2 | [`MathOverflow434111.restricted_prime_number_theorem.variants.even_subsequence`](https://lefttosolve.com/p/MathOverflow434111.restricted_prime_number_theorem.variants.even_subsequence) | Are prime numbers among sums of prime numbers distributed as (n)/(2ln(n))? — even subsequence | open | Number Theory |  |  |
 | 3 | [`Mathoverflow10799.discrete_isoperimetric_inequality`](https://lefttosolve.com/p/Mathoverflow10799.discrete_isoperimetric_inequality) | Optimal monotone families for the discrete isoperimetric inequality | known | Combinatorics, Probability |  | yes |
 | 4 | [`Mathoverflow10799.mathoverflow_10799.variants.weak_kahn_kalai`](https://lefttosolve.com/p/Mathoverflow10799.mathoverflow_10799.variants.weak_kahn_kalai) | Optimal monotone families for the discrete isoperimetric inequality — weak kahn kalai | known | Combinatorics, Probability |  | yes |
 | 5 | [`Mathoverflow17560.mathoverflow_17560`](https://lefttosolve.com/p/Mathoverflow17560.mathoverflow_17560) | Mathoverflow17560 | open | Commutative Algebra, Number Theory |  |  |

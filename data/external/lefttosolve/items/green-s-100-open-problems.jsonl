@@ -13,7 +13,7 @@
 {"fields": ["Combinatorics", "Number Theory"], "id": "Green14.W_3_12", "kind": "known", "prize": null, "solved": true, "title": "Ben Green's Open Problem 14 — W 3 12"}
 {"fields": ["Combinatorics", "Number Theory"], "id": "Green14.W_3_13", "kind": "known", "prize": null, "solved": true, "title": "Ben Green's Open Problem 14 — W 3 13"}
 {"fields": ["Combinatorics", "Number Theory"], "id": "Green14.W_3_14", "kind": "known", "prize": null, "solved": true, "title": "Ben Green's Open Problem 14 — W 3 14"}
-{"fields": ["Combinatorics", "Number Theory"], "id": "Green14.W_3_15", "kind": "known", "prize": null, "solved": false, "title": "Ben Green's Open Problem 14 — W 3 15"}
+{"fields": ["Combinatorics", "Number Theory"], "id": "Green14.W_3_15", "kind": "known", "prize": null, "solved": true, "title": "Ben Green's Open Problem 14 — W 3 15"}
 {"fields": ["Combinatorics", "Number Theory"], "id": "Green14.W_3_16", "kind": "known", "prize": null, "solved": false, "title": "Ben Green's Open Problem 14 — W 3 16"}
 {"fields": ["Combinatorics", "Number Theory"], "id": "Green14.W_3_17", "kind": "known", "prize": null, "solved": false, "title": "Ben Green's Open Problem 14 — W 3 17"}
 {"fields": ["Combinatorics", "Number Theory"], "id": "Green14.W_3_18", "kind": "known", "prize": null, "solved": false, "title": "Ben Green's Open Problem 14 — W 3 18"}
@@ -277,7 +277,7 @@
 {"fields": ["Number Theory"], "id": "Green95.green_95.variants.zakharov", "kind": "known", "prize": null, "solved": true, "title": "Zakharov's theorem."}
 {"fields": ["Combinatorics"], "id": "Green97.green_97", "kind": "open", "prize": null, "solved": false, "title": "Ben Green's Open Problem 97"}
 {"fields": ["Combinatorics"], "id": "Green97.green_97.variants.alpha", "kind": "open", "prize": null, "solved": false, "title": "Ben Green's Open Problem 97 — alpha"}
-{"fields": ["Combinatorics"], "id": "Green97.green_97.variants.bowtell_keevash", "kind": "known", "prize": null, "solved": false, "title": "Bowtell and Keevash."}
+{"fields": ["Combinatorics"], "id": "Green97.green_97.variants.bowtell_keevash", "kind": "known", "prize": null, "solved": true, "title": "Bowtell and Keevash."}
 {"fields": ["Combinatorics"], "id": "Green97.green_97.variants.eberhard_manners_mrazovic", "kind": "known", "prize": null, "solved": true, "title": "Eberhard, Manners and Mrazović."}
 {"fields": ["Combinatorics"], "id": "Green97.green_97.variants.simkin", "kind": "known", "prize": null, "solved": false, "title": "Simkin's theorem."}
 {"fields": ["Combinatorics"], "id": "Green97.green_97.variants.toroidal", "kind": "open", "prize": null, "solved": false, "title": "Ben Green's Open Problem 97 — toroidal"}

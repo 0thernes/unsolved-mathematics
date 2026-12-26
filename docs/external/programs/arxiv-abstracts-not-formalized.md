@@ -12,13 +12,13 @@
 > never misread as solved open conjectures. This Atlas has **not** verified external claims, and nothing in this mirror
 > modifies `data/problems.yaml`. Not affiliated with Left to Solve.
 
-[Program page](https://lefttosolve.com/programs/arXiv%20abstracts%20%28not%20formalized%29) · Open problems stated in research papers and books.
+[Program page](https://lefttosolve.com/programs/arXiv%20abstracts%20%28not%20formalized%29) · 
 
-Targets 3,367 · card open 2,308 · mirrored open 2,598 · solved by kind (site claim): `open: 286, known: 535` · kinds open/known/warmup/unformalized/other = 2598/540/0/229/0 · snapshot `0df2e30cf1dff8e5` (`2026-12-24T07:43:48Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
+Targets 3,368 · card open 2,163 · mirrored open 2,808 · solved by kind (site claim): `open: 286, known: 537` · kinds open/known/warmup/unformalized/other = 2808/545/0/15/0 · snapshot `68c98aed5faf78d9` (`2026-12-26T11:15:40Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
 
 Back to [all programs](../PROGRAMS.md).
 
-This program contains **3,367** mirrored items stored across **1** JSONL shard(s) under `data/external/lefttosolve/items/` (each strictly < 5 MB). Search all items locally with `python scripts/search_all_problems.py --program "arXiv abstracts (not formalized)" --query "<term>"`.
+This program contains **3,368** mirrored items stored across **1** JSONL shard(s) under `data/external/lefttosolve/items/` (each strictly < 5 MB). Search all items locally with `python scripts/search_all_problems.py --program "arXiv abstracts (not formalized)" --query "<term>"`.
 
 ## JSONL Shards
 
@@ -31,7 +31,7 @@ This program contains **3,367** mirrored items stored across **1** JSONL shard(s
 | Combinatorics | 820 |
 | Number Theory | 383 |
 | Probability | 312 |
-| Algebraic Geometry | 309 |
+| Algebraic Geometry | 310 |
 | Approximation | 232 |
 | Group Theory | 221 |
 | PDEs | 199 |
@@ -59,9 +59,9 @@ This program contains **3,367** mirrored items stored across **1** JSONL shard(s
 | 3 | [`arxiv-1801.02164`](https://lefttosolve.com/p/arxiv-1801.02164) | Spectrality of product domains and Fuglede's conjecture for convex polytopes | known | Real Functions |
 | 4 | [`arxiv-1801.02369`](https://lefttosolve.com/p/arxiv-1801.02369) | Elementary matrix factorizations over Bézout domains | known | Commutative Algebra |
 | 5 | [`arxiv-1801.02370`](https://lefttosolve.com/p/arxiv-1801.02370) | Approximately locating an invisible agent in a graph with relative distance queries | open | Combinatorics |
-| 6 | [`arxiv-1801.02513`](https://lefttosolve.com/p/arxiv-1801.02513) | Genus zero Gopakumar-Vafa type invariants for Calabi-Yau 4-folds | unformalized | Algebraic Geometry |
+| 6 | [`arxiv-1801.02513`](https://lefttosolve.com/p/arxiv-1801.02513) | Genus zero Gopakumar-Vafa type invariants for Calabi-Yau 4-folds | open | Algebraic Geometry |
 | 7 | [`arxiv-1801.03351`](https://lefttosolve.com/p/arxiv-1801.03351) | A triple comparison between anticipating stochastic integrals in financial modeling | open | Probability |
-| 8 | [`arxiv-1801.03467`](https://lefttosolve.com/p/arxiv-1801.03467) | Infinity-operads and Day convolution in Goodwillie calculus | unformalized | General Topology |
+| 8 | [`arxiv-1801.03467`](https://lefttosolve.com/p/arxiv-1801.03467) | Infinity-operads and Day convolution in Goodwillie calculus | open | General Topology |
 | 9 | [`arxiv-1801.04214`](https://lefttosolve.com/p/arxiv-1801.04214) | Heuristics in direction of a p-adic Brauer--Siegel theorem | open | Number Theory |
 | 10 | [`arxiv-1801.04636`](https://lefttosolve.com/p/arxiv-1801.04636) | Phase Transitions on the Markov and Lagrange Dynamical Spectra | open | Dynamical Systems |
 | 11 | [`arxiv-1801.04770`](https://lefttosolve.com/p/arxiv-1801.04770) | On the Exponential Diophantine Equation (a²-2)(b²-2)=x² | open | Number Theory |
@@ -72,7 +72,7 @@ This program contains **3,367** mirrored items stored across **1** JSONL shard(s
 | 16 | [`arxiv-1801.07206`](https://lefttosolve.com/p/arxiv-1801.07206) | Pseudo-backstepping and its application to the control of Korteweg-de Vries equation from the right endpoint on a finite domain | open | Approximation |
 | 17 | [`arxiv-1801.08071`](https://lefttosolve.com/p/arxiv-1801.08071) | An A_(∞)-coalgebra Structure on a Closed Compact Surface | open | General Topology |
 | 18 | [`arxiv-1801.08751`](https://lefttosolve.com/p/arxiv-1801.08751) | Distances of optimal solutions of mixed-integer programs | open | Approximation |
-| 19 | [`arxiv-1801.08973`](https://lefttosolve.com/p/arxiv-1801.08973) | Flagged higher categories | unformalized | Category Theory |
+| 19 | [`arxiv-1801.08973`](https://lefttosolve.com/p/arxiv-1801.08973) | Flagged higher categories | open | Category Theory |
 | 20 | [`arxiv-1801.09117`](https://lefttosolve.com/p/arxiv-1801.09117) | Centralizer fusion systems of central involutions in a finite group with soluble centralizer of involutions | open | Group Theory |
 | 21 | [`arxiv-1801.10607`](https://lefttosolve.com/p/arxiv-1801.10607) | Hypercube Packings and Coverings with Higher Dimensional Rooks | open | Combinatorics |
 | 22 | [`arxiv-1802.00248`](https://lefttosolve.com/p/arxiv-1802.00248) | Decomposable (4,7) solutions in eleven-dimensional supergravity | known | Manifolds |
@@ -80,7 +80,7 @@ This program contains **3,367** mirrored items stored across **1** JSONL shard(s
 | 24 | [`arxiv-1802.04227`](https://lefttosolve.com/p/arxiv-1802.04227) | On a conjecture of Erdős on locally sparse Steiner triple systems | open | Combinatorics |
 | 25 | [`arxiv-1802.04247`](https://lefttosolve.com/p/arxiv-1802.04247) | Some arithmetic aspects of polynomial maps | known | Algebraic Geometry |
 | 26 | [`arxiv-1802.04685`](https://lefttosolve.com/p/arxiv-1802.04685) | The two-dimensional Centralizer Conjecture | known | Commutative Algebra |
-| 27 | [`arxiv-1802.04840`](https://lefttosolve.com/p/arxiv-1802.04840) | The S¹-Equivariant signature for semi-free actions as an index formula | unformalized | Manifolds |
+| 27 | [`arxiv-1802.04840`](https://lefttosolve.com/p/arxiv-1802.04840) | The S¹-Equivariant signature for semi-free actions as an index formula | open | Manifolds |
 | 28 | [`arxiv-1802.04935`](https://lefttosolve.com/p/arxiv-1802.04935) | Multiplicity of closed characteristics on P-symmetric compact convex hypersurfaces in ℝ²ⁿ | open | Dynamical Systems |
 | 29 | [`arxiv-1802.05200`](https://lefttosolve.com/p/arxiv-1802.05200) | Perfect shuffling by lazy swaps | known | Probability |
 | 30 | [`arxiv-1802.05904`](https://lefttosolve.com/p/arxiv-1802.05904) | Error and Stability Estimates of a Least-Squares Variational Kernel-Based Method for Second Order Elliptic PDEs | open | Approximation |
@@ -101,6 +101,6 @@ This program contains **3,367** mirrored items stored across **1** JSONL shard(s
 | 45 | [`arxiv-1803.02492`](https://lefttosolve.com/p/arxiv-1803.02492) | Combinatorics of X-variables in finite type cluster algebras | open | Combinatorics |
 | 46 | [`arxiv-1803.02515`](https://lefttosolve.com/p/arxiv-1803.02515) | Staircases to analytic sum-sides for many new integer partition identities of Rogers-Ramanujan type | known | Combinatorics |
 | 47 | [`arxiv-1803.02550`](https://lefttosolve.com/p/arxiv-1803.02550) | Broadcast domination and multipacking: bounds and the integrality gap | known | Combinatorics |
-| 48 | [`arxiv-1803.03342`](https://lefttosolve.com/p/arxiv-1803.03342) | Chern characters in equivariant basic cohomology | unformalized | Manifolds |
+| 48 | [`arxiv-1803.03342`](https://lefttosolve.com/p/arxiv-1803.03342) | Chern characters in equivariant basic cohomology | open | Manifolds |
 | 49 | [`arxiv-1803.03469`](https://lefttosolve.com/p/arxiv-1803.03469) | Deconvolution with Unknown Error Distribution Interpreted as Blind Isotonic Regression | open | Probability |
 | 50 | [`arxiv-1803.03588`](https://lefttosolve.com/p/arxiv-1803.03588) | Towards Erdos-Hajnal for graphs with no 5-hole | known | Combinatorics |

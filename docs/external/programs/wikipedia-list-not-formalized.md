@@ -12,9 +12,9 @@
 > never misread as solved open conjectures. This Atlas has **not** verified external claims, and nothing in this mirror
 > modifies `data/problems.yaml`. Not affiliated with Left to Solve.
 
-[Program page](https://lefttosolve.com/programs/Wikipedia%20list%20%28not%20formalized%29) · Wikipedia's list of unsolved problems and list of conjectures: everything not yet stated in Lean. Step one is a faithful statement.
+[Program page](https://lefttosolve.com/programs/Wikipedia%20list%20%28not%20formalized%29) · Unsolved problems and conjectures from Wikipedia, not yet stated in Lean.
 
-Targets 322 · card open 272 · mirrored open 279 · solved by kind (site claim): `known: 31` · kinds open/known/warmup/unformalized/other = 279/37/0/6/0 · snapshot `0df2e30cf1dff8e5` (`2026-12-24T07:43:48Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
+Targets 322 · card open 270 · mirrored open 281 · solved by kind (site claim): `known: 31` · kinds open/known/warmup/unformalized/other = 281/37/0/4/0 · snapshot `68c98aed5faf78d9` (`2026-12-26T11:15:40Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
 
 Back to [all programs](../PROGRAMS.md).
 
@@ -63,7 +63,7 @@ Back to [all programs](../PROGRAMS.md).
 | 41 | [`wp-berry-tabor-conjecture-in-quantum-chaos`](https://lefttosolve.com/p/wp-berry-tabor-conjecture-in-quantum-chaos) | Berry–Tabor conjecture in quantum chaos | open | Dynamical Systems |  |  |
 | 42 | [`wp-big-line-big-clique-conjecture`](https://lefttosolve.com/p/wp-big-line-big-clique-conjecture) | Big-line-big-clique conjecture | open | Convex & Discrete Geometry |  |  |
 | 43 | [`wp-bipartite-graph`](https://lefttosolve.com/p/wp-bipartite-graph) | Do crown graphs require the longest word-representants among bipartite graphs? | open | Combinatorics |  |  |
-| 44 | [`wp-birch-and-swinnerton-dyer-conjecture`](https://lefttosolve.com/p/wp-birch-and-swinnerton-dyer-conjecture) | Birch and Swinnerton-Dyer conjecture | open | Number Theory |  |  |
+| 44 | [`wp-birch-and-swinnerton-dyer-conjecture`](https://lefttosolve.com/p/wp-birch-and-swinnerton-dyer-conjecture) | Birch and Swinnerton-Dyer conjecture | open | Number Theory | $1,000,000 |  |
 | 45 | [`wp-birch-tate-conjecture`](https://lefttosolve.com/p/wp-birch-tate-conjecture) | Birch–Tate conjecture | open | General Algebra |  |  |
 | 46 | [`wp-birkhoff`](https://lefttosolve.com/p/wp-birkhoff) | Birkhoff conjecture on integrable billiards | open | Dynamical Systems |  |  |
 | 47 | [`wp-bochner-riesz-conjecture`](https://lefttosolve.com/p/wp-bochner-riesz-conjecture) | Bochner–Riesz conjecture | open | Harmonic Analysis |  |  |
@@ -103,7 +103,7 @@ Back to [all programs](../PROGRAMS.md).
 | 81 | [`wp-decidable`](https://lefttosolve.com/p/wp-decidable) | Decidability of the field of Laurent series over ℤₚ | open | Logic & Foundations |  |  |
 | 82 | [`wp-degree-diameter-problem`](https://lefttosolve.com/p/wp-degree-diameter-problem) | Degree diameter problem | open | Combinatorics |  |  |
 | 83 | [`wp-deligne-s-conjecture-on-hochschild-cohomology`](https://lefttosolve.com/p/wp-deligne-s-conjecture-on-hochschild-cohomology) | Deligne's conjecture on Hochschild cohomology | open | Algebraic Geometry |  |  |
-| 84 | [`wp-demazure-conjecture-on-representations-of-algebraic-groups-over-the-integers`](https://lefttosolve.com/p/wp-demazure-conjecture-on-representations-of-algebraic-groups-over-the-integers) | Demazure conjecture on representations of algebraic groups over the integers. | unformalized | Group Theory |  |  |
+| 84 | [`wp-demazure-conjecture-on-representations-of-algebraic-groups-over-the-integers`](https://lefttosolve.com/p/wp-demazure-conjecture-on-representations-of-algebraic-groups-over-the-integers) | Demazure conjecture on representations of algebraic groups over the integers. | open | Group Theory |  |  |
 | 85 | [`wp-density-hypothesis-for-zeroes-of-the-riemann-zeta-function`](https://lefttosolve.com/p/wp-density-hypothesis-for-zeroes-of-the-riemann-zeta-function) | Density hypothesis for zeroes of the Riemann zeta function. | open | Number Theory |  |  |
 | 86 | [`wp-determine-growth-rate-of-rk-n-see-szemeredi-s-theorem`](https://lefttosolve.com/p/wp-determine-growth-rate-of-rk-n-see-szemeredi-s-theorem) | Determine growth rate of rk(N) (see Szemerédi's theorem) | open | Number Theory |  |  |
 | 87 | [`wp-dirac-motzkin-conjecture`](https://lefttosolve.com/p/wp-dirac-motzkin-conjecture) | Dirac–Motzkin conjecture | open | Convex & Discrete Geometry |  |  |
@@ -152,8 +152,8 @@ Back to [all programs](../PROGRAMS.md).
 | 130 | [`wp-furstenberg`](https://lefttosolve.com/p/wp-furstenberg) | Furstenberg's ×2 ×3 conjecture | open | Dynamical Systems |  |  |
 | 131 | [`wp-gan-gross-prasad-conjecture`](https://lefttosolve.com/p/wp-gan-gross-prasad-conjecture) | Gan–Gross–Prasad conjecture | unformalized | Number Theory |  |  |
 | 132 | [`wp-gaussian-moat-problem`](https://lefttosolve.com/p/wp-gaussian-moat-problem) | Gaussian moat problem | known | Number Theory |  | yes |
-| 133 | [`wp-general-elephant-problem`](https://lefttosolve.com/p/wp-general-elephant-problem) | General elephant problem | unformalized | Algebraic Geometry |  |  |
-| 134 | [`wp-generalized-continuum-hypothesis`](https://lefttosolve.com/p/wp-generalized-continuum-hypothesis) | Does GCH imply diamondsuit (E^(λ⁺)_cf(λ)) for every singular cardinal λ? | open | Logic & Foundations |  |  |
+| 133 | [`wp-general-elephant-problem`](https://lefttosolve.com/p/wp-general-elephant-problem) | General elephant problem | open | Algebraic Geometry |  |  |
+| 134 | [`wp-generalized-continuum-hypothesis`](https://lefttosolve.com/p/wp-generalized-continuum-hypothesis) | Does GCH imply diamondsuit (E^(λ⁺)_(cf(λ))) for every singular cardinal λ? | open | Logic & Foundations |  |  |
 | 135 | [`wp-generalized-riemann-hypothesis-for-selberg-class`](https://lefttosolve.com/p/wp-generalized-riemann-hypothesis-for-selberg-class) | Generalized Riemann hypothesis for Selberg class | open | Number Theory |  |  |
 | 136 | [`wp-generalized-star-height-problem`](https://lefttosolve.com/p/wp-generalized-star-height-problem) | Generalized star height problem | known | Logic & Foundations |  | yes |
 | 137 | [`wp-gilbert-pollak-conjecture`](https://lefttosolve.com/p/wp-gilbert-pollak-conjecture) | Gilbert–Pollak conjecture | open | Combinatorics |  |  |
@@ -182,7 +182,7 @@ Back to [all programs](../PROGRAMS.md).
 | 160 | [`wp-hilbert-s-fifteenth-problem`](https://lefttosolve.com/p/wp-hilbert-s-fifteenth-problem) | Hilbert's fifteenth problem | open | General Algebra |  |  |
 | 161 | [`wp-hilbert-s-sixteenth-problem`](https://lefttosolve.com/p/wp-hilbert-s-sixteenth-problem) | Hilbert's sixteenth problem | open | General Algebra |  |  |
 | 162 | [`wp-hilbert-s-third-problem-for-non-euclidean-geometries`](https://lefttosolve.com/p/wp-hilbert-s-third-problem-for-non-euclidean-geometries) | Hilbert's third problem for non-Euclidean geometries | open | Geometry |  |  |
-| 163 | [`wp-hodge-conjecture`](https://lefttosolve.com/p/wp-hodge-conjecture) | Hodge conjecture | open | Algebraic Geometry |  |  |
+| 163 | [`wp-hodge-conjecture`](https://lefttosolve.com/p/wp-hodge-conjecture) | Hodge conjecture | open | Algebraic Geometry | $1,000,000 |  |
 | 164 | [`wp-hopf-conjecture`](https://lefttosolve.com/p/wp-hopf-conjecture) | Hopf conjecture on the sign of the Euler characteristic | open | Differential Geometry |  |  |
 | 165 | [`wp-how-many-puzzles-with-exactly-one-solution-are-minimal`](https://lefttosolve.com/p/wp-how-many-puzzles-with-exactly-one-solution-are-minimal) | How many puzzles with exactly one solution are minimal? | open | Game Theory & Economics |  |  |
 | 166 | [`wp-how-many-unit-distances-can-be-determined-by-a-set-of-points-in-the-euclidean-pl`](https://lefttosolve.com/p/wp-how-many-unit-distances-can-be-determined-by-a-set-of-points-in-the-euclidean-pl) | How many unit distances can be determined by a set of points in the Euclidean plane? | known | Convex & Discrete Geometry |  | yes |

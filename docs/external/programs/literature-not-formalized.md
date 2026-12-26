@@ -12,9 +12,9 @@
 > never misread as solved open conjectures. This Atlas has **not** verified external claims, and nothing in this mirror
 > modifies `data/problems.yaml`. Not affiliated with Left to Solve.
 
-[Program page](https://lefttosolve.com/programs/Literature%20%28not%20formalized%29) · Open problems stated in research papers and books.
+[Program page](https://lefttosolve.com/programs/Literature%20%28not%20formalized%29) · 
 
-Targets 14 · card open 14 · mirrored open 14 · solved by kind (site claim): `0` · kinds open/known/warmup/unformalized/other = 14/0/0/0/0 · snapshot `0df2e30cf1dff8e5` (`2026-12-24T07:43:48Z`).
+Targets 14 · card open 14 · mirrored open 14 · solved by kind (site claim): `0` · kinds open/known/warmup/unformalized/other = 14/0/0/0/0 · snapshot `68c98aed5faf78d9` (`2026-12-26T11:15:40Z`).
 
 Back to [all programs](../PROGRAMS.md).
 

@@ -41,7 +41,7 @@
 {"fields": ["Dynamical Systems"], "id": "wp-berry-tabor-conjecture-in-quantum-chaos", "kind": "open", "prize": null, "solved": false, "title": "Berry–Tabor conjecture in quantum chaos"}
 {"fields": ["Convex & Discrete Geometry"], "id": "wp-big-line-big-clique-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Big-line-big-clique conjecture"}
 {"fields": ["Combinatorics"], "id": "wp-bipartite-graph", "kind": "open", "prize": null, "solved": false, "title": "Do crown graphs require the longest word-representants among bipartite graphs?"}
-{"fields": ["Number Theory"], "id": "wp-birch-and-swinnerton-dyer-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Birch and Swinnerton-Dyer conjecture"}
+{"fields": ["Number Theory"], "id": "wp-birch-and-swinnerton-dyer-conjecture", "kind": "open", "prize": "$1,000,000", "solved": false, "title": "Birch and Swinnerton-Dyer conjecture"}
 {"fields": ["General Algebra"], "id": "wp-birch-tate-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Birch–Tate conjecture"}
 {"fields": ["Dynamical Systems"], "id": "wp-birkhoff", "kind": "open", "prize": null, "solved": false, "title": "Birkhoff conjecture on integrable billiards"}
 {"fields": ["Harmonic Analysis"], "id": "wp-bochner-riesz-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Bochner–Riesz conjecture"}
@@ -81,7 +81,7 @@
 {"fields": ["Logic & Foundations"], "id": "wp-decidable", "kind": "open", "prize": null, "solved": false, "title": "Decidability of the field of Laurent series over ℤₚ"}
 {"fields": ["Combinatorics"], "id": "wp-degree-diameter-problem", "kind": "open", "prize": null, "solved": false, "title": "Degree diameter problem"}
 {"fields": ["Algebraic Geometry"], "id": "wp-deligne-s-conjecture-on-hochschild-cohomology", "kind": "open", "prize": null, "solved": false, "title": "Deligne's conjecture on Hochschild cohomology"}
-{"fields": ["Group Theory"], "id": "wp-demazure-conjecture-on-representations-of-algebraic-groups-over-the-integers", "kind": "unformalized", "prize": null, "solved": false, "title": "Demazure conjecture on representations of algebraic groups over the integers."}
+{"fields": ["Group Theory"], "id": "wp-demazure-conjecture-on-representations-of-algebraic-groups-over-the-integers", "kind": "open", "prize": null, "solved": false, "title": "Demazure conjecture on representations of algebraic groups over the integers."}
 {"fields": ["Number Theory"], "id": "wp-density-hypothesis-for-zeroes-of-the-riemann-zeta-function", "kind": "open", "prize": null, "solved": false, "title": "Density hypothesis for zeroes of the Riemann zeta function."}
 {"fields": ["Number Theory"], "id": "wp-determine-growth-rate-of-rk-n-see-szemeredi-s-theorem", "kind": "open", "prize": null, "solved": false, "title": "Determine growth rate of rk(N) (see Szemerédi's theorem)"}
 {"fields": ["Convex & Discrete Geometry"], "id": "wp-dirac-motzkin-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Dirac–Motzkin conjecture"}
@@ -130,8 +130,8 @@
 {"fields": ["Dynamical Systems"], "id": "wp-furstenberg", "kind": "open", "prize": null, "solved": false, "title": "Furstenberg's ×2 ×3 conjecture"}
 {"fields": ["Number Theory"], "id": "wp-gan-gross-prasad-conjecture", "kind": "unformalized", "prize": null, "solved": false, "title": "Gan–Gross–Prasad conjecture"}
 {"fields": ["Number Theory"], "id": "wp-gaussian-moat-problem", "kind": "known", "prize": null, "solved": true, "title": "Gaussian moat problem"}
-{"fields": ["Algebraic Geometry"], "id": "wp-general-elephant-problem", "kind": "unformalized", "prize": null, "solved": false, "title": "General elephant problem"}
-{"fields": ["Logic & Foundations"], "id": "wp-generalized-continuum-hypothesis", "kind": "open", "prize": null, "solved": false, "title": "Does GCH imply diamondsuit (E^(λ⁺)_cf(λ)) for every singular cardinal λ?"}
+{"fields": ["Algebraic Geometry"], "id": "wp-general-elephant-problem", "kind": "open", "prize": null, "solved": false, "title": "General elephant problem"}
+{"fields": ["Logic & Foundations"], "id": "wp-generalized-continuum-hypothesis", "kind": "open", "prize": null, "solved": false, "title": "Does GCH imply diamondsuit (E^(λ⁺)_(cf(λ))) for every singular cardinal λ?"}
 {"fields": ["Number Theory"], "id": "wp-generalized-riemann-hypothesis-for-selberg-class", "kind": "open", "prize": null, "solved": false, "title": "Generalized Riemann hypothesis for Selberg class"}
 {"fields": ["Logic & Foundations"], "id": "wp-generalized-star-height-problem", "kind": "known", "prize": null, "solved": true, "title": "Generalized star height problem"}
 {"fields": ["Combinatorics"], "id": "wp-gilbert-pollak-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Gilbert–Pollak conjecture"}
@@ -160,7 +160,7 @@
 {"fields": ["General Algebra"], "id": "wp-hilbert-s-fifteenth-problem", "kind": "open", "prize": null, "solved": false, "title": "Hilbert's fifteenth problem"}
 {"fields": ["General Algebra"], "id": "wp-hilbert-s-sixteenth-problem", "kind": "open", "prize": null, "solved": false, "title": "Hilbert's sixteenth problem"}
 {"fields": ["Geometry"], "id": "wp-hilbert-s-third-problem-for-non-euclidean-geometries", "kind": "open", "prize": null, "solved": false, "title": "Hilbert's third problem for non-Euclidean geometries"}
-{"fields": ["Algebraic Geometry"], "id": "wp-hodge-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Hodge conjecture"}
+{"fields": ["Algebraic Geometry"], "id": "wp-hodge-conjecture", "kind": "open", "prize": "$1,000,000", "solved": false, "title": "Hodge conjecture"}
 {"fields": ["Differential Geometry"], "id": "wp-hopf-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Hopf conjecture on the sign of the Euler characteristic"}
 {"fields": ["Game Theory & Economics"], "id": "wp-how-many-puzzles-with-exactly-one-solution-are-minimal", "kind": "open", "prize": null, "solved": false, "title": "How many puzzles with exactly one solution are minimal?"}
 {"fields": ["Convex & Discrete Geometry"], "id": "wp-how-many-unit-distances-can-be-determined-by-a-set-of-points-in-the-euclidean-pl", "kind": "known", "prize": null, "solved": true, "title": "How many unit distances can be determined by a set of points in the Euclidean plane?"}

@@ -47,7 +47,7 @@
 {"fields": ["Number Theory"], "id": "BalancedPrimes.balanced_primes", "kind": "open", "prize": null, "solved": false, "title": "Balanced prime conjecture — balanced primes"}
 {"fields": ["Number Theory"], "id": "BalancedPrimes.balanced_primes_order", "kind": "open", "prize": null, "solved": false, "title": "Balanced prime conjecture — balanced primes order"}
 {"fields": ["Field Theory", "Number Theory"], "id": "BatemanHornConjecture.bateman_horn_conjecture", "kind": "open", "prize": null, "solved": false, "title": "The Bateman-Horn Conjecture"}
-{"fields": ["Number Theory"], "id": "BealConjecture.beal_conjecture", "kind": "open", "prize": null, "solved": false, "title": "Beal conjecture"}
+{"fields": ["Number Theory"], "id": "BealConjecture.beal_conjecture", "kind": "open", "prize": "$1,000,000", "solved": false, "title": "Beal conjecture"}
 {"fields": ["Combinatorics"], "id": "BeckFiala.beck_fiala_conjecture", "kind": "known", "prize": null, "solved": true, "title": "The Beck–Fiala conjecture"}
 {"fields": ["Combinatorics"], "id": "BergeFulkersonConjecture.berge_fulkerson_conjecture", "kind": "open", "prize": null, "solved": false, "title": "The Berge–Fulkerson conjecture (Fulkerson 1971)."}
 {"fields": ["Combinatorics"], "id": "BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.berge", "kind": "open", "prize": null, "solved": false, "title": "Berge's conjecture: five perfect matchings covering every edge."}
@@ -93,7 +93,7 @@
 {"fields": ["Number Theory"], "id": "ChebyshevBias.littlewood_mod_four_sign_changes", "kind": "known", "prize": null, "solved": true, "title": "Chebyshev's bias — littlewood mod four sign changes"}
 {"fields": ["Number Theory"], "id": "ChebyshevBias.rubinstein_sarnak_unconditional_chebyshev_bias", "kind": "open", "prize": null, "solved": false, "title": "Chebyshev's bias — rubinstein sarnak unconditional chebyshev bias"}
 {"fields": ["Number Theory"], "id": "ChebyshevBias.rubinstein_sarnak_unconditional_chebyshev_bias.variants.general_modulus", "kind": "open", "prize": null, "solved": false, "title": "Chebyshev's bias — general modulus"}
-{"fields": ["Number Theory"], "id": "ChowlaLiouvilleConjecture.chowla_liouville_conjecture", "kind": "open", "prize": null, "solved": false, "title": "Chowla's Conjecture"}
+{"fields": ["Number Theory"], "id": "ChowlaLiouvilleConjecture.chowla_liouville_conjecture", "kind": "known", "prize": null, "solved": false, "title": "Chowla's Conjecture"}
 {"fields": ["Number Theory"], "id": "ChowlaLiouvilleConjecture.chowla_liouville_conjecture.variants.averaged_two_point", "kind": "known", "prize": null, "solved": false, "title": "Shift-Averaged Two-Point Chowla Theorem"}
 {"fields": ["Number Theory"], "id": "ChowlaLiouvilleConjecture.chowla_liouville_conjecture.variants.averaged_two_point_uniform", "kind": "known", "prize": null, "solved": false, "title": "Uniform Shift-Averaged Two-Point Chowla Theorem"}
 {"fields": ["Number Theory"], "id": "ChowlaLiouvilleConjecture.chowla_liouville_conjecture.variants.logarithmic_two_point", "kind": "known", "prize": null, "solved": false, "title": "Logarithmically Averaged Two-Point Chowla Theorem"}
@@ -102,7 +102,7 @@
 {"fields": ["Number Theory"], "id": "ClassNumberProblem.class_number_problem.variants.imaginary", "kind": "known", "prize": null, "solved": true, "title": "Stark–Heegner theorem"}
 {"fields": ["Number Theory"], "id": "CohenLenstraHeuristics.cohen_lenstra_imaginary_quadratic_p_sylow_conjecture", "kind": "open", "prize": null, "solved": false, "title": "Cohen–Lenstra Heuristic (Imaginary Quadratic Case, u = 0)"}
 {"fields": ["Number Theory"], "id": "CohenLenstraHeuristics.cohen_lenstra_real_quadratic_p_sylow_conjecture", "kind": "open", "prize": null, "solved": false, "title": "Cohen–Lenstra Heuristic (Real Quadratic Case, u = 1)"}
-{"fields": ["Dynamical Systems", "Number Theory"], "id": "CollatzConjecture.collatz_conjecture", "kind": "open", "prize": null, "solved": false, "title": "Collatz conjecture"}
+{"fields": ["Dynamical Systems", "Number Theory"], "id": "CollatzConjecture.collatz_conjecture", "kind": "open", "prize": "¥120,000,000 (about $1M at the 2021 rate)", "solved": false, "title": "Collatz conjecture"}
 {"fields": ["Number Theory"], "id": "ColossallyAbundantNumber.alaoglu_erdos_colossally_abundant_prime_ratio_conjecture", "kind": "open", "prize": null, "solved": false, "title": "Alaoglu–Erdős Prime-Ratio Conjecture"}
 {"fields": ["Number Theory"], "id": "ColossallyAbundantNumber.alaoglu_erdos_prime_or_semiprime_ratio", "kind": "known", "prize": null, "solved": true, "title": "Alaoglu–Erdős Conjectures on Colossally Abundant Numbers — alaoglu erdos prime or semiprime ratio"}
 {"fields": ["Number Theory"], "id": "ColossallyAbundantNumber.alaoglu_erdos_prime_powers_rational_conjecture", "kind": "open", "prize": null, "solved": false, "title": "Alaoglu–Erdős Rational Prime-Powers Conjecture"}
@@ -240,7 +240,7 @@
 {"fields": ["Algebraic Geometry", "Number Theory"], "id": "HasseWeil.exists_hasAnalyticContinuation_rat", "kind": "known", "prize": null, "solved": false, "title": "The Hasse--Weil conjecture for elliptic curves — exists hasAnalyticContinuation rat"}
 {"fields": ["Algebraic Geometry", "Number Theory"], "id": "HasseWeil.exists_hasMeromorphicContinuation", "kind": "open", "prize": null, "solved": false, "title": "The Hasse--Weil conjecture for elliptic curves — exists hasMeromorphicContinuation"}
 {"fields": ["Combinatorics"], "id": "HedetniemiConjecture.hedetniemi_conjecture", "kind": "known", "prize": null, "solved": true, "title": "Hedetniemi's conjecture (1966) — disproved."}
-{"fields": ["Combinatorics"], "id": "HedetniemiConjecture.hedetniemi_conjecture.variants.el_zahar_sauer", "kind": "known", "prize": null, "solved": true, "title": "El-Zahar–Sauer (1985): the conjecture holds when min χ(G), χ(H) ≤ 4."}
+{"fields": ["Combinatorics"], "id": "HedetniemiConjecture.hedetniemi_conjecture.variants.el_zahar_sauer", "kind": "known", "prize": null, "solved": true, "title": "El-Zahar–Sauer (1985): the conjecture holds when min {χ(G), χ(H)} ≤ 4."}
 {"fields": ["Combinatorics"], "id": "HedetniemiConjecture.hedetniemi_conjecture.variants.shitov", "kind": "known", "prize": null, "solved": true, "title": "Shitov (2019): the conjecture fails."}
 {"fields": ["Number Theory"], "id": "HyperperfectNumber.infinitely_many_hyperperfect_numbers", "kind": "open", "prize": null, "solved": false, "title": "Hyperperfect numbers — infinitely many hyperperfect numbers"}
 {"fields": ["Number Theory"], "id": "HyperperfectNumber.mccranie_odd_hyperperfect_conjecture", "kind": "open", "prize": null, "solved": false, "title": "Hyperperfect numbers — mccranie odd hyperperfect conjecture"}
@@ -248,7 +248,7 @@
 {"fields": ["Number Theory"], "id": "HyperperfectNumber.two_hyperperfect_characterization", "kind": "known", "prize": null, "solved": true, "title": "Hyperperfect numbers — two hyperperfect characterization"}
 {"fields": ["Number Theory"], "id": "Idoneal.idoneal_numbers_completeness", "kind": "known", "prize": null, "solved": true, "title": "Idoneal numbers completeness conjecture"}
 {"fields": ["Geometry"], "id": "InscribedSquare.exists_inscribed_rectangle", "kind": "known", "prize": null, "solved": true, "title": "Inscribed square problem — exists inscribed rectangle"}
-{"fields": ["Geometry"], "id": "InscribedSquare.exists_inscribed_rectangle_of_smooth", "kind": "known", "prize": null, "solved": false, "title": "Inscribed square problem — exists inscribed rectangle of smooth"}
+{"fields": ["Geometry"], "id": "InscribedSquare.exists_inscribed_rectangle_of_smooth", "kind": "known", "prize": null, "solved": true, "title": "Inscribed square problem — exists inscribed rectangle of smooth"}
 {"fields": ["Geometry"], "id": "InscribedSquare.exists_inscribed_square_of_C2", "kind": "known", "prize": null, "solved": true, "title": "Inscribed square problem — exists inscribed square of C2"}
 {"fields": ["Geometry"], "id": "InscribedSquare.inscribed_rectangle_problem", "kind": "open", "prize": null, "solved": false, "title": "Inscribed rectangle problem"}
 {"fields": ["Geometry"], "id": "InscribedSquare.inscribed_square_problem", "kind": "open", "prize": null, "solved": false, "title": "Inscribed square problem"}
@@ -527,7 +527,7 @@
 {"fields": ["Geometry"], "id": "SquarePacking.eleven_square_packing_in_square_bound", "kind": "known", "prize": null, "solved": true, "title": "Packing — eleven square packing in square bound"}
 {"fields": ["Geometry"], "id": "SquarePacking.fifteen_circle_packing_in_circle_bound", "kind": "known", "prize": null, "solved": true, "title": "Packing — fifteen circle packing in circle bound"}
 {"fields": ["Geometry"], "id": "SquarePacking.least_eleven_square_packing_in_square", "kind": "open", "prize": null, "solved": false, "title": "Packing — least eleven square packing in square"}
-{"fields": ["Geometry"], "id": "SquarePacking.least_fifteen_circle_packing_in_circle", "kind": "open", "prize": null, "solved": false, "title": "Packing — least fifteen circle packing in circle"}
+{"fields": ["Geometry"], "id": "SquarePacking.least_fifteen_circle_packing_in_circle", "kind": "known", "prize": null, "solved": true, "title": "Packing — least fifteen circle packing in circle"}
 {"fields": ["Geometry"], "id": "SquarePacking.least_seventeen_square_packing_in_square", "kind": "open", "prize": null, "solved": false, "title": "Packing — least seventeen square packing in square"}
 {"fields": ["Geometry"], "id": "SquarePacking.least_twenty_one_circle_packing_in_square", "kind": "known", "prize": null, "solved": false, "title": "Packing — least twenty one circle packing in square"}
 {"fields": ["Geometry"], "id": "SquarePacking.seventeen_square_packing_in_square_bound", "kind": "known", "prize": null, "solved": true, "title": "Packing — seventeen square packing in square bound"}
@@ -542,7 +542,7 @@
 {"fields": ["Number Theory"], "id": "SumOfThreeCubes.isSumOfThreeCubes_iff_mod_9", "kind": "open", "prize": null, "solved": false, "title": "Sum of three cubes"}
 {"fields": ["Combinatorics"], "id": "SumnerUniversalTournamentConjecture.sumner_conjecture", "kind": "open", "prize": null, "solved": false, "title": "Sumner's universal tournament conjecture (1971)."}
 {"fields": ["Combinatorics"], "id": "SumnerUniversalTournamentConjecture.sumner_conjecture.variants.el_sahili", "kind": "known", "prize": null, "solved": true, "title": "El Sahili (2004): tournaments on 3n - 3 vertices suffice."}
-{"fields": ["Combinatorics"], "id": "SumnerUniversalTournamentConjecture.sumner_conjecture.variants.large_n", "kind": "known", "prize": null, "solved": false, "title": "Kühn–Mycroft–Osthus (2011): the conjecture holds for all sufficiently large n."}
+{"fields": ["Combinatorics"], "id": "SumnerUniversalTournamentConjecture.sumner_conjecture.variants.large_n", "kind": "known", "prize": null, "solved": true, "title": "Kühn–Mycroft–Osthus (2011): the conjecture holds for all sufficiently large n."}
 {"fields": ["Combinatorics"], "id": "SumnerUniversalTournamentConjecture.sumner_conjecture.variants.sharp", "kind": "known", "prize": null, "solved": true, "title": "The bound 2n - 2 would be sharp."}
 {"fields": ["Number Theory"], "id": "Superperfect.twoFivePerfect", "kind": "open", "prize": null, "solved": false, "title": "(m,k)-perfect numbers"}
 {"fields": ["Field Theory", "Logic & Foundations", "Number Theory"], "id": "TarskiExponentialFunctionProblem.isDecidable_completeTheory_realExp_of_realSchanuelConjecture", "kind": "known", "prize": null, "solved": true, "title": "Macintyre–Wilkie"}

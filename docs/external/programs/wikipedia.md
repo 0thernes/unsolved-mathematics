@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Wikipedia) · Problems from Wikipedia's list of unsolved problems in mathematics.
 
-Targets 614 · card open 312 · mirrored open 317 · solved by kind (site claim): `open: 2, known: 244, warmup: 5` · kinds open/known/warmup/unformalized/other = 317/292/5/0/0 · snapshot `0df2e30cf1dff8e5` (`2026-12-24T07:43:48Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
+Targets 614 · card open 309 · mirrored open 315 · solved by kind (site claim): `open: 2, known: 247, warmup: 5` · kinds open/known/warmup/unformalized/other = 315/294/5/0/0 · snapshot `68c98aed5faf78d9` (`2026-12-26T11:15:40Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
 
 Back to [all programs](../PROGRAMS.md).
 
@@ -69,7 +69,7 @@ Back to [all programs](../PROGRAMS.md).
 | 47 | [`BalancedPrimes.balanced_primes`](https://lefttosolve.com/p/BalancedPrimes.balanced_primes) | Balanced prime conjecture — balanced primes | open | Number Theory |  |  |
 | 48 | [`BalancedPrimes.balanced_primes_order`](https://lefttosolve.com/p/BalancedPrimes.balanced_primes_order) | Balanced prime conjecture — balanced primes order | open | Number Theory |  |  |
 | 49 | [`BatemanHornConjecture.bateman_horn_conjecture`](https://lefttosolve.com/p/BatemanHornConjecture.bateman_horn_conjecture) | The Bateman-Horn Conjecture | open | Field Theory, Number Theory |  |  |
-| 50 | [`BealConjecture.beal_conjecture`](https://lefttosolve.com/p/BealConjecture.beal_conjecture) | Beal conjecture | open | Number Theory |  |  |
+| 50 | [`BealConjecture.beal_conjecture`](https://lefttosolve.com/p/BealConjecture.beal_conjecture) | Beal conjecture | open | Number Theory | $1,000,000 |  |
 | 51 | [`BeckFiala.beck_fiala_conjecture`](https://lefttosolve.com/p/BeckFiala.beck_fiala_conjecture) | The Beck–Fiala conjecture | known | Combinatorics |  | yes |
 | 52 | [`BergeFulkersonConjecture.berge_fulkerson_conjecture`](https://lefttosolve.com/p/BergeFulkersonConjecture.berge_fulkerson_conjecture) | The Berge–Fulkerson conjecture (Fulkerson 1971). | open | Combinatorics |  |  |
 | 53 | [`BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.berge`](https://lefttosolve.com/p/BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.berge) | Berge's conjecture: five perfect matchings covering every edge. | open | Combinatorics |  |  |
@@ -115,7 +115,7 @@ Back to [all programs](../PROGRAMS.md).
 | 93 | [`ChebyshevBias.littlewood_mod_four_sign_changes`](https://lefttosolve.com/p/ChebyshevBias.littlewood_mod_four_sign_changes) | Chebyshev's bias — littlewood mod four sign changes | known | Number Theory |  | yes |
 | 94 | [`ChebyshevBias.rubinstein_sarnak_unconditional_chebyshev_bias`](https://lefttosolve.com/p/ChebyshevBias.rubinstein_sarnak_unconditional_chebyshev_bias) | Chebyshev's bias — rubinstein sarnak unconditional chebyshev bias | open | Number Theory |  |  |
 | 95 | [`ChebyshevBias.rubinstein_sarnak_unconditional_chebyshev_bias.variants.general_modulus`](https://lefttosolve.com/p/ChebyshevBias.rubinstein_sarnak_unconditional_chebyshev_bias.variants.general_modulus) | Chebyshev's bias — general modulus | open | Number Theory |  |  |
-| 96 | [`ChowlaLiouvilleConjecture.chowla_liouville_conjecture`](https://lefttosolve.com/p/ChowlaLiouvilleConjecture.chowla_liouville_conjecture) | Chowla's Conjecture | open | Number Theory |  |  |
+| 96 | [`ChowlaLiouvilleConjecture.chowla_liouville_conjecture`](https://lefttosolve.com/p/ChowlaLiouvilleConjecture.chowla_liouville_conjecture) | Chowla's Conjecture | known | Number Theory |  |  |
 | 97 | [`ChowlaLiouvilleConjecture.chowla_liouville_conjecture.variants.averaged_two_point`](https://lefttosolve.com/p/ChowlaLiouvilleConjecture.chowla_liouville_conjecture.variants.averaged_two_point) | Shift-Averaged Two-Point Chowla Theorem | known | Number Theory |  |  |
 | 98 | [`ChowlaLiouvilleConjecture.chowla_liouville_conjecture.variants.averaged_two_point_uniform`](https://lefttosolve.com/p/ChowlaLiouvilleConjecture.chowla_liouville_conjecture.variants.averaged_two_point_uniform) | Uniform Shift-Averaged Two-Point Chowla Theorem | known | Number Theory |  |  |
 | 99 | [`ChowlaLiouvilleConjecture.chowla_liouville_conjecture.variants.logarithmic_two_point`](https://lefttosolve.com/p/ChowlaLiouvilleConjecture.chowla_liouville_conjecture.variants.logarithmic_two_point) | Logarithmically Averaged Two-Point Chowla Theorem | known | Number Theory |  |  |
@@ -124,7 +124,7 @@ Back to [all programs](../PROGRAMS.md).
 | 102 | [`ClassNumberProblem.class_number_problem.variants.imaginary`](https://lefttosolve.com/p/ClassNumberProblem.class_number_problem.variants.imaginary) | Stark–Heegner theorem | known | Number Theory |  | yes |
 | 103 | [`CohenLenstraHeuristics.cohen_lenstra_imaginary_quadratic_p_sylow_conjecture`](https://lefttosolve.com/p/CohenLenstraHeuristics.cohen_lenstra_imaginary_quadratic_p_sylow_conjecture) | Cohen–Lenstra Heuristic (Imaginary Quadratic Case, u = 0) | open | Number Theory |  |  |
 | 104 | [`CohenLenstraHeuristics.cohen_lenstra_real_quadratic_p_sylow_conjecture`](https://lefttosolve.com/p/CohenLenstraHeuristics.cohen_lenstra_real_quadratic_p_sylow_conjecture) | Cohen–Lenstra Heuristic (Real Quadratic Case, u = 1) | open | Number Theory |  |  |
-| 105 | [`CollatzConjecture.collatz_conjecture`](https://lefttosolve.com/p/CollatzConjecture.collatz_conjecture) | Collatz conjecture | open | Dynamical Systems, Number Theory |  |  |
+| 105 | [`CollatzConjecture.collatz_conjecture`](https://lefttosolve.com/p/CollatzConjecture.collatz_conjecture) | Collatz conjecture | open | Dynamical Systems, Number Theory | ¥120,000,000 (about $1M at the 2021 rate) |  |
 | 106 | [`ColossallyAbundantNumber.alaoglu_erdos_colossally_abundant_prime_ratio_conjecture`](https://lefttosolve.com/p/ColossallyAbundantNumber.alaoglu_erdos_colossally_abundant_prime_ratio_conjecture) | Alaoglu–Erdős Prime-Ratio Conjecture | open | Number Theory |  |  |
 | 107 | [`ColossallyAbundantNumber.alaoglu_erdos_prime_or_semiprime_ratio`](https://lefttosolve.com/p/ColossallyAbundantNumber.alaoglu_erdos_prime_or_semiprime_ratio) | Alaoglu–Erdős Conjectures on Colossally Abundant Numbers — alaoglu erdos prime or semiprime ratio | known | Number Theory |  | yes |
 | 108 | [`ColossallyAbundantNumber.alaoglu_erdos_prime_powers_rational_conjecture`](https://lefttosolve.com/p/ColossallyAbundantNumber.alaoglu_erdos_prime_powers_rational_conjecture) | Alaoglu–Erdős Rational Prime-Powers Conjecture | open | Number Theory |  |  |
@@ -262,7 +262,7 @@ Back to [all programs](../PROGRAMS.md).
 | 240 | [`HasseWeil.exists_hasAnalyticContinuation_rat`](https://lefttosolve.com/p/HasseWeil.exists_hasAnalyticContinuation_rat) | The Hasse--Weil conjecture for elliptic curves — exists hasAnalyticContinuation rat | known | Algebraic Geometry, Number Theory |  |  |
 | 241 | [`HasseWeil.exists_hasMeromorphicContinuation`](https://lefttosolve.com/p/HasseWeil.exists_hasMeromorphicContinuation) | The Hasse--Weil conjecture for elliptic curves — exists hasMeromorphicContinuation | open | Algebraic Geometry, Number Theory |  |  |
 | 242 | [`HedetniemiConjecture.hedetniemi_conjecture`](https://lefttosolve.com/p/HedetniemiConjecture.hedetniemi_conjecture) | Hedetniemi's conjecture (1966) — disproved. | known | Combinatorics |  | yes |
-| 243 | [`HedetniemiConjecture.hedetniemi_conjecture.variants.el_zahar_sauer`](https://lefttosolve.com/p/HedetniemiConjecture.hedetniemi_conjecture.variants.el_zahar_sauer) | El-Zahar–Sauer (1985): the conjecture holds when min χ(G), χ(H) ≤ 4. | known | Combinatorics |  | yes |
+| 243 | [`HedetniemiConjecture.hedetniemi_conjecture.variants.el_zahar_sauer`](https://lefttosolve.com/p/HedetniemiConjecture.hedetniemi_conjecture.variants.el_zahar_sauer) | El-Zahar–Sauer (1985): the conjecture holds when min {χ(G), χ(H)} ≤ 4. | known | Combinatorics |  | yes |
 | 244 | [`HedetniemiConjecture.hedetniemi_conjecture.variants.shitov`](https://lefttosolve.com/p/HedetniemiConjecture.hedetniemi_conjecture.variants.shitov) | Shitov (2019): the conjecture fails. | known | Combinatorics |  | yes |
 | 245 | [`HyperperfectNumber.infinitely_many_hyperperfect_numbers`](https://lefttosolve.com/p/HyperperfectNumber.infinitely_many_hyperperfect_numbers) | Hyperperfect numbers — infinitely many hyperperfect numbers | open | Number Theory |  |  |
 | 246 | [`HyperperfectNumber.mccranie_odd_hyperperfect_conjecture`](https://lefttosolve.com/p/HyperperfectNumber.mccranie_odd_hyperperfect_conjecture) | Hyperperfect numbers — mccranie odd hyperperfect conjecture | open | Number Theory |  |  |
@@ -270,7 +270,7 @@ Back to [all programs](../PROGRAMS.md).
 | 248 | [`HyperperfectNumber.two_hyperperfect_characterization`](https://lefttosolve.com/p/HyperperfectNumber.two_hyperperfect_characterization) | Hyperperfect numbers — two hyperperfect characterization | known | Number Theory |  | yes |
 | 249 | [`Idoneal.idoneal_numbers_completeness`](https://lefttosolve.com/p/Idoneal.idoneal_numbers_completeness) | Idoneal numbers completeness conjecture | known | Number Theory |  | yes |
 | 250 | [`InscribedSquare.exists_inscribed_rectangle`](https://lefttosolve.com/p/InscribedSquare.exists_inscribed_rectangle) | Inscribed square problem — exists inscribed rectangle | known | Geometry |  | yes |
-| 251 | [`InscribedSquare.exists_inscribed_rectangle_of_smooth`](https://lefttosolve.com/p/InscribedSquare.exists_inscribed_rectangle_of_smooth) | Inscribed square problem — exists inscribed rectangle of smooth | known | Geometry |  |  |
+| 251 | [`InscribedSquare.exists_inscribed_rectangle_of_smooth`](https://lefttosolve.com/p/InscribedSquare.exists_inscribed_rectangle_of_smooth) | Inscribed square problem — exists inscribed rectangle of smooth | known | Geometry |  | yes |
 | 252 | [`InscribedSquare.exists_inscribed_square_of_C2`](https://lefttosolve.com/p/InscribedSquare.exists_inscribed_square_of_C2) | Inscribed square problem — exists inscribed square of C2 | known | Geometry |  | yes |
 | 253 | [`InscribedSquare.inscribed_rectangle_problem`](https://lefttosolve.com/p/InscribedSquare.inscribed_rectangle_problem) | Inscribed rectangle problem | open | Geometry |  |  |
 | 254 | [`InscribedSquare.inscribed_square_problem`](https://lefttosolve.com/p/InscribedSquare.inscribed_square_problem) | Inscribed square problem | open | Geometry |  |  |
@@ -549,7 +549,7 @@ Back to [all programs](../PROGRAMS.md).
 | 527 | [`SquarePacking.eleven_square_packing_in_square_bound`](https://lefttosolve.com/p/SquarePacking.eleven_square_packing_in_square_bound) | Packing — eleven square packing in square bound | known | Geometry |  | yes |
 | 528 | [`SquarePacking.fifteen_circle_packing_in_circle_bound`](https://lefttosolve.com/p/SquarePacking.fifteen_circle_packing_in_circle_bound) | Packing — fifteen circle packing in circle bound | known | Geometry |  | yes |
 | 529 | [`SquarePacking.least_eleven_square_packing_in_square`](https://lefttosolve.com/p/SquarePacking.least_eleven_square_packing_in_square) | Packing — least eleven square packing in square | open | Geometry |  |  |
-| 530 | [`SquarePacking.least_fifteen_circle_packing_in_circle`](https://lefttosolve.com/p/SquarePacking.least_fifteen_circle_packing_in_circle) | Packing — least fifteen circle packing in circle | open | Geometry |  |  |
+| 530 | [`SquarePacking.least_fifteen_circle_packing_in_circle`](https://lefttosolve.com/p/SquarePacking.least_fifteen_circle_packing_in_circle) | Packing — least fifteen circle packing in circle | known | Geometry |  | yes |
 | 531 | [`SquarePacking.least_seventeen_square_packing_in_square`](https://lefttosolve.com/p/SquarePacking.least_seventeen_square_packing_in_square) | Packing — least seventeen square packing in square | open | Geometry |  |  |
 | 532 | [`SquarePacking.least_twenty_one_circle_packing_in_square`](https://lefttosolve.com/p/SquarePacking.least_twenty_one_circle_packing_in_square) | Packing — least twenty one circle packing in square | known | Geometry |  |  |
 | 533 | [`SquarePacking.seventeen_square_packing_in_square_bound`](https://lefttosolve.com/p/SquarePacking.seventeen_square_packing_in_square_bound) | Packing — seventeen square packing in square bound | known | Geometry |  | yes |
@@ -564,7 +564,7 @@ Back to [all programs](../PROGRAMS.md).
 | 542 | [`SumOfThreeCubes.isSumOfThreeCubes_iff_mod_9`](https://lefttosolve.com/p/SumOfThreeCubes.isSumOfThreeCubes_iff_mod_9) | Sum of three cubes | open | Number Theory |  |  |
 | 543 | [`SumnerUniversalTournamentConjecture.sumner_conjecture`](https://lefttosolve.com/p/SumnerUniversalTournamentConjecture.sumner_conjecture) | Sumner's universal tournament conjecture (1971). | open | Combinatorics |  |  |
 | 544 | [`SumnerUniversalTournamentConjecture.sumner_conjecture.variants.el_sahili`](https://lefttosolve.com/p/SumnerUniversalTournamentConjecture.sumner_conjecture.variants.el_sahili) | El Sahili (2004): tournaments on 3n - 3 vertices suffice. | known | Combinatorics |  | yes |
-| 545 | [`SumnerUniversalTournamentConjecture.sumner_conjecture.variants.large_n`](https://lefttosolve.com/p/SumnerUniversalTournamentConjecture.sumner_conjecture.variants.large_n) | Kühn–Mycroft–Osthus (2011): the conjecture holds for all sufficiently large n. | known | Combinatorics |  |  |
+| 545 | [`SumnerUniversalTournamentConjecture.sumner_conjecture.variants.large_n`](https://lefttosolve.com/p/SumnerUniversalTournamentConjecture.sumner_conjecture.variants.large_n) | Kühn–Mycroft–Osthus (2011): the conjecture holds for all sufficiently large n. | known | Combinatorics |  | yes |
 | 546 | [`SumnerUniversalTournamentConjecture.sumner_conjecture.variants.sharp`](https://lefttosolve.com/p/SumnerUniversalTournamentConjecture.sumner_conjecture.variants.sharp) | The bound 2n - 2 would be sharp. | known | Combinatorics |  | yes |
 | 547 | [`Superperfect.twoFivePerfect`](https://lefttosolve.com/p/Superperfect.twoFivePerfect) | (m,k)-perfect numbers | open | Number Theory |  |  |
 | 548 | [`TarskiExponentialFunctionProblem.isDecidable_completeTheory_realExp_of_realSchanuelConjecture`](https://lefttosolve.com/p/TarskiExponentialFunctionProblem.isDecidable_completeTheory_realExp_of_realSchanuelConjecture) | Macintyre–Wilkie | known | Field Theory, Logic & Foundations, Number Theory |  | yes |

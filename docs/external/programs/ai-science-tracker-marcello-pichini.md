@@ -12,9 +12,9 @@
 > never misread as solved open conjectures. This Atlas has **not** verified external claims, and nothing in this mirror
 > modifies `data/problems.yaml`. Not affiliated with Left to Solve.
 
-[Program page](https://lefttosolve.com/programs/AI%20Science%20Tracker%20%28Marcello%20Pichini%29) · Open problems stated in research papers and books.
+[Program page](https://lefttosolve.com/programs/AI%20Science%20Tracker%20%28Marcello%20Pichini%29) · 
 
-Targets 23 · card open 17 · mirrored open 20 · solved by kind (site claim): `open: 2, known: 3` · kinds open/known/warmup/unformalized/other = 20/3/0/0/0 · snapshot `0df2e30cf1dff8e5` (`2026-12-24T07:43:48Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
+Targets 23 · card open 17 · mirrored open 20 · solved by kind (site claim): `open: 2, known: 3` · kinds open/known/warmup/unformalized/other = 20/3/0/0/0 · snapshot `68c98aed5faf78d9` (`2026-12-26T11:15:40Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
 
 Back to [all programs](../PROGRAMS.md).
 

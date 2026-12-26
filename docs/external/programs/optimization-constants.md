@@ -12,9 +12,9 @@
 > never misread as solved open conjectures. This Atlas has **not** verified external claims, and nothing in this mirror
 > modifies `data/problems.yaml`. Not affiliated with Left to Solve.
 
-[Program page](https://lefttosolve.com/programs/Optimization%20Constants) · Open problems stated in research papers and books.
+[Program page](https://lefttosolve.com/programs/Optimization%20Constants) · 
 
-Targets 31 · card open 6 · mirrored open 7 · solved by kind (site claim): `known: 16` · kinds open/known/warmup/unformalized/other = 7/24/0/0/0 · snapshot `0df2e30cf1dff8e5` (`2026-12-24T07:43:48Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
+Targets 31 · card open 6 · mirrored open 7 · solved by kind (site claim): `known: 18` · kinds open/known/warmup/unformalized/other = 7/24/0/0/0 · snapshot `68c98aed5faf78d9` (`2026-12-26T11:15:40Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
 
 Back to [all programs](../PROGRAMS.md).
 
@@ -25,7 +25,7 @@ Back to [all programs](../PROGRAMS.md).
 | 3 | [`Constant14.c14_le_20`](https://lefttosolve.com/p/Constant14.c14_le_20) | Tao's Optimization Constant 14 / Smallest n for which the value of BB(n) is undecidable — c14 le 20 | open | Computer Science, Logic & Foundations |  |  |
 | 4 | [`Constant14.c14_le_432`](https://lefttosolve.com/p/Constant14.c14_le_432) | Tao's Optimization Constant 14 / Smallest n for which the value of BB(n) is undecidable — c14 le 432 | known | Computer Science, Logic & Foundations |  |  |
 | 5 | [`Constant14.c14_le_748`](https://lefttosolve.com/p/Constant14.c14_le_748) | Tao's Optimization Constant 14 / Smallest n for which the value of BB(n) is undecidable — c14 le 748 | known | Computer Science, Logic & Foundations |  |  |
-| 6 | [`Constant14.c14_le_7910`](https://lefttosolve.com/p/Constant14.c14_le_7910) | Tao's Optimization Constant 14 / Smallest n for which the value of BB(n) is undecidable — c14 le 7910 | known | Computer Science, Logic & Foundations |  |  |
+| 6 | [`Constant14.c14_le_7910`](https://lefttosolve.com/p/Constant14.c14_le_7910) | Tao's Optimization Constant 14 / Smallest n for which the value of BB(n) is undecidable — c14 le 7910 | known | Computer Science, Logic & Foundations |  | yes |
 | 7 | [`Constant14.c14_lower_bound`](https://lefttosolve.com/p/Constant14.c14_lower_bound) | Tao's Optimization Constant 14 / Smallest n for which the value of BB(n) is undecidable — c14 lower bound | known | Computer Science, Logic & Foundations |  |  |
 | 8 | [`Constant14.c14_lower_bound_improved`](https://lefttosolve.com/p/Constant14.c14_lower_bound_improved) | Tao's Optimization Constant 14 / Smallest n for which the value of BB(n) is undecidable — c14 lower bound improved | open | Computer Science, Logic & Foundations |  |  |
 | 9 | [`Constant14.c14_upper_bound`](https://lefttosolve.com/p/Constant14.c14_upper_bound) | Tao's Optimization Constant 14 / Smallest n for which the value of BB(n) is undecidable — c14 upper bound | known | Computer Science, Logic & Foundations |  |  |
@@ -50,4 +50,4 @@ Back to [all programs](../PROGRAMS.md).
 | 28 | [`Constant7b.c7b_lower_bound_improved`](https://lefttosolve.com/p/Constant7b.c7b_lower_bound_improved) | Tao's Optimization Constant 7b / The Irrationality Measure of Γ(1/4) — c7b lower bound improved | open | Number Theory, Special Functions |  |  |
 | 29 | [`Constant7b.c7b_upper_bound`](https://lefttosolve.com/p/Constant7b.c7b_upper_bound) | Tao's Optimization Constant 7b / The Irrationality Measure of Γ(1/4) — c7b upper bound | known | Number Theory, Special Functions |  |  |
 | 30 | [`Constant7b.c7b_upper_bound_improved`](https://lefttosolve.com/p/Constant7b.c7b_upper_bound_improved) | Tao's Optimization Constant 7b / The Irrationality Measure of Γ(1/4) — c7b upper bound improved | open | Number Theory, Special Functions |  |  |
-| 31 | [`Constant7b.irrational_gamma_one_div_four`](https://lefttosolve.com/p/Constant7b.irrational_gamma_one_div_four) | Tao's Optimization Constant 7b / The Irrationality Measure of Γ(1/4) — irrational gamma one div four | known | Number Theory, Special Functions |  |  |
+| 31 | [`Constant7b.irrational_gamma_one_div_four`](https://lefttosolve.com/p/Constant7b.irrational_gamma_one_div_four) | Tao's Optimization Constant 7b / The Irrationality Measure of Γ(1/4) — irrational gamma one div four | known | Number Theory, Special Functions |  | yes |

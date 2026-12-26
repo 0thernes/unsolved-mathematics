@@ -12,13 +12,13 @@
 > never misread as solved open conjectures. This Atlas has **not** verified external claims, and nothing in this mirror
 > modifies `data/problems.yaml`. Not affiliated with Left to Solve.
 
-[Program page](https://lefttosolve.com/programs/OEIS%20conjectures%20%28not%20formalized%29) · Conjectures stated in the On-Line Encyclopedia of Integer Sequences that are not marked proved or refuted. Often testable by computation first.
+[Program page](https://lefttosolve.com/programs/OEIS%20conjectures%20%28not%20formalized%29) · Conjectures from the On-Line Encyclopedia of Integer Sequences, not marked proved or refuted there.
 
-Targets 18,446 · card open 6,870 · mirrored open 13,592 · solved by kind (site claim): `open: 3166, known: 4829` · kinds open/known/warmup/unformalized/other = 13592/4846/0/8/0 · snapshot `0df2e30cf1dff8e5` (`2026-12-24T07:43:48Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
+Targets 18,449 · card open 6,851 · mirrored open 13,479 · solved by kind (site claim): `open: 3166, known: 4946` · kinds open/known/warmup/unformalized/other = 13479/4964/0/6/0 · snapshot `68c98aed5faf78d9` (`2026-12-26T11:15:40Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
 
 Back to [all programs](../PROGRAMS.md).
 
-This program contains **18,446** mirrored items stored across **1** JSONL shard(s) under `data/external/lefttosolve/items/` (each strictly < 5 MB). Search all items locally with `python scripts/search_all_problems.py --program "OEIS conjectures (not formalized)" --query "<term>"`.
+This program contains **18,449** mirrored items stored across **1** JSONL shard(s) under `data/external/lefttosolve/items/` (each strictly < 5 MB). Search all items locally with `python scripts/search_all_problems.py --program "OEIS conjectures (not formalized)" --query "<term>"`.
 
 ## JSONL Shards
 
@@ -28,8 +28,8 @@ This program contains **18,446** mirrored items stored across **1** JSONL shard(
 
 | Field | Items |
 |---|---:|
-| Number Theory | 15,582 |
-| Combinatorics | 1,909 |
+| Number Theory | 15,584 |
+| Combinatorics | 1,910 |
 | General Algebra | 539 |
 | Geometry | 416 |
 
@@ -49,10 +49,10 @@ This program contains **18,446** mirrored items stored across **1** JSONL shard(
 | 10 | [`oeis-a000089`](https://lefttosolve.com/p/oeis-a000089) | A000089: Number of solutions to x² + 1 == 0 (mod n). | known | Number Theory |
 | 11 | [`oeis-a000105`](https://lefttosolve.com/p/oeis-a000105) | A000105: Number of free polyominoes (or square animals) with n cells. | known | Combinatorics |
 | 12 | [`oeis-a000111`](https://lefttosolve.com/p/oeis-a000111) | A000111: Euler or up/down numbers: e.g.f. sec(x) + tan(x). Also for n >= 2, half the number of alternating permutations on n letters (A0012 | open | Combinatorics |
-| 13 | [`oeis-a000122`](https://lefttosolve.com/p/oeis-a000122) | A000122: Expansion of Jacobi theta function theta3(x) = Summ =-oo..oo x^(m²) (number of integer solutions to k² = n). | known | Number Theory |
+| 13 | [`oeis-a000122`](https://lefttosolve.com/p/oeis-a000122) | A000122: Expansion of Jacobi theta function theta3(x) = Sum{m =-oo..oo} x^(m²) (number of integer solutions to k² = n). | known | Number Theory |
 | 14 | [`oeis-a000123`](https://lefttosolve.com/p/oeis-a000123) | A000123: Number of binary partitions: number of partitions of 2n into powers of 2. | known | Combinatorics |
 | 15 | [`oeis-a000126`](https://lefttosolve.com/p/oeis-a000126) | A000126: A nonlinear binomial sum. | known | Combinatorics |
-| 16 | [`oeis-a000139`](https://lefttosolve.com/p/oeis-a000139) | A000139: a(n) = 2(3n)! / ((2n+1)!(n+1)!). | known | Number Theory |
+| 16 | [`oeis-a000139`](https://lefttosolve.com/p/oeis-a000139) | A000139: a(n) = 2*(3*n)! / ((2*n+1)!*(n+1)!). | known | Number Theory |
 | 17 | [`oeis-a000155`](https://lefttosolve.com/p/oeis-a000155) | A000155: Nearest integer to modified Bessel function Kₙ(1). | open | Number Theory |
 | 18 | [`oeis-a000159`](https://lefttosolve.com/p/oeis-a000159) | A000159: a(n) = A058087(n,n-3). | open | Number Theory |
 | 19 | [`oeis-a000166`](https://lefttosolve.com/p/oeis-a000166) | A000166: Subfactorial or rencontres numbers, or derangements: number of permutations of n elements with no fixed points. | open | Combinatorics |
@@ -66,14 +66,14 @@ This program contains **18,446** mirrored items stored across **1** JSONL shard(
 | 27 | [`oeis-a000225`](https://lefttosolve.com/p/oeis-a000225) | A000225: a(n) = 2ⁿ - 1. (Sometimes called Mersenne numbers, although that name is usually reserved for A001348.) | open | Number Theory |
 | 28 | [`oeis-a000232`](https://lefttosolve.com/p/oeis-a000232) | A000232: Construct a triangle as in A036262. Sequence is one less than the position of the first number larger than 2 in the n-th row (n-th | known | Geometry |
 | 29 | [`oeis-a000247`](https://lefttosolve.com/p/oeis-a000247) | A000247: a(n) = 2ⁿ - n - 2. | open | General Algebra |
-| 30 | [`oeis-a000254`](https://lefttosolve.com/p/oeis-a000254) | A000254: Unsigned Stirling numbers of first kind, s(n+1,2): a(n+1) = (n+1)a(n) + n!. | known | Number Theory |
-| 31 | [`oeis-a000262`](https://lefttosolve.com/p/oeis-a000262) | A000262: Number of "sets of lists": number of partitions of 1,...,n into any number of lists, where a list means an ordered subset. | known | Number Theory |
+| 30 | [`oeis-a000254`](https://lefttosolve.com/p/oeis-a000254) | A000254: Unsigned Stirling numbers of first kind, s(n+1,2): a(n+1) = (n+1)*a(n) + n!. | known | Number Theory |
+| 31 | [`oeis-a000262`](https://lefttosolve.com/p/oeis-a000262) | A000262: Number of "sets of lists": number of partitions of {1,...,n} into any number of lists, where a list means an ordered subset. | known | Number Theory |
 | 32 | [`oeis-a000265`](https://lefttosolve.com/p/oeis-a000265) | A000265: Remove all factors of 2 from n; or largest odd divisor of n; or odd part of n. | known | Number Theory |
 | 33 | [`oeis-a000267`](https://lefttosolve.com/p/oeis-a000267) | A000267: Integer part of square root of 4n+1. | open | Number Theory |
 | 34 | [`oeis-a000274`](https://lefttosolve.com/p/oeis-a000274) | A000274: Number of permutations of length n with 2 consecutive ascending pairs. | known | Combinatorics |
 | 35 | [`oeis-a000276`](https://lefttosolve.com/p/oeis-a000276) | A000276: Associated Stirling numbers. | known | Number Theory |
-| 36 | [`oeis-a000330`](https://lefttosolve.com/p/oeis-a000330) | A000330: Square pyramidal numbers: a(n) = 0² + 1² + 2² +... + n² = n(n+1)(2n+1)/6. | open | Number Theory |
-| 37 | [`oeis-a000332`](https://lefttosolve.com/p/oeis-a000332) | A000332: Binomial coefficient binomial(n,4) = n(n-1)(n-2)(n-3)/24. | known | Combinatorics |
+| 36 | [`oeis-a000330`](https://lefttosolve.com/p/oeis-a000330) | A000330: Square pyramidal numbers: a(n) = 0² + 1² + 2² + ... + n² = n*(n+1)*(2*n+1)/6. | open | Number Theory |
+| 37 | [`oeis-a000332`](https://lefttosolve.com/p/oeis-a000332) | A000332: Binomial coefficient binomial(n,4) = n*(n-1)*(n-2)*(n-3)/24. | known | Combinatorics |
 | 38 | [`oeis-a000350`](https://lefttosolve.com/p/oeis-a000350) | A000350: Numbers m such that Fibonacci(m) ends with m. | known | Number Theory |
 | 39 | [`oeis-a000364`](https://lefttosolve.com/p/oeis-a000364) | A000364: Euler (or secant or "Zig") numbers: e.g.f. (even powers only) sec(x) = 1/cos(x). | known | Number Theory |
 | 40 | [`oeis-a000373`](https://lefttosolve.com/p/oeis-a000373) | A000373: Conjectured dimension of a module associated with the free commutative Moufang loop with n generators. | known | Number Theory |
@@ -81,7 +81,7 @@ This program contains **18,446** mirrored items stored across **1** JSONL shard(
 | 42 | [`oeis-a000392`](https://lefttosolve.com/p/oeis-a000392) | A000392: Stirling numbers of second kind S(n,3). | known | Number Theory |
 | 43 | [`oeis-a000425`](https://lefttosolve.com/p/oeis-a000425) | A000425: Coefficients of ménage hit polynomials. | open | General Algebra |
 | 44 | [`oeis-a000436`](https://lefttosolve.com/p/oeis-a000436) | A000436: Generalized Euler numbers c(3,n). | known | Number Theory |
-| 45 | [`oeis-a000464`](https://lefttosolve.com/p/oeis-a000464) | A000464: Expansion of e.g.f. sin(x)/cos(2x). | known | Number Theory |
+| 45 | [`oeis-a000464`](https://lefttosolve.com/p/oeis-a000464) | A000464: Expansion of e.g.f. sin(x)/cos(2*x). | known | Number Theory |
 | 46 | [`oeis-a000483`](https://lefttosolve.com/p/oeis-a000483) | A000483: Associated Stirling numbers: second-order reciprocal Stirling numbers (Fekete) a(n) = [[n, 3]]. The number of 3-orbit permutations | known | Combinatorics |
 | 47 | [`oeis-a000521`](https://lefttosolve.com/p/oeis-a000521) | A000521: Coefficients of modular function j as power series in q = e^(2 Pi i t). Another name is the elliptic modular invariant J(tau). | open | Number Theory |
 | 48 | [`oeis-a000522`](https://lefttosolve.com/p/oeis-a000522) | A000522: Total number of ordered k-tuples (k=0..n) of distinct elements from an n-element set: a(n) = Sum_(k=0..n) n!/k!. | open | Number Theory |

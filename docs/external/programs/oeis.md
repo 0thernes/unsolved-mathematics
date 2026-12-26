@@ -12,9 +12,9 @@
 > never misread as solved open conjectures. This Atlas has **not** verified external claims, and nothing in this mirror
 > modifies `data/problems.yaml`. Not affiliated with Left to Solve.
 
-[Program page](https://lefttosolve.com/programs/OEIS) · Conjectures attached to sequences in the On-Line Encyclopedia of Integer Sequences. Often numerically explorable.
+[Program page](https://lefttosolve.com/programs/OEIS) · Conjectures from the On-Line Encyclopedia of Integer Sequences.
 
-Targets 461 · card open 337 · mirrored open 353 · solved by kind (site claim): `open: 16, known: 61, warmup: 42` · kinds open/known/warmup/unformalized/other = 353/66/42/0/0 · snapshot `0df2e30cf1dff8e5` (`2026-12-24T07:43:48Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
+Targets 461 · card open 337 · mirrored open 353 · solved by kind (site claim): `open: 16, known: 61, warmup: 42` · kinds open/known/warmup/unformalized/other = 353/66/42/0/0 · snapshot `68c98aed5faf78d9` (`2026-12-26T11:15:40Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
 
 Back to [all programs](../PROGRAMS.md).
 
@@ -49,7 +49,7 @@ Back to [all programs](../PROGRAMS.md).
 | 27 | [`OeisA109905.conjecture`](https://lefttosolve.com/p/OeisA109905.conjecture) | Conjectures associated with A109905 | open | Number Theory |  |  |
 | 28 | [`OeisA109908.conjecture`](https://lefttosolve.com/p/OeisA109908.conjecture) | Conjectures associated with A109908 | open | Number Theory |  |  |
 | 29 | [`OeisA109909.conjecture`](https://lefttosolve.com/p/OeisA109909.conjecture) | Conjectures associated with A109909 | open | Number Theory |  |  |
-| 30 | [`OeisA110475.conjecture`](https://lefttosolve.com/p/OeisA110475.conjecture) | Number of symbols '' and '^' to write the canonical prime factorization of n | open | Number Theory |  |  |
+| 30 | [`OeisA110475.conjecture`](https://lefttosolve.com/p/OeisA110475.conjecture) | Number of symbols '*' and '^' to write the canonical prime factorization of n | open | Number Theory |  |  |
 | 31 | [`OeisA110566.conjecture`](https://lefttosolve.com/p/OeisA110566.conjecture) | a(n) = lcm{1,2,…,n}/denom(H(n)) | open | Number Theory |  | yes |
 | 32 | [`OeisA110835.conjecture`](https://lefttosolve.com/p/OeisA110835.conjecture) | Smallest m > 0 such that there are no primes between nm and n(m+1) inclusive. | open | Number Theory |  |  |
 | 33 | [`OeisA110854.conjecture`](https://lefttosolve.com/p/OeisA110854.conjecture) | Conjectures associated with A110854 | open | Number Theory |  |  |
@@ -88,7 +88,7 @@ Back to [all programs](../PROGRAMS.md).
 | 66 | [`OeisA153330.conjecture2`](https://lefttosolve.com/p/OeisA153330.conjecture2) | Collatz step differences — conjecture2 | open | Number Theory |  |  |
 | 67 | [`OeisA153330.conjecture3`](https://lefttosolve.com/p/OeisA153330.conjecture3) | Collatz step differences — conjecture3 | open | Number Theory |  |  |
 | 68 | [`OeisA153330.conjecture4`](https://lefttosolve.com/p/OeisA153330.conjecture4) | Collatz step differences — conjecture4 | open | Number Theory |  |  |
-| 69 | [`OeisA157237.conjecture`](https://lefttosolve.com/p/OeisA157237.conjecture) | Representations as p + 2^x + 11 · 2^y with p ≡ 1 pmod 6 | open | Number Theory |  | yes |
+| 69 | [`OeisA157237.conjecture`](https://lefttosolve.com/p/OeisA157237.conjecture) | Representations as p + 2^x + 11 · 2^y with p ≡ 1 (mod 6) | open | Number Theory |  | yes |
 | 70 | [`OeisA158110.a_0`](https://lefttosolve.com/p/OeisA158110.a_0) | Exponentials of ∑_(n ≥ 1) q^(n^m) xⁿ / n — a 0 | warmup | Combinatorics, Number Theory |  | yes |
 | 71 | [`OeisA158110.a_1`](https://lefttosolve.com/p/OeisA158110.a_1) | Exponentials of ∑_(n ≥ 1) q^(n^m) xⁿ / n — a 1 | warmup | Combinatorics, Number Theory |  | yes |
 | 72 | [`OeisA158110.a_2`](https://lefttosolve.com/p/OeisA158110.a_2) | Exponentials of ∑_(n ≥ 1) q^(n^m) xⁿ / n — a 2 | warmup | Combinatorics, Number Theory |  | yes |
@@ -314,7 +314,7 @@ Back to [all programs](../PROGRAMS.md).
 | 292 | [`OeisA237720.conjecture_1`](https://lefttosolve.com/p/OeisA237720.conjecture_1) | Number of primes p ≤ (n+1)/2 with ⌊√(n-p)⌋ prime — conjecture 1 | open | Number Theory |  |  |
 | 293 | [`OeisA237720.conjecture_2`](https://lefttosolve.com/p/OeisA237720.conjecture_2) | Number of primes p ≤ (n+1)/2 with ⌊√(n-p)⌋ prime — conjecture 2 | open | Number Theory |  |  |
 | 294 | [`OeisA237720.conjecture_3`](https://lefttosolve.com/p/OeisA237720.conjecture_3) | Number of primes p ≤ (n+1)/2 with ⌊√(n-p)⌋ prime — conjecture 3 | open | Number Theory |  |  |
-| 295 | [`OeisA238224.conjecture`](https://lefttosolve.com/p/OeisA238224.conjecture) | Pairs {j, k} with 0 < j < k ≤ n, k ≡ 1 pmod j, and π(jn) \| π(kn) | open | Number Theory |  |  |
+| 295 | [`OeisA238224.conjecture`](https://lefttosolve.com/p/OeisA238224.conjecture) | Pairs {j, k} with 0 < j < k ≤ n, k ≡ 1 (mod j), and π(jn) \| π(kn) | open | Number Theory |  |  |
 | 296 | [`OeisA238281.conjecture_1`](https://lefttosolve.com/p/OeisA238281.conjecture_1) | Equal prime counts in adjacent intervals (kn, (k+1)n) and ((k+1)n, (k+2)n) — conjecture 1 | open | Number Theory |  |  |
 | 297 | [`OeisA238281.conjecture_2`](https://lefttosolve.com/p/OeisA238281.conjecture_2) | Equal prime counts in adjacent intervals (kn, (k+1)n) and ((k+1)n, (k+2)n) — conjecture 2 | known | Number Theory |  | yes |
 | 298 | [`OeisA238281.conjecture_3`](https://lefttosolve.com/p/OeisA238281.conjecture_3) | Equal prime counts in adjacent intervals (kn, (k+1)n) and ((k+1)n, (k+2)n) — conjecture 3 | open | Number Theory |  |  |
@@ -395,7 +395,7 @@ Back to [all programs](../PROGRAMS.md).
 | 373 | [`OeisA34693.a_unbounded`](https://lefttosolve.com/p/OeisA34693.a_unbounded) | Smallest number k such that kn + 1 is prime — a unbounded | open | Number Theory |  |  |
 | 374 | [`OeisA34693.exists_k`](https://lefttosolve.com/p/OeisA34693.exists_k) | Smallest number k such that kn + 1 is prime — exists k | open | Number Theory |  |  |
 | 375 | [`OeisA34693.exists_k_stronger`](https://lefttosolve.com/p/OeisA34693.exists_k_stronger) | Smallest number k such that kn + 1 is prime — exists k stronger | open | Number Theory |  |  |
-| 376 | [`OeisA34694.conjecture`](https://lefttosolve.com/p/OeisA34694.conjecture) | Smallest prime ≡ 1 pmod n | open | Number Theory |  |  |
+| 376 | [`OeisA34694.conjecture`](https://lefttosolve.com/p/OeisA34694.conjecture) | Smallest prime ≡ 1 (mod n) | open | Number Theory |  |  |
 | 377 | [`OeisA357513.general_supercongruence`](https://lefttosolve.com/p/OeisA357513.general_supercongruence) | Numerator of a sum involving binomial coefficients | known | Number Theory |  | yes |
 | 378 | [`OeisA358684.a_7`](https://lefttosolve.com/p/OeisA358684.a_7) | Factor bounds for Fermat numbers | warmup | Number Theory |  | yes |
 | 379 | [`OeisA368630.a_1`](https://lefttosolve.com/p/OeisA368630.a_1) | A self-compositional exponential generating function — a 1 | warmup | Number Theory |  | yes |
@@ -480,4 +480,4 @@ Back to [all programs](../PROGRAMS.md).
 | 458 | [`OeisA92243.conjecture5`](https://lefttosolve.com/p/OeisA92243.conjecture5) | Tug of war score between prime gap increases and decreases — conjecture5 | open | Number Theory |  |  |
 | 459 | [`OeisA93818.conjecture`](https://lefttosolve.com/p/OeisA93818.conjecture) | gcd(numerator(Hₙ), n!) | open | Number Theory |  |  |
 | 460 | [`OeisA945.every_prime_occurs`](https://lefttosolve.com/p/OeisA945.every_prime_occurs) | Euclid-Mullin sequence | open | Number Theory |  |  |
-| 461 | [`OeisA96535.conjecture`](https://lefttosolve.com/p/OeisA96535.conjecture) | Recurrence a(n) = (a(n-1) + a(n-2)) pmod n | open | Number Theory |  |  |
+| 461 | [`OeisA96535.conjecture`](https://lefttosolve.com/p/OeisA96535.conjecture) | Recurrence a(n) = (a(n-1) + a(n-2)) (mod n) | open | Number Theory |  |  |

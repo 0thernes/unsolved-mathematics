@@ -12,9 +12,9 @@
 > never misread as solved open conjectures. This Atlas has **not** verified external claims, and nothing in this mirror
 > modifies `data/problems.yaml`. Not affiliated with Left to Solve.
 
-[Program page](https://lefttosolve.com/programs/Litt%27s%20Problems) · Open problems stated in research papers and books.
+[Program page](https://lefttosolve.com/programs/Litt%27s%20Problems) · 
 
-Targets 3 · card open 2 · mirrored open 2 · solved by kind (site claim): `known: 1` · kinds open/known/warmup/unformalized/other = 2/1/0/0/0 · snapshot `0df2e30cf1dff8e5` (`2026-12-24T07:43:48Z`).
+Targets 3 · card open 2 · mirrored open 2 · solved by kind (site claim): `known: 1` · kinds open/known/warmup/unformalized/other = 2/1/0/0/0 · snapshot `68c98aed5faf78d9` (`2026-12-26T11:15:40Z`).
 
 Back to [all programs](../PROGRAMS.md).
 

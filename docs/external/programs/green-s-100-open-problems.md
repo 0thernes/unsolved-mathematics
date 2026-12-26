@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Green%27s%20100%20Open%20Problems) · Ben Green's list of 100 open problems in additive combinatorics and related areas.
 
-Targets 283 · card open 95 · mirrored open 109 · solved by kind (site claim): `known: 161` · kinds open/known/warmup/unformalized/other = 109/174/0/0/0 · snapshot `0df2e30cf1dff8e5` (`2026-12-24T07:43:48Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
+Targets 283 · card open 94 · mirrored open 109 · solved by kind (site claim): `known: 163` · kinds open/known/warmup/unformalized/other = 109/174/0/0/0 · snapshot `68c98aed5faf78d9` (`2026-12-26T11:15:40Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
 
 Back to [all programs](../PROGRAMS.md).
 
@@ -35,7 +35,7 @@ Back to [all programs](../PROGRAMS.md).
 | 13 | [`Green14.W_3_12`](https://lefttosolve.com/p/Green14.W_3_12) | Ben Green's Open Problem 14 — W 3 12 | known | Combinatorics, Number Theory |  | yes |
 | 14 | [`Green14.W_3_13`](https://lefttosolve.com/p/Green14.W_3_13) | Ben Green's Open Problem 14 — W 3 13 | known | Combinatorics, Number Theory |  | yes |
 | 15 | [`Green14.W_3_14`](https://lefttosolve.com/p/Green14.W_3_14) | Ben Green's Open Problem 14 — W 3 14 | known | Combinatorics, Number Theory |  | yes |
-| 16 | [`Green14.W_3_15`](https://lefttosolve.com/p/Green14.W_3_15) | Ben Green's Open Problem 14 — W 3 15 | known | Combinatorics, Number Theory |  |  |
+| 16 | [`Green14.W_3_15`](https://lefttosolve.com/p/Green14.W_3_15) | Ben Green's Open Problem 14 — W 3 15 | known | Combinatorics, Number Theory |  | yes |
 | 17 | [`Green14.W_3_16`](https://lefttosolve.com/p/Green14.W_3_16) | Ben Green's Open Problem 14 — W 3 16 | known | Combinatorics, Number Theory |  |  |
 | 18 | [`Green14.W_3_17`](https://lefttosolve.com/p/Green14.W_3_17) | Ben Green's Open Problem 14 — W 3 17 | known | Combinatorics, Number Theory |  |  |
 | 19 | [`Green14.W_3_18`](https://lefttosolve.com/p/Green14.W_3_18) | Ben Green's Open Problem 14 — W 3 18 | known | Combinatorics, Number Theory |  |  |
@@ -299,7 +299,7 @@ Back to [all programs](../PROGRAMS.md).
 | 277 | [`Green95.green_95.variants.zakharov`](https://lefttosolve.com/p/Green95.green_95.variants.zakharov) | Zakharov's theorem. | known | Number Theory |  | yes |
 | 278 | [`Green97.green_97`](https://lefttosolve.com/p/Green97.green_97) | Ben Green's Open Problem 97 | open | Combinatorics |  |  |
 | 279 | [`Green97.green_97.variants.alpha`](https://lefttosolve.com/p/Green97.green_97.variants.alpha) | Ben Green's Open Problem 97 — alpha | open | Combinatorics |  |  |
-| 280 | [`Green97.green_97.variants.bowtell_keevash`](https://lefttosolve.com/p/Green97.green_97.variants.bowtell_keevash) | Bowtell and Keevash. | known | Combinatorics |  |  |
+| 280 | [`Green97.green_97.variants.bowtell_keevash`](https://lefttosolve.com/p/Green97.green_97.variants.bowtell_keevash) | Bowtell and Keevash. | known | Combinatorics |  | yes |
 | 281 | [`Green97.green_97.variants.eberhard_manners_mrazovic`](https://lefttosolve.com/p/Green97.green_97.variants.eberhard_manners_mrazovic) | Eberhard, Manners and Mrazović. | known | Combinatorics |  | yes |
 | 282 | [`Green97.green_97.variants.simkin`](https://lefttosolve.com/p/Green97.green_97.variants.simkin) | Simkin's theorem. | known | Combinatorics |  |  |
 | 283 | [`Green97.green_97.variants.toroidal`](https://lefttosolve.com/p/Green97.green_97.variants.toroidal) | Ben Green's Open Problem 97 — toroidal | open | Combinatorics |  |  |

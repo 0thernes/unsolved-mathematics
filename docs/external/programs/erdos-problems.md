@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Erd%C5%91s%20Problems) · Paul Erdős's problems, many with cash prizes, as catalogued on erdosproblems.com by Thomas Bloom.
 
-Targets 2,068 · card open 662 · mirrored open 716 · solved by kind (site claim): `open: 11, known: 1274, warmup: 14` · kinds open/known/warmup/unformalized/other = 716/1338/14/0/0 · snapshot `0df2e30cf1dff8e5` (`2026-12-24T07:43:48Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
+Targets 2,068 · card open 653 · mirrored open 713 · solved by kind (site claim): `open: 11, known: 1279, warmup: 14` · kinds open/known/warmup/unformalized/other = 713/1341/14/0/0 · snapshot `68c98aed5faf78d9` (`2026-12-26T11:15:40Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
 
 Back to [all programs](../PROGRAMS.md).
 
@@ -452,10 +452,10 @@ Back to [all programs](../PROGRAMS.md).
 | 430 | [`Erdos125.erdos_125.variants.zero_density`](https://lefttosolve.com/p/Erdos125.erdos_125.variants.zero_density) | Erdős Problem 125 — zero density | open | Number Theory |  |  |
 | 431 | [`Erdos125.erdos_125.variants.zero_lower_positive_upper_density`](https://lefttosolve.com/p/Erdos125.erdos_125.variants.zero_lower_positive_upper_density) | Erdős Problem 125 — zero lower positive upper density | open | Number Theory |  |  |
 | 432 | [`Erdos126.erdos_126.variants.IsBigO`](https://lefttosolve.com/p/Erdos126.erdos_126.variants.IsBigO) | Erdős Problem 126 — IsBigO | known | Number Theory | $250 | yes |
-| 433 | [`Erdos126.erdos_126.variants.isLittleO`](https://lefttosolve.com/p/Erdos126.erdos_126.variants.isLittleO) | Erdős Problem 126 — isLittleO | open | Number Theory | $250 |  |
+| 433 | [`Erdos126.erdos_126.variants.isLittleO`](https://lefttosolve.com/p/Erdos126.erdos_126.variants.isLittleO) | Erdős Problem 126 — isLittleO | open | Number Theory | $250 (main problem) |  |
 | 434 | [`Erdos127.erdos_127.variants.alon_upper`](https://lefttosolve.com/p/Erdos127.erdos_127.variants.alon_upper) | Erdős Problem 127 — alon upper | known | Combinatorics |  | yes |
 | 435 | [`Erdos128.erdos_128`](https://lefttosolve.com/p/Erdos128.erdos_128) | Erdős Problem 128 | open | Combinatorics | $250 |  |
-| 436 | [`Erdos13.erdos_13.variants.general`](https://lefttosolve.com/p/Erdos13.erdos_13.variants.general) | Erdős Problem 13 — general | open | Combinatorics, Number Theory | $100 |  |
+| 436 | [`Erdos13.erdos_13.variants.general`](https://lefttosolve.com/p/Erdos13.erdos_13.variants.general) | Erdős Problem 13 — general | open | Combinatorics, Number Theory | $100 (main problem) |  |
 | 437 | [`Erdos131.erdos_131.variants.elrss`](https://lefttosolve.com/p/Erdos131.erdos_131.variants.elrss) | Erdős Problem 131 — elrss | known | Number Theory |  | yes |
 | 438 | [`Erdos131.erdos_131.variants.pham_zakharov`](https://lefttosolve.com/p/Erdos131.erdos_131.variants.pham_zakharov) | Erdős Problem 131 — pham zakharov | known | Number Theory |  | yes |
 | 439 | [`Erdos133.erdos_133.variants.asymptotic`](https://lefttosolve.com/p/Erdos133.erdos_133.variants.asymptotic) | Erdős Problem 133 — asymptotic | known | Combinatorics |  | yes |
@@ -466,7 +466,7 @@ Back to [all programs](../PROGRAMS.md).
 | 444 | [`Erdos137.erdos_137.variants.multiple_powerful_factors`](https://lefttosolve.com/p/Erdos137.erdos_137.variants.multiple_powerful_factors) | Erdős Problem 137 — multiple powerful factors | open | Number Theory |  |  |
 | 445 | [`Erdos137.erdos_137.variants.perfect_power`](https://lefttosolve.com/p/Erdos137.erdos_137.variants.perfect_power) | Erdős Problem 137 — perfect power | known | Number Theory |  | yes |
 | 446 | [`Erdos138.erdos_138.variants.prime`](https://lefttosolve.com/p/Erdos138.erdos_138.variants.prime) | Erdős Problem 138 — prime | known | Number Theory | $500 | yes |
-| 447 | [`Erdos138.erdos_138.variants.quotient`](https://lefttosolve.com/p/Erdos138.erdos_138.variants.quotient) | Erdős Problem 138 — quotient | open | Number Theory | $500 |  |
+| 447 | [`Erdos138.erdos_138.variants.quotient`](https://lefttosolve.com/p/Erdos138.erdos_138.variants.quotient) | Erdős Problem 138 — quotient | open | Number Theory | $500 (main problem) |  |
 | 448 | [`Erdos138.erdos_138.variants.upper`](https://lefttosolve.com/p/Erdos138.erdos_138.variants.upper) | Erdős Problem 138 — upper | known | Number Theory | $500 |  |
 | 449 | [`Erdos138.monoAP_guarantee_set_nonempty`](https://lefttosolve.com/p/Erdos138.monoAP_guarantee_set_nonempty) | Erdős Problem 138 | known | Number Theory | $500 | yes |
 | 450 | [`Erdos14.erdos_14.parts.i`](https://lefttosolve.com/p/Erdos14.erdos_14.parts.i) | Erdős Problem 14 — i | known | Number Theory |  | yes |
@@ -477,9 +477,9 @@ Back to [all programs](../PROGRAMS.md).
 | 455 | [`Erdos141.erdos_141.variants.infinite_general_case`](https://lefttosolve.com/p/Erdos141.erdos_141.variants.infinite_general_case) | Erdős Problem 141 — infinite general case | open | Combinatorics, Number Theory |  |  |
 | 456 | [`Erdos141.erdos_141.variants.infinite_three`](https://lefttosolve.com/p/Erdos141.erdos_141.variants.infinite_three) | Erdős Problem 141 — infinite three | open | Combinatorics, Number Theory |  |  |
 | 457 | [`Erdos142.erdos_142`](https://lefttosolve.com/p/Erdos142.erdos_142) | Erdős Problem 142 | open | Number Theory | $10,000 |  |
-| 458 | [`Erdos142.erdos_142.variants.isTheta`](https://lefttosolve.com/p/Erdos142.erdos_142.variants.isTheta) | Erdős Problem 142 — isTheta | open | Number Theory | $10,000 |  |
+| 458 | [`Erdos142.erdos_142.variants.isTheta`](https://lefttosolve.com/p/Erdos142.erdos_142.variants.isTheta) | Erdős Problem 142 — isTheta | open | Number Theory | $10,000 (main problem) |  |
 | 459 | [`Erdos142.erdos_142.variants.lower`](https://lefttosolve.com/p/Erdos142.erdos_142.variants.lower) | Erdős Problem 142 — lower | known | Number Theory | $10,000 |  |
-| 460 | [`Erdos142.erdos_142.variants.three`](https://lefttosolve.com/p/Erdos142.erdos_142.variants.three) | Erdős Problem 142 — three | open | Number Theory | $10,000 |  |
+| 460 | [`Erdos142.erdos_142.variants.three`](https://lefttosolve.com/p/Erdos142.erdos_142.variants.three) | Erdős Problem 142 — three | open | Number Theory | $10,000 (main problem) |  |
 | 461 | [`Erdos143.erdos_143.parts.i`](https://lefttosolve.com/p/Erdos143.erdos_143.parts.i) | Erdős Problem 143 — i | known | Number Theory | $500 | yes |
 | 462 | [`Erdos143.erdos_143.parts.ii`](https://lefttosolve.com/p/Erdos143.erdos_143.parts.ii) | Erdős Problem 143 — ii | known | Number Theory | $500 | yes |
 | 463 | [`Erdos145.erdos_145`](https://lefttosolve.com/p/Erdos145.erdos_145) | Erdős Problem 145 | open | Number Theory |  |  |
@@ -488,7 +488,7 @@ Back to [all programs](../PROGRAMS.md).
 | 466 | [`Erdos145.erdos_145.variants.lt_eleven_thirds`](https://lefttosolve.com/p/Erdos145.erdos_145.variants.lt_eleven_thirds) | Erdős Problem 145 — lt eleven thirds | known | Number Theory |  | yes |
 | 467 | [`Erdos146.erdos_146`](https://lefttosolve.com/p/Erdos146.erdos_146) | Erdős Problem 146 | known | Combinatorics | $500 | yes |
 | 468 | [`Erdos147.erdos_147.variants.cubic`](https://lefttosolve.com/p/Erdos147.erdos_147.variants.cubic) | Erdős Problem 147 — cubic | known | Combinatorics | $500 | yes |
-| 469 | [`Erdos147.erdos_147.variants.janzer_conjecture`](https://lefttosolve.com/p/Erdos147.erdos_147.variants.janzer_conjecture) | Erdős Problem 147 — janzer conjecture | open | Combinatorics | $500 |  |
+| 469 | [`Erdos147.erdos_147.variants.janzer_conjecture`](https://lefttosolve.com/p/Erdos147.erdos_147.variants.janzer_conjecture) | Erdős Problem 147 — janzer conjecture | open | Combinatorics | $500 (main problem) |  |
 | 470 | [`Erdos147.erdos_147.variants.janzer_even`](https://lefttosolve.com/p/Erdos147.erdos_147.variants.janzer_even) | Erdős Problem 147 — janzer even | known | Combinatorics | $500 | yes |
 | 471 | [`Erdos148.erdos_148`](https://lefttosolve.com/p/Erdos148.erdos_148) | Erdős Problem 148 | open | Number Theory |  |  |
 | 472 | [`Erdos148.erdos_148.variants.lower_bound`](https://lefttosolve.com/p/Erdos148.erdos_148.variants.lower_bound) | Erdős Problem 148 — lower bound | known | Number Theory |  | yes |
@@ -520,7 +520,7 @@ Back to [all programs](../PROGRAMS.md).
 | 498 | [`Erdos162.erdos_162`](https://lefttosolve.com/p/Erdos162.erdos_162) | Erdős Problem 162 | open | Combinatorics |  |  |
 | 499 | [`Erdos162.erdos_162.variants.bounds`](https://lefttosolve.com/p/Erdos162.erdos_162.variants.bounds) | Erdős Problem 162 — bounds | known | Combinatorics |  | yes |
 | 500 | [`Erdos165.erdos_165`](https://lefttosolve.com/p/Erdos165.erdos_165) | Erdős Problem 165 | open | Combinatorics | $250 |  |
-| 501 | [`Erdos165.erdos_165.variants.conjecture`](https://lefttosolve.com/p/Erdos165.erdos_165.variants.conjecture) | Erdős Problem 165 — conjecture | open | Combinatorics | $250 |  |
+| 501 | [`Erdos165.erdos_165.variants.conjecture`](https://lefttosolve.com/p/Erdos165.erdos_165.variants.conjecture) | Erdős Problem 165 — conjecture | open | Combinatorics | $250 (main problem) |  |
 | 502 | [`Erdos165.erdos_165.variants.lower`](https://lefttosolve.com/p/Erdos165.erdos_165.variants.lower) | Erdős Problem 165 — lower | known | Combinatorics | $250 | yes |
 | 503 | [`Erdos165.erdos_165.variants.upper`](https://lefttosolve.com/p/Erdos165.erdos_165.variants.upper) | Erdős Problem 165 — upper | known | Combinatorics | $250 | yes |
 | 504 | [`Erdos166.erdos_166.variants.mattheus_verstraete`](https://lefttosolve.com/p/Erdos166.erdos_166.variants.mattheus_verstraete) | Erdős Problem 166 — mattheus verstraete | known | Combinatorics | $250 | yes |
@@ -598,7 +598,7 @@ Back to [all programs](../PROGRAMS.md).
 | 576 | [`Erdos210.erdos_210.variants.green_tao`](https://lefttosolve.com/p/Erdos210.erdos_210.variants.green_tao) | Erdős Problem 210 — green tao | known | Combinatorics, Geometry |  | yes |
 | 577 | [`Erdos210.erdos_210.variants.green_tao_odd`](https://lefttosolve.com/p/Erdos210.erdos_210.variants.green_tao_odd) | Erdős Problem 210 — green tao odd | known | Combinatorics, Geometry |  | yes |
 | 578 | [`Erdos210.erdos_210.variants.seven`](https://lefttosolve.com/p/Erdos210.erdos_210.variants.seven) | Erdős Problem 210 — seven | known | Combinatorics, Geometry |  | yes |
-| 579 | [`Erdos211.erdos_211.variants.one_sixth`](https://lefttosolve.com/p/Erdos211.erdos_211.variants.one_sixth) | Erdős Problem 211 — one sixth | open | Combinatorics, Convex & Discrete Geometry | $100 | yes |
+| 579 | [`Erdos211.erdos_211.variants.one_sixth`](https://lefttosolve.com/p/Erdos211.erdos_211.variants.one_sixth) | Erdős Problem 211 — one sixth | open | Combinatorics, Convex & Discrete Geometry | $100 (main problem) | yes |
 | 580 | [`Erdos211.erdos_211.variants.sharpness`](https://lefttosolve.com/p/Erdos211.erdos_211.variants.sharpness) | Erdős Problem 211 — sharpness | known | Combinatorics, Convex & Discrete Geometry | $100 | yes |
 | 581 | [`Erdos212.erdos_212`](https://lefttosolve.com/p/Erdos212.erdos_212) | Erdős Problem 212 | known | Convex & Discrete Geometry |  |  |
 | 582 | [`Erdos213.erdos_213`](https://lefttosolve.com/p/Erdos213.erdos_213) | Erdős Problem 213 | open | Convex & Discrete Geometry |  |  |
@@ -637,7 +637,7 @@ Back to [all programs](../PROGRAMS.md).
 | 615 | [`Erdos240.erdos_240.variants.tijdeman_epsilon`](https://lefttosolve.com/p/Erdos240.erdos_240.variants.tijdeman_epsilon) | Erdős Problem 240 — tijdeman epsilon | known | Number Theory |  | yes |
 | 616 | [`Erdos240.erdos_240.variants.tijdeman_finite`](https://lefttosolve.com/p/Erdos240.erdos_240.variants.tijdeman_finite) | Erdős Problem 240 — tijdeman finite | known | Number Theory |  | yes |
 | 617 | [`Erdos241.erdos_241`](https://lefttosolve.com/p/Erdos241.erdos_241) | Erdős Problem 241 | open | Combinatorics | $100 |  |
-| 618 | [`Erdos241.erdos_241.variants.generalization`](https://lefttosolve.com/p/Erdos241.erdos_241.variants.generalization) | Erdős Problem 241 — generalization | open | Combinatorics | $100 |  |
+| 618 | [`Erdos241.erdos_241.variants.generalization`](https://lefttosolve.com/p/Erdos241.erdos_241.variants.generalization) | Erdős Problem 241 — generalization | open | Combinatorics | $100 (main problem) |  |
 | 619 | [`Erdos241.erdos_241.variants.lower_bound`](https://lefttosolve.com/p/Erdos241.erdos_241.variants.lower_bound) | Erdős Problem 241 — lower bound | known | Combinatorics | $100 | yes |
 | 620 | [`Erdos241.erdos_241.variants.r_eq_2`](https://lefttosolve.com/p/Erdos241.erdos_241.variants.r_eq_2) | Erdős Problem 241 — r eq 2 | known | Combinatorics | $100 | yes |
 | 621 | [`Erdos241.erdos_241.variants.upper_bound`](https://lefttosolve.com/p/Erdos241.erdos_241.variants.upper_bound) | Erdős Problem 241 — upper bound | known | Combinatorics | $100 | yes |
@@ -738,7 +738,7 @@ Back to [all programs](../PROGRAMS.md).
 | 716 | [`Erdos3.erdos_3.variants.kelley_meka`](https://lefttosolve.com/p/Erdos3.erdos_3.variants.kelley_meka) | Erdős Problem 3 — kelley meka | known | Number Theory | $5,000 | yes |
 | 717 | [`Erdos3.erdos_3.variants.leng_sah_sawhney`](https://lefttosolve.com/p/Erdos3.erdos_3.variants.leng_sah_sawhney) | Erdős Problem 3 — leng sah sawhney | known | Number Theory | $5,000 |  |
 | 718 | [`Erdos30.erdos_30`](https://lefttosolve.com/p/Erdos30.erdos_30) | Erdős Problem 30 | open | Number Theory | $1,000 |  |
-| 719 | [`Erdos30.erdos_30.variants.O_one`](https://lefttosolve.com/p/Erdos30.erdos_30.variants.O_one) | Erdős Problem 30 — O one | open | Number Theory | $1,000 |  |
+| 719 | [`Erdos30.erdos_30.variants.O_one`](https://lefttosolve.com/p/Erdos30.erdos_30.variants.O_one) | Erdős Problem 30 — O one | open | Number Theory | $1,000 (main problem) |  |
 | 720 | [`Erdos30.erdos_30.variants.balogh_furedi_roy`](https://lefttosolve.com/p/Erdos30.erdos_30.variants.balogh_furedi_roy) | Erdős Problem 30 — balogh furedi roy | known | Number Theory | $1,000 | yes |
 | 721 | [`Erdos30.erdos_30.variants.carter_hunter_obryant`](https://lefttosolve.com/p/Erdos30.erdos_30.variants.carter_hunter_obryant) | Erdős Problem 30 — carter hunter obryant | known | Number Theory | $1,000 | yes |
 | 722 | [`Erdos30.erdos_30.variants.erdos_turan`](https://lefttosolve.com/p/Erdos30.erdos_30.variants.erdos_turan) | Erdős Problem 30 — erdos turan | known | Number Theory | $1,000 | yes |
@@ -953,7 +953,7 @@ Back to [all programs](../PROGRAMS.md).
 | 931 | [`Erdos4.erdos_4`](https://lefttosolve.com/p/Erdos4.erdos_4) | Erdős Problem 4 | known | Number Theory | $10,000 | yes |
 | 932 | [`Erdos4.erdos_4.variants.rankin`](https://lefttosolve.com/p/Erdos4.erdos_4.variants.rankin) | Erdős Problem 4 — rankin | known | Number Theory | $10,000 | yes |
 | 933 | [`Erdos40.erdos_40`](https://lefttosolve.com/p/Erdos40.erdos_40) | Erdős Problem 40 | open | Number Theory | $500 |  |
-| 934 | [`Erdos40.erdos_40.variants.weaker`](https://lefttosolve.com/p/Erdos40.erdos_40.variants.weaker) | Erdős Problem 40 — weaker | open | Number Theory | $500 |  |
+| 934 | [`Erdos40.erdos_40.variants.weaker`](https://lefttosolve.com/p/Erdos40.erdos_40.variants.weaker) | Erdős Problem 40 — weaker | open | Number Theory | $500 (main problem) |  |
 | 935 | [`Erdos400.erdos_400.parts.i`](https://lefttosolve.com/p/Erdos400.erdos_400.parts.i) | Erdős Problem 400 — i | open | Number Theory |  |  |
 | 936 | [`Erdos400.erdos_400.parts.ii`](https://lefttosolve.com/p/Erdos400.erdos_400.parts.ii) | Erdős Problem 400 — ii | open | Number Theory |  |  |
 | 937 | [`Erdos400.erdos_400.variants.upper_bound`](https://lefttosolve.com/p/Erdos400.erdos_400.variants.upper_bound) | Erdős Problem 400 — upper bound | known | Number Theory |  | yes |
@@ -1122,9 +1122,9 @@ Back to [all programs](../PROGRAMS.md).
 | 1100 | [`Erdos50.erdos_50_schoenberg`](https://lefttosolve.com/p/Erdos50.erdos_50_schoenberg) | Erdős Problem 50 — erdos 50 schoenberg | known | Number Theory | $250 | yes |
 | 1101 | [`Erdos50.erdos_50_singular`](https://lefttosolve.com/p/Erdos50.erdos_50_singular) | Erdős Problem 50 — erdos 50 singular | known | Number Theory | $250 | yes |
 | 1102 | [`Erdos500.erdos_500`](https://lefttosolve.com/p/Erdos500.erdos_500) | Erdős Problem 500 | open | Combinatorics | $500 |  |
-| 1103 | [`Erdos500.erdos_500.variants.asymptotic`](https://lefttosolve.com/p/Erdos500.erdos_500.variants.asymptotic) | Erdős Problem 500 — asymptotic | open | Combinatorics | $500 |  |
+| 1103 | [`Erdos500.erdos_500.variants.asymptotic`](https://lefttosolve.com/p/Erdos500.erdos_500.variants.asymptotic) | Erdős Problem 500 — asymptotic | open | Combinatorics | $500 (main problem) |  |
 | 1104 | [`Erdos500.erdos_500.variants.lower_bound`](https://lefttosolve.com/p/Erdos500.erdos_500.variants.lower_bound) | Erdős Problem 500 — lower bound | known | Combinatorics | $500 | yes |
-| 1105 | [`Erdos500.erdos_500.variants.turan_conjecture`](https://lefttosolve.com/p/Erdos500.erdos_500.variants.turan_conjecture) | Erdős Problem 500 — turan conjecture | open | Combinatorics | $500 |  |
+| 1105 | [`Erdos500.erdos_500.variants.turan_conjecture`](https://lefttosolve.com/p/Erdos500.erdos_500.variants.turan_conjecture) | Erdős Problem 500 — turan conjecture | open | Combinatorics | $500 (main problem) |  |
 | 1106 | [`Erdos501.erdos_501`](https://lefttosolve.com/p/Erdos501.erdos_501) | Erdős Problem 501 | open | Combinatorics, Measure & Integration |  |  |
 | 1107 | [`Erdos501.erdos_501.variants.erdosHajnal_finite`](https://lefttosolve.com/p/Erdos501.erdos_501.variants.erdosHajnal_finite) | Erdős–Hajnal (1960): arbitrarily large finite independent sets exist. | known | Combinatorics, Measure & Integration |  | yes |
 | 1108 | [`Erdos501.erdos_501.variants.gladysz_size2`](https://lefttosolve.com/p/Erdos501.erdos_501.variants.gladysz_size2) | Gladysz (1962) [Gl62]: independent set of size 2 in the closed case. | known | Combinatorics, Measure & Integration |  | yes |
@@ -1175,7 +1175,7 @@ Back to [all programs](../PROGRAMS.md).
 | 1153 | [`Erdos533.erdos_533.variants.delta_seven_ge_quarter`](https://lefttosolve.com/p/Erdos533.erdos_533.variants.delta_seven_ge_quarter) | Erdős Problem 533 — delta seven ge quarter | known | Combinatorics |  | yes |
 | 1154 | [`Erdos533.erdos_533.variants.ehsss_upper`](https://lefttosolve.com/p/Erdos533.erdos_533.variants.ehsss_upper) | Erdős Problem 533 — ehsss upper | known | Combinatorics |  | yes |
 | 1155 | [`Erdos533.erdos_533.variants.lrss_lower`](https://lefttosolve.com/p/Erdos533.erdos_533.variants.lrss_lower) | Erdős Problem 533 — lrss lower | known | Combinatorics |  | yes |
-| 1156 | [`Erdos535.erdos_535`](https://lefttosolve.com/p/Erdos535.erdos_535) | Erdős Problem 535 | open | Combinatorics, Number Theory |  |  |
+| 1156 | [`Erdos535.erdos_535`](https://lefttosolve.com/p/Erdos535.erdos_535) | Erdős Problem 535 | known | Combinatorics, Number Theory |  |  |
 | 1157 | [`Erdos535.erdos_535.variants.abbott_hanson`](https://lefttosolve.com/p/Erdos535.erdos_535.variants.abbott_hanson) | Erdős Problem 535 — abbott hanson | known | Combinatorics, Number Theory |  | yes |
 | 1158 | [`Erdos535.erdos_535.variants.erdos_upper_bound`](https://lefttosolve.com/p/Erdos535.erdos_535.variants.erdos_upper_bound) | Erdős Problem 535 — erdos upper bound | known | Combinatorics, Number Theory |  | yes |
 | 1159 | [`Erdos535.erdos_535.variants.first_open_case`](https://lefttosolve.com/p/Erdos535.erdos_535.variants.first_open_case) | Erdős Problem 535 — first open case | open | Combinatorics, Number Theory |  |  |
@@ -1292,15 +1292,15 @@ Back to [all programs](../PROGRAMS.md).
 | 1270 | [`Erdos600.erdos_600.variants.ruzsa_szemeredi_upper_bound`](https://lefttosolve.com/p/Erdos600.erdos_600.variants.ruzsa_szemeredi_upper_bound) | Erdős Problem 600 — ruzsa szemeredi upper bound | known | Combinatorics |  | yes |
 | 1271 | [`Erdos601.erdos_601`](https://lefttosolve.com/p/Erdos601.erdos_601) | Erdős Problem 601 | open | Combinatorics | $500 |  |
 | 1272 | [`Erdos601.erdos_601.variants.erdos_hajnal_milner_1970`](https://lefttosolve.com/p/Erdos601.erdos_601.variants.erdos_hajnal_milner_1970) | Erdős–Hajnal–Milner (1970) | known | Combinatorics | $500 | yes |
-| 1273 | [`Erdos601.erdos_601.variants.omega_1_omega_plus_2`](https://lefttosolve.com/p/Erdos601.erdos_601.variants.omega_1_omega_plus_2) | Erdős–Hajnal–Milner conjecture at ω₁^(ω+2) | open | Combinatorics | $500 |  |
-| 1274 | [`Erdos601.erdos_601.variants.universal`](https://lefttosolve.com/p/Erdos601.erdos_601.variants.universal) | Erdős–Hajnal–Milner conjecture | open | Combinatorics | $500 |  |
+| 1273 | [`Erdos601.erdos_601.variants.omega_1_omega_plus_2`](https://lefttosolve.com/p/Erdos601.erdos_601.variants.omega_1_omega_plus_2) | Erdős–Hajnal–Milner conjecture at ω₁^(ω+2) | open | Combinatorics | $500 (main problem) |  |
+| 1274 | [`Erdos601.erdos_601.variants.universal`](https://lefttosolve.com/p/Erdos601.erdos_601.variants.universal) | Erdős–Hajnal–Milner conjecture | open | Combinatorics | $500 (main problem) |  |
 | 1275 | [`Erdos602.erdos_602`](https://lefttosolve.com/p/Erdos602.erdos_602) | Erdős Problem 602 | open | Combinatorics, Logic & Foundations |  | yes |
 | 1276 | [`Erdos602.erdos_602.variants.countable_index`](https://lefttosolve.com/p/Erdos602.erdos_602.variants.countable_index) | Countable index set case. | known | Combinatorics, Logic & Foundations |  | yes |
 | 1277 | [`Erdos603.erdos_603`](https://lefttosolve.com/p/Erdos603.erdos_603) | Erdős Problem 603 | known | Combinatorics, Logic & Foundations |  | yes |
-| 1278 | [`Erdos604.erdos_604.variants.average`](https://lefttosolve.com/p/Erdos604.erdos_604.variants.average) | Erdős Problem 604 — average | open | Convex & Discrete Geometry | $500 |  |
+| 1278 | [`Erdos604.erdos_604.variants.average`](https://lefttosolve.com/p/Erdos604.erdos_604.variants.average) | Erdős Problem 604 — average | open | Convex & Discrete Geometry | $500 (main problem) |  |
 | 1279 | [`Erdos604.erdos_604.variants.grid_upper_bound`](https://lefttosolve.com/p/Erdos604.erdos_604.variants.grid_upper_bound) | Erdős Problem 604 — grid upper bound | known | Convex & Discrete Geometry | $500 | yes |
 | 1280 | [`Erdos604.erdos_604.variants.katz_tardos`](https://lefttosolve.com/p/Erdos604.erdos_604.variants.katz_tardos) | Erdős Problem 604 — katz tardos | known | Convex & Discrete Geometry | $500 | yes |
-| 1281 | [`Erdos604.erdos_604.variants.sqrt_log`](https://lefttosolve.com/p/Erdos604.erdos_604.variants.sqrt_log) | Erdős Problem 604 — sqrt log | open | Convex & Discrete Geometry | $500 |  |
+| 1281 | [`Erdos604.erdos_604.variants.sqrt_log`](https://lefttosolve.com/p/Erdos604.erdos_604.variants.sqrt_log) | Erdős Problem 604 — sqrt log | open | Convex & Discrete Geometry | $500 (main problem) |  |
 | 1282 | [`Erdos609.erdos_609`](https://lefttosolve.com/p/Erdos609.erdos_609) | Erdős Problem 609 | open | Combinatorics |  |  |
 | 1283 | [`Erdos61.erdos_61`](https://lefttosolve.com/p/Erdos61.erdos_61) | Erdős Problem 61 -- Erdős–Hajnal Conjecture | open | Combinatorics |  |  |
 | 1284 | [`Erdos61.erdos_61.variants.bnss23`](https://lefttosolve.com/p/Erdos61.erdos_61.variants.bnss23) | Erdős Problem 61 -- Erdős–Hajnal Conjecture — bnss23 | known | Combinatorics |  | yes |
@@ -1369,8 +1369,8 @@ Back to [all programs](../PROGRAMS.md).
 | 1347 | [`Erdos644.erdos_644.parts.i`](https://lefttosolve.com/p/Erdos644.erdos_644.parts.i) | Erdős Problem 644 — i | open | Combinatorics |  |  |
 | 1348 | [`Erdos644.erdos_644.parts.ii`](https://lefttosolve.com/p/Erdos644.erdos_644.parts.ii) | Erdős Problem 644 — ii | open | Combinatorics |  |  |
 | 1349 | [`Erdos647.erdos_647`](https://lefttosolve.com/p/Erdos647.erdos_647) | Erdős Problem 647 | open | Number Theory | £25 |  |
-| 1350 | [`Erdos647.erdos_647.variants.infinite`](https://lefttosolve.com/p/Erdos647.erdos_647.variants.infinite) | Erdős Problem 647 — infinite | open | Number Theory | £25 |  |
-| 1351 | [`Erdos647.erdos_647.variants.lim`](https://lefttosolve.com/p/Erdos647.erdos_647.variants.lim) | Erdős Problem 647 — lim | open | Number Theory | £25 |  |
+| 1350 | [`Erdos647.erdos_647.variants.infinite`](https://lefttosolve.com/p/Erdos647.erdos_647.variants.infinite) | Erdős Problem 647 — infinite | open | Number Theory | £25 (main problem) |  |
+| 1351 | [`Erdos647.erdos_647.variants.lim`](https://lefttosolve.com/p/Erdos647.erdos_647.variants.lim) | Erdős Problem 647 — lim | open | Number Theory | £25 (main problem) |  |
 | 1352 | [`Erdos649.erdos_649.variants.tong_question`](https://lefttosolve.com/p/Erdos649.erdos_649.variants.tong_question) | Erdős Problem 649 — tong question | open | Number Theory |  |  |
 | 1353 | [`Erdos65.erdos_65.parts.i`](https://lefttosolve.com/p/Erdos65.erdos_65.parts.i) | Erdős Problem 65 — i | known | Combinatorics |  | yes |
 | 1354 | [`Erdos65.erdos_65.parts.ii`](https://lefttosolve.com/p/Erdos65.erdos_65.parts.ii) | Erdős Problem 65 — ii | open | Combinatorics |  |  |
@@ -1410,7 +1410,7 @@ Back to [all programs](../PROGRAMS.md).
 | 1388 | [`Erdos661.erdos_661`](https://lefttosolve.com/p/Erdos661.erdos_661) | Erdős Problem 661 | open | Convex & Discrete Geometry | $50 |  |
 | 1389 | [`Erdos661.erdos_661.variants.grid_upper_bound`](https://lefttosolve.com/p/Erdos661.erdos_661.variants.grid_upper_bound) | Erdős Problem 661 — grid upper bound | known | Convex & Discrete Geometry | $50 | yes |
 | 1390 | [`Erdos661.erdos_661.variants.lenz`](https://lefttosolve.com/p/Erdos661.erdos_661.variants.lenz) | Erdős Problem 661 — lenz | known | Convex & Discrete Geometry | $50 | yes |
-| 1391 | [`Erdos661.erdos_661.variants.little_o_distinct_distances`](https://lefttosolve.com/p/Erdos661.erdos_661.variants.little_o_distinct_distances) | Erdős Problem 661 — little o distinct distances | open | Convex & Discrete Geometry | $50 |  |
+| 1391 | [`Erdos661.erdos_661.variants.little_o_distinct_distances`](https://lefttosolve.com/p/Erdos661.erdos_661.variants.little_o_distinct_distances) | Erdős Problem 661 — little o distinct distances | open | Convex & Discrete Geometry | $50 (main problem) |  |
 | 1392 | [`Erdos663.erdos_663`](https://lefttosolve.com/p/Erdos663.erdos_663) | Erdős Problem 663 | open | Number Theory |  |  |
 | 1393 | [`Erdos664.erdos_664.variants.block_design`](https://lefttosolve.com/p/Erdos664.erdos_664.variants.block_design) | Erdős Problem 664 — block design | known | Combinatorics |  | yes |
 | 1394 | [`Erdos665.erdos_665`](https://lefttosolve.com/p/Erdos665.erdos_665) | Erdős Problem 665 | open | Combinatorics |  |  |
@@ -1462,7 +1462,7 @@ Back to [all programs](../PROGRAMS.md).
 | 1440 | [`Erdos687.erdos_687.parts.iii`](https://lefttosolve.com/p/Erdos687.erdos_687.parts.iii) | Erdős Problem 687 — iii | open | Number Theory | $1,000 |  |
 | 1441 | [`Erdos687.erdos_687.variants.fgkmt`](https://lefttosolve.com/p/Erdos687.erdos_687.variants.fgkmt) | Erdős Problem 687 — fgkmt | known | Number Theory | $1,000 | yes |
 | 1442 | [`Erdos687.erdos_687.variants.iwaniec`](https://lefttosolve.com/p/Erdos687.erdos_687.variants.iwaniec) | Erdős Problem 687 — iwaniec | known | Number Theory | $1,000 | yes |
-| 1443 | [`Erdos687.erdos_687.variants.maier_pomerance`](https://lefttosolve.com/p/Erdos687.erdos_687.variants.maier_pomerance) | Erdős Problem 687 — maier pomerance | open | Number Theory | $1,000 |  |
+| 1443 | [`Erdos687.erdos_687.variants.maier_pomerance`](https://lefttosolve.com/p/Erdos687.erdos_687.variants.maier_pomerance) | Erdős Problem 687 — maier pomerance | open | Number Theory | $1,000 (main problem) |  |
 | 1444 | [`Erdos688.erdos_688.parts.i`](https://lefttosolve.com/p/Erdos688.erdos_688.parts.i) | Erdős Problem 688 — i | open | Number Theory |  |  |
 | 1445 | [`Erdos688.erdos_688.parts.ii`](https://lefttosolve.com/p/Erdos688.erdos_688.parts.ii) | Erdős Problem 688 — ii | open | Number Theory |  |  |
 | 1446 | [`Erdos688.erdos_688.variants.lglglg_over_lglg_is_big_o`](https://lefttosolve.com/p/Erdos688.erdos_688.variants.lglglg_over_lglg_is_big_o) | Erdős Problem 688 — lglglg over lglg is big o | known | Number Theory |  | yes |
@@ -1480,8 +1480,8 @@ Back to [all programs](../PROGRAMS.md).
 | 1458 | [`Erdos695.erdos_695.variants.upperBound`](https://lefttosolve.com/p/Erdos695.erdos_695.variants.upperBound) | Erdős Problem 695 — upperBound | open | Number Theory |  |  |
 | 1459 | [`Erdos696.erdos_696`](https://lefttosolve.com/p/Erdos696.erdos_696) | Erdős Problem 696 | known | Number Theory |  | yes |
 | 1460 | [`Erdos697.density_exists`](https://lefttosolve.com/p/Erdos697.density_exists) | Erdős Problem 697 | known | Number Theory |  | yes |
-| 1461 | [`Erdos697.erdos_697.parts.i`](https://lefttosolve.com/p/Erdos697.erdos_697.parts.i) | Erdős Problem 697 — i | known | Number Theory |  |  |
-| 1462 | [`Erdos697.erdos_697.parts.ii`](https://lefttosolve.com/p/Erdos697.erdos_697.parts.ii) | Erdős Problem 697 — ii | known | Number Theory |  |  |
+| 1461 | [`Erdos697.erdos_697.parts.i`](https://lefttosolve.com/p/Erdos697.erdos_697.parts.i) | Erdős Problem 697 — i | known | Number Theory |  | yes |
+| 1462 | [`Erdos697.erdos_697.parts.ii`](https://lefttosolve.com/p/Erdos697.erdos_697.parts.ii) | Erdős Problem 697 — ii | known | Number Theory |  | yes |
 | 1463 | [`Erdos697.erdos_697.variants.delta_lt`](https://lefttosolve.com/p/Erdos697.erdos_697.variants.delta_lt) | Erdős Problem 697 — delta lt | known | Number Theory |  |  |
 | 1464 | [`Erdos699.erdos_699`](https://lefttosolve.com/p/Erdos699.erdos_699) | Erdős Problem 699. | open | Number Theory |  |  |
 | 1465 | [`Erdos699.erdos_szekeres_strengthening`](https://lefttosolve.com/p/Erdos699.erdos_szekeres_strengthening) | Erdős Problem 699 | open | Number Theory |  |  |
@@ -1562,7 +1562,7 @@ Back to [all programs](../PROGRAMS.md).
 | 1540 | [`Erdos739.erdos_739.variants.aleph_zero`](https://lefttosolve.com/p/Erdos739.erdos_739.variants.aleph_zero) | Erdős Problem 739 — aleph zero | known | Combinatorics |  | yes |
 | 1541 | [`Erdos739.erdos_739.variants.gch`](https://lefttosolve.com/p/Erdos739.erdos_739.variants.gch) | Erdős Problem 739 — gch | open | Combinatorics, Logic & Foundations |  |  |
 | 1542 | [`Erdos739.erdos_739.variants.induced`](https://lefttosolve.com/p/Erdos739.erdos_739.variants.induced) | Erdős Problem 739 — induced | known | Combinatorics, Logic & Foundations |  | yes |
-| 1543 | [`Erdos74.erdos_74.variants.sqrt`](https://lefttosolve.com/p/Erdos74.erdos_74.variants.sqrt) | Erdős Problem 74 — sqrt | open | Combinatorics | $500 | yes |
+| 1543 | [`Erdos74.erdos_74.variants.sqrt`](https://lefttosolve.com/p/Erdos74.erdos_74.variants.sqrt) | Erdős Problem 74 — sqrt | open | Combinatorics | $500 (main problem) | yes |
 | 1544 | [`Erdos740.erdos_740`](https://lefttosolve.com/p/Erdos740.erdos_740) | Erdős Problem 740: Infinitary version of chromatic number and odd cycles | known | Combinatorics |  | yes |
 | 1545 | [`Erdos741.erdos_741.variants.lower`](https://lefttosolve.com/p/Erdos741.erdos_741.variants.lower) | Erdős Problem 741 — lower | known | Combinatorics |  | yes |
 | 1546 | [`Erdos742.erdos_742`](https://lefttosolve.com/p/Erdos742.erdos_742) | Murty-Simon Conjecture | known | Combinatorics |  | yes |
@@ -1570,7 +1570,7 @@ Back to [all programs](../PROGRAMS.md).
 | 1548 | [`Erdos742.variants.plesnik_bound`](https://lefttosolve.com/p/Erdos742.variants.plesnik_bound) | Erdős Problem 742 — plesnik bound | known | Combinatorics |  | yes |
 | 1549 | [`Erdos743.erdos_743`](https://lefttosolve.com/p/Erdos743.erdos_743) | Erdős Problem 743 | open | Combinatorics |  |  |
 | 1550 | [`Erdos743.erdos_743.variants.all_but_two_stars`](https://lefttosolve.com/p/Erdos743.erdos_743.variants.all_but_two_stars) | Erdős Problem 743 — all but two stars | known | Combinatorics |  | yes |
-| 1551 | [`Erdos743.erdos_743.variants.almost_linear_degree`](https://lefttosolve.com/p/Erdos743.erdos_743.variants.almost_linear_degree) | Erdős Problem 743 — almost linear degree | known | Combinatorics |  |  |
+| 1551 | [`Erdos743.erdos_743.variants.almost_linear_degree`](https://lefttosolve.com/p/Erdos743.erdos_743.variants.almost_linear_degree) | Erdős Problem 743 — almost linear degree | known | Combinatorics |  | yes |
 | 1552 | [`Erdos743.erdos_743.variants.bollobas`](https://lefttosolve.com/p/Erdos743.erdos_743.variants.bollobas) | Erdős Problem 743 — bollobas | known | Combinatorics |  | yes |
 | 1553 | [`Erdos743.erdos_743.variants.bounded_degree`](https://lefttosolve.com/p/Erdos743.erdos_743.variants.bounded_degree) | Erdős Problem 743 — bounded degree | known | Combinatorics |  |  |
 | 1554 | [`Erdos743.erdos_743.variants.fishburn`](https://lefttosolve.com/p/Erdos743.erdos_743.variants.fishburn) | Erdős Problem 743 — fishburn | known | Combinatorics |  | yes |
@@ -1579,7 +1579,7 @@ Back to [all programs](../PROGRAMS.md).
 | 1557 | [`Erdos748.erdos_748.variants.asymptotic`](https://lefttosolve.com/p/Erdos748.erdos_748.variants.asymptotic) | Erdős Problem 748 — asymptotic | known | Combinatorics, Number Theory |  | yes |
 | 1558 | [`Erdos748.erdos_748.variants.green_sapozhenko`](https://lefttosolve.com/p/Erdos748.erdos_748.variants.green_sapozhenko) | Erdős Problem 748 — green sapozhenko | known | Combinatorics, Number Theory |  | yes |
 | 1559 | [`Erdos749.erdos_749`](https://lefttosolve.com/p/Erdos749.erdos_749) | Erdős Problem 749 | open | Number Theory |  |  |
-| 1560 | [`Erdos75.erdos_75`](https://lefttosolve.com/p/Erdos75.erdos_75) | Erdős Problem 75 | open | Combinatorics |  |  |
+| 1560 | [`Erdos75.erdos_75`](https://lefttosolve.com/p/Erdos75.erdos_75) | Erdős Problem 75 | known | Combinatorics |  | yes |
 | 1561 | [`Erdos750.erdos_750.variants.c_gt_quarter`](https://lefttosolve.com/p/Erdos750.erdos_750.variants.c_gt_quarter) | Erdős Problem 750 — c gt quarter | known | Combinatorics |  | yes |
 | 1562 | [`Erdos750.erdos_750.variants.epsilon`](https://lefttosolve.com/p/Erdos750.erdos_750.variants.epsilon) | Erdős Problem 750 — epsilon | known | Combinatorics |  | yes |
 | 1563 | [`Erdos751.erdos_751.parts.i`](https://lefttosolve.com/p/Erdos751.erdos_751.parts.i) | Erdős Problem 751 — i | known | Combinatorics |  | yes |
@@ -1634,7 +1634,7 @@ Back to [all programs](../PROGRAMS.md).
 | 1612 | [`Erdos78.erdos_78.variants.li_strongly_explicit`](https://lefttosolve.com/p/Erdos78.erdos_78.variants.li_strongly_explicit) | Erdős Problem 78 — li strongly explicit | known | Combinatorics, Computer Science | $100 |  |
 | 1613 | [`Erdos78.erdos_78.variants.little_o_sqrt`](https://lefttosolve.com/p/Erdos78.erdos_78.variants.little_o_sqrt) | Erdős Problem 78 — little o sqrt | known | Combinatorics, Computer Science | $100 | yes |
 | 1614 | [`Erdos78.erdos_78.variants.nonconstructive`](https://lefttosolve.com/p/Erdos78.erdos_78.variants.nonconstructive) | Erdős Problem 78 — nonconstructive | known | Combinatorics | $100 | yes |
-| 1615 | [`Erdos78.erdos_78.variants.strongly_explicit`](https://lefttosolve.com/p/Erdos78.erdos_78.variants.strongly_explicit) | Erdős Problem 78 — strongly explicit | open | Combinatorics, Computer Science | $100 |  |
+| 1615 | [`Erdos78.erdos_78.variants.strongly_explicit`](https://lefttosolve.com/p/Erdos78.erdos_78.variants.strongly_explicit) | Erdős Problem 78 — strongly explicit | open | Combinatorics, Computer Science | $100 (main problem) |  |
 | 1616 | [`Erdos780.erdos_780.variants.sharp`](https://lefttosolve.com/p/Erdos780.erdos_780.variants.sharp) | Erdős Problem 780 — sharp | known | Combinatorics |  | yes |
 | 1617 | [`Erdos781.erdos_781.variants.brown_erdos_freedman`](https://lefttosolve.com/p/Erdos781.erdos_781.variants.brown_erdos_freedman) | Erdős Problem 781 — brown erdos freedman | known | Combinatorics, Number Theory |  | yes |
 | 1618 | [`Erdos782.erdos_782.parts.i`](https://lefttosolve.com/p/Erdos782.erdos_782.parts.i) | Erdős Problem 782 — i | open | Number Theory |  |  |
@@ -1889,7 +1889,7 @@ Back to [all programs](../PROGRAMS.md).
 | 1867 | [`Erdos91.erdos_91.variants.five`](https://lefttosolve.com/p/Erdos91.erdos_91.variants.five) | Erdős Problem 91 — five | known | Convex & Discrete Geometry |  | yes |
 | 1868 | [`Erdos91.erdos_91.variants.nine`](https://lefttosolve.com/p/Erdos91.erdos_91.variants.nine) | Erdős Problem 91 — nine | known | Convex & Discrete Geometry |  | yes |
 | 1869 | [`Erdos910.erdos_910.parts.i`](https://lefttosolve.com/p/Erdos910.erdos_910.parts.i) | Erdős Problem 910 — i | known | General Topology |  |  |
-| 1870 | [`Erdos910.erdos_910.parts.ii`](https://lefttosolve.com/p/Erdos910.erdos_910.parts.ii) | Erdős Problem 910 — ii | open | General Topology |  |  |
+| 1870 | [`Erdos910.erdos_910.parts.ii`](https://lefttosolve.com/p/Erdos910.erdos_910.parts.ii) | Erdős Problem 910 — ii | known | General Topology |  | yes |
 | 1871 | [`Erdos910.erdos_910.variants.rudin_CH`](https://lefttosolve.com/p/Erdos910.erdos_910.variants.rudin_CH) | Erdős Problem 910 — rudin CH | known | General Topology |  | yes |
 | 1872 | [`Erdos911.erdos_911`](https://lefttosolve.com/p/Erdos911.erdos_911) | Erdős Problem 911 | known | Combinatorics |  | yes |
 | 1873 | [`Erdos912.erdos_912`](https://lefttosolve.com/p/Erdos912.erdos_912) | Erdős Problem 912 | open | Number Theory |  |  |

@@ -12,9 +12,9 @@
 > never misread as solved open conjectures. This Atlas has **not** verified external claims, and nothing in this mirror
 > modifies `data/problems.yaml`. Not affiliated with Left to Solve.
 
-[Program page](https://lefttosolve.com/programs/Related%20to%20the%20Millennium%20Prize%20problems) · Conjectures next to the Clay Millennium Prize problems (NP ≠ coNP, P = BPP, the extended Riemann hypothesis, BSD over number fields, smooth Poincaré cases). They carry no Clay prize.
+[Program page](https://lefttosolve.com/programs/Related%20to%20the%20Millennium%20Prize%20problems) · Problems close to the Clay Millennium Prize problems. They carry no Clay prize.
 
-Targets 15 · card open 7 · mirrored open 7 · solved by kind (site claim): `warmup: 2` · kinds open/known/warmup/unformalized/other = 7/6/2/0/0 · snapshot `0df2e30cf1dff8e5` (`2026-12-24T07:43:48Z`).
+Targets 15 · card open 7 · mirrored open 7 · solved by kind (site claim): `warmup: 2` · kinds open/known/warmup/unformalized/other = 7/6/2/0/0 · snapshot `68c98aed5faf78d9` (`2026-12-26T11:15:40Z`).
 
 Back to [all programs](../PROGRAMS.md).
 

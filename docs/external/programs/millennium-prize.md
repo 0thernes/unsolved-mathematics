@@ -14,15 +14,15 @@
 
 [Program page](https://lefttosolve.com/programs/Millennium%20Prize) · The Clay Millennium Prize problems that can be stated in Lean today.
 
-Targets 6 · card open 5 · mirrored open 5 · solved by kind (site claim): `0` · kinds open/known/warmup/unformalized/other = 5/1/0/0/0 · snapshot `0df2e30cf1dff8e5` (`2026-12-24T07:43:48Z`).
+Targets 6 · card open 5 · mirrored open 5 · solved by kind (site claim): `0` · kinds open/known/warmup/unformalized/other = 5/1/0/0/0 · snapshot `68c98aed5faf78d9` (`2026-12-26T11:15:40Z`).
 
 Back to [all programs](../PROGRAMS.md).
 
 | # | Item id | Title | Kind | Fields | Prize | Site-solved flag |
 |---:|---|---|---|---|---|---|
-| 1 | [`ComplexityTheory.P_ne_NP`](https://lefttosolve.com/p/ComplexityTheory.P_ne_NP) | P ≠ NP | open | Computer Science |  |  |
-| 2 | [`NavierStokes.navier_stokes_existence_and_smoothness_R3`](https://lefttosolve.com/p/NavierStokes.navier_stokes_existence_and_smoothness_R3) | Existence And Smoothness Of The Navier–Stokes Equation — navier stokes existence and smoothness R3 | open | PDEs |  |  |
-| 3 | [`NavierStokes.navier_stokes_existence_and_smoothness_periodic`](https://lefttosolve.com/p/NavierStokes.navier_stokes_existence_and_smoothness_periodic) | Existence And Smoothness Of The Navier–Stokes Equation — navier stokes existence and smoothness periodic | open | PDEs |  |  |
+| 1 | [`ComplexityTheory.P_ne_NP`](https://lefttosolve.com/p/ComplexityTheory.P_ne_NP) | P ≠ NP | open | Computer Science | $1,000,000 |  |
+| 2 | [`NavierStokes.navier_stokes_existence_and_smoothness_R3`](https://lefttosolve.com/p/NavierStokes.navier_stokes_existence_and_smoothness_R3) | Existence And Smoothness Of The Navier–Stokes Equation — navier stokes existence and smoothness R3 | open | PDEs | $1,000,000 |  |
+| 3 | [`NavierStokes.navier_stokes_existence_and_smoothness_periodic`](https://lefttosolve.com/p/NavierStokes.navier_stokes_existence_and_smoothness_periodic) | Existence And Smoothness Of The Navier–Stokes Equation — navier stokes existence and smoothness periodic | open | PDEs | $1,000,000 |  |
 | 4 | [`PoincareConjecture.poincare_conjecture`](https://lefttosolve.com/p/PoincareConjecture.poincare_conjecture) | PoincareConjecture | known | General Topology, Manifolds |  |  |
-| 5 | [`WeierstrassCurve.Affine.Rat.strongBSD`](https://lefttosolve.com/p/WeierstrassCurve.Affine.Rat.strongBSD) | The Birch and Swinnerton-Dyer (BSD) Conjecture — strongBSD | open | Algebraic Geometry, Number Theory |  |  |
-| 6 | [`WeierstrassCurve.Affine.Rat.weakBSD`](https://lefttosolve.com/p/WeierstrassCurve.Affine.Rat.weakBSD) | The Birch and Swinnerton-Dyer (BSD) Conjecture — weakBSD | open | Algebraic Geometry, Number Theory |  |  |
+| 5 | [`WeierstrassCurve.Affine.Rat.strongBSD`](https://lefttosolve.com/p/WeierstrassCurve.Affine.Rat.strongBSD) | The Birch and Swinnerton-Dyer (BSD) Conjecture — strongBSD | open | Algebraic Geometry, Number Theory | $1,000,000 |  |
+| 6 | [`WeierstrassCurve.Affine.Rat.weakBSD`](https://lefttosolve.com/p/WeierstrassCurve.Affine.Rat.weakBSD) | The Birch and Swinnerton-Dyer (BSD) Conjecture — weakBSD | open | Algebraic Geometry, Number Theory | $1,000,000 |  |

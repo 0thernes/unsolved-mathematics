@@ -56,5 +56,5 @@
 {"fields": ["Computational Complexity"], "id": "wpc-vp-vs-vnp", "kind": "known", "prize": null, "solved": false, "title": "VP versus VNP (Valiant's conjecture)"}
 {"fields": ["Differential Geometry"], "id": "wpc-weak-cosmic-censorship", "kind": "open", "prize": null, "solved": false, "title": "Weak cosmic censorship conjecture"}
 {"fields": ["Computer Science"], "id": "wpc-x-plus-y-sorting", "kind": "open", "prize": null, "solved": false, "title": "X + Y sorting"}
-{"fields": ["Quantum Theory"], "id": "wpc-yang-mills-existence-and-mass-gap", "kind": "open", "prize": null, "solved": false, "title": "Yang–Mills existence and mass gap"}
+{"fields": ["Quantum Theory"], "id": "wpc-yang-mills-existence-and-mass-gap", "kind": "open", "prize": "$1,000,000", "solved": false, "title": "Yang–Mills existence and mass gap"}
 {"fields": ["Number Theory"], "id": "wpc-zeta-5-irrational", "kind": "open", "prize": null, "solved": false, "title": "Is ζ(5) irrational?"}
