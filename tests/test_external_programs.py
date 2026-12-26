@@ -36,6 +36,19 @@ def test_parse_programs_html_extracts_cards_and_ignores_live_counter() -> None:
     assert all("live" not in p for p in progs)
 
 
+def test_parse_programs_html_accepts_thousands_commas() -> None:
+    comma_html = (
+        '<main><a href="/programs/MathOverflow%20(not%20formalized)" class="rec">'
+        '<div style="font-weight:650">MathOverflow (not formalized)</div>'
+        '<div>Large unformalized corpus.</div>'
+        '<div class="diff">35,777<!-- --> targets · <!-- -->12,492<!-- --> open · <!-- -->23,140<!-- --> solved here</div>'
+        '</a></main>'
+    )
+    progs = sx.parse_programs_html(comma_html)
+    assert len(progs) == 1
+    assert (progs[0]["targets"], progs[0]["open"], progs[0]["solved_here"]) == (35777, 12492, 23140)
+
+
 def test_normalize_item_drops_volatile_and_licensed_fields() -> None:
     raw = {"id": "X.y", "title": "T", "kind": "open", "fields": ["B", "A"], "prize": None, "solved": 0,
            "excerpt": "CC BY-SA text", "liveAgents": 3, "claimed": True, "difficulty": 70}

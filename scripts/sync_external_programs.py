@@ -247,7 +247,7 @@ def parse_programs_html(page: str) -> list[dict[str, Any]]:
                 break
         text = html.unescape(re.sub(r"<[^>]+>", " ", inner))
         text = re.sub(r"\s+", " ", text)
-        nums = re.search(r"(\d+) targets · (\d+) open · (\d+) solved here", text)
+        nums = re.search(r"(\d[\d,]*) targets · (\d[\d,]*) open · (\d[\d,]*) solved here", text)
         if not nums:
             continue
         programs.append(
@@ -256,9 +256,9 @@ def parse_programs_html(page: str) -> list[dict[str, Any]]:
                 "slug": slugify(name),
                 "url": f"{PROGRAMS_PAGE}/{urllib.parse.quote(name)}",
                 "description": description,
-                "targets": int(nums.group(1)),
-                "open": int(nums.group(2)),
-                "solved_here": int(nums.group(3)),
+                "targets": int(nums.group(1).replace(",", "")),
+                "open": int(nums.group(2).replace(",", "")),
+                "solved_here": int(nums.group(3).replace(",", "")),
             }
         )
     return programs
