@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Green%27s%20100%20Open%20Problems) · Ben Green's list of 100 open problems in additive combinatorics and related areas.
 
-Targets 283 · card open 94 · mirrored open 109 · solved by kind (site claim): `known: 163` · kinds open/known/warmup/unformalized/other = 109/174/0/0/0 · snapshot `68c98aed5faf78d9` (`2026-12-26T11:15:40Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
+Targets 283 · card open 80 · mirrored open 109 · solved by kind (site claim): `known: 164` · kinds open/known/warmup/unformalized/other = 109/174/0/0/0 · snapshot `434a48994e4ffa7b` (`2026-12-27T07:43:15Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
 
 Back to [all programs](../PROGRAMS.md).
 
@@ -22,7 +22,7 @@ Back to [all programs](../PROGRAMS.md).
 |---:|---|---|---|---|---|---|
 | 1 | [`Green1.green_1`](https://lefttosolve.com/p/Green1.green_1) | Ben Green's Open Problem 1 | known | Combinatorics, Number Theory |  | yes |
 | 2 | [`Green100.green_100.parts.i`](https://lefttosolve.com/p/Green100.green_100.parts.i) | Ben Green's Open Problem 100 — i | known | Group Theory |  | yes |
-| 3 | [`Green100.green_100.parts.ii`](https://lefttosolve.com/p/Green100.green_100.parts.ii) | Ben Green's Open Problem 100 — ii | known | Functional Analysis, Group Theory |  |  |
+| 3 | [`Green100.green_100.parts.ii`](https://lefttosolve.com/p/Green100.green_100.parts.ii) | Ben Green's Open Problem 100 — ii | known | Functional Analysis, Group Theory |  | yes |
 | 4 | [`Green100.green_100.variants.helfgott_juschenko`](https://lefttosolve.com/p/Green100.green_100.variants.helfgott_juschenko) | Helfgott and Juschenko. | known | Group Theory, Number Theory |  | yes |
 | 5 | [`Green100.green_100.variants.higman_isHyperlinear`](https://lefttosolve.com/p/Green100.green_100.variants.higman_isHyperlinear) | Ben Green's Open Problem 100 — higman isHyperlinear | open | Functional Analysis, Group Theory |  |  |
 | 6 | [`Green100.green_100.variants.higman_isSofic`](https://lefttosolve.com/p/Green100.green_100.variants.higman_isSofic) | Ben Green's Open Problem 100 — higman isSofic | open | Group Theory |  |  |

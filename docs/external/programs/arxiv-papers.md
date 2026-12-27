@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/arXiv%20papers) · 
 
-Targets 105 · card open 28 · mirrored open 36 · solved by kind (site claim): `open: 2, known: 62, warmup: 3` · kinds open/known/warmup/unformalized/other = 36/66/3/0/0 · snapshot `68c98aed5faf78d9` (`2026-12-26T11:15:40Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
+Targets 105 · card open 27 · mirrored open 36 · solved by kind (site claim): `open: 2, known: 62, warmup: 3` · kinds open/known/warmup/unformalized/other = 36/66/3/0/0 · snapshot `434a48994e4ffa7b` (`2026-12-27T07:43:15Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
 
 Back to [all programs](../PROGRAMS.md).
 

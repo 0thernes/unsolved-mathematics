@@ -12,7 +12,7 @@
 > never misread as solved open conjectures. This Atlas has **not** verified external claims, and nothing in this mirror
 > modifies `data/problems.yaml`. Not affiliated with Left to Solve.
 
-Snapshot `68c98aed5faf78d9` (last content change `2026-12-26T11:15:40Z`). 110/120 Atlas problems matched (102 with a primary statement, 186 item links); 13 carry review signals.
+Snapshot `434a48994e4ffa7b` (last content change `2026-12-27T07:43:15Z`). 110/120 Atlas problems matched (102 with a primary statement, 186 item links); 13 carry review signals.
 
 **Matching rule.** Across the 22 formal/curated programs (excluding raw Q&A/comment streams), an external item matches an Atlas problem when the NFKD-folded, lower-cased, punctuation-free item base title (text before ' — ') equals the Atlas title, optionally after stripping trailing generic words (conjecture/problem/hypothesis/theorem/question); data/external/crosswalk-overrides.yaml adds reviewed ids (optionally fixing their relation) or removes false positives. Default relation=primary iff the id has no '.variants.' segment and the title has no ' — ' suffix; 'related' links never raise status signals.
 

@@ -6,7 +6,7 @@
 {"fields": ["General Topology", "Manifolds"], "id": "PoincareConjecture.poincare_conjecture.variants.dimension_four", "kind": "known", "prize": null, "solved": false, "title": "PoincareConjecture — dimension four"}
 {"fields": ["General Topology", "Manifolds"], "id": "PoincareConjecture.poincare_conjecture.variants.dimension_ge_five", "kind": "known", "prize": null, "solved": false, "title": "PoincareConjecture — dimension ge five"}
 {"fields": ["General Topology", "Manifolds"], "id": "PoincareConjecture.poincare_conjecture.variants.dimension_two", "kind": "known", "prize": null, "solved": false, "title": "PoincareConjecture — dimension two"}
-{"fields": ["General Topology", "Manifolds"], "id": "PoincareConjecture.poincare_conjecture.variants.smooth_dimension_four", "kind": "open", "prize": null, "solved": false, "title": "PoincareConjecture — smooth dimension four"}
+{"fields": ["General Topology", "Manifolds"], "id": "PoincareConjecture.poincare_conjecture.variants.smooth_dimension_four", "kind": "known", "prize": null, "solved": false, "title": "PoincareConjecture — smooth dimension four"}
 {"fields": ["General Topology", "Manifolds"], "id": "PoincareConjecture.poincare_conjecture.variants.smooth_for_three", "kind": "known", "prize": null, "solved": false, "title": "PoincareConjecture — smooth for three"}
 {"fields": ["General Topology", "Manifolds"], "id": "PoincareConjecture.poincare_conjecture.variants.smooth_implication", "kind": "known", "prize": null, "solved": false, "title": "PoincareConjecture — smooth implication"}
 {"fields": ["General Topology", "Manifolds"], "id": "PoincareConjecture.poincare_conjecture.variants.smooth_known_cases", "kind": "known", "prize": null, "solved": false, "title": "PoincareConjecture — smooth known cases"}

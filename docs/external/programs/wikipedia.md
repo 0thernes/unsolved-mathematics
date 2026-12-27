@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Wikipedia) · Problems from Wikipedia's list of unsolved problems in mathematics.
 
-Targets 614 · card open 309 · mirrored open 315 · solved by kind (site claim): `open: 2, known: 247, warmup: 5` · kinds open/known/warmup/unformalized/other = 315/294/5/0/0 · snapshot `68c98aed5faf78d9` (`2026-12-26T11:15:40Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
+Targets 614 · card open 305 · mirrored open 315 · solved by kind (site claim): `open: 2, known: 249, warmup: 5` · kinds open/known/warmup/unformalized/other = 315/294/5/0/0 · snapshot `434a48994e4ffa7b` (`2026-12-27T07:43:15Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
 
 Back to [all programs](../PROGRAMS.md).
 
@@ -458,7 +458,7 @@ Back to [all programs](../PROGRAMS.md).
 | 436 | [`RamseyNumbers.ramsey_number_four_four`](https://lefttosolve.com/p/RamseyNumbers.ramsey_number_four_four) | Ramsey numbers — ramsey number four four | known | Combinatorics |  | yes |
 | 437 | [`RamseyNumbers.ramsey_number_six_six`](https://lefttosolve.com/p/RamseyNumbers.ramsey_number_six_six) | Ramsey numbers — ramsey number six six | open | Combinatorics |  |  |
 | 438 | [`RamseyNumbers.ramsey_number_six_six_lower_bound`](https://lefttosolve.com/p/RamseyNumbers.ramsey_number_six_six_lower_bound) | Ramsey numbers — ramsey number six six lower bound | known | Combinatorics |  | yes |
-| 439 | [`RamseyNumbers.ramsey_number_six_six_upper_bound`](https://lefttosolve.com/p/RamseyNumbers.ramsey_number_six_six_upper_bound) | Ramsey numbers — ramsey number six six upper bound | known | Combinatorics |  |  |
+| 439 | [`RamseyNumbers.ramsey_number_six_six_upper_bound`](https://lefttosolve.com/p/RamseyNumbers.ramsey_number_six_six_upper_bound) | Ramsey numbers — ramsey number six six upper bound | known | Combinatorics |  | yes |
 | 440 | [`RamseyNumbers.ramsey_number_three_eight`](https://lefttosolve.com/p/RamseyNumbers.ramsey_number_three_eight) | Ramsey numbers — ramsey number three eight | known | Combinatorics |  |  |
 | 441 | [`RamseyNumbers.ramsey_number_three_five`](https://lefttosolve.com/p/RamseyNumbers.ramsey_number_three_five) | Ramsey numbers — ramsey number three five | known | Combinatorics |  | yes |
 | 442 | [`RamseyNumbers.ramsey_number_three_four`](https://lefttosolve.com/p/RamseyNumbers.ramsey_number_three_four) | Ramsey numbers — ramsey number three four | known | Combinatorics |  | yes |
@@ -551,7 +551,7 @@ Back to [all programs](../PROGRAMS.md).
 | 529 | [`SquarePacking.least_eleven_square_packing_in_square`](https://lefttosolve.com/p/SquarePacking.least_eleven_square_packing_in_square) | Packing — least eleven square packing in square | open | Geometry |  |  |
 | 530 | [`SquarePacking.least_fifteen_circle_packing_in_circle`](https://lefttosolve.com/p/SquarePacking.least_fifteen_circle_packing_in_circle) | Packing — least fifteen circle packing in circle | known | Geometry |  | yes |
 | 531 | [`SquarePacking.least_seventeen_square_packing_in_square`](https://lefttosolve.com/p/SquarePacking.least_seventeen_square_packing_in_square) | Packing — least seventeen square packing in square | open | Geometry |  |  |
-| 532 | [`SquarePacking.least_twenty_one_circle_packing_in_square`](https://lefttosolve.com/p/SquarePacking.least_twenty_one_circle_packing_in_square) | Packing — least twenty one circle packing in square | known | Geometry |  |  |
+| 532 | [`SquarePacking.least_twenty_one_circle_packing_in_square`](https://lefttosolve.com/p/SquarePacking.least_twenty_one_circle_packing_in_square) | Packing — least twenty one circle packing in square | known | Geometry |  | yes |
 | 533 | [`SquarePacking.seventeen_square_packing_in_square_bound`](https://lefttosolve.com/p/SquarePacking.seventeen_square_packing_in_square_bound) | Packing — seventeen square packing in square bound | known | Geometry |  | yes |
 | 534 | [`SquarePacking.three_square_packing_in_circle_bound`](https://lefttosolve.com/p/SquarePacking.three_square_packing_in_circle_bound) | Packing — three square packing in circle bound | known | Geometry |  | yes |
 | 535 | [`SquarePacking.twenty_one_circle_packing_in_square_bound`](https://lefttosolve.com/p/SquarePacking.twenty_one_circle_packing_in_square_bound) | Packing — twenty one circle packing in square bound | known | Geometry |  | yes |

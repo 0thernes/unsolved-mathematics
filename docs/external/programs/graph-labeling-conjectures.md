@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Graph%20labeling%20conjectures) · 
 
-Targets 1 · card open 0 · mirrored open 1 · solved by kind (site claim): `0` · kinds open/known/warmup/unformalized/other = 1/0/0/0/0 · snapshot `68c98aed5faf78d9` (`2026-12-26T11:15:40Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
+Targets 1 · card open 0 · mirrored open 1 · solved by kind (site claim): `0` · kinds open/known/warmup/unformalized/other = 1/0/0/0/0 · snapshot `434a48994e4ffa7b` (`2026-12-27T07:43:15Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
 
 Back to [all programs](../PROGRAMS.md).
 

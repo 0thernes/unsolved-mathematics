@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Physics%20%28Lean%29) · Physics problems answered by a Lean proof.
 
-Targets 25 · card open 21 · mirrored open 23 · solved by kind (site claim): `0` · kinds open/known/warmup/unformalized/other = 23/0/0/2/0 · snapshot `68c98aed5faf78d9` (`2026-12-26T11:15:40Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
+Targets 25 · card open 18 · mirrored open 24 · solved by kind (site claim): `0` · kinds open/known/warmup/unformalized/other = 24/0/0/1/0 · snapshot `434a48994e4ffa7b` (`2026-12-27T07:43:15Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
 
 Back to [all programs](../PROGRAMS.md).
 
@@ -24,7 +24,7 @@ Back to [all programs](../PROGRAMS.md).
 | 2 | [`can-six-bodies-with-five-equal-masses-rotate-rigidly-in-infi-p-0047`](https://lefttosolve.com/p/can-six-bodies-with-five-equal-masses-rotate-rigidly-in-infi-p-0047) | Can six bodies with five equal masses rotate rigidly in infinitely many shapes? | open | Classical Mechanics, Mathematical Physics |  |  |
 | 3 | [`centered-cocircular-central-configurations-seven-bodies`](https://lefttosolve.com/p/centered-cocircular-central-configurations-seven-bodies) | Centered co-circular central configurations of seven bodies (Chenciner's question) | open | Classical Mechanics, Mathematical Physics |  |  |
 | 4 | [`does-the-spin-1-2-kagome-heisenberg-antiferromagnet-have-a-s-p-0133`](https://lefttosolve.com/p/does-the-spin-1-2-kagome-heisenberg-antiferromagnet-have-a-s-p-0133) | Does the spin-1/2 kagome Heisenberg antiferromagnet have a spin gap? | open | Condensed Matter, Mathematical Physics |  |  |
-| 5 | [`exact-two-copy-quantum-cloning-game`](https://lefttosolve.com/p/exact-two-copy-quantum-cloning-game) | Exact two-copy value of the unrestricted two-player quantum cloning game | unformalized | Quantum Information |  |  |
+| 5 | [`exact-two-copy-quantum-cloning-game`](https://lefttosolve.com/p/exact-two-copy-quantum-cloning-game) | Exact two-copy value of the unrestricted two-player quantum cloning game | open | Quantum Information |  |  |
 | 6 | [`existence-of-a-strict-anomalous-transport-exponent-for-a-fix-p-0108`](https://lefttosolve.com/p/existence-of-a-strict-anomalous-transport-exponent-for-a-fix-p-0108) | Existence of a strict anomalous transport exponent for a fixed Fibonacci quantum walk | open | Mathematical Physics, Quantum Mechanics |  |  |
 | 7 | [`flagged-hesse-ququart-projective-simulability`](https://lefttosolve.com/p/flagged-hesse-ququart-projective-simulability) | Is the flagged Hesse POVM the most nonprojective ququart measurement? | open | Quantum Information, Quantum Mechanics |  |  |
 | 8 | [`golay-logical-zero-five-cnot-layers`](https://lefttosolve.com/p/golay-logical-zero-five-cnot-layers) | Can five layers prepare the Golay logical zero with at most 44 CNOTs? | open | Quantum Information |  |  |

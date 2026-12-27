@@ -690,7 +690,7 @@
 {"fields": ["Number Theory"], "id": "arxiv-2004.14000", "kind": "known", "prize": null, "solved": true, "title": "Three Cousins of Recaman's Sequence"}
 {"fields": ["Probability"], "id": "arxiv-2004.14497", "kind": "open", "prize": null, "solved": false, "title": "Towards optimal doubly robust estimation of heterogeneous causal effects"}
 {"fields": ["Manifolds"], "id": "arxiv-2005.00874", "kind": "open", "prize": null, "solved": false, "title": "Hessenberg varieties and Poisson slices"}
-{"fields": ["Number Theory"], "id": "arxiv-2005.01272", "kind": "known", "prize": null, "solved": false, "title": "Variations of Andrews-Beck type congruences"}
+{"fields": ["Number Theory"], "id": "arxiv-2005.01272", "kind": "known", "prize": null, "solved": true, "title": "Variations of Andrews-Beck type congruences"}
 {"fields": ["Algebraic Geometry"], "id": "arxiv-2005.01534", "kind": "open", "prize": null, "solved": false, "title": "Fibers over infinity of Landau-Ginzburg models"}
 {"fields": ["Group Theory"], "id": "arxiv-2005.03128", "kind": "open", "prize": null, "solved": false, "title": "Categorifying Hecke algebras at prime roots of unity, part I"}
 {"fields": ["Combinatorics"], "id": "arxiv-2005.03619", "kind": "known", "prize": null, "solved": true, "title": "On the partitions into distinct parts and odd parts"}
@@ -1231,7 +1231,7 @@
 {"fields": ["Associative Rings"], "id": "arxiv-2112.10247", "kind": "open", "prize": null, "solved": false, "title": "Towards a Singular Value Decomposition and spectral theory for all rings"}
 {"fields": ["Approximation"], "id": "arxiv-2112.10286", "kind": "open", "prize": null, "solved": false, "title": "Resolution of 2D reconstruction of functions with nonsmooth edges from discrete Radon transform data"}
 {"fields": ["Category Theory"], "id": "arxiv-2112.11170", "kind": "open", "prize": null, "solved": false, "title": "On the spectrum and support theory of a finite tensor category"}
-{"fields": ["Convex & Discrete Geometry"], "id": "arxiv-2112.11523", "kind": "known", "prize": null, "solved": false, "title": "Extension, separation and isomorphic reverse isoperimetry"}
+{"fields": ["Convex & Discrete Geometry"], "id": "arxiv-2112.11523", "kind": "known", "prize": null, "solved": true, "title": "Extension, separation and isomorphic reverse isoperimetry"}
 {"fields": ["Manifolds"], "id": "arxiv-2112.11617", "kind": "open", "prize": null, "solved": false, "title": "Topological bounds on hyperkähler manifolds"}
 {"fields": ["Algebraic Geometry"], "id": "arxiv-2112.11672", "kind": "open", "prize": null, "solved": false, "title": "Polynomial relations among kappa classes on the moduli space of curves"}
 {"fields": ["Functional Analysis"], "id": "arxiv-2112.11795", "kind": "known", "prize": null, "solved": true, "title": "Envelopes in Banach spaces"}
@@ -2202,7 +2202,7 @@
 {"fields": ["Probability"], "id": "arxiv-2410.18269", "kind": "open", "prize": null, "solved": false, "title": "The diameter of random spanning trees interpolating between the UST and the MST of the complete graph"}
 {"fields": ["Approximation"], "id": "arxiv-2410.18776", "kind": "open", "prize": null, "solved": false, "title": "No-gap second-order optimality conditions for additive manufacturing"}
 {"fields": ["Real Functions"], "id": "arxiv-2410.18818", "kind": "open", "prize": null, "solved": false, "title": "Large deviations for the log-Gamma polymer"}
-{"fields": ["Probability"], "id": "arxiv-2410.18880", "kind": "open", "prize": null, "solved": false, "title": "Can we spot a fake?"}
+{"fields": ["Probability"], "id": "arxiv-2410.18880", "kind": "known", "prize": null, "solved": true, "title": "Can we spot a fake?"}
 {"fields": ["Combinatorics"], "id": "arxiv-2410.19076", "kind": "open", "prize": null, "solved": true, "title": "Minimizing Monochromatic Subgraphs of K_(n,n)"}
 {"fields": ["Number Theory"], "id": "arxiv-2410.19186", "kind": "open", "prize": null, "solved": false, "title": "Ramanujan--Fine integrals for level 10"}
 {"fields": ["Combinatorics"], "id": "arxiv-2410.19295", "kind": "open", "prize": null, "solved": false, "title": "Treewidth, Hadwiger Number, and Induced Minors"}
@@ -2564,7 +2564,7 @@
 {"fields": ["Number Theory"], "id": "arxiv-2509.07788", "kind": "open", "prize": null, "solved": false, "title": "Complex moments of the derivative of the Riemann zeta function"}
 {"fields": ["Number Theory"], "id": "arxiv-2509.07792", "kind": "open", "prize": null, "solved": false, "title": "Integer moments of the derivatives of the Riemann zeta function"}
 {"fields": ["Approximation"], "id": "arxiv-2509.08190", "kind": "open", "prize": null, "solved": false, "title": "Some New Insights from Highly Optimized Polyhedral Passages"}
-{"fields": ["General Topology"], "id": "arxiv-2509.11701", "kind": "unformalized", "prize": null, "solved": false, "title": "The rectangle condition does not detect the strong irreducibility"}
+{"fields": ["General Topology"], "id": "arxiv-2509.11701", "kind": "open", "prize": null, "solved": false, "title": "The rectangle condition does not detect the strong irreducibility"}
 {"fields": ["Commutative Algebra"], "id": "arxiv-2509.11977", "kind": "open", "prize": null, "solved": true, "title": "Polymatroidal ideals and their asymptotic syzygies"}
 {"fields": ["Number Theory"], "id": "arxiv-2509.12902", "kind": "open", "prize": null, "solved": false, "title": "A relative trace formula and counting geodesic arcs in the hyperbolic plane"}
 {"fields": ["Combinatorics"], "id": "arxiv-2509.13432", "kind": "open", "prize": null, "solved": false, "title": "Spanning Factorizations in Vertex-Transitive Digraphs of Degree 2"}

@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Papers) · 
 
-Targets 180 · card open 69 · mirrored open 74 · solved by kind (site claim): `open: 3, known: 84, warmup: 5` · kinds open/known/warmup/unformalized/other = 74/101/5/0/0 · snapshot `68c98aed5faf78d9` (`2026-12-26T11:15:40Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
+Targets 180 · card open 68 · mirrored open 74 · solved by kind (site claim): `open: 3, known: 85, warmup: 5` · kinds open/known/warmup/unformalized/other = 74/101/5/0/0 · snapshot `434a48994e4ffa7b` (`2026-12-27T07:43:15Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
 
 Back to [all programs](../PROGRAMS.md).
 
@@ -28,7 +28,7 @@ Back to [all programs](../PROGRAMS.md).
 | 6 | [`AuslanderReiten.auslander_reiten.variants.regular_local`](https://lefttosolve.com/p/AuslanderReiten.auslander_reiten.variants.regular_local) | The Auslander-Reiten conjecture — regular local | known | Category Theory, Commutative Algebra |  | yes |
 | 7 | [`BollobasEldridgeCatlinConjecture.bollobas_eldridge_catlin_conjecture`](https://lefttosolve.com/p/BollobasEldridgeCatlinConjecture.bollobas_eldridge_catlin_conjecture) | The Bollobás–Eldridge–Catlin conjecture (1978). | open | Combinatorics |  |  |
 | 8 | [`BollobasEldridgeCatlinConjecture.bollobas_eldridge_catlin_conjecture.variants.maxDegree_le_two`](https://lefttosolve.com/p/BollobasEldridgeCatlinConjecture.bollobas_eldridge_catlin_conjecture.variants.maxDegree_le_two) | Maximum degree two (Aigner–Brandt 1993). | known | Combinatorics |  | yes |
-| 9 | [`BollobasEldridgeCatlinConjecture.bollobas_eldridge_catlin_conjecture.variants.maxDegree_three_large_n`](https://lefttosolve.com/p/BollobasEldridgeCatlinConjecture.bollobas_eldridge_catlin_conjecture.variants.maxDegree_three_large_n) | Maximum degree three, for large n (Csaba–Shokoufandeh–Szemerédi 2003). | known | Combinatorics |  |  |
+| 9 | [`BollobasEldridgeCatlinConjecture.bollobas_eldridge_catlin_conjecture.variants.maxDegree_three_large_n`](https://lefttosolve.com/p/BollobasEldridgeCatlinConjecture.bollobas_eldridge_catlin_conjecture.variants.maxDegree_three_large_n) | Maximum degree three, for large n (Csaba–Shokoufandeh–Szemerédi 2003). | known | Combinatorics |  | yes |
 | 10 | [`BranchingVAS.reachability_decidable`](https://lefttosolve.com/p/BranchingVAS.reachability_decidable) | Decidability of reachability for branching vector addition systems | known | Computer Science, Logic & Foundations |  | yes |
 | 11 | [`BurningNumberConjecture.burning_number_conjecture`](https://lefttosolve.com/p/BurningNumberConjecture.burning_number_conjecture) | The burning number conjecture | open | Combinatorics |  |  |
 | 12 | [`BurningNumberConjecture.burning_number_conjecture.variants.norin_turcotte`](https://lefttosolve.com/p/BurningNumberConjecture.burning_number_conjecture.variants.norin_turcotte) | Norin–Turcotte (2024): the burning number conjecture holds asymptotically. | known | Combinatorics |  | yes |

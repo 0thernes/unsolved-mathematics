@@ -4,7 +4,7 @@
 {"fields": ["Number Theory"], "id": "mse-1054560", "kind": "known", "prize": null, "solved": true, "title": "Dickson's (and Bunyakovsky's) conjecture with compositeness constraints"}
 {"fields": ["General Algebra"], "id": "mse-1061115", "kind": "open", "prize": null, "solved": false, "title": "On the problem of polynomial bijection from ℚ× ℚ to ℚ"}
 {"fields": ["Number Theory"], "id": "mse-1065941", "kind": "open", "prize": null, "solved": false, "title": "Two conjectures regarding φ(n)"}
-{"fields": ["Number Theory"], "id": "mse-107395", "kind": "unformalized", "prize": null, "solved": false, "title": "Open problems with practical outcome in a visible future?"}
+{"fields": ["Number Theory"], "id": "mse-107395", "kind": "open", "prize": null, "solved": false, "title": "Open problems with practical outcome in a visible future?"}
 {"fields": ["Number Theory"], "id": "mse-1088563", "kind": "open", "prize": null, "solved": false, "title": "On p^(log_q n), where p and q are distinct primes"}
 {"fields": ["General Algebra"], "id": "mse-1141526", "kind": "open", "prize": null, "solved": false, "title": "Are all δ-hyperbolic groups CAT(0)?"}
 {"fields": ["Number Theory"], "id": "mse-1148543", "kind": "open", "prize": null, "solved": false, "title": "Does any sum of twin primes, where the sum is greater than 12, also represents the sum of 2 other distinct primes?"}
@@ -199,11 +199,11 @@
 {"fields": ["Number Theory"], "id": "mse-3587363", "kind": "open", "prize": null, "solved": false, "title": "For any k > 3, if n!+k is a perfect power then does there exist any n> k?"}
 {"fields": ["General Algebra"], "id": "mse-3589121", "kind": "open", "prize": null, "solved": false, "title": "Pattern in Number of Conjugacy Classes of p-groups"}
 {"fields": ["General Topology"], "id": "mse-359158", "kind": "open", "prize": null, "solved": false, "title": "How to classify principal bundles over a 2 dimensional surface?"}
-{"fields": ["Number Theory"], "id": "mse-3611711", "kind": "unformalized", "prize": null, "solved": false, "title": "Open problems in Functions of One Complex Variable?"}
+{"fields": ["Number Theory"], "id": "mse-3611711", "kind": "open", "prize": null, "solved": false, "title": "Open problems in Functions of One Complex Variable?"}
 {"fields": ["Number Theory"], "id": "mse-3616238", "kind": "open", "prize": null, "solved": false, "title": "Could be in mathematics an open problem solved by another open problem ?if yes any example?"}
 {"fields": ["Combinatorics"], "id": "mse-3626640", "kind": "known", "prize": null, "solved": false, "title": "How were the five large solutions to the Fermat-Catalan conjecture found?"}
 {"fields": ["Number Theory"], "id": "mse-3626667", "kind": "open", "prize": null, "solved": false, "title": "If qᵏ n² is an odd perfect number with special prime q, then k ≠ 1 (MSE version)"}
-{"fields": ["Number Theory"], "id": "mse-3630788", "kind": "unformalized", "prize": null, "solved": false, "title": "Open questions in Probability"}
+{"fields": ["Number Theory"], "id": "mse-3630788", "kind": "open", "prize": null, "solved": false, "title": "Open questions in Probability"}
 {"fields": ["Number Theory"], "id": "mse-3676029", "kind": "open", "prize": null, "solved": false, "title": "Interpretation and Implications of the Abundance Conjecture"}
 {"fields": ["Number Theory"], "id": "mse-3679252", "kind": "known", "prize": null, "solved": true, "title": "Closed Nowhere dense is frentier of an open set"}
 {"fields": ["Number Theory"], "id": "mse-3683851", "kind": "open", "prize": null, "solved": false, "title": "Grimm's Weak Conjecture"}
@@ -215,7 +215,7 @@
 {"fields": ["Number Theory"], "id": "mse-3720724", "kind": "open", "prize": null, "solved": false, "title": "Conjecture on the sum of prime factors"}
 {"fields": ["Number Theory"], "id": "mse-3754342", "kind": "open", "prize": null, "solved": false, "title": "Conjecture about rational numbers"}
 {"fields": ["Number Theory"], "id": "mse-3767162", "kind": "known", "prize": null, "solved": true, "title": "Is it an open problem? (Sums of squares)"}
-{"fields": ["General Algebra"], "id": "mse-3775949", "kind": "unformalized", "prize": null, "solved": false, "title": "What are the currently conjectures around symmetric group?"}
+{"fields": ["General Algebra"], "id": "mse-3775949", "kind": "open", "prize": null, "solved": false, "title": "What are the currently conjectures around symmetric group?"}
 {"fields": ["Number Theory"], "id": "mse-3779447", "kind": "open", "prize": null, "solved": false, "title": "Does the equation σ(σ(x²))=2xσ(x) have any odd solutions?"}
 {"fields": ["General Topology", "Group Theory"], "id": "mse-380216", "kind": "open", "prize": null, "solved": false, "title": "The classifying space of a gauge group"}
 {"fields": ["Number Theory"], "id": "mse-380643", "kind": "open", "prize": null, "solved": false, "title": "Is \"P vs NP\" problem solved?"}

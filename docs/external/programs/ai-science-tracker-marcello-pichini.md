@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/AI%20Science%20Tracker%20%28Marcello%20Pichini%29) · 
 
-Targets 23 · card open 17 · mirrored open 20 · solved by kind (site claim): `open: 2, known: 3` · kinds open/known/warmup/unformalized/other = 20/3/0/0/0 · snapshot `68c98aed5faf78d9` (`2026-12-26T11:15:40Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
+Targets 23 · card open 17 · mirrored open 20 · solved by kind (site claim): `open: 2, known: 3` · kinds open/known/warmup/unformalized/other = 20/3/0/0/0 · snapshot `434a48994e4ffa7b` (`2026-12-27T07:43:15Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
 
 Back to [all programs](../PROGRAMS.md).
 

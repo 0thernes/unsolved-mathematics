@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Computer%20science%20%28Lean%29) · Computer science problems answered by a Lean proof.
 
-Targets 453 · card open 371 · mirrored open 412 · solved by kind (site claim): `0` · kinds open/known/warmup/unformalized/other = 412/0/0/41/0 · snapshot `68c98aed5faf78d9` (`2026-12-26T11:15:40Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
+Targets 453 · card open 364 · mirrored open 412 · solved by kind (site claim): `0` · kinds open/known/warmup/unformalized/other = 412/0/0/41/0 · snapshot `434a48994e4ffa7b` (`2026-12-27T07:43:15Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
 
 Back to [all programs](../PROGRAMS.md).
 

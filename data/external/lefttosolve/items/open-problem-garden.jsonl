@@ -145,7 +145,7 @@
 {"fields": ["General Topology"], "id": "opg-generalized-path-connectedness-in-proximity-spaces", "kind": "open", "prize": null, "solved": false, "title": "Generalized path-connectedness in proximity spaces"}
 {"fields": ["Combinatorics"], "id": "opg-geodesic-cycles-and-tuttes-theorem", "kind": "known", "prize": null, "solved": true, "title": "Geodesic cycles and Tutte's Theorem"}
 {"fields": ["Number Theory"], "id": "opg-giugas-conjecture-on-primality", "kind": "open", "prize": null, "solved": false, "title": "Giuga's Conjecture on Primality"}
-{"fields": ["Combinatorics"], "id": "opg-goldbergs-conjecture", "kind": "known", "prize": null, "solved": false, "title": "Goldberg's conjecture"}
+{"fields": ["Combinatorics"], "id": "opg-goldbergs-conjecture", "kind": "known", "prize": null, "solved": true, "title": "Goldberg's conjecture"}
 {"fields": ["Combinatorics"], "id": "opg-good-edge-labelings", "kind": "known", "prize": null, "solved": true, "title": "Good Edge Labelings"}
 {"fields": ["Combinatorics"], "id": "opg-grahams-conjecture-on-tree-reconstruction", "kind": "open", "prize": null, "solved": false, "title": "Graham's conjecture on tree reconstruction"}
 {"fields": ["General Topology"], "id": "opg-graph-product-of-multifuncoids", "kind": "open", "prize": null, "solved": false, "title": "Graph product of multifuncoids"}
@@ -241,7 +241,7 @@
 {"fields": ["Combinatorics"], "id": "opg-seagull-problem", "kind": "open", "prize": null, "solved": false, "title": "Seagull problem"}
 {"fields": ["Number Theory"], "id": "opg-sets-with-distinct-subset-sums", "kind": "open", "prize": null, "solved": false, "title": "Sets with distinct subset sums"}
 {"fields": ["General Topology"], "id": "opg-several-ways-to-apply-a-multivalued-multiargument-function-to-a-family-of-filter", "kind": "open", "prize": null, "solved": false, "title": "Several ways to apply a (multivalued) multiargument function to a family of filters"}
-{"fields": ["Combinatorics"], "id": "opg-seymours-r-graph-conjecture", "kind": "known", "prize": null, "solved": false, "title": "Seymour's r-graph conjecture"}
+{"fields": ["Combinatorics"], "id": "opg-seymours-r-graph-conjecture", "kind": "known", "prize": null, "solved": true, "title": "Seymour's r-graph conjecture"}
 {"fields": ["Combinatorics"], "id": "opg-seymours-second-neighbourhood-conjecture", "kind": "known", "prize": null, "solved": true, "title": "Seymour's Second Neighbourhood Conjecture"}
 {"fields": ["Combinatorics"], "id": "opg-seymours-self-minor-conjecture", "kind": "known", "prize": null, "solved": false, "title": "Seymour's self-minor conjecture"}
 {"fields": ["Combinatorics"], "id": "opg-shuffle-exchange-conjecture", "kind": "known", "prize": null, "solved": true, "title": "Shuffle-Exchange Conjecture"}
@@ -308,7 +308,7 @@
 {"fields": ["Combinatorics"], "id": "opg-weak-saturation-of-the-cube-in-the-clique", "kind": "open", "prize": null, "solved": false, "title": "Weak saturation of the cube in the clique"}
 {"fields": ["General Topology"], "id": "opg-what-are-hyperfuncoids-isomorphic-to", "kind": "open", "prize": null, "solved": false, "title": "What are hyperfuncoids isomorphic to?"}
 {"fields": ["General Topology"], "id": "opg-what-is-the-homotopy-type-of-the-group-of-diffeomorphisms-of-the-4-sphere", "kind": "open", "prize": null, "solved": false, "title": "What is the homotopy type of the group of diffeomorphisms of the 4-sphere?"}
-{"fields": ["Combinatorics"], "id": "opg-what-is-the-largest-graph-of-positive-curvature", "kind": "known", "prize": null, "solved": false, "title": "What is the largest graph of positive curvature?"}
+{"fields": ["Combinatorics"], "id": "opg-what-is-the-largest-graph-of-positive-curvature", "kind": "known", "prize": null, "solved": true, "title": "What is the largest graph of positive curvature?"}
 {"fields": ["Combinatorics"], "id": "opg-what-is-the-smallest-number-of-disjoint-spanning-trees-made-a-graph-hamiltonian", "kind": "known", "prize": null, "solved": true, "title": "What is the smallest number of disjoint spanning trees made a graph Hamiltonian"}
 {"fields": ["General Topology"], "id": "opg-what-outer-reloids-are-equal-to-inner-ones", "kind": "open", "prize": null, "solved": false, "title": "Which outer reloids are equal to inner ones"}
 {"fields": ["General Topology"], "id": "opg-which-compact-boundaryless-3-manifolds-embed-smoothly-in-the-4-sphere", "kind": "open", "prize": null, "solved": false, "title": "Which compact boundaryless 3-manifolds embed smoothly in the 4-sphere?"}

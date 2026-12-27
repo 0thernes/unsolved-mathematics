@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/arXiv%20abstracts%20%28not%20formalized%29) · 
 
-Targets 3,368 · card open 2,163 · mirrored open 2,808 · solved by kind (site claim): `open: 286, known: 537` · kinds open/known/warmup/unformalized/other = 2808/545/0/15/0 · snapshot `68c98aed5faf78d9` (`2026-12-26T11:15:40Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
+Targets 3,368 · card open 2,093 · mirrored open 2,808 · solved by kind (site claim): `open: 286, known: 540` · kinds open/known/warmup/unformalized/other = 2808/546/0/14/0 · snapshot `434a48994e4ffa7b` (`2026-12-27T07:43:15Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
 
 Back to [all programs](../PROGRAMS.md).
 

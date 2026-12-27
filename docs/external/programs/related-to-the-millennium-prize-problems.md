@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Related%20to%20the%20Millennium%20Prize%20problems) · Problems close to the Clay Millennium Prize problems. They carry no Clay prize.
 
-Targets 15 · card open 7 · mirrored open 7 · solved by kind (site claim): `warmup: 2` · kinds open/known/warmup/unformalized/other = 7/6/2/0/0 · snapshot `68c98aed5faf78d9` (`2026-12-26T11:15:40Z`).
+Targets 15 · card open 6 · mirrored open 6 · solved by kind (site claim): `warmup: 2` · kinds open/known/warmup/unformalized/other = 6/7/2/0/0 · snapshot `434a48994e4ffa7b` (`2026-12-27T07:43:15Z`).
 
 Back to [all programs](../PROGRAMS.md).
 
@@ -28,7 +28,7 @@ Back to [all programs](../PROGRAMS.md).
 | 6 | [`PoincareConjecture.poincare_conjecture.variants.dimension_four`](https://lefttosolve.com/p/PoincareConjecture.poincare_conjecture.variants.dimension_four) | PoincareConjecture — dimension four | known | General Topology, Manifolds |  |  |
 | 7 | [`PoincareConjecture.poincare_conjecture.variants.dimension_ge_five`](https://lefttosolve.com/p/PoincareConjecture.poincare_conjecture.variants.dimension_ge_five) | PoincareConjecture — dimension ge five | known | General Topology, Manifolds |  |  |
 | 8 | [`PoincareConjecture.poincare_conjecture.variants.dimension_two`](https://lefttosolve.com/p/PoincareConjecture.poincare_conjecture.variants.dimension_two) | PoincareConjecture — dimension two | known | General Topology, Manifolds |  |  |
-| 9 | [`PoincareConjecture.poincare_conjecture.variants.smooth_dimension_four`](https://lefttosolve.com/p/PoincareConjecture.poincare_conjecture.variants.smooth_dimension_four) | PoincareConjecture — smooth dimension four | open | General Topology, Manifolds |  |  |
+| 9 | [`PoincareConjecture.poincare_conjecture.variants.smooth_dimension_four`](https://lefttosolve.com/p/PoincareConjecture.poincare_conjecture.variants.smooth_dimension_four) | PoincareConjecture — smooth dimension four | known | General Topology, Manifolds |  |  |
 | 10 | [`PoincareConjecture.poincare_conjecture.variants.smooth_for_three`](https://lefttosolve.com/p/PoincareConjecture.poincare_conjecture.variants.smooth_for_three) | PoincareConjecture — smooth for three | known | General Topology, Manifolds |  |  |
 | 11 | [`PoincareConjecture.poincare_conjecture.variants.smooth_implication`](https://lefttosolve.com/p/PoincareConjecture.poincare_conjecture.variants.smooth_implication) | PoincareConjecture — smooth implication | known | General Topology, Manifolds |  |  |
 | 12 | [`PoincareConjecture.poincare_conjecture.variants.smooth_known_cases`](https://lefttosolve.com/p/PoincareConjecture.poincare_conjecture.variants.smooth_known_cases) | PoincareConjecture — smooth known cases | known | General Topology, Manifolds |  |  |

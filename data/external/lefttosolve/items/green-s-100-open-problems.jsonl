@@ -1,6 +1,6 @@
 {"fields": ["Combinatorics", "Number Theory"], "id": "Green1.green_1", "kind": "known", "prize": null, "solved": true, "title": "Ben Green's Open Problem 1"}
 {"fields": ["Group Theory"], "id": "Green100.green_100.parts.i", "kind": "known", "prize": null, "solved": true, "title": "Ben Green's Open Problem 100 — i"}
-{"fields": ["Functional Analysis", "Group Theory"], "id": "Green100.green_100.parts.ii", "kind": "known", "prize": null, "solved": false, "title": "Ben Green's Open Problem 100 — ii"}
+{"fields": ["Functional Analysis", "Group Theory"], "id": "Green100.green_100.parts.ii", "kind": "known", "prize": null, "solved": true, "title": "Ben Green's Open Problem 100 — ii"}
 {"fields": ["Group Theory", "Number Theory"], "id": "Green100.green_100.variants.helfgott_juschenko", "kind": "known", "prize": null, "solved": true, "title": "Helfgott and Juschenko."}
 {"fields": ["Functional Analysis", "Group Theory"], "id": "Green100.green_100.variants.higman_isHyperlinear", "kind": "open", "prize": null, "solved": false, "title": "Ben Green's Open Problem 100 — higman isHyperlinear"}
 {"fields": ["Group Theory"], "id": "Green100.green_100.variants.higman_isSofic", "kind": "open", "prize": null, "solved": false, "title": "Ben Green's Open Problem 100 — higman isSofic"}

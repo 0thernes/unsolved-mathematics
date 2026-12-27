@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/MathOverflow) · Questions from MathOverflow that are still open.
 
-Targets 21 · card open 8 · mirrored open 8 · solved by kind (site claim): `known: 13` · kinds open/known/warmup/unformalized/other = 8/13/0/0/0 · snapshot `68c98aed5faf78d9` (`2026-12-26T11:15:40Z`).
+Targets 21 · card open 8 · mirrored open 8 · solved by kind (site claim): `known: 13` · kinds open/known/warmup/unformalized/other = 8/13/0/0/0 · snapshot `434a48994e4ffa7b` (`2026-12-27T07:43:15Z`).
 
 Back to [all programs](../PROGRAMS.md).
 

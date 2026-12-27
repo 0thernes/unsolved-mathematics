@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Erd%C5%91s%20Problems) · Paul Erdős's problems, many with cash prizes, as catalogued on erdosproblems.com by Thomas Bloom.
 
-Targets 2,068 · card open 653 · mirrored open 713 · solved by kind (site claim): `open: 11, known: 1279, warmup: 14` · kinds open/known/warmup/unformalized/other = 713/1341/14/0/0 · snapshot `68c98aed5faf78d9` (`2026-12-26T11:15:40Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
+Targets 2,068 · card open 620 · mirrored open 713 · solved by kind (site claim): `open: 11, known: 1282, warmup: 14` · kinds open/known/warmup/unformalized/other = 713/1341/14/0/0 · snapshot `434a48994e4ffa7b` (`2026-12-27T07:43:15Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
 
 Back to [all programs](../PROGRAMS.md).
 
@@ -328,8 +328,8 @@ Back to [all programs](../PROGRAMS.md).
 | 306 | [`Erdos1162.erdos_1162.variants.roney_dougal_tracey_bounds`](https://lefttosolve.com/p/Erdos1162.erdos_1162.variants.roney_dougal_tracey_bounds) | Erdős Problem 1162 — roney dougal tracey bounds | known | Combinatorics, Group Theory |  |  |
 | 307 | [`Erdos1164.erdos_1164`](https://lefttosolve.com/p/Erdos1164.erdos_1164) | Erdős Problem 1164 | known | Probability |  | yes |
 | 308 | [`Erdos1164.erdos_1164.variants.dembo_peres_rosen_zeitouni`](https://lefttosolve.com/p/Erdos1164.erdos_1164.variants.dembo_peres_rosen_zeitouni) | Erdős Problem 1164 — dembo peres rosen zeitouni | known | Probability |  | yes |
-| 309 | [`Erdos1165.erdos_1165`](https://lefttosolve.com/p/Erdos1165.erdos_1165) | Erdős Problem 1165 | known | Probability |  |  |
-| 310 | [`Erdos1165.erdos_1165.variants.hao_li_okada_zheng`](https://lefttosolve.com/p/Erdos1165.erdos_1165.variants.hao_li_okada_zheng) | Erdős Problem 1165 — hao li okada zheng | known | Probability |  |  |
+| 309 | [`Erdos1165.erdos_1165`](https://lefttosolve.com/p/Erdos1165.erdos_1165) | Erdős Problem 1165 | known | Probability |  | yes |
+| 310 | [`Erdos1165.erdos_1165.variants.hao_li_okada_zheng`](https://lefttosolve.com/p/Erdos1165.erdos_1165.variants.hao_li_okada_zheng) | Erdős Problem 1165 — hao li okada zheng | known | Probability |  | yes |
 | 311 | [`Erdos1166.erdos_1166`](https://lefttosolve.com/p/Erdos1166.erdos_1166) | Erdős Problem 1166 | known | Probability |  | yes |
 | 312 | [`Erdos1166.erdos_1166.variants.dembo_peres_rosen_zeitouni`](https://lefttosolve.com/p/Erdos1166.erdos_1166.variants.dembo_peres_rosen_zeitouni) | Erdős Problem 1166 — dembo peres rosen zeitouni | known | Probability |  | yes |
 | 313 | [`Erdos1166.erdos_1166.variants.erdos_taylor`](https://lefttosolve.com/p/Erdos1166.erdos_1166.variants.erdos_taylor) | Erdős Problem 1166 — erdos taylor | known | Probability |  | yes |
@@ -1703,7 +1703,7 @@ Back to [all programs](../PROGRAMS.md).
 | 1681 | [`Erdos812.erdos_812.variants.lower_bound`](https://lefttosolve.com/p/Erdos812.erdos_812.variants.lower_bound) | Erdős Problem 812 — lower bound | known | Combinatorics |  | yes |
 | 1682 | [`Erdos813.erdos_813`](https://lefttosolve.com/p/Erdos813.erdos_813) | Erdős Problem 813 | open | Combinatorics |  |  |
 | 1683 | [`Erdos813.erdos_813.variants.bucic_sudakov`](https://lefttosolve.com/p/Erdos813.erdos_813.variants.bucic_sudakov) | Erdős Problem 813 — bucic sudakov | known | Combinatorics |  | yes |
-| 1684 | [`Erdos813.erdos_813.variants.erdos_hajnal`](https://lefttosolve.com/p/Erdos813.erdos_813.variants.erdos_hajnal) | Erdős Problem 813 — erdos hajnal | known | Combinatorics |  |  |
+| 1684 | [`Erdos813.erdos_813.variants.erdos_hajnal`](https://lefttosolve.com/p/Erdos813.erdos_813.variants.erdos_hajnal) | Erdős Problem 813 — erdos hajnal | known | Combinatorics |  | yes |
 | 1685 | [`Erdos813.erdos_813.variants.lower`](https://lefttosolve.com/p/Erdos813.erdos_813.variants.lower) | Erdős Problem 813 — lower | known | Combinatorics |  | yes |
 | 1686 | [`Erdos813.erdos_813.variants.upper`](https://lefttosolve.com/p/Erdos813.erdos_813.variants.upper) | Erdős Problem 813 — upper | open | Combinatorics |  |  |
 | 1687 | [`Erdos814.erdos_814.variants.sauermann`](https://lefttosolve.com/p/Erdos814.erdos_814.variants.sauermann) | Erdős Problem 814 — sauermann | known | Combinatorics |  | yes |

@@ -1,5 +1,3 @@
-{"fields": ["Differential Geometry"], "id": "mo-409283", "kind": "open", "prize": null, "solved": false, "title": "Parallelism defect"}
-{"fields": ["General Algebra", "Operator Theory"], "id": "mo-409294", "kind": "open", "prize": null, "solved": false, "title": "Tensor product of representations on a compact quantum group"}
 {"fields": ["Convex & Discrete Geometry", "General Topology"], "id": "mo-409299", "kind": "open", "prize": null, "solved": false, "title": "Does absolute retract imply convex structure?"}
 {"fields": ["Differential Geometry"], "id": "mo-409323", "kind": "open", "prize": null, "solved": false, "title": "Curvature of the line bundle O(2) on the twistor space"}
 {"fields": ["General Topology", "Logic & Foundations"], "id": "mo-409332", "kind": "open", "prize": null, "solved": false, "title": "Explicitly calculating the homotopy fiber of a 3-cocycle in the category of simplicial sets"}
@@ -35,7 +33,7 @@
 {"fields": ["Harmonic Analysis"], "id": "mo-409573", "kind": "known", "prize": null, "solved": true, "title": "A kind of reflection formula for the logarithmic derivative of the zeta function"}
 {"fields": ["Algebraic Geometry"], "id": "mo-409576", "kind": "open", "prize": null, "solved": false, "title": "How does intersection form on vanishing cohomology determine hodge type?"}
 {"fields": ["Differential Geometry", "General Algebra"], "id": "mo-409588", "kind": "open", "prize": null, "solved": false, "title": "Which symplectic manifolds are coadjoint orbits of finite-dimensional G on g* with the Kostant–Kirillov–Souriau Poisson structure?"}
-{"fields": ["Real Functions"], "id": "mo-409592", "kind": "unformalized", "prize": null, "solved": false, "title": "Generalising Bäcklund transform to solve ω''(t)=tsinω(t)"}
+{"fields": ["Real Functions"], "id": "mo-409592", "kind": "open", "prize": null, "solved": false, "title": "Generalising Bäcklund transform to solve ω''(t)=tsinω(t)"}
 {"fields": ["General Algebra"], "id": "mo-409595", "kind": "open", "prize": null, "solved": false, "title": "Quantum groups at small roots of 1"}
 {"fields": ["General Algebra", "General Topology"], "id": "mo-409606", "kind": "open", "prize": null, "solved": false, "title": "When this coend is invariant up to homotopy?"}
 {"fields": ["General Algebra"], "id": "mo-409609", "kind": "open", "prize": null, "solved": false, "title": "When semi-simple subcategories \"extend\" to hearts of t-structures?"}
@@ -61,13 +59,13 @@
 {"fields": ["Logic & Foundations"], "id": "mo-409775", "kind": "unformalized", "prize": null, "solved": false, "title": "Non-closed Neeman forcing"}
 {"fields": ["Number Theory"], "id": "mo-409781", "kind": "open", "prize": null, "solved": false, "title": "Bounds on exponential and character sums of ratio of linear recurrences"}
 {"fields": ["Convex & Discrete Geometry", "Group Theory"], "id": "mo-409789", "kind": "open", "prize": null, "solved": false, "title": "Clarifications involving automorphisms of projective planes and lines?"}
-{"fields": ["Convex & Discrete Geometry", "Probability"], "id": "mo-409804", "kind": "open", "prize": null, "solved": false, "title": "Isoperimetric inequality for ε-expansion of a set only along a certain subspace"}
+{"fields": ["Convex & Discrete Geometry", "Probability"], "id": "mo-409804", "kind": "known", "prize": null, "solved": true, "title": "Isoperimetric inequality for ε-expansion of a set only along a certain subspace"}
 {"fields": ["Uncategorised"], "id": "mo-409818", "kind": "open", "prize": null, "solved": false, "title": "Smooth proper varieties over the integers that are not toric"}
 {"fields": ["Algebraic Geometry", "Number Theory"], "id": "mo-409826", "kind": "open", "prize": null, "solved": false, "title": "Nearby cycle is tamely ramified?"}
 {"fields": ["General Algebra", "General Topology"], "id": "mo-409862", "kind": "open", "prize": null, "solved": false, "title": "The localization of the span category"}
 {"fields": ["General Topology"], "id": "mo-409865", "kind": "open", "prize": null, "solved": false, "title": "Simplicial spaces and reflexive coequalisers"}
 {"fields": ["General Algebra", "Operator Theory"], "id": "mo-409884", "kind": "open", "prize": null, "solved": false, "title": "Can the injective envelope ever be injective for *-homomorphisms?"}
-{"fields": ["Uncategorised"], "id": "mo-409885", "kind": "unformalized", "prize": null, "solved": false, "title": "Generalizations of the idea of automorphic"}
+{"fields": ["Uncategorised"], "id": "mo-409885", "kind": "open", "prize": null, "solved": false, "title": "Generalizations of the idea of automorphic"}
 {"fields": ["Number Theory"], "id": "mo-409886", "kind": "open", "prize": null, "solved": false, "title": "Best explicit bound on ζ'(1+it)/ζ(1+it)"}
 {"fields": ["Differential Geometry", "General Topology"], "id": "mo-409892", "kind": "open", "prize": null, "solved": false, "title": "Virtually abelian fundamental groups equivalent to nonnegative curvature"}
 {"fields": ["Group Theory"], "id": "mo-40991", "kind": "open", "prize": null, "solved": false, "title": "Quotients of residually finite groups by amenable normal subgroups"}
@@ -299,7 +297,7 @@
 {"fields": ["Operator Theory"], "id": "mo-413191", "kind": "open", "prize": null, "solved": false, "title": "Weierstrass-type approximation of a system of the form { x ↦ f(x)^(pₙ): n ∈ ℕ}"}
 {"fields": ["Combinatorics", "General Algebra"], "id": "mo-413206", "kind": "open", "prize": null, "solved": false, "title": "A form of Hadwiger's conjecture for hypergraphs"}
 {"fields": ["General Topology"], "id": "mo-413215", "kind": "open", "prize": null, "solved": false, "title": "Is {M→Λ}^lr the class of trivial fibrations?"}
-{"fields": ["Combinatorics"], "id": "mo-413238", "kind": "open", "prize": null, "solved": false, "title": "Generate graphs of n nodes with 4 edges at each node"}
+{"fields": ["Combinatorics"], "id": "mo-413238", "kind": "known", "prize": null, "solved": true, "title": "Generate graphs of n nodes with 4 edges at each node"}
 {"fields": ["Uncategorised"], "id": "mo-413248", "kind": "unformalized", "prize": null, "solved": false, "title": "Number of small eigenvalues for flat unitary bundles"}
 {"fields": ["Number Theory"], "id": "mo-413249", "kind": "open", "prize": null, "solved": false, "title": "Sum of Kloosterman sums with oscillating factor"}
 {"fields": ["Operator Theory"], "id": "mo-413266", "kind": "open", "prize": null, "solved": false, "title": "A question related to the separable quotient problem"}
@@ -353,7 +351,7 @@
 {"fields": ["Real Functions"], "id": "mo-413814", "kind": "open", "prize": null, "solved": false, "title": "Best constant for Sobolev-type inequality"}
 {"fields": ["General Algebra"], "id": "mo-41383", "kind": "open", "prize": null, "solved": false, "title": "Obj is a Grothendieck fibration, but Cat is a 2-category..."}
 {"fields": ["Algebraic Geometry"], "id": "mo-413831", "kind": "open", "prize": null, "solved": false, "title": "Higgs quotient sheaf of a Higgs bundle"}
-{"fields": ["Real Functions"], "id": "mo-413848", "kind": "unformalized", "prize": null, "solved": false, "title": "Solution verification of some PDE with an additional condition"}
+{"fields": ["Real Functions"], "id": "mo-413848", "kind": "open", "prize": null, "solved": false, "title": "Solution verification of some PDE with an additional condition"}
 {"fields": ["Operator Theory"], "id": "mo-413854", "kind": "open", "prize": null, "solved": false, "title": "Domain of Friedrichs extension of -∂²ᵣ + mr⁻²: L²(0,∞) → L²(0,∞)"}
 {"fields": ["Uncategorised"], "id": "mo-413865", "kind": "open", "prize": null, "solved": false, "title": "Do Chern-Simons terms qualitatively alter the behavior of the Yang-Mills gradient flow?"}
 {"fields": ["Harmonic Analysis"], "id": "mo-413890", "kind": "open", "prize": null, "solved": false, "title": "Is there a characterization of tempered functions whose Fourier transforms are also tempered functions?"}
@@ -384,7 +382,7 @@
 {"fields": ["Operator Theory"], "id": "mo-414194", "kind": "known", "prize": null, "solved": true, "title": "Bounded linear operator on a normed space with bounded inverse and dense range"}
 {"fields": ["Real Functions"], "id": "mo-41421", "kind": "open", "prize": null, "solved": false, "title": "Compatibility conditions for parabolic regularity"}
 {"fields": ["Combinatorics", "Number Theory"], "id": "mo-414211", "kind": "open", "prize": null, "solved": false, "title": "How many convex or concave subsets are contained in an arbitrary set of n real numbers?"}
-{"fields": ["Number Theory"], "id": "mo-414216", "kind": "known", "prize": null, "solved": false, "title": "Find all integer solutions to the following easy-looking Diophantine equations"}
+{"fields": ["Number Theory"], "id": "mo-414216", "kind": "known", "prize": null, "solved": true, "title": "Find all integer solutions to the following easy-looking Diophantine equations"}
 {"fields": ["Combinatorics"], "id": "mo-414228", "kind": "open", "prize": null, "solved": false, "title": "Regular pseudographs"}
 {"fields": ["Algebraic Geometry"], "id": "mo-414229", "kind": "open", "prize": null, "solved": false, "title": "About the inverse function theorem in the étale topology"}
 {"fields": ["Algebraic Geometry", "General Topology"], "id": "mo-414236", "kind": "open", "prize": null, "solved": false, "title": "Extension of algebraic morphisms from a subvariety"}
@@ -465,7 +463,7 @@
 {"fields": ["Operator Theory"], "id": "mo-415004", "kind": "open", "prize": null, "solved": false, "title": "\"Cyclic vector\" of sequence of operators"}
 {"fields": ["Convex & Discrete Geometry", "Differential Geometry"], "id": "mo-41501", "kind": "open", "prize": null, "solved": false, "title": "Shortest morphing between shapes embedded in ℝ³"}
 {"fields": ["Algebraic Geometry"], "id": "mo-415014", "kind": "open", "prize": null, "solved": false, "title": "Preimage by birational maps"}
-{"fields": ["Dynamical Systems", "Probability"], "id": "mo-415015", "kind": "unformalized", "prize": null, "solved": false, "title": "2-ball billiards in a circle"}
+{"fields": ["Dynamical Systems", "Probability"], "id": "mo-415015", "kind": "open", "prize": null, "solved": false, "title": "2-ball billiards in a circle"}
 {"fields": ["Uncategorised"], "id": "mo-415025", "kind": "open", "prize": null, "solved": false, "title": "Evaluating ∑_(n=0)^∞ nᵏ n! in p-adics, and its connection to the summation of divergent series"}
 {"fields": ["General Algebra", "Logic & Foundations"], "id": "mo-415040", "kind": "known", "prize": null, "solved": true, "title": "Binary unions are effective in abelian categories"}
 {"fields": ["General Topology"], "id": "mo-415046", "kind": "open", "prize": null, "solved": false, "title": "Name of a foliation on an open subset of PSL(2,ℝ)"}
@@ -490,7 +488,7 @@
 {"fields": ["General Algebra", "Group Theory"], "id": "mo-415174", "kind": "known", "prize": null, "solved": true, "title": "Is there a \"direct\" proof of the Galois symmetry on centre of group algebra?"}
 {"fields": ["Real Functions"], "id": "mo-415175", "kind": "open", "prize": null, "solved": false, "title": "Dependency of fundamental solution on coefficients of heat equation"}
 {"fields": ["Differential Geometry"], "id": "mo-415180", "kind": "open", "prize": null, "solved": false, "title": "What is the natural framework for Lagrangians in QFT?"}
-{"fields": ["Combinatorics"], "id": "mo-415193", "kind": "open", "prize": null, "solved": false, "title": "What classes of graphs result from T̄?"}
+{"fields": ["Combinatorics"], "id": "mo-415193", "kind": "known", "prize": null, "solved": true, "title": "What classes of graphs result from T̄?"}
 {"fields": ["Harmonic Analysis", "Logic & Foundations"], "id": "mo-415194", "kind": "open", "prize": null, "solved": false, "title": "Is there a logical relationship between constructions of the reals and proof methods in real analysis?"}
 {"fields": ["Combinatorics", "Probability"], "id": "mo-41520", "kind": "open", "prize": null, "solved": false, "title": "For Ising models on finite graphs, is the gradient of Z (w.r.t. coupling and external field) easier to compute than Z?"}
 {"fields": ["General Algebra"], "id": "mo-415222", "kind": "open", "prize": null, "solved": false, "title": "Explicit separability idempotent for the center of a separable algebra"}
@@ -661,7 +659,7 @@
 {"fields": ["Algebraic Geometry", "General Algebra"], "id": "mo-416873", "kind": "open", "prize": null, "solved": false, "title": "What direction does the derivation of an inseparable algebraic variable point in?"}
 {"fields": ["General Algebra"], "id": "mo-416877", "kind": "open", "prize": null, "solved": false, "title": "Recovering eigenvalues of a matrix from its pth compound matrix"}
 {"fields": ["Harmonic Analysis", "Operator Theory"], "id": "mo-416879", "kind": "open", "prize": null, "solved": false, "title": "Functions of moderate increase compactly generated?"}
-{"fields": ["Combinatorics", "Group Theory"], "id": "mo-416881", "kind": "unformalized", "prize": null, "solved": false, "title": "Anti-flag transitive projective planes"}
+{"fields": ["Combinatorics", "Group Theory"], "id": "mo-416881", "kind": "open", "prize": null, "solved": false, "title": "Anti-flag transitive projective planes"}
 {"fields": ["Differential Geometry", "General Algebra"], "id": "mo-416886", "kind": "open", "prize": null, "solved": false, "title": "Derivative of the projection map π: G × g → G ×_K g"}
 {"fields": ["General Algebra"], "id": "mo-416894", "kind": "open", "prize": null, "solved": false, "title": "A question about t-structures in derived category"}
 {"fields": ["Differential Geometry"], "id": "mo-416904", "kind": "open", "prize": null, "solved": false, "title": "Weyl asymptotic in towers"}
@@ -716,7 +714,7 @@
 {"fields": ["Harmonic Analysis", "Number Theory"], "id": "mo-417353", "kind": "open", "prize": null, "solved": false, "title": "Majorizing |{α}-1/2| by trigonometric polynomials"}
 {"fields": ["General Algebra"], "id": "mo-417354", "kind": "known", "prize": null, "solved": true, "title": "Field of definition for a representation and Brauer group"}
 {"fields": ["General Algebra"], "id": "mo-417374", "kind": "open", "prize": null, "solved": false, "title": "Sums of powers in regular local rings"}
-{"fields": ["Combinatorics"], "id": "mo-417378", "kind": "open", "prize": null, "solved": false, "title": "Known bounds of the maximum cut of planar graphs"}
+{"fields": ["Combinatorics"], "id": "mo-417378", "kind": "known", "prize": null, "solved": true, "title": "Known bounds of the maximum cut of planar graphs"}
 {"fields": ["Convex & Discrete Geometry", "Differential Geometry"], "id": "mo-41739", "kind": "open", "prize": null, "solved": false, "title": "Geometric Proof that Fubini-Study Metric is Round"}
 {"fields": ["General Algebra"], "id": "mo-417403", "kind": "open", "prize": null, "solved": false, "title": "HTT 3.3.1.3.Reduce the class of inner anodyne morphisms to generators"}
 {"fields": ["Number Theory"], "id": "mo-417425", "kind": "open", "prize": null, "solved": false, "title": "Classical and adelic automorphic forms from SL(n) to GL(n) over number fields"}
@@ -733,7 +731,7 @@
 {"fields": ["General Algebra"], "id": "mo-417529", "kind": "open", "prize": null, "solved": false, "title": "Dimensions of centralizers in quantum Lie algebras associated to slₙ"}
 {"fields": ["Probability"], "id": "mo-417543", "kind": "open", "prize": null, "solved": false, "title": "Malliavin calculus and geometric interpretation of ∇ · (∇ F(x)‖∇ F(x)‖⁻²), with regards to the surface S = {F = 0}"}
 {"fields": ["Algebraic Geometry", "General Algebra"], "id": "mo-417544", "kind": "open", "prize": null, "solved": false, "title": "On a conjecture of Hartshorne"}
-{"fields": ["General Algebra"], "id": "mo-417553", "kind": "open", "prize": null, "solved": false, "title": "What is the union of subobjects in a 2-category?"}
+{"fields": ["General Algebra"], "id": "mo-417553", "kind": "known", "prize": null, "solved": true, "title": "What is the union of subobjects in a 2-category?"}
 {"fields": ["Operator Theory"], "id": "mo-417593", "kind": "open", "prize": null, "solved": false, "title": "f,g∈ VMO but f· g∉ VMO"}
 {"fields": ["Convex & Discrete Geometry"], "id": "mo-417600", "kind": "open", "prize": null, "solved": true, "title": "Which pentagon gives least packing density?"}
 {"fields": ["Combinatorics"], "id": "mo-417611", "kind": "open", "prize": null, "solved": false, "title": "Better solution for an evaluation over a fully connected, symmetric tensor network graph?"}
@@ -997,12 +995,12 @@
 {"fields": ["Combinatorics"], "id": "mo-420184", "kind": "open", "prize": null, "solved": false, "title": "Families of sets with parity conditions"}
 {"fields": ["General Algebra"], "id": "mo-420200", "kind": "known", "prize": null, "solved": true, "title": "The removed statement from the original edition (Matsumura's \"Commutative Ring Theory\")"}
 {"fields": ["Convex & Discrete Geometry", "Operator Theory"], "id": "mo-420201", "kind": "open", "prize": null, "solved": false, "title": "Weak compactness in F(X)"}
-{"fields": ["Combinatorics", "General Topology"], "id": "mo-420210", "kind": "open", "prize": null, "solved": false, "title": "Fast method to verify if a point belongs to a given convex d-polytope"}
+{"fields": ["Combinatorics", "General Topology"], "id": "mo-420210", "kind": "known", "prize": null, "solved": true, "title": "Fast method to verify if a point belongs to a given convex d-polytope"}
 {"fields": ["General Topology"], "id": "mo-420211", "kind": "unformalized", "prize": null, "solved": false, "title": "Loop spaces of manifolds with boundary"}
 {"fields": ["Differential Geometry"], "id": "mo-420221", "kind": "unformalized", "prize": null, "solved": false, "title": "Manifolds and Riemannian geometry with a bundle viewpoint"}
-{"fields": ["Operator Theory", "Probability"], "id": "mo-420234", "kind": "open", "prize": null, "solved": false, "title": "Infinitesimal generator of a Markov process acting on a measure"}
+{"fields": ["Operator Theory", "Probability"], "id": "mo-420234", "kind": "known", "prize": null, "solved": true, "title": "Infinitesimal generator of a Markov process acting on a measure"}
 {"fields": ["Algebraic Geometry"], "id": "mo-420243", "kind": "open", "prize": null, "solved": false, "title": "Birationally equivalent elliptic curves and singularities"}
-{"fields": ["Logic & Foundations"], "id": "mo-420249", "kind": "unformalized", "prize": null, "solved": false, "title": "Fragments of infinitary logic with a weak definability property"}
+{"fields": ["Logic & Foundations"], "id": "mo-420249", "kind": "open", "prize": null, "solved": false, "title": "Fragments of infinitary logic with a weak definability property"}
 {"fields": ["Harmonic Analysis", "Operator Theory"], "id": "mo-420260", "kind": "open", "prize": null, "solved": false, "title": "Existence of saddle points under a C⁰-perturbation of a continuous function"}
 {"fields": ["Differential Geometry"], "id": "mo-420270", "kind": "open", "prize": null, "solved": false, "title": "Homogeneous metrics on compact Lie groups"}
 {"fields": ["General Algebra", "Logic & Foundations"], "id": "mo-420295", "kind": "open", "prize": null, "solved": false, "title": "Are there (co-)homological obstructions to the extendability of a homomorphism?"}
@@ -1049,7 +1047,7 @@
 {"fields": ["Probability"], "id": "mo-420625", "kind": "known", "prize": null, "solved": true, "title": "Are the derivatives of the differential entropy power alternating?"}
 {"fields": ["Algebraic Geometry"], "id": "mo-420634", "kind": "open", "prize": null, "solved": false, "title": "Extending effective Cartier divisors"}
 {"fields": ["Combinatorics"], "id": "mo-420635", "kind": "open", "prize": null, "solved": false, "title": "Definition of sectional curvature of graph and relation to smooth sectional curvature"}
-{"fields": ["Algebraic Geometry", "General Algebra"], "id": "mo-420637", "kind": "open", "prize": null, "solved": false, "title": "Can closure of an orbit under a reductive action contain infinitely many orbits?"}
+{"fields": ["Algebraic Geometry", "General Algebra"], "id": "mo-420637", "kind": "known", "prize": null, "solved": true, "title": "Can closure of an orbit under a reductive action contain infinitely many orbits?"}
 {"fields": ["General Algebra"], "id": "mo-420651", "kind": "open", "prize": null, "solved": false, "title": "Is a subquotient of an unramified principal series unramified?"}
 {"fields": ["Algebraic Geometry"], "id": "mo-420653", "kind": "open", "prize": null, "solved": false, "title": "Is the product of unipotent radicals of opposite Borels a closed immersion?"}
 {"fields": ["General Topology", "Operator Theory"], "id": "mo-420655", "kind": "open", "prize": null, "solved": false, "title": "Infinite-dimensional \"algebraic varieties\""}
@@ -1099,7 +1097,7 @@
 {"fields": ["Number Theory"], "id": "mo-421014", "kind": "open", "prize": null, "solved": false, "title": "Question about the definition of divisor sum functions at 0"}
 {"fields": ["Operator Theory"], "id": "mo-421018", "kind": "open", "prize": null, "solved": false, "title": "Second order differential operator with a Lipschitz coefficient"}
 {"fields": ["General Topology"], "id": "mo-421021", "kind": "open", "prize": null, "solved": false, "title": "Another model for ∞-operads?"}
-{"fields": ["General Algebra"], "id": "mo-421025", "kind": "unformalized", "prize": null, "solved": false, "title": "Arithmetic theorems explainable to a high schooler using ∞-category theory in a crucial way"}
+{"fields": ["General Algebra"], "id": "mo-421025", "kind": "open", "prize": null, "solved": false, "title": "Arithmetic theorems explainable to a high schooler using ∞-category theory in a crucial way"}
 {"fields": ["Probability"], "id": "mo-421032", "kind": "open", "prize": null, "solved": false, "title": "Transforming a Poisson distribution into a power law"}
 {"fields": ["Algebraic Geometry"], "id": "mo-421073", "kind": "open", "prize": null, "solved": false, "title": "Does quasi-coherent modules over (X^(an),O_(X^(an))) have enough injectives?"}
 {"fields": ["General Topology"], "id": "mo-421089", "kind": "open", "prize": null, "solved": false, "title": "Is there something similar to Lawvere-Tierney topologies for Abelian categories?"}
@@ -1173,7 +1171,7 @@
 {"fields": ["General Algebra", "General Topology"], "id": "mo-421886", "kind": "open", "prize": null, "solved": false, "title": "Unifying the n-truncation factorization system in a topos with the n-truncation factorization system of a t-structure"}
 {"fields": ["Uncategorised"], "id": "mo-421887", "kind": "known", "prize": null, "solved": true, "title": "Trying to prove an inequality"}
 {"fields": ["Combinatorics"], "id": "mo-421897", "kind": "open", "prize": null, "solved": false, "title": "A minimal size of a set of tuples for an upper bound of a distance between any pair of elements"}
-{"fields": ["Operator Theory", "Probability"], "id": "mo-421899", "kind": "open", "prize": null, "solved": false, "title": "Hölder continuity of Radon transform of smooth function"}
+{"fields": ["Operator Theory", "Probability"], "id": "mo-421899", "kind": "known", "prize": null, "solved": true, "title": "Hölder continuity of Radon transform of smooth function"}
 {"fields": ["Computational Complexity", "Number Theory"], "id": "mo-421926", "kind": "open", "prize": null, "solved": false, "title": "Computing coefficients of theta functions associated to quadratic forms"}
 {"fields": ["Differential Geometry", "General Topology"], "id": "mo-421931", "kind": "open", "prize": null, "solved": false, "title": "On exotic symplectic structures of smooth closed 4-manifolds"}
 {"fields": ["Operator Theory", "Real Functions"], "id": "mo-421938", "kind": "open", "prize": null, "solved": false, "title": "Representation of heat kernel in general domains"}
@@ -1186,7 +1184,7 @@
 {"fields": ["General Algebra", "Group Theory"], "id": "mo-422022", "kind": "open", "prize": null, "solved": false, "title": "Is there a cohomological interpretation of the bilinear form arising from Clifford theory?"}
 {"fields": ["Probability"], "id": "mo-422025", "kind": "open", "prize": null, "solved": false, "title": "Counting overlaps of random intervals of measure"}
 {"fields": ["Algebraic Geometry", "General Algebra"], "id": "mo-422031", "kind": "open", "prize": null, "solved": false, "title": "Centraliser of a maximal k-split torus of a reductive k-group"}
-{"fields": ["Logic & Foundations"], "id": "mo-422045", "kind": "open", "prize": null, "solved": false, "title": "On the correspondence between proof nets and sequents"}
+{"fields": ["Logic & Foundations"], "id": "mo-422045", "kind": "known", "prize": null, "solved": true, "title": "On the correspondence between proof nets and sequents"}
 {"fields": ["Harmonic Analysis", "Real Functions"], "id": "mo-422046", "kind": "open", "prize": null, "solved": false, "title": "Helmholtz decomposition of compactly supported fields"}
 {"fields": ["General Topology"], "id": "mo-422052", "kind": "open", "prize": null, "solved": false, "title": "Homotopy groups of homotopy fixed points of a ℤ[(1)/(| G|)]-local orthogonal spectrum"}
 {"fields": ["Algebraic Geometry", "General Topology"], "id": "mo-422058", "kind": "open", "prize": null, "solved": false, "title": "Space of algebraic maps, homotopy type of a CW complex"}
@@ -1205,7 +1203,7 @@
 {"fields": ["Number Theory"], "id": "mo-422211", "kind": "open", "prize": null, "solved": false, "title": "Minimal Norm Vectors in certain Cyclotomic Ideal Lattices"}
 {"fields": ["Algebraic Geometry", "General Topology"], "id": "mo-422214", "kind": "open", "prize": null, "solved": false, "title": "Is the homotopy limit of derived schemes along affine maps a derived scheme?"}
 {"fields": ["Combinatorics", "General Topology"], "id": "mo-422219", "kind": "open", "prize": null, "solved": false, "title": "Almost acyclicity of the complex of configuration spaces of noncollinear points in projective plane over finite fields"}
-{"fields": ["General Algebra"], "id": "mo-422230", "kind": "open", "prize": null, "solved": false, "title": "Modules with special properties"}
+{"fields": ["General Algebra"], "id": "mo-422230", "kind": "known", "prize": null, "solved": true, "title": "Modules with special properties"}
 {"fields": ["Uncategorised"], "id": "mo-422238", "kind": "open", "prize": null, "solved": false, "title": "Superspace derivation of supersymmetric non-linear sigma model in Supersolutions by Deligne and Freed"}
 {"fields": ["Differential Geometry"], "id": "mo-422240", "kind": "unformalized", "prize": null, "solved": false, "title": "Is the volume functional analytic in the space of embeddings? What about locally?"}
 {"fields": ["Uncategorised"], "id": "mo-422244", "kind": "open", "prize": null, "solved": false, "title": "What's going on with the two-dimensional Helmholtz equation?"}
@@ -1257,7 +1255,7 @@
 {"fields": ["Operator Theory"], "id": "mo-422802", "kind": "open", "prize": null, "solved": false, "title": "Gauge invariance of a QFT path integral"}
 {"fields": ["Logic & Foundations"], "id": "mo-422806", "kind": "known", "prize": null, "solved": true, "title": "Does the following variant of common belief exist?"}
 {"fields": ["Harmonic Analysis"], "id": "mo-422815", "kind": "open", "prize": null, "solved": false, "title": "Maximal function to high power"}
-{"fields": ["Algebraic Geometry"], "id": "mo-422823", "kind": "unformalized", "prize": null, "solved": false, "title": "Any manifold in Fujiki class C admits a Kähler deformation?"}
+{"fields": ["Algebraic Geometry"], "id": "mo-422823", "kind": "open", "prize": null, "solved": false, "title": "Any manifold in Fujiki class C admits a Kähler deformation?"}
 {"fields": ["Algebraic Geometry", "Number Theory"], "id": "mo-42284", "kind": "open", "prize": null, "solved": false, "title": "Geometric Inertia Action"}
 {"fields": ["General Algebra", "Group Theory"], "id": "mo-422841", "kind": "open", "prize": null, "solved": false, "title": "Brauer pairs associated to a normalizer subsystem in the fusion system of a block of a finite group"}
 {"fields": ["Uncategorised"], "id": "mo-422851", "kind": "unformalized", "prize": null, "solved": false, "title": "Calabi–Yau theorem and complex Monge–Ampère equation for transversally Kähler manifolds"}
@@ -1333,7 +1331,7 @@
 {"fields": ["Differential Geometry", "General Topology"], "id": "mo-423480", "kind": "open", "prize": null, "solved": false, "title": "A particular case of the general converse to the preimage (submanifold) theorem"}
 {"fields": ["General Algebra"], "id": "mo-423490", "kind": "open", "prize": null, "solved": false, "title": "Is there a strongly noncommutative Grothendieck ring?"}
 {"fields": ["Algebraic Geometry"], "id": "mo-423491", "kind": "known", "prize": null, "solved": true, "title": "Intersection of plane with Segre"}
-{"fields": ["General Topology"], "id": "mo-423515", "kind": "open", "prize": null, "solved": false, "title": "Topological spaces with nowhere locally constant functions to the reals"}
+{"fields": ["General Topology"], "id": "mo-423515", "kind": "known", "prize": null, "solved": true, "title": "Topological spaces with nowhere locally constant functions to the reals"}
 {"fields": ["Logic & Foundations"], "id": "mo-423517", "kind": "open", "prize": null, "solved": false, "title": "What's the purpose of M- P-expressions?"}
 {"fields": ["Algebraic Geometry", "General Algebra"], "id": "mo-423520", "kind": "open", "prize": null, "solved": false, "title": "Automorphisms of a K3 surface"}
 {"fields": ["General Algebra", "Logic & Foundations"], "id": "mo-423525", "kind": "open", "prize": null, "solved": false, "title": "Can \"∃ X(R≅ C(X))\" be expressed in \"large\" infinitary second-order logic?"}
@@ -1402,7 +1400,7 @@
 {"fields": ["Differential Geometry", "General Algebra"], "id": "mo-424081", "kind": "open", "prize": null, "solved": false, "title": "KK-theory for commutative C*-algebras"}
 {"fields": ["Combinatorics"], "id": "mo-424086", "kind": "open", "prize": null, "solved": false, "title": "Hamiltonian cycles in Cayley graph on alternating group"}
 {"fields": ["General Topology"], "id": "mo-424095", "kind": "open", "prize": null, "solved": false, "title": "Attaching a 2-handle to a once-twisted unlink in the boundary of the 4-ball"}
-{"fields": ["Algebraic Geometry"], "id": "mo-424119", "kind": "unformalized", "prize": null, "solved": false, "title": "Two natural morphisms of sheaves with the same source and target; do they agree?"}
+{"fields": ["Algebraic Geometry"], "id": "mo-424119", "kind": "open", "prize": null, "solved": false, "title": "Two natural morphisms of sheaves with the same source and target; do they agree?"}
 {"fields": ["Algebraic Geometry"], "id": "mo-424135", "kind": "open", "prize": null, "solved": false, "title": "A comparison theorem between crystalline cohomology and étale cohomology"}
 {"fields": ["Combinatorics", "Logic & Foundations"], "id": "mo-424136", "kind": "known", "prize": null, "solved": true, "title": "Pairs vs. two pieces: is the usual proof model-theoretically-optimal?"}
 {"fields": ["General Algebra", "Logic & Foundations"], "id": "mo-424147", "kind": "open", "prize": null, "solved": false, "title": "ℤₙ[x₁^±,…,x_D^±]-modules extended from ℤₙ"}
@@ -1542,7 +1540,7 @@
 {"fields": ["Uncategorised"], "id": "mo-425670", "kind": "open", "prize": null, "solved": false, "title": "Transition maps between coordinate charts on the Grassmann manifold"}
 {"fields": ["General Algebra"], "id": "mo-425671", "kind": "open", "prize": null, "solved": false, "title": "Index-coclosure for monoidal categories, generalizing products and lextensive coproducts"}
 {"fields": ["Number Theory", "Operator Theory"], "id": "mo-425677", "kind": "open", "prize": null, "solved": false, "title": "Bailey's lemma in number theory"}
-{"fields": ["General Topology"], "id": "mo-425679", "kind": "open", "prize": null, "solved": false, "title": "Confused about the proof of a lemma about deleted products"}
+{"fields": ["General Topology"], "id": "mo-425679", "kind": "known", "prize": null, "solved": true, "title": "Confused about the proof of a lemma about deleted products"}
 {"fields": ["General Algebra"], "id": "mo-42568", "kind": "open", "prize": null, "solved": false, "title": "localization at central maximal ideals"}
 {"fields": ["General Algebra"], "id": "mo-425681", "kind": "open", "prize": null, "solved": false, "title": "Vertex operator algebras and modular fusion categories"}
 {"fields": ["General Algebra"], "id": "mo-425683", "kind": "open", "prize": null, "solved": false, "title": "Canonical basis of the invariant part of O_q(g)^(⊗ N)"}
@@ -1571,7 +1569,7 @@
 {"fields": ["Algebraic Geometry"], "id": "mo-425950", "kind": "open", "prize": null, "solved": false, "title": "Uniqueness of Galois descent"}
 {"fields": ["Real Functions"], "id": "mo-425958", "kind": "open", "prize": null, "solved": false, "title": "Sign changing elliptic problem"}
 {"fields": ["General Topology", "Logic & Foundations"], "id": "mo-425985", "kind": "open", "prize": null, "solved": false, "title": "When does Tate spectral sequence degenerate at E₂?"}
-{"fields": ["Combinatorics"], "id": "mo-425993", "kind": "open", "prize": null, "solved": false, "title": "Recoverability of categorical products in graphs"}
+{"fields": ["Combinatorics"], "id": "mo-425993", "kind": "known", "prize": null, "solved": true, "title": "Recoverability of categorical products in graphs"}
 {"fields": ["Algebraic Geometry", "General Algebra"], "id": "mo-425995", "kind": "open", "prize": null, "solved": false, "title": "Injectivity of the Abel map away from singularity"}
 {"fields": ["Uncategorised"], "id": "mo-425996", "kind": "open", "prize": null, "solved": false, "title": "Elliptic functions"}
 {"fields": ["Algebraic Geometry"], "id": "mo-426007", "kind": "open", "prize": null, "solved": false, "title": "Basics of Mumford stability"}
@@ -1603,7 +1601,7 @@
 {"fields": ["Logic & Foundations"], "id": "mo-426149", "kind": "open", "prize": null, "solved": false, "title": "Is there an unstable NSOP theory in which all invariant types are coheirs?"}
 {"fields": ["Algebraic Geometry", "General Topology"], "id": "mo-426154", "kind": "open", "prize": null, "solved": false, "title": "Space of algebraic maps and quotient under finite group action"}
 {"fields": ["Algebraic Geometry", "General Topology"], "id": "mo-426155", "kind": "open", "prize": null, "solved": false, "title": "Picard-Lefschetz formula for the quotient of a degenerating family of curves by a cyclic group"}
-{"fields": ["Algebraic Geometry"], "id": "mo-426168", "kind": "unformalized", "prize": null, "solved": false, "title": "Borel-Weil-Bott theorem for wonderful compactification in characteristic p"}
+{"fields": ["Algebraic Geometry"], "id": "mo-426168", "kind": "open", "prize": null, "solved": false, "title": "Borel-Weil-Bott theorem for wonderful compactification in characteristic p"}
 {"fields": ["Algebraic Geometry"], "id": "mo-426177", "kind": "open", "prize": null, "solved": false, "title": "Kähler metric on projective bundle"}
 {"fields": ["Probability"], "id": "mo-426184", "kind": "open", "prize": null, "solved": false, "title": "Upper-bound for spectral norm of the covariance matrix of a certain Gaussian vector with correlated entries"}
 {"fields": ["Number Theory"], "id": "mo-426188", "kind": "open", "prize": null, "solved": false, "title": "Quadratic patterns in summands of Goldbach's conjecture"}
@@ -1903,7 +1901,7 @@
 {"fields": ["Algebraic Geometry", "General Algebra"], "id": "mo-429115", "kind": "open", "prize": null, "solved": false, "title": "Is the Balmer spectrum of the derived category of the Balmer spectrum of finite spectra the Balmer spectrum of finite spectra?"}
 {"fields": ["General Algebra", "General Topology"], "id": "mo-42912", "kind": "open", "prize": null, "solved": false, "title": "Symmetric monoidal structure on cosimplicial spaces"}
 {"fields": ["Algebraic Geometry", "General Algebra"], "id": "mo-429120", "kind": "open", "prize": null, "solved": false, "title": "Pushforward and pullback on the level of Chow varieties"}
-{"fields": ["Convex & Discrete Geometry"], "id": "mo-429121", "kind": "unformalized", "prize": null, "solved": false, "title": "Constant in Naor and Neiman's Assouad Theorem"}
+{"fields": ["Convex & Discrete Geometry"], "id": "mo-429121", "kind": "open", "prize": null, "solved": false, "title": "Constant in Naor and Neiman's Assouad Theorem"}
 {"fields": ["Harmonic Analysis"], "id": "mo-429122", "kind": "open", "prize": null, "solved": false, "title": "Injectiveness of a monotonic surjective mapping ℝⁿ → ℝⁿ with det J ≠ 0"}
 {"fields": ["Uncategorised"], "id": "mo-429138", "kind": "open", "prize": null, "solved": false, "title": "A combinatoric generalization of Zeta"}
 {"fields": ["Differential Geometry", "Real Functions"], "id": "mo-429156", "kind": "open", "prize": null, "solved": false, "title": "Explicit constants for elliptic a priori estimates"}
@@ -2008,7 +2006,7 @@
 {"fields": ["Algebraic Geometry", "General Algebra"], "id": "mo-429946", "kind": "open", "prize": null, "solved": false, "title": "Functorial criterion for local complete intersection morphisms?"}
 {"fields": ["Logic & Foundations", "Number Theory"], "id": "mo-429948", "kind": "open", "prize": null, "solved": false, "title": "What kind of points are left in the set with rationals subtracted, who contains all rationals and is null?"}
 {"fields": ["Operator Theory"], "id": "mo-429966", "kind": "open", "prize": null, "solved": false, "title": "Existence of a limit of alpha-difference quotient for Hölder functions"}
-{"fields": ["Number Theory"], "id": "mo-429976", "kind": "open", "prize": null, "solved": false, "title": "Very slow continued fraction convergence"}
+{"fields": ["Number Theory"], "id": "mo-429976", "kind": "known", "prize": null, "solved": true, "title": "Very slow continued fraction convergence"}
 {"fields": ["Harmonic Analysis", "Operator Theory"], "id": "mo-429987", "kind": "open", "prize": null, "solved": false, "title": "Existence of a suitable smooth kernel"}
 {"fields": ["Number Theory"], "id": "mo-429988", "kind": "open", "prize": null, "solved": false, "title": "Primes of the form a+bᵏ for k=(a mod 2),…,n?"}
 {"fields": ["General Algebra"], "id": "mo-429995", "kind": "open", "prize": null, "solved": false, "title": "Different generating sets for conjugation invariants of several matrices"}
@@ -2033,7 +2031,7 @@
 {"fields": ["General Topology"], "id": "mo-430184", "kind": "open", "prize": null, "solved": false, "title": "Are there exotic open manifolds in dimensions >4?"}
 {"fields": ["Combinatorics"], "id": "mo-430201", "kind": "open", "prize": null, "solved": false, "title": "Optimal prefix-free code design with a complex objective function"}
 {"fields": ["Differential Geometry"], "id": "mo-430216", "kind": "known", "prize": null, "solved": true, "title": "Estimate the second derivative of a Jacobi field"}
-{"fields": ["General Algebra", "Logic & Foundations"], "id": "mo-430222", "kind": "unformalized", "prize": null, "solved": false, "title": "Morally free toposes are free?"}
+{"fields": ["General Algebra", "Logic & Foundations"], "id": "mo-430222", "kind": "open", "prize": null, "solved": false, "title": "Morally free toposes are free?"}
 {"fields": ["Convex & Discrete Geometry", "Operator Theory"], "id": "mo-430231", "kind": "open", "prize": null, "solved": false, "title": "What is the closed cone generated by constant and coordinate functions and closed under taking f↦max(f,0)?"}
 {"fields": ["Logic & Foundations"], "id": "mo-430232", "kind": "open", "prize": null, "solved": false, "title": "Corollaries of Kleene's Theorem (Regular Languages)"}
 {"fields": ["Logic & Foundations"], "id": "mo-430262", "kind": "open", "prize": null, "solved": false, "title": "Can we use forcing to adjoin this set to a model of ZF+j+α?"}
@@ -2084,7 +2082,7 @@
 {"fields": ["General Algebra"], "id": "mo-430721", "kind": "open", "prize": null, "solved": false, "title": "Verma modules and Borel–Weil"}
 {"fields": ["Convex & Discrete Geometry", "Group Theory"], "id": "mo-430750", "kind": "open", "prize": null, "solved": false, "title": "Definition of the category QMet of metric spaces and quasi-isometries"}
 {"fields": ["General Algebra", "Logic & Foundations"], "id": "mo-430763", "kind": "open", "prize": null, "solved": false, "title": "Embedding a monoid into a group via its monoid ring"}
-{"fields": ["General Topology"], "id": "mo-430767", "kind": "open", "prize": null, "solved": false, "title": "Given f from the cylinder C to the interval constant on one boundary, is there a r:C→ C constant on a boundary with f∘ r = f?"}
+{"fields": ["General Topology"], "id": "mo-430767", "kind": "known", "prize": null, "solved": true, "title": "Given f from the cylinder C to the interval constant on one boundary, is there a r:C→ C constant on a boundary with f∘ r = f?"}
 {"fields": ["General Algebra"], "id": "mo-430780", "kind": "open", "prize": null, "solved": false, "title": "Derived category of a exact categories with (unusual) weak equivalences"}
 {"fields": ["Group Theory"], "id": "mo-430791", "kind": "open", "prize": null, "solved": false, "title": "Endo reversible words"}
 {"fields": ["Algebraic Geometry"], "id": "mo-430794", "kind": "open", "prize": null, "solved": false, "title": "Irreducible components over a singular divisor"}
@@ -2241,7 +2239,7 @@
 {"fields": ["General Algebra"], "id": "mo-432243", "kind": "open", "prize": null, "solved": false, "title": "The map ℤ[S] → limᵢ ℤ[Sᵢ] is injective"}
 {"fields": ["Harmonic Analysis", "Operator Theory"], "id": "mo-432248", "kind": "open", "prize": null, "solved": false, "title": "Conditions ensuring that the paraproduct remainder is well-defined"}
 {"fields": ["Number Theory"], "id": "mo-432251", "kind": "open", "prize": null, "solved": false, "title": "Zeros of inverse of dilogarithm"}
-{"fields": ["Algebraic Geometry"], "id": "mo-432256", "kind": "open", "prize": null, "solved": false, "title": "Restricting perverse intermediate extension to closed complement"}
+{"fields": ["Algebraic Geometry"], "id": "mo-432256", "kind": "known", "prize": null, "solved": true, "title": "Restricting perverse intermediate extension to closed complement"}
 {"fields": ["Harmonic Analysis", "Number Theory"], "id": "mo-432272", "kind": "open", "prize": null, "solved": false, "title": "For Φ a majorant of 1_([-1/2,1/2]), how small can the total variation of widehat Φ be?"}
 {"fields": ["Algebraic Geometry"], "id": "mo-432276", "kind": "open", "prize": null, "solved": false, "title": "(Commutative) Algebras in dgCatₖ"}
 {"fields": ["Algebraic Geometry", "General Algebra"], "id": "mo-432288", "kind": "open", "prize": null, "solved": false, "title": "What is the natural linearization on differentials?"}
@@ -2401,7 +2399,7 @@
 {"fields": ["Combinatorics", "General Algebra"], "id": "mo-433731", "kind": "open", "prize": null, "solved": false, "title": "Evaluations of Kazhdan-Lusztig polynomials at q=-1 and q=1"}
 {"fields": ["General Algebra"], "id": "mo-433742", "kind": "open", "prize": null, "solved": false, "title": "Product decomposition for intersection of a parabolic with a mirabolic of a closed subgroup"}
 {"fields": ["Uncategorised"], "id": "mo-433745", "kind": "open", "prize": null, "solved": false, "title": "How to perform this Gaussian matrix integral?"}
-{"fields": ["Number Theory", "Operator Theory"], "id": "mo-433746", "kind": "open", "prize": null, "solved": false, "title": "Eigenfunction of h↦ H(h')|_([-1,1])?"}
+{"fields": ["Number Theory", "Operator Theory"], "id": "mo-433746", "kind": "known", "prize": null, "solved": true, "title": "Eigenfunction of h↦ H(h')|_([-1,1])?"}
 {"fields": ["Harmonic Analysis"], "id": "mo-433748", "kind": "open", "prize": null, "solved": false, "title": "Riemann uniformization theorem (limit case)"}
 {"fields": ["Harmonic Analysis", "Operator Theory"], "id": "mo-433768", "kind": "open", "prize": null, "solved": false, "title": "Riesz representation theorem for duals of spaces of continuously differentiable functions"}
 {"fields": ["Algebraic Geometry"], "id": "mo-433775", "kind": "open", "prize": null, "solved": false, "title": "Homotopy invariant Bloch-Ogus cohomologies with a vanishing property"}
@@ -2588,7 +2586,7 @@
 {"fields": ["General Algebra"], "id": "mo-435691", "kind": "open", "prize": null, "solved": false, "title": "Quantum version of Kostant's basis of ℤ-form of U()"}
 {"fields": ["Combinatorics", "General Algebra"], "id": "mo-435707", "kind": "open", "prize": null, "solved": false, "title": "When do two path algebras share an underlying graph?"}
 {"fields": ["Algebraic Geometry", "General Algebra"], "id": "mo-435708", "kind": "open", "prize": null, "solved": false, "title": "Auslander-Reiten translate of toric vector bundles"}
-{"fields": ["Logic & Foundations"], "id": "mo-435714", "kind": "open", "prize": null, "solved": false, "title": "Homological characterization of perfect resolutions"}
+{"fields": ["Logic & Foundations"], "id": "mo-435714", "kind": "known", "prize": null, "solved": true, "title": "Homological characterization of perfect resolutions"}
 {"fields": ["Number Theory"], "id": "mo-435725", "kind": "known", "prize": null, "solved": false, "title": "Traveling salesperson problem algorithm"}
 {"fields": ["Algebraic Geometry"], "id": "mo-435745", "kind": "unformalized", "prize": null, "solved": false, "title": "Finiteness for motivic local systems"}
 {"fields": ["Logic & Foundations"], "id": "mo-435746", "kind": "open", "prize": null, "solved": false, "title": "Complexity of constructive arithmetical truth vs second order arithmetic"}
@@ -2611,7 +2609,7 @@
 {"fields": ["Uncategorised"], "id": "mo-435891", "kind": "open", "prize": null, "solved": false, "title": "The divergent sum ∑_(n=1)^∞ (-1)ⁿ (n²)! xⁿ"}
 {"fields": ["Probability"], "id": "mo-435897", "kind": "known", "prize": null, "solved": true, "title": "Converse of Itô's formula"}
 {"fields": ["Uncategorised"], "id": "mo-435903", "kind": "open", "prize": null, "solved": false, "title": "any ideas on how to solve matrix equation like this X Aᵢ Y = Bᵢ"}
-{"fields": ["Real Functions"], "id": "mo-435908", "kind": "open", "prize": null, "solved": false, "title": "Entire solutions of the Ginzburg-Landau equation in the plane"}
+{"fields": ["Real Functions"], "id": "mo-435908", "kind": "known", "prize": null, "solved": true, "title": "Entire solutions of the Ginzburg-Landau equation in the plane"}
 {"fields": ["Differential Geometry", "Group Theory"], "id": "mo-435922", "kind": "open", "prize": null, "solved": false, "title": "Equivalence between the existence of a nonempty open set of elliptic elements and a compact Cartan subgroup"}
 {"fields": ["Algebraic Geometry", "General Algebra"], "id": "mo-435936", "kind": "known", "prize": null, "solved": false, "title": "Is Deligne's braiding functorial?"}
 {"fields": ["Uncategorised"], "id": "mo-435945", "kind": "known", "prize": null, "solved": true, "title": "Bounds on the Bures–Wasserstein distance"}
@@ -2704,14 +2702,14 @@
 {"fields": ["General Topology", "Number Theory"], "id": "mo-436745", "kind": "unformalized", "prize": null, "solved": false, "title": "Are Frobenius modules related to Frobenius algebras?"}
 {"fields": ["Logic & Foundations"], "id": "mo-436751", "kind": "open", "prize": null, "solved": false, "title": "Weak Power Hypothesis with injections instead of bijections"}
 {"fields": ["Convex & Discrete Geometry"], "id": "mo-436753", "kind": "open", "prize": null, "solved": false, "title": "Regular n-gon with diagonals: bounds on area of largest cell?"}
-{"fields": ["General Algebra"], "id": "mo-436758", "kind": "open", "prize": null, "solved": false, "title": "Projective dimension of group ring"}
+{"fields": ["General Algebra"], "id": "mo-436758", "kind": "known", "prize": null, "solved": true, "title": "Projective dimension of group ring"}
 {"fields": ["Probability"], "id": "mo-436769", "kind": "open", "prize": null, "solved": false, "title": "Joint distribution of drawdown time and value of geometric Brownian motion"}
 {"fields": ["Harmonic Analysis"], "id": "mo-436772", "kind": "open", "prize": null, "solved": false, "title": "Factorization of the shift of a canonical product"}
 {"fields": ["Differential Geometry"], "id": "mo-436779", "kind": "open", "prize": null, "solved": false, "title": "Are there Lojasiewicz-Simon estimates with boundary?"}
 {"fields": ["General Topology"], "id": "mo-436781", "kind": "open", "prize": null, "solved": false, "title": "Irreducible subcontinuum without Zorn's lemma"}
 {"fields": ["Combinatorics", "Computational Complexity"], "id": "mo-43679", "kind": "open", "prize": null, "solved": false, "title": "An edge partitioning problem on cubic graphs"}
 {"fields": ["General Topology"], "id": "mo-436819", "kind": "unformalized", "prize": null, "solved": false, "title": "infinite families in stable homotopy groups"}
-{"fields": ["Convex & Discrete Geometry"], "id": "mo-436831", "kind": "open", "prize": null, "solved": false, "title": "Path cover with sets of nodes"}
+{"fields": ["Convex & Discrete Geometry"], "id": "mo-436831", "kind": "known", "prize": null, "solved": true, "title": "Path cover with sets of nodes"}
 {"fields": ["Algebraic Geometry", "General Algebra"], "id": "mo-436835", "kind": "open", "prize": null, "solved": false, "title": "What structure does Rep(vertex algebra) have?"}
 {"fields": ["Logic & Foundations"], "id": "mo-436842", "kind": "open", "prize": null, "solved": false, "title": "Recursive axiomatizability over non-recursive base theory"}
 {"fields": ["Real Functions"], "id": "mo-436850", "kind": "open", "prize": null, "solved": false, "title": "Functions whose zero extension are in H¹"}
@@ -2896,7 +2894,7 @@
 {"fields": ["Uncategorised"], "id": "mo-438833", "kind": "open", "prize": null, "solved": false, "title": "What is the computational complexity of Arnoldi algorithm for diagonalization?"}
 {"fields": ["Logic & Foundations"], "id": "mo-438865", "kind": "open", "prize": null, "solved": false, "title": "Can we have a 'universal class' for elementary embeddings j: V→ V"}
 {"fields": ["Number Theory"], "id": "mo-438869", "kind": "open", "prize": null, "solved": false, "title": "Eta product of squared tau function"}
-{"fields": ["Computational Complexity"], "id": "mo-438896", "kind": "unformalized", "prize": null, "solved": false, "title": "Does this information theoretical thought experiment have a name or corresponding area of research?"}
+{"fields": ["Computational Complexity"], "id": "mo-438896", "kind": "open", "prize": null, "solved": false, "title": "Does this information theoretical thought experiment have a name or corresponding area of research?"}
 {"fields": ["General Algebra"], "id": "mo-438917", "kind": "open", "prize": null, "solved": false, "title": "Solvability of a matrix exponential equation - generalized matrix logarithm"}
 {"fields": ["General Algebra", "Logic & Foundations"], "id": "mo-438921", "kind": "open", "prize": null, "solved": false, "title": "When does a local Cohen–Macaulay ring admit a non-zero finitely generated maximal Cohen–Macaulay module of finite injective dimension?"}
 {"fields": ["Differential Geometry", "General Topology"], "id": "mo-438941", "kind": "open", "prize": null, "solved": false, "title": "Vanishing directional derivatives on S²"}
@@ -3039,7 +3037,7 @@
 {"fields": ["Algebraic Geometry"], "id": "mo-440330", "kind": "open", "prize": null, "solved": false, "title": "Resolution of singularities of the resultant locus"}
 {"fields": ["Harmonic Analysis"], "id": "mo-440333", "kind": "open", "prize": null, "solved": false, "title": "Fractional integrals and ∑ f(n) n^x"}
 {"fields": ["Logic & Foundations"], "id": "mo-440338", "kind": "open", "prize": null, "solved": false, "title": "A question about computability and Turing machines"}
-{"fields": ["Probability", "Real Functions"], "id": "mo-440419", "kind": "open", "prize": null, "solved": false, "title": "Convergence of Green's function of fractional heat equation"}
+{"fields": ["Probability", "Real Functions"], "id": "mo-440419", "kind": "known", "prize": null, "solved": true, "title": "Convergence of Green's function of fractional heat equation"}
 {"fields": ["Combinatorics", "Convex & Discrete Geometry"], "id": "mo-440451", "kind": "open", "prize": null, "solved": false, "title": "Embedding a graph into Euclidean space"}
 {"fields": ["Number Theory"], "id": "mo-440463", "kind": "open", "prize": null, "solved": false, "title": "Equivalence of primes based on the partition of their Pisano periods"}
 {"fields": ["Convex & Discrete Geometry"], "id": "mo-440464", "kind": "open", "prize": null, "solved": false, "title": "Visualisation of general 3x3 matrices, with applications to the pedagogy of linear algebra?"}
@@ -3129,7 +3127,7 @@
 {"fields": ["General Algebra", "General Topology"], "id": "mo-441331", "kind": "open", "prize": null, "solved": false, "title": "Homomorphism from Clifford modules to Stable homotopy"}
 {"fields": ["Differential Geometry"], "id": "mo-441336", "kind": "known", "prize": null, "solved": false, "title": "Curvature of curves through a point of a surface smoothly embedded in Euclidean space"}
 {"fields": ["Number Theory"], "id": "mo-441340", "kind": "open", "prize": null, "solved": false, "title": "When is a prime considered to be ramified, split or inert in a non-maximal order of an imaginary quadratic number field?"}
-{"fields": ["General Algebra", "Group Theory"], "id": "mo-441345", "kind": "open", "prize": null, "solved": false, "title": "n-ary (polyadic) group \"defined for tuples\""}
+{"fields": ["General Algebra", "Group Theory"], "id": "mo-441345", "kind": "known", "prize": null, "solved": true, "title": "n-ary (polyadic) group \"defined for tuples\""}
 {"fields": ["Group Theory", "Probability"], "id": "mo-441351", "kind": "open", "prize": null, "solved": false, "title": "Existence of disintegrations for improper priors on locally-compact groups"}
 {"fields": ["Algebraic Geometry", "General Algebra"], "id": "mo-441353", "kind": "open", "prize": null, "solved": false, "title": "Local cohomology with coefficients in ideals of parameters"}
 {"fields": ["Algebraic Geometry"], "id": "mo-441377", "kind": "open", "prize": null, "solved": false, "title": "Explicit computations of Serre duality for elliptic curves"}
@@ -3485,7 +3483,7 @@
 {"fields": ["General Topology"], "id": "mo-445087", "kind": "open", "prize": null, "solved": false, "title": "Lifting homology classes to the unit tangent bundle, a la Johnson"}
 {"fields": ["Group Theory"], "id": "mo-445103", "kind": "open", "prize": null, "solved": false, "title": "Convergent condition in the definition of free profinite groups"}
 {"fields": ["Convex & Discrete Geometry", "Probability"], "id": "mo-445133", "kind": "open", "prize": null, "solved": false, "title": "Convex hull of bivariate normal random points"}
-{"fields": ["Dynamical Systems"], "id": "mo-445155", "kind": "open", "prize": null, "solved": false, "title": "Difference between the topological entropy and Hausdorff dimension for multifractal formalism"}
+{"fields": ["Dynamical Systems"], "id": "mo-445155", "kind": "known", "prize": null, "solved": true, "title": "Difference between the topological entropy and Hausdorff dimension for multifractal formalism"}
 {"fields": ["General Algebra"], "id": "mo-445166", "kind": "open", "prize": null, "solved": false, "title": "Symmetric monoidal structures on the functor taking presheaves"}
 {"fields": ["General Algebra", "Group Theory"], "id": "mo-445167", "kind": "open", "prize": null, "solved": false, "title": "decidability special case of column generation problem"}
 {"fields": ["General Algebra", "Harmonic Analysis"], "id": "mo-445169", "kind": "open", "prize": null, "solved": false, "title": "What structure is preserved by pseudo-homeomorphisms of pseudo-Euclidean spaces?"}
@@ -3660,7 +3658,7 @@
 {"fields": ["Combinatorics", "General Algebra"], "id": "mo-446642", "kind": "open", "prize": null, "solved": false, "title": "Local cohomology and residues of rational functions at 0 and ∞"}
 {"fields": ["Algebraic Geometry"], "id": "mo-446643", "kind": "open", "prize": null, "solved": false, "title": "What are étale coverings of the spectrum of a discrete valuation ring?"}
 {"fields": ["Combinatorics"], "id": "mo-446645", "kind": "open", "prize": null, "solved": false, "title": "Counting problem, tiling rectangle with two types right isosceles triangle"}
-{"fields": ["General Topology"], "id": "mo-446647", "kind": "open", "prize": null, "solved": false, "title": "Does the pseudo-arc contain Erdős space?"}
+{"fields": ["General Topology"], "id": "mo-446647", "kind": "known", "prize": null, "solved": true, "title": "Does the pseudo-arc contain Erdős space?"}
 {"fields": ["General Algebra", "Operator Theory"], "id": "mo-446655", "kind": "open", "prize": null, "solved": false, "title": "Extreme points in the space of ucp maps"}
 {"fields": ["Convex & Discrete Geometry"], "id": "mo-446657", "kind": "open", "prize": null, "solved": false, "title": "Mapping a cube to a sphere"}
 {"fields": ["Probability"], "id": "mo-446665", "kind": "open", "prize": null, "solved": false, "title": "How to determine speed (rate) in large deviation principle for geometric Brownian motion"}
@@ -3783,7 +3781,7 @@
 {"fields": ["General Topology", "Logic & Foundations"], "id": "mo-447767", "kind": "unformalized", "prize": null, "solved": false, "title": "Determinacy coincidence at ω₁: is CH needed?"}
 {"fields": ["Logic & Foundations"], "id": "mo-447793", "kind": "open", "prize": null, "solved": false, "title": "What are all the order types of maximal chains of Δ⁰₂ sets?"}
 {"fields": ["Algebraic Geometry", "General Topology"], "id": "mo-447815", "kind": "open", "prize": null, "solved": false, "title": "Characterization of the homotopy type of the C^∞ topology"}
-{"fields": ["Probability"], "id": "mo-447820", "kind": "unformalized", "prize": null, "solved": false, "title": "Fokker-Planck equation for SDEs on manifold"}
+{"fields": ["Probability"], "id": "mo-447820", "kind": "open", "prize": null, "solved": false, "title": "Fokker-Planck equation for SDEs on manifold"}
 {"fields": ["Operator Theory"], "id": "mo-447823", "kind": "known", "prize": null, "solved": true, "title": "Weak*-separability of the unit ball of X’ and density characters and cardinalities of X and X’"}
 {"fields": ["Number Theory"], "id": "mo-447826", "kind": "open", "prize": null, "solved": false, "title": "Using Ramanujan-type \"Legendrian\" sequences to find new formulas for (1)/(π)?"}
 {"fields": ["General Topology"], "id": "mo-447853", "kind": "unformalized", "prize": null, "solved": false, "title": "\"Maehara-style\" proof of Jordan-Schoenflies theorem?"}
@@ -4050,7 +4048,7 @@
 {"fields": ["Combinatorics"], "id": "mo-450436", "kind": "open", "prize": null, "solved": false, "title": "How many 20-vertex 2-connected 5-regular non-Hamiltonian graphs are there?"}
 {"fields": ["General Topology"], "id": "mo-450443", "kind": "open", "prize": null, "solved": false, "title": "Universal bundles for monoids versus groups"}
 {"fields": ["Uncategorised"], "id": "mo-450451", "kind": "open", "prize": null, "solved": true, "title": "Is there a uniform version of Lebesgue's differentiation theorem?"}
-{"fields": ["Uncategorised"], "id": "mo-450455", "kind": "unformalized", "prize": null, "solved": false, "title": "Symmetric group-cocycle descends to symmetric product"}
+{"fields": ["Uncategorised"], "id": "mo-450455", "kind": "open", "prize": null, "solved": false, "title": "Symmetric group-cocycle descends to symmetric product"}
 {"fields": ["Differential Geometry", "Real Functions"], "id": "mo-450479", "kind": "open", "prize": null, "solved": false, "title": "Local smoothness of harmonic heat flow"}
 {"fields": ["Algebraic Geometry", "Number Theory"], "id": "mo-450483", "kind": "open", "prize": null, "solved": false, "title": "Equations involving sum of fourth powers"}
 {"fields": ["Logic & Foundations"], "id": "mo-450487", "kind": "open", "prize": null, "solved": false, "title": "What is the exact consistency strength, if known, of the precipitousness of I_(NS) on a successor of a singular cardinal κ?"}
@@ -4179,7 +4177,7 @@
 {"fields": ["Probability"], "id": "mo-451877", "kind": "open", "prize": null, "solved": false, "title": "Equivalence of score function expressions in SDE-based generative modeling"}
 {"fields": ["Algebraic Geometry", "Number Theory"], "id": "mo-451883", "kind": "open", "prize": null, "solved": false, "title": "Extensions of groups with a G-action"}
 {"fields": ["General Topology"], "id": "mo-451884", "kind": "open", "prize": null, "solved": false, "title": "Alternate way to group complete a homotopy commutative topological monoid"}
-{"fields": ["Algebraic Geometry", "Number Theory"], "id": "mo-451899", "kind": "open", "prize": null, "solved": false, "title": "Zero dimensional varieties and the L-function 1/(1-p⁻ⁿ)"}
+{"fields": ["Algebraic Geometry", "Number Theory"], "id": "mo-451899", "kind": "known", "prize": null, "solved": true, "title": "Zero dimensional varieties and the L-function 1/(1-p⁻ⁿ)"}
 {"fields": ["Harmonic Analysis", "Logic & Foundations"], "id": "mo-451903", "kind": "open", "prize": null, "solved": false, "title": "Are the jumps of a càdlàg function \"summable\"?"}
 {"fields": ["Logic & Foundations"], "id": "mo-451917", "kind": "unformalized", "prize": null, "solved": false, "title": "\"Minimal-ish\" Dedekind-finite cardinalities of models"}
 {"fields": ["General Algebra"], "id": "mo-451942", "kind": "open", "prize": null, "solved": false, "title": "Relationship between coarse objects, separated objects, and sheaves"}
@@ -4639,13 +4637,13 @@
 {"fields": ["Number Theory"], "id": "mo-456779", "kind": "open", "prize": null, "solved": false, "title": "A hypergeometric series for √3π with converging rate 1/9"}
 {"fields": ["Uncategorised"], "id": "mo-456808", "kind": "open", "prize": null, "solved": false, "title": "Orthogonal bundles with values in a line bundle vs. reductions of structure group to O(n)"}
 {"fields": ["Uncategorised"], "id": "mo-456816", "kind": "open", "prize": null, "solved": false, "title": "Anderson localization for time-dependent noises"}
-{"fields": ["General Algebra", "General Topology"], "id": "mo-456823", "kind": "open", "prize": null, "solved": false, "title": "Compact objects in persistence modules and interval decomposition"}
+{"fields": ["General Algebra", "General Topology"], "id": "mo-456823", "kind": "known", "prize": null, "solved": true, "title": "Compact objects in persistence modules and interval decomposition"}
 {"fields": ["Probability"], "id": "mo-456826", "kind": "open", "prize": null, "solved": false, "title": "A coupon collector-ish question"}
 {"fields": ["General Topology"], "id": "mo-456836", "kind": "open", "prize": null, "solved": false, "title": "Homotopy type of a 3-manifold produced via Dehn surgery?"}
 {"fields": ["Algebraic Geometry"], "id": "mo-456865", "kind": "open", "prize": null, "solved": false, "title": "Direct image of associated line bundle (on an associated fiber bundle) is associated vector bundle"}
 {"fields": ["General Algebra"], "id": "mo-456872", "kind": "open", "prize": null, "solved": false, "title": "Confusion around a (necklace) cobracket in Ginzburg's article Calabi-Yau Algebras"}
 {"fields": ["Group Theory", "Number Theory"], "id": "mo-456886", "kind": "open", "prize": null, "solved": false, "title": "Square hidden number problem"}
-{"fields": ["Convex & Discrete Geometry"], "id": "mo-456890", "kind": "open", "prize": null, "solved": false, "title": "A formal inquiry of geometric-problem solving"}
+{"fields": ["Convex & Discrete Geometry"], "id": "mo-456890", "kind": "known", "prize": null, "solved": true, "title": "A formal inquiry of geometric-problem solving"}
 {"fields": ["Computational Complexity", "Number Theory"], "id": "mo-456891", "kind": "open", "prize": null, "solved": false, "title": "Looking for a generalization of fast Fourier transform form for Gauss sums"}
 {"fields": ["General Algebra", "Logic & Foundations"], "id": "mo-456892", "kind": "open", "prize": null, "solved": false, "title": "An abelian category with a full embedding from topological abelian groups"}
 {"fields": ["Uncategorised"], "id": "mo-456895", "kind": "open", "prize": null, "solved": false, "title": "Pollard's rho algorithm for ECDLP using supersingular elliptic curves over a field with characteristic equal to a Mersenne prime"}
@@ -4765,16 +4763,16 @@
 {"fields": ["General Topology"], "id": "mo-458240", "kind": "open", "prize": null, "solved": false, "title": "Unordered configuration space with non-distinct points"}
 {"fields": ["Algebraic Geometry"], "id": "mo-458246", "kind": "known", "prize": null, "solved": true, "title": "From rational to integral generators of Néron–Severi group"}
 {"fields": ["General Algebra", "General Topology"], "id": "mo-458260", "kind": "open", "prize": null, "solved": false, "title": "How a circle S¹ acts on the Cayley plane OP² with exactly three fixed points?"}
-{"fields": ["Number Theory"], "id": "mo-458265", "kind": "open", "prize": null, "solved": false, "title": "Extensions of p-adic number fields"}
+{"fields": ["Number Theory"], "id": "mo-458265", "kind": "known", "prize": null, "solved": true, "title": "Extensions of p-adic number fields"}
 {"fields": ["General Topology"], "id": "mo-458290", "kind": "open", "prize": null, "solved": false, "title": "Can a closed null-homotopic curve be filled in by a disc?"}
-{"fields": ["General Topology", "Logic & Foundations"], "id": "mo-458292", "kind": "open", "prize": null, "solved": false, "title": "Topologies on diffeomorphisms groups"}
+{"fields": ["General Topology", "Logic & Foundations"], "id": "mo-458292", "kind": "known", "prize": null, "solved": true, "title": "Topologies on diffeomorphisms groups"}
 {"fields": ["Logic & Foundations"], "id": "mo-458298", "kind": "open", "prize": null, "solved": false, "title": "Can Friedman's property fail at or above a supercompact cardinal?"}
 {"fields": ["Uncategorised"], "id": "mo-458299", "kind": "open", "prize": null, "solved": false, "title": "Is there a fast way to do this tensor power/trace operation?"}
 {"fields": ["Algebraic Geometry", "Number Theory"], "id": "mo-458300", "kind": "open", "prize": null, "solved": false, "title": "Selmer groups associated with Drinfeld modules"}
 {"fields": ["Harmonic Analysis", "Real Functions"], "id": "mo-458307", "kind": "open", "prize": null, "solved": false, "title": "Behavior at infinity of an L² function with L² mixed second derivatives"}
 {"fields": ["Number Theory"], "id": "mo-458318", "kind": "open", "prize": null, "solved": false, "title": "For a quadratic extension E/K, condition on a character χ:E^×/E^(× 2) → C₂ to give a C₄-extension L/K"}
 {"fields": ["Computational Complexity", "General Algebra"], "id": "mo-458321", "kind": "open", "prize": null, "solved": false, "title": "Recover unknown vector through shifted argmax queries"}
-{"fields": ["Combinatorics"], "id": "mo-458322", "kind": "open", "prize": null, "solved": false, "title": "Graphs and symmetries"}
+{"fields": ["Combinatorics"], "id": "mo-458322", "kind": "known", "prize": null, "solved": true, "title": "Graphs and symmetries"}
 {"fields": ["Algebraic Geometry"], "id": "mo-458327", "kind": "open", "prize": null, "solved": false, "title": "Example for simply connected variety with trivial holomorphic Euler characteristic"}
 {"fields": ["Operator Theory", "Real Functions"], "id": "mo-458330", "kind": "open", "prize": null, "solved": false, "title": "If t → ‖ f(·,t) ‖_(L²ₓ)² is absolutely continuous, can we interchange the spatial integral and time derivative? (from MSE)"}
 {"fields": ["Uncategorised"], "id": "mo-458379", "kind": "open", "prize": null, "solved": false, "title": "Is it known whether a homeomorphism close to the identity of a compact manifold with nonzero Euler characteristic necessarily has a fixed point?"}
@@ -4833,7 +4831,7 @@
 {"fields": ["Number Theory"], "id": "mo-458928", "kind": "open", "prize": null, "solved": false, "title": "A computation of nearby cycles"}
 {"fields": ["Number Theory"], "id": "mo-458936", "kind": "open", "prize": null, "solved": false, "title": "Non-abelian ray class fields for local fields"}
 {"fields": ["Probability"], "id": "mo-458947", "kind": "open", "prize": null, "solved": false, "title": "From large deviations to finite time probability tails"}
-{"fields": ["Operator Theory", "Real Functions"], "id": "mo-458991", "kind": "open", "prize": null, "solved": false, "title": "What is known about the analytic continuation of Maz'ya's modified harmonic zeta function ∑_(n=1)^(∞) e^(-zHₙ)?"}
+{"fields": ["Operator Theory", "Real Functions"], "id": "mo-458991", "kind": "known", "prize": null, "solved": true, "title": "What is known about the analytic continuation of Maz'ya's modified harmonic zeta function ∑_(n=1)^(∞) e^(-zHₙ)?"}
 {"fields": ["Algebraic Geometry", "General Algebra"], "id": "mo-459000", "kind": "open", "prize": null, "solved": false, "title": "ℤ[T]-Solidification in light condensed setting"}
 {"fields": ["Combinatorics"], "id": "mo-459015", "kind": "known", "prize": null, "solved": true, "title": "Generalizing Hall's marriage theorem to non-perfect matchings"}
 {"fields": ["Algebraic Geometry", "General Algebra"], "id": "mo-45903", "kind": "open", "prize": null, "solved": false, "title": "Quantum polynomial rings and singularities"}
@@ -4886,7 +4884,7 @@
 {"fields": ["Number Theory"], "id": "mo-459643", "kind": "open", "prize": null, "solved": false, "title": "Exponential of Liouville Numbers"}
 {"fields": ["General Algebra"], "id": "mo-459645", "kind": "open", "prize": null, "solved": false, "title": "When does Morita equivalence between two Hopf-von Neumann algebras imply also equivalence of their categories of comodules?"}
 {"fields": ["General Topology"], "id": "mo-459654", "kind": "open", "prize": null, "solved": false, "title": "Is anything known about the equivariant homotopy theory of surfaces with the action of a finite subgroup of the mapping class group?"}
-{"fields": ["General Algebra"], "id": "mo-459658", "kind": "unformalized", "prize": null, "solved": false, "title": "Research directions related to the Hilbert-Smith conjecture"}
+{"fields": ["General Algebra"], "id": "mo-459658", "kind": "open", "prize": null, "solved": false, "title": "Research directions related to the Hilbert-Smith conjecture"}
 {"fields": ["Group Theory", "Operator Theory"], "id": "mo-459660", "kind": "open", "prize": null, "solved": false, "title": "Orthogonal representation of free products of two groups"}
 {"fields": ["General Algebra"], "id": "mo-459677", "kind": "open", "prize": null, "solved": true, "title": "Can the Weyl algebra be free over its invariant subalgebra?"}
 {"fields": ["Algebraic Geometry", "General Algebra"], "id": "mo-459687", "kind": "open", "prize": null, "solved": false, "title": "Existence of a hyper plane"}
@@ -4916,7 +4914,7 @@
 {"fields": ["Harmonic Analysis", "Operator Theory"], "id": "mo-460020", "kind": "open", "prize": null, "solved": false, "title": "Compact-open Topology for Partial Maps?"}
 {"fields": ["Uncategorised"], "id": "mo-460021", "kind": "open", "prize": null, "solved": false, "title": "To find the longest circular arc that can lie inside a given convex polygon"}
 {"fields": ["Differential Geometry", "Real Functions"], "id": "mo-460043", "kind": "open", "prize": null, "solved": false, "title": "Conformal Killing vector fields on manifolds that are not asymptotically flat"}
-{"fields": ["Operator Theory", "Real Functions"], "id": "mo-460068", "kind": "open", "prize": null, "solved": false, "title": "A variant of Hardy's inequality for \"convolutions\"?"}
+{"fields": ["Operator Theory", "Real Functions"], "id": "mo-460068", "kind": "known", "prize": null, "solved": true, "title": "A variant of Hardy's inequality for \"convolutions\"?"}
 {"fields": ["Uncategorised"], "id": "mo-460080", "kind": "open", "prize": null, "solved": false, "title": "Algebraic properties of Witt vectors W(K^(♭∘)), K a characteristic 0 perfectoid field"}
 {"fields": ["Operator Theory", "Real Functions"], "id": "mo-460103", "kind": "open", "prize": null, "solved": false, "title": "A question about the regularity of the Schrödinger equation"}
 {"fields": ["Harmonic Analysis"], "id": "mo-460115", "kind": "open", "prize": null, "solved": false, "title": "Implicit function theorem without uniqueness?"}
@@ -5157,7 +5155,7 @@
 {"fields": ["Combinatorics", "Group Theory"], "id": "mo-462618", "kind": "open", "prize": null, "solved": false, "title": "Diameter of the \"Masterball-puzzle\" permutation groups by a kind of Cartier-Foata enumeration?"}
 {"fields": ["Differential Geometry"], "id": "mo-462624", "kind": "open", "prize": null, "solved": false, "title": "Pre-Symplectic Mapping"}
 {"fields": ["Algebraic Geometry"], "id": "mo-462625", "kind": "open", "prize": null, "solved": false, "title": "Fundamental group of punctured strict henselization of a relative affine line over a non-regular base"}
-{"fields": ["Algebraic Geometry", "General Topology"], "id": "mo-462627", "kind": "open", "prize": null, "solved": false, "title": "Using the Dold-Thom Theorem to define \\'etale cohomology"}
+{"fields": ["Algebraic Geometry", "General Topology"], "id": "mo-462627", "kind": "known", "prize": null, "solved": true, "title": "Using the Dold-Thom Theorem to define \\'etale cohomology"}
 {"fields": ["Number Theory"], "id": "mo-462632", "kind": "open", "prize": null, "solved": false, "title": "On the elliptic curve X³+6d²X-7d³ = Y² and the ellipse p²+3q²-d = 0?"}
 {"fields": ["Probability"], "id": "mo-462635", "kind": "open", "prize": null, "solved": false, "title": "How to play golf in one dimension?"}
 {"fields": ["Harmonic Analysis"], "id": "mo-462639", "kind": "open", "prize": null, "solved": false, "title": "Attainment of maximum"}
@@ -5197,7 +5195,7 @@
 {"fields": ["General Algebra", "Group Theory"], "id": "mo-463008", "kind": "open", "prize": null, "solved": false, "title": "Are there infinitely many simple integral fusion rings of rank 4?"}
 {"fields": ["Logic & Foundations"], "id": "mo-463013", "kind": "open", "prize": null, "solved": false, "title": "Existence of trees with height κ, every level has at most size λ and has at least λ⁺ maximal branches"}
 {"fields": ["General Topology"], "id": "mo-463026", "kind": "open", "prize": null, "solved": false, "title": "Nonsmoothable 4-manifolds"}
-{"fields": ["General Algebra"], "id": "mo-463031", "kind": "open", "prize": null, "solved": false, "title": "Kernels and cokernels in a quotient of an abelian category"}
+{"fields": ["General Algebra"], "id": "mo-463031", "kind": "known", "prize": null, "solved": true, "title": "Kernels and cokernels in a quotient of an abelian category"}
 {"fields": ["Combinatorics"], "id": "mo-463049", "kind": "open", "prize": null, "solved": false, "title": "Combining (generalized) Polya enumeration with invariant properties"}
 {"fields": ["Dynamical Systems", "Probability"], "id": "mo-463063", "kind": "open", "prize": null, "solved": false, "title": "Mixing for a gas of hard spheres"}
 {"fields": ["Algebraic Geometry", "General Algebra"], "id": "mo-463071", "kind": "open", "prize": null, "solved": false, "title": "Finite generation of stack cohomology"}
@@ -5223,7 +5221,7 @@
 {"fields": ["Number Theory"], "id": "mo-463213", "kind": "open", "prize": null, "solved": false, "title": "Average rank of elliptic curves over one-parameter family"}
 {"fields": ["Number Theory"], "id": "mo-463218", "kind": "open", "prize": null, "solved": false, "title": "What is the Galois representation structure of B_(cris)⁺/(t)?"}
 {"fields": ["Convex & Discrete Geometry", "Number Theory"], "id": "mo-463222", "kind": "open", "prize": null, "solved": false, "title": "Zero-one pairings between sets of vectors"}
-{"fields": ["Group Theory"], "id": "mo-463226", "kind": "open", "prize": null, "solved": false, "title": "Out(G)× Out(H) is a finite index subgroup of Out(G× H)"}
+{"fields": ["Group Theory"], "id": "mo-463226", "kind": "known", "prize": null, "solved": true, "title": "Out(G)× Out(H) is a finite index subgroup of Out(G× H)"}
 {"fields": ["General Algebra"], "id": "mo-463234", "kind": "open", "prize": null, "solved": false, "title": "Taylor-Wiles systems for higher dimensional deformation rings"}
 {"fields": ["Combinatorics", "Convex & Discrete Geometry"], "id": "mo-463238", "kind": "open", "prize": null, "solved": false, "title": "Eulerian polynomial from Bruhat interval - h* of something?"}
 {"fields": ["General Algebra"], "id": "mo-463240", "kind": "open", "prize": null, "solved": false, "title": "Is there a \"natural\" interpretation of the power function for octonions and for sedenions?"}
@@ -5319,7 +5317,7 @@
 {"fields": ["Algebraic Geometry"], "id": "mo-464220", "kind": "open", "prize": null, "solved": false, "title": "Splitting of normal bundle exact sequence and Holomorphic neighbourhood retract"}
 {"fields": ["General Algebra", "Group Theory"], "id": "mo-464253", "kind": "open", "prize": null, "solved": false, "title": "Is the monster group maximal in SO(196883)?"}
 {"fields": ["Number Theory"], "id": "mo-464254", "kind": "open", "prize": null, "solved": false, "title": "Prime splitting in the division field of an elliptic curve"}
-{"fields": ["General Topology"], "id": "mo-464259", "kind": "unformalized", "prize": null, "solved": false, "title": "Hypercube of chain complexes as functor from (Δ¹)ⁿ to ∞-category of chain complexes"}
+{"fields": ["General Topology"], "id": "mo-464259", "kind": "open", "prize": null, "solved": false, "title": "Hypercube of chain complexes as functor from (Δ¹)ⁿ to ∞-category of chain complexes"}
 {"fields": ["Combinatorics", "Number Theory"], "id": "mo-464279", "kind": "open", "prize": null, "solved": false, "title": "On thickness of binary polynomials"}
 {"fields": ["Probability"], "id": "mo-464305", "kind": "open", "prize": null, "solved": false, "title": "Deriving the distribution of standardized variables with empirical mean and standard deviation"}
 {"fields": ["Combinatorics", "General Algebra"], "id": "mo-464306", "kind": "known", "prize": null, "solved": true, "title": "The generating series of the weighted species of fixpoints"}
@@ -5389,7 +5387,7 @@
 {"fields": ["Logic & Foundations"], "id": "mo-465954", "kind": "open", "prize": null, "solved": false, "title": "Namba forcing, one Cardinal up"}
 {"fields": ["Harmonic Analysis"], "id": "mo-465964", "kind": "open", "prize": null, "solved": false, "title": "Exponential trigonometric integral"}
 {"fields": ["Uncategorised"], "id": "mo-465982", "kind": "unformalized", "prize": null, "solved": false, "title": "How is the k-times iterative frame bundle FF… FM associated to the higher order frame bundle Fᵏ M?"}
-{"fields": ["Harmonic Analysis", "Probability"], "id": "mo-465985", "kind": "open", "prize": null, "solved": false, "title": "Finite dimensional distribution of a stochastic process Lipschitz on every relatively compact set"}
+{"fields": ["Harmonic Analysis", "Probability"], "id": "mo-465985", "kind": "known", "prize": null, "solved": true, "title": "Finite dimensional distribution of a stochastic process Lipschitz on every relatively compact set"}
 {"fields": ["Algebraic Geometry"], "id": "mo-465987", "kind": "open", "prize": null, "solved": false, "title": "Grassmannian containing tangent variety of a curve"}
 {"fields": ["Dynamical Systems", "Harmonic Analysis"], "id": "mo-465988", "kind": "open", "prize": null, "solved": false, "title": "Perturbation method for time-periodic singular system of ODEs"}
 {"fields": ["Differential Geometry"], "id": "mo-466014", "kind": "open", "prize": null, "solved": false, "title": "Milnor’s smoothed corners technique for a product of manifolds with boundary and boundary defining functions"}
@@ -5423,7 +5421,7 @@
 {"fields": ["General Algebra"], "id": "mo-466175", "kind": "open", "prize": null, "solved": false, "title": "One parameter subgroups of reductive algebraic groups"}
 {"fields": ["Harmonic Analysis", "Number Theory"], "id": "mo-466183", "kind": "open", "prize": null, "solved": false, "title": "Upper bound of a product of sines"}
 {"fields": ["Algebraic Geometry"], "id": "mo-466187", "kind": "open", "prize": null, "solved": false, "title": "Are there any relations between perverse t-structure (cohomologies) and standard t-structure (cohomologies)?"}
-{"fields": ["General Algebra"], "id": "mo-466197", "kind": "open", "prize": null, "solved": false, "title": "When does an algebraically independent set \"satisfy Noether normalization\"?"}
+{"fields": ["General Algebra"], "id": "mo-466197", "kind": "known", "prize": null, "solved": true, "title": "When does an algebraically independent set \"satisfy Noether normalization\"?"}
 {"fields": ["Convex & Discrete Geometry", "General Topology"], "id": "mo-466205", "kind": "open", "prize": null, "solved": false, "title": "Existence of 1-separated and (1-ε)-dense set in metric spaces"}
 {"fields": ["General Algebra", "General Topology"], "id": "mo-466206", "kind": "open", "prize": null, "solved": false, "title": "Coloured Jones polynomial at 4th root of unity and Arf invariant"}
 {"fields": ["Number Theory"], "id": "mo-466217", "kind": "open", "prize": null, "solved": false, "title": "On adelic integration"}
@@ -5525,7 +5523,7 @@
 {"fields": ["Harmonic Analysis", "Number Theory"], "id": "mo-467195", "kind": "open", "prize": null, "solved": false, "title": "A sequence linked to irrationality"}
 {"fields": ["General Algebra"], "id": "mo-4672", "kind": "open", "prize": null, "solved": false, "title": "level sets of multivariate polynomials"}
 {"fields": ["Uncategorised"], "id": "mo-467200", "kind": "open", "prize": null, "solved": false, "title": "Multiplicative structure on Čech–Alexander complexes"}
-{"fields": ["Harmonic Analysis", "Operator Theory"], "id": "mo-467201", "kind": "open", "prize": null, "solved": false, "title": "Fourier series but different waveform"}
+{"fields": ["Harmonic Analysis", "Operator Theory"], "id": "mo-467201", "kind": "known", "prize": null, "solved": true, "title": "Fourier series but different waveform"}
 {"fields": ["Computational Complexity", "Logic & Foundations"], "id": "mo-467220", "kind": "open", "prize": null, "solved": false, "title": "Is there a version of 3-SAT that is NP-complete but grows like 2ⁿ instead of 2^(n choose 3)?"}
 {"fields": ["General Topology", "Probability"], "id": "mo-467223", "kind": "open", "prize": null, "solved": false, "title": "Cohomology dimensions are well approximated by Gaussian for multiply-fibered manifolds ? (Topological central limit theorem)"}
 {"fields": ["Algebraic Geometry"], "id": "mo-467238", "kind": "open", "prize": null, "solved": false, "title": "Projective resolution of a quiver with relations"}
@@ -5591,7 +5589,7 @@
 {"fields": ["General Topology"], "id": "mo-468111", "kind": "unformalized", "prize": null, "solved": false, "title": "Torus equivariant Morava K-theory"}
 {"fields": ["Group Theory", "Logic & Foundations"], "id": "mo-468114", "kind": "open", "prize": null, "solved": false, "title": "What is this quotient of the free product?"}
 {"fields": ["General Algebra"], "id": "mo-468121", "kind": "open", "prize": null, "solved": false, "title": "Looking for a nice characterisation of functors F whose precomposition functor F* is full"}
-{"fields": ["General Algebra"], "id": "mo-468125", "kind": "open", "prize": null, "solved": false, "title": "Characterisations of functors F such that F* or F_* is [property], e.g. faithful, conservative, etc"}
+{"fields": ["General Algebra"], "id": "mo-468125", "kind": "known", "prize": null, "solved": true, "title": "Characterisations of functors F such that F* or F_* is [property], e.g. faithful, conservative, etc"}
 {"fields": ["Algebraic Geometry", "Combinatorics"], "id": "mo-468145", "kind": "open", "prize": null, "solved": false, "title": "Number of Fₚ-matrices ac=ca, bd = db, ad - da = cb - bc is polynomial in p ? (\"Manin matrix variety\" - normal ? Cohen–Macaulay ?)"}
 {"fields": ["Uncategorised"], "id": "mo-468146", "kind": "open", "prize": null, "solved": false, "title": "Optimal set partition"}
 {"fields": ["General Algebra"], "id": "mo-468153", "kind": "open", "prize": null, "solved": false, "title": "Is anything known about the center of the Fomin-Kirillov algebra?"}
@@ -5788,7 +5786,7 @@
 {"fields": ["Algebraic Geometry"], "id": "mo-470476", "kind": "open", "prize": null, "solved": false, "title": "Inverse direction of Hodge index theorem"}
 {"fields": ["Algebraic Geometry"], "id": "mo-470479", "kind": "open", "prize": null, "solved": false, "title": "Generic behavior of the degree of a projective variety"}
 {"fields": ["General Algebra"], "id": "mo-470480", "kind": "open", "prize": null, "solved": false, "title": "Double categories and fibrations"}
-{"fields": ["Number Theory"], "id": "mo-470495", "kind": "open", "prize": null, "solved": false, "title": "Formula for the sum ∑ₙ^(∞)(Ω (n))/(n^s) in terms of the Riemann zeta function"}
+{"fields": ["Number Theory"], "id": "mo-470495", "kind": "known", "prize": null, "solved": true, "title": "Formula for the sum ∑ₙ^(∞)(Ω (n))/(n^s) in terms of the Riemann zeta function"}
 {"fields": ["General Algebra"], "id": "mo-470497", "kind": "open", "prize": null, "solved": false, "title": "Question on the geometric lemma in p-adic classical groups"}
 {"fields": ["Algebraic Geometry", "Differential Geometry"], "id": "mo-470500", "kind": "open", "prize": null, "solved": false, "title": "What do we know about effective epimorphisms of derived affine schemes/manifolds?"}
 {"fields": ["General Topology"], "id": "mo-470507", "kind": "open", "prize": null, "solved": false, "title": "Testing for weak homotopy equivalences with compact Hausdorff spaces"}
@@ -5830,7 +5828,7 @@
 {"fields": ["Harmonic Analysis"], "id": "mo-470874", "kind": "open", "prize": null, "solved": false, "title": "Estimating an integral of the Green function in the plane"}
 {"fields": ["Differential Geometry"], "id": "mo-470888", "kind": "open", "prize": null, "solved": false, "title": "Definition of Cartan Geometry"}
 {"fields": ["General Algebra"], "id": "mo-470889", "kind": "open", "prize": null, "solved": false, "title": "When is a degree-n homogeneous polynomial in ℂ[x₁, x₂, …, xₘ ] the product of n one-forms?"}
-{"fields": ["Algebraic Geometry", "General Topology"], "id": "mo-470893", "kind": "open", "prize": null, "solved": false, "title": "Crossed homomorphism as morphism in the ambient category"}
+{"fields": ["Algebraic Geometry", "General Topology"], "id": "mo-470893", "kind": "known", "prize": null, "solved": true, "title": "Crossed homomorphism as morphism in the ambient category"}
 {"fields": ["Algebraic Geometry", "General Algebra"], "id": "mo-470905", "kind": "open", "prize": null, "solved": false, "title": "How does one compute the group action of the automorphism group on integral cohomology?"}
 {"fields": ["Algebraic Geometry", "General Topology"], "id": "mo-470913", "kind": "open", "prize": null, "solved": false, "title": "Question about the proof of the Duistermaat-VanDerKallen-Theorem, concerning the meaning of intersecting a chain with a set"}
 {"fields": ["Uncategorised"], "id": "mo-470917", "kind": "open", "prize": null, "solved": false, "title": "Holomorphic fibre bundles over noncompact Riemann surfaces"}
@@ -5945,7 +5943,7 @@
 {"fields": ["General Algebra"], "id": "mo-471923", "kind": "open", "prize": null, "solved": false, "title": "Treatment of classes of mono/epi morphisms in (∞, 1)-categories"}
 {"fields": ["General Algebra"], "id": "mo-471943", "kind": "open", "prize": null, "solved": false, "title": "Pullbacks in Cat in a 2-dimensional sense"}
 {"fields": ["General Topology"], "id": "mo-471946", "kind": "open", "prize": null, "solved": false, "title": "Topological measure theory on spaces that are not completely regular"}
-{"fields": ["Number Theory"], "id": "mo-47195", "kind": "open", "prize": null, "solved": false, "title": "Regular maps between quasi-projective varieties defined over a global field"}
+{"fields": ["Number Theory"], "id": "mo-47195", "kind": "known", "prize": null, "solved": true, "title": "Regular maps between quasi-projective varieties defined over a global field"}
 {"fields": ["Combinatorics"], "id": "mo-471961", "kind": "open", "prize": null, "solved": false, "title": "Ruzsa embedding lemma in 𝔽ₚ^N"}
 {"fields": ["General Algebra"], "id": "mo-471969", "kind": "known", "prize": null, "solved": true, "title": "Non-zero element in diagonal of cofactor matrix of symmetric 0-1 matrix with non-zero determinant, zero diagonal and odd number of rows"}
 {"fields": ["Harmonic Analysis"], "id": "mo-47197", "kind": "open", "prize": null, "solved": false, "title": "A tricky integral"}
@@ -5978,8 +5976,8 @@
 {"fields": ["Combinatorics", "General Algebra"], "id": "mo-472264", "kind": "open", "prize": null, "solved": false, "title": "Dimension inequality for subspaces in field extensions"}
 {"fields": ["Differential Geometry", "Operator Theory"], "id": "mo-472282", "kind": "open", "prize": null, "solved": false, "title": "Finite dimensional manifolds as subspace of ℝ^ℕ"}
 {"fields": ["Algebraic Geometry"], "id": "mo-472288", "kind": "open", "prize": null, "solved": false, "title": "Galois ascent - When is a variety a Weil restriction?"}
-{"fields": ["General Algebra"], "id": "mo-472291", "kind": "unformalized", "prize": null, "solved": false, "title": "Smoothness of some varieties related to the Slodowy slice"}
-{"fields": ["Algebraic Geometry", "Harmonic Analysis"], "id": "mo-472302", "kind": "open", "prize": null, "solved": false, "title": "Two algebraically independent irrational numbers α,β s.t. α^β is a rational number"}
+{"fields": ["General Algebra"], "id": "mo-472291", "kind": "open", "prize": null, "solved": false, "title": "Smoothness of some varieties related to the Slodowy slice"}
+{"fields": ["Algebraic Geometry", "Harmonic Analysis"], "id": "mo-472302", "kind": "known", "prize": null, "solved": true, "title": "Two algebraically independent irrational numbers α,β s.t. α^β is a rational number"}
 {"fields": ["General Algebra", "Logic & Foundations"], "id": "mo-472315", "kind": "open", "prize": null, "solved": false, "title": "Sum of Betti numbers and certain short exact sequence of modules of finite length over regular local ring"}
 {"fields": ["Logic & Foundations"], "id": "mo-472338", "kind": "open", "prize": null, "solved": false, "title": "Cohen reals at limit steps in a finite support iteration"}
 {"fields": ["Harmonic Analysis"], "id": "mo-472360", "kind": "open", "prize": null, "solved": false, "title": "H¹ and BMO interpoaltion on spaces of homogeneous type"}
@@ -5999,7 +5997,7 @@
 {"fields": ["Algebraic Geometry"], "id": "mo-472494", "kind": "open", "prize": null, "solved": false, "title": "Chow-Künneth conjecture and Galois base change"}
 {"fields": ["Algebraic Geometry", "General Algebra"], "id": "mo-472495", "kind": "open", "prize": null, "solved": false, "title": "English translation of Borel-Serre's \"Théorèmes de finitude en cohomologie galoisienne\"?"}
 {"fields": ["Algebraic Geometry"], "id": "mo-472496", "kind": "open", "prize": null, "solved": false, "title": "Finiteness of rational double point"}
-{"fields": ["Operator Theory", "Probability"], "id": "mo-472497", "kind": "open", "prize": null, "solved": false, "title": "Holder-Besov space and time continuity"}
+{"fields": ["Operator Theory", "Probability"], "id": "mo-472497", "kind": "known", "prize": null, "solved": true, "title": "Holder-Besov space and time continuity"}
 {"fields": ["Algebraic Geometry", "General Topology"], "id": "mo-472500", "kind": "unformalized", "prize": null, "solved": false, "title": "Model structures on simplicial presheaves of piecewise-linear manifolds"}
 {"fields": ["Algebraic Geometry"], "id": "mo-472501", "kind": "open", "prize": null, "solved": false, "title": "Generalizing Riemann-Hilbert correspondences via site-theoretic methods"}
 {"fields": ["General Algebra"], "id": "mo-472503", "kind": "open", "prize": null, "solved": false, "title": "Hartle-Hawking state as a universal maximum entropy weight on the observer algebra"}
@@ -6037,7 +6035,7 @@
 {"fields": ["Algebraic Geometry"], "id": "mo-472821", "kind": "open", "prize": null, "solved": false, "title": "Is being S₂ an étale-local property?"}
 {"fields": ["Algebraic Geometry"], "id": "mo-472823", "kind": "open", "prize": null, "solved": false, "title": "Trying to understand \"Shtukas\""}
 {"fields": ["Operator Theory"], "id": "mo-472830", "kind": "open", "prize": null, "solved": false, "title": "Show that ‖P(f∘φ_(λ))-f̃(λ)‖ₚ=‖P(f∘φ_(λ)-overline P(f̄∘φ_(λ)))‖ₚ."}
-{"fields": ["Logic & Foundations"], "id": "mo-472837", "kind": "open", "prize": null, "solved": false, "title": "Is there an equivalent condition for Borel projections being Borel?"}
+{"fields": ["Logic & Foundations"], "id": "mo-472837", "kind": "known", "prize": null, "solved": true, "title": "Is there an equivalent condition for Borel projections being Borel?"}
 {"fields": ["Combinatorics", "General Algebra"], "id": "mo-472842", "kind": "open", "prize": null, "solved": false, "title": "Questions on symmetric Hadamard matrices"}
 {"fields": ["Combinatorics", "General Algebra"], "id": "mo-472855", "kind": "open", "prize": null, "solved": false, "title": "Bent vectors and ± 1 eigenvectors with respect to non-Sylvester Hadamard matrices"}
 {"fields": ["General Algebra"], "id": "mo-472881", "kind": "open", "prize": null, "solved": true, "title": "A Lagrange interpolation question"}
@@ -6113,7 +6111,7 @@
 {"fields": ["Harmonic Analysis", "Real Functions"], "id": "mo-473603", "kind": "open", "prize": null, "solved": false, "title": "Strictly contracting solutions to the Eikonal equation on Riemannian manifolds"}
 {"fields": ["General Topology", "Logic & Foundations"], "id": "mo-473635", "kind": "open", "prize": null, "solved": false, "title": "Closed sets versus closed sublocales in general topology in constructive math"}
 {"fields": ["Algebraic Geometry"], "id": "mo-473644", "kind": "open", "prize": null, "solved": false, "title": "Correspondences and Albanese"}
-{"fields": ["Algebraic Geometry", "Logic & Foundations"], "id": "mo-473649", "kind": "unformalized", "prize": null, "solved": false, "title": "Is the Tarski–Seidenberg theorem constructively provable?"}
+{"fields": ["Algebraic Geometry", "Logic & Foundations"], "id": "mo-473649", "kind": "open", "prize": null, "solved": false, "title": "Is the Tarski–Seidenberg theorem constructively provable?"}
 {"fields": ["General Topology"], "id": "mo-473650", "kind": "open", "prize": null, "solved": false, "title": "If the complement of a knot K fibers over the circle is K necessarily fibered?"}
 {"fields": ["Algebraic Geometry"], "id": "mo-473657", "kind": "open", "prize": null, "solved": false, "title": "Abel's theorem for cubic threefold"}
 {"fields": ["General Topology"], "id": "mo-473681", "kind": "open", "prize": null, "solved": false, "title": "Topological counterexample for M(K, Y1 × Z1) being a subbasis of the compact open topology of C(X,Y×Z)"}
@@ -6174,7 +6172,7 @@
 {"fields": ["Number Theory"], "id": "mo-474231", "kind": "open", "prize": null, "solved": false, "title": "Is it true that all algebraic values of the j-invariant have a real Galois conjugate?"}
 {"fields": ["Probability"], "id": "mo-474241", "kind": "open", "prize": null, "solved": false, "title": "Seeking strong bounds on KL-divergence and martingales for a hypothesis-testing inequality"}
 {"fields": ["General Topology", "Logic & Foundations"], "id": "mo-474243", "kind": "open", "prize": null, "solved": false, "title": "Must the number of smooth structures be countable or continuum?"}
-{"fields": ["Algebraic Geometry"], "id": "mo-474248", "kind": "open", "prize": null, "solved": false, "title": "Increase of self-intersection of the canonical divisor on complex smooth projective surfaces"}
+{"fields": ["Algebraic Geometry"], "id": "mo-474248", "kind": "known", "prize": null, "solved": true, "title": "Increase of self-intersection of the canonical divisor on complex smooth projective surfaces"}
 {"fields": ["Differential Geometry"], "id": "mo-474252", "kind": "unformalized", "prize": null, "solved": false, "title": "Upper bound on the sectional curvature of a Riemannian submersion"}
 {"fields": ["Operator Theory"], "id": "mo-474279", "kind": "open", "prize": null, "solved": false, "title": "Comparing unitaries which are perturbatively close"}
 {"fields": ["Algebraic Geometry"], "id": "mo-474283", "kind": "open", "prize": null, "solved": false, "title": "H²(X,T_X)=0 implies the Frölicher spectral sequence degenerates at E₁?"}
@@ -6195,7 +6193,7 @@
 {"fields": ["Harmonic Analysis", "Operator Theory"], "id": "mo-474411", "kind": "open", "prize": null, "solved": false, "title": "Existence of unique-up-to-shift solution of a Volterra equation"}
 {"fields": ["General Algebra"], "id": "mo-474414", "kind": "open", "prize": null, "solved": false, "title": "Third homology of simply connected Chevalley–Demazure group schemes"}
 {"fields": ["General Algebra", "General Topology"], "id": "mo-474425", "kind": "open", "prize": null, "solved": false, "title": "Is there a theory of fundamental groups for C*-algebras instead of topological spaces?"}
-{"fields": ["Harmonic Analysis", "Number Theory"], "id": "mo-474428", "kind": "open", "prize": null, "solved": false, "title": "Partial fraction expansions of meromorphic functions"}
+{"fields": ["Harmonic Analysis", "Number Theory"], "id": "mo-474428", "kind": "known", "prize": null, "solved": true, "title": "Partial fraction expansions of meromorphic functions"}
 {"fields": ["Logic & Foundations"], "id": "mo-474446", "kind": "open", "prize": null, "solved": false, "title": "Defining fields of characteristic zero in existential second-order logic"}
 {"fields": ["Number Theory"], "id": "mo-474460", "kind": "open", "prize": null, "solved": false, "title": "Conductor of hyperelliptic curve after adding a rational root"}
 {"fields": ["Number Theory"], "id": "mo-474470", "kind": "open", "prize": null, "solved": false, "title": "Isogenous elliptic curves and canonical modular polynomials"}
@@ -6386,7 +6384,7 @@
 {"fields": ["Algebraic Geometry"], "id": "mo-47635", "kind": "unformalized", "prize": null, "solved": false, "title": "Is Mumford's GIT treated in SGA?"}
 {"fields": ["Operator Theory", "Real Functions"], "id": "mo-476350", "kind": "open", "prize": null, "solved": false, "title": "The sharpest regularity result of elliptic PDEs: conditions on the variable coefficients"}
 {"fields": ["General Topology"], "id": "mo-476353", "kind": "open", "prize": null, "solved": false, "title": "de Rham cohomology relative to a closed subset"}
-{"fields": ["General Topology", "Operator Theory"], "id": "mo-476361", "kind": "open", "prize": null, "solved": false, "title": "Compactness of set of measurable functions between compact subspaces of real numbers"}
+{"fields": ["General Topology", "Operator Theory"], "id": "mo-476361", "kind": "known", "prize": null, "solved": true, "title": "Compactness of set of measurable functions between compact subspaces of real numbers"}
 {"fields": ["Probability"], "id": "mo-476392", "kind": "open", "prize": null, "solved": false, "title": "When is there a Lipschitz Kantorovich Potential?"}
 {"fields": ["General Algebra"], "id": "mo-476399", "kind": "open", "prize": null, "solved": false, "title": "Non-commutative Gorenstein Koszul algebras"}
 {"fields": ["Number Theory"], "id": "mo-476403", "kind": "open", "prize": null, "solved": false, "title": "Possible extension of Ikehara's theorem for Dirichlet series with not necessarily positive coefficients?"}
@@ -6394,7 +6392,7 @@
 {"fields": ["Harmonic Analysis", "Real Functions"], "id": "mo-476420", "kind": "open", "prize": null, "solved": false, "title": "Convolution of a bounded function and measures"}
 {"fields": ["Combinatorics", "General Algebra"], "id": "mo-476424", "kind": "known", "prize": null, "solved": true, "title": "Bisymmetric Hadamard matrices"}
 {"fields": ["Algebraic Geometry"], "id": "mo-476427", "kind": "open", "prize": null, "solved": false, "title": "Is it possible to use the Cech complex to compute coherent cohomology in practice?"}
-{"fields": ["Harmonic Analysis"], "id": "mo-476434", "kind": "open", "prize": null, "solved": false, "title": "'Sublinear' and 'superlinear' moduli of continuity"}
+{"fields": ["Harmonic Analysis"], "id": "mo-476434", "kind": "known", "prize": null, "solved": true, "title": "'Sublinear' and 'superlinear' moduli of continuity"}
 {"fields": ["General Algebra"], "id": "mo-47644", "kind": "open", "prize": null, "solved": false, "title": "Is there some way to see a Hilbert space as a C-enriched category?"}
 {"fields": ["General Topology"], "id": "mo-476443", "kind": "open", "prize": null, "solved": false, "title": "Under what generality are the compactly supported singular and sheaf cohomologies equal?"}
 {"fields": ["Uncategorised"], "id": "mo-476449", "kind": "unformalized", "prize": null, "solved": false, "title": "Simplicial complexes for measuring semantics of concepcts from natural languages?"}
@@ -6407,7 +6405,7 @@
 {"fields": ["Operator Theory", "Probability"], "id": "mo-476536", "kind": "open", "prize": null, "solved": false, "title": "Infinitesimal generators of random evolutions"}
 {"fields": ["General Topology", "Logic & Foundations"], "id": "mo-476554", "kind": "open", "prize": null, "solved": false, "title": "rational homology of SO(2,1) over number fields"}
 {"fields": ["Operator Theory"], "id": "mo-476559", "kind": "open", "prize": null, "solved": false, "title": "Identification of Fock space and the L² space of tempered distributions"}
-{"fields": ["Harmonic Analysis"], "id": "mo-47656", "kind": "open", "prize": null, "solved": false, "title": "Polynomial upper approximation with respect to the Gaussian measure"}
+{"fields": ["Harmonic Analysis"], "id": "mo-47656", "kind": "known", "prize": null, "solved": true, "title": "Polynomial upper approximation with respect to the Gaussian measure"}
 {"fields": ["Convex & Discrete Geometry", "Differential Geometry"], "id": "mo-476567", "kind": "open", "prize": null, "solved": false, "title": "Under what conditions do distances from pivot points uniquely identify a point on a manifold?"}
 {"fields": ["Computational Complexity", "General Algebra"], "id": "mo-47657", "kind": "open", "prize": null, "solved": false, "title": "Differential ideal membership problem"}
 {"fields": ["Group Theory"], "id": "mo-476575", "kind": "open", "prize": null, "solved": false, "title": "Stem extensions and quotients of Schur covers"}
@@ -6468,7 +6466,7 @@
 {"fields": ["General Algebra"], "id": "mo-476961", "kind": "open", "prize": null, "solved": false, "title": "On coproducts of presentably symmetric monoidal ∞-categories"}
 {"fields": ["Uncategorised"], "id": "mo-476964", "kind": "open", "prize": null, "solved": false, "title": "Quasi-Stein spaces that are not Stein or affinoid"}
 {"fields": ["General Algebra", "Number Theory"], "id": "mo-476965", "kind": "open", "prize": null, "solved": false, "title": "To what extent are Langlands conjectural global L-functions unique?"}
-{"fields": ["Probability"], "id": "mo-476975", "kind": "unformalized", "prize": null, "solved": false, "title": "Does double stochastic integral have exponential moments?"}
+{"fields": ["Probability"], "id": "mo-476975", "kind": "open", "prize": null, "solved": false, "title": "Does double stochastic integral have exponential moments?"}
 {"fields": ["Combinatorics", "Number Theory"], "id": "mo-476978", "kind": "known", "prize": null, "solved": true, "title": "On a continued fraction and vector ν of length n"}
 {"fields": ["Algebraic Geometry"], "id": "mo-476982", "kind": "open", "prize": null, "solved": false, "title": "Vanishing of all higher direct images for a non-flat morphism"}
 {"fields": ["Harmonic Analysis", "Operator Theory"], "id": "mo-476983", "kind": "open", "prize": null, "solved": false, "title": "Besov spaces containing piecewise linear functions"}
@@ -6564,7 +6562,7 @@
 {"fields": ["Algebraic Geometry", "General Algebra"], "id": "mo-477852", "kind": "open", "prize": null, "solved": false, "title": "Is the paracanonical bundle very ample?"}
 {"fields": ["Probability", "Real Functions"], "id": "mo-477879", "kind": "open", "prize": null, "solved": false, "title": "Diffusions vs elliptic operators with dkp coefficients"}
 {"fields": ["Algebraic Geometry"], "id": "mo-477903", "kind": "open", "prize": null, "solved": false, "title": "Crepant resolution of cyclic quotient of affine space"}
-{"fields": ["Uncategorised"], "id": "mo-477949", "kind": "open", "prize": null, "solved": false, "title": "Cluster minimizing sum of cost of clusters"}
+{"fields": ["Uncategorised"], "id": "mo-477949", "kind": "known", "prize": null, "solved": true, "title": "Cluster minimizing sum of cost of clusters"}
 {"fields": ["Real Functions"], "id": "mo-477957", "kind": "open", "prize": null, "solved": false, "title": "Asymptotic expansion of the solution of a nonlinear wave equation"}
 {"fields": ["Algebraic Geometry", "General Topology"], "id": "mo-477961", "kind": "open", "prize": null, "solved": false, "title": "Two open contractible subset of ℝ³ which are not homeomorphic but are polynomial preimage of open sets of ℝ"}
 {"fields": ["Operator Theory"], "id": "mo-477970", "kind": "known", "prize": null, "solved": true, "title": "Dual space and conditions for weak convergence in Orlicz Space not having Δ₂ property"}
@@ -6580,7 +6578,7 @@
 {"fields": ["Algebraic Geometry"], "id": "mo-478077", "kind": "open", "prize": null, "solved": false, "title": "Relative Jacobian as a ramified holomorphic quotient"}
 {"fields": ["Harmonic Analysis", "Operator Theory"], "id": "mo-478101", "kind": "open", "prize": null, "solved": false, "title": "On mollifiers acting between L² and Sobolev spaces"}
 {"fields": ["Algebraic Geometry"], "id": "mo-478117", "kind": "open", "prize": null, "solved": false, "title": "Computing pushforwards and pullbacks of D-modules"}
-{"fields": ["Uncategorised"], "id": "mo-478118", "kind": "open", "prize": null, "solved": false, "title": "Quotient of GL(N) by row permutations"}
+{"fields": ["Uncategorised"], "id": "mo-478118", "kind": "known", "prize": null, "solved": true, "title": "Quotient of GL(N) by row permutations"}
 {"fields": ["General Algebra", "Logic & Foundations"], "id": "mo-478120", "kind": "open", "prize": null, "solved": false, "title": "Dimension of hom spaces between indecomposable modules"}
 {"fields": ["Algebraic Geometry", "Convex & Discrete Geometry"], "id": "mo-478132", "kind": "open", "prize": null, "solved": false, "title": "Formula for bound on number of smooth projective toric Fano varieties of dimension n"}
 {"fields": ["General Algebra", "Logic & Foundations"], "id": "mo-478142", "kind": "open", "prize": null, "solved": false, "title": "Is there anything like a Čech complex for calculating local cohomology over noncommutative rings?"}
@@ -6658,7 +6656,7 @@
 {"fields": ["Operator Theory"], "id": "mo-478796", "kind": "open", "prize": null, "solved": false, "title": "Characterization of critical point of an integral operator"}
 {"fields": ["Uncategorised"], "id": "mo-478801", "kind": "open", "prize": null, "solved": false, "title": "How linearly independent are orthonormal wavelet systems (Daubechies wavelets)?"}
 {"fields": ["Probability"], "id": "mo-478827", "kind": "open", "prize": null, "solved": false, "title": "Probability of sum of i.i.d. random variables being positive"}
-{"fields": ["Combinatorics", "Number Theory"], "id": "mo-478832", "kind": "open", "prize": null, "solved": false, "title": "On A088352 as an antidiagonal sums of A129179"}
+{"fields": ["Combinatorics", "Number Theory"], "id": "mo-478832", "kind": "known", "prize": null, "solved": true, "title": "On A088352 as an antidiagonal sums of A129179"}
 {"fields": ["Algebraic Geometry"], "id": "mo-478835", "kind": "open", "prize": null, "solved": false, "title": "A Zariski's Main Theorem for affine morphisms"}
 {"fields": ["Uncategorised"], "id": "mo-478852", "kind": "open", "prize": null, "solved": false, "title": "Is this family of varieties \"well known\"?"}
 {"fields": ["Differential Geometry", "Harmonic Analysis"], "id": "mo-478860", "kind": "open", "prize": null, "solved": false, "title": "Sobolev embedding theorems in vector bundles on non-compact manifolds"}
@@ -6960,7 +6958,7 @@
 {"fields": ["Combinatorics"], "id": "mo-481491", "kind": "known", "prize": null, "solved": true, "title": "The problem of linear elimination of perfect matchings products of a certain multivariate quadratic polynomial"}
 {"fields": ["General Algebra"], "id": "mo-481509", "kind": "open", "prize": null, "solved": false, "title": "Under what circumstances Is a symmetric matrix representable as a Coulomb matrix?"}
 {"fields": ["Convex & Discrete Geometry", "Probability"], "id": "mo-481514", "kind": "open", "prize": null, "solved": false, "title": "Isomorphism of Wasserstein space implies isomorphism of base spaces?"}
-{"fields": ["General Algebra"], "id": "mo-481527", "kind": "open", "prize": null, "solved": false, "title": "Commutativity of pairs of reflective localizations"}
+{"fields": ["General Algebra"], "id": "mo-481527", "kind": "known", "prize": null, "solved": true, "title": "Commutativity of pairs of reflective localizations"}
 {"fields": ["Combinatorics", "Number Theory"], "id": "mo-481528", "kind": "open", "prize": null, "solved": true, "title": "R-recursion for A338193"}
 {"fields": ["General Algebra"], "id": "mo-481541", "kind": "open", "prize": null, "solved": false, "title": "When does a short exact sequence of abelian groups with B≅ A⊕ C split?"}
 {"fields": ["Probability", "Real Functions"], "id": "mo-481553", "kind": "open", "prize": null, "solved": false, "title": "Quasi-invariance of Φ₃⁴ under translation by nonsmooth shifts"}
@@ -7352,7 +7350,7 @@
 {"fields": ["Algebraic Geometry", "Logic & Foundations"], "id": "mo-485497", "kind": "open", "prize": null, "solved": false, "title": "Equivariant K-theory of a contractible variety"}
 {"fields": ["General Algebra"], "id": "mo-485515", "kind": "open", "prize": null, "solved": false, "title": "Galois Representations of modular forms of weight 1"}
 {"fields": ["Logic & Foundations"], "id": "mo-485520", "kind": "open", "prize": null, "solved": false, "title": "Nontransitive forcing"}
-{"fields": ["General Algebra"], "id": "mo-485521", "kind": "unformalized", "prize": null, "solved": false, "title": "What is the trace of this \"double simplex\" category?"}
+{"fields": ["General Algebra"], "id": "mo-485521", "kind": "open", "prize": null, "solved": false, "title": "What is the trace of this \"double simplex\" category?"}
 {"fields": ["Algebraic Geometry", "General Algebra"], "id": "mo-485529", "kind": "open", "prize": null, "solved": false, "title": "Nonnegativity of a Hermitian form on orthonormal product states"}
 {"fields": ["Harmonic Analysis"], "id": "mo-485533", "kind": "open", "prize": null, "solved": false, "title": "Structure of the discontinuity set D_f for functions f of bounded variation"}
 {"fields": ["Number Theory"], "id": "mo-485549", "kind": "open", "prize": null, "solved": false, "title": "Number that is non-normal only in base b, b², ..."}
@@ -7395,7 +7393,7 @@
 {"fields": ["General Algebra", "Probability"], "id": "mo-485964", "kind": "open", "prize": null, "solved": false, "title": "Is there a structural way to show that Ridge regression is equal to a weighted average of lower dimensional models?"}
 {"fields": ["General Algebra"], "id": "mo-485976", "kind": "open", "prize": null, "solved": false, "title": "The reduced trace of semisimple group algebras"}
 {"fields": ["General Algebra", "General Topology"], "id": "mo-485989", "kind": "open", "prize": null, "solved": false, "title": "Steenrod operations on degree two relations in the mod two cohomology of a pro-2 group"}
-{"fields": ["General Algebra", "General Topology"], "id": "mo-485994", "kind": "open", "prize": null, "solved": false, "title": "Maps between minimal algebras"}
+{"fields": ["General Algebra", "General Topology"], "id": "mo-485994", "kind": "known", "prize": null, "solved": true, "title": "Maps between minimal algebras"}
 {"fields": ["Number Theory"], "id": "mo-486000", "kind": "open", "prize": null, "solved": false, "title": "Local points of Fermat curves"}
 {"fields": ["Algebraic Geometry", "General Algebra"], "id": "mo-486019", "kind": "open", "prize": null, "solved": false, "title": "Finding lower-degree h with Var(f)=Var(g)∩ Var(h)⊂ ℝ²"}
 {"fields": ["General Algebra"], "id": "mo-486023", "kind": "open", "prize": null, "solved": false, "title": "When is a variety a balanced category?"}
@@ -7441,7 +7439,7 @@
 {"fields": ["Logic & Foundations"], "id": "mo-486415", "kind": "open", "prize": null, "solved": false, "title": "What characterizes \"every new real is generic\"?"}
 {"fields": ["Algebraic Geometry", "General Algebra"], "id": "mo-486421", "kind": "open", "prize": null, "solved": false, "title": "Base change of the category fibred in groupoids"}
 {"fields": ["Probability"], "id": "mo-486425", "kind": "open", "prize": null, "solved": false, "title": "Edge universality for Wigner matrix"}
-{"fields": ["Harmonic Analysis"], "id": "mo-486429", "kind": "unformalized", "prize": null, "solved": false, "title": "Is there a method to determine whether a given function on ℝⁿ is harmonic or not under any metric?"}
+{"fields": ["Harmonic Analysis"], "id": "mo-486429", "kind": "open", "prize": null, "solved": false, "title": "Is there a method to determine whether a given function on ℝⁿ is harmonic or not under any metric?"}
 {"fields": ["Logic & Foundations"], "id": "mo-486445", "kind": "open", "prize": null, "solved": false, "title": "Sequence of polynomals from linear recursion: Decidable or not if all are real-rooted?"}
 {"fields": ["Number Theory"], "id": "mo-486453", "kind": "open", "prize": null, "solved": false, "title": "Effective version of Maier's theorem"}
 {"fields": ["Harmonic Analysis"], "id": "mo-486459", "kind": "open", "prize": null, "solved": false, "title": "Hölder type estimate for Besov functions"}
@@ -7461,11 +7459,11 @@
 {"fields": ["Number Theory"], "id": "mo-486551", "kind": "open", "prize": null, "solved": false, "title": "Chance of becoming a prime ideal"}
 {"fields": ["Probability"], "id": "mo-486561", "kind": "open", "prize": null, "solved": false, "title": "Most general form of Yamada-Watanabe's result"}
 {"fields": ["Harmonic Analysis", "Operator Theory"], "id": "mo-486565", "kind": "open", "prize": null, "solved": false, "title": "A characterization of non-selfadjoint equivariant Dirac operator"}
-{"fields": ["Logic & Foundations"], "id": "mo-486570", "kind": "open", "prize": null, "solved": false, "title": "Alternative Proofs of Structural Completeness of Gödel–Dummett Logic"}
+{"fields": ["Logic & Foundations"], "id": "mo-486570", "kind": "known", "prize": null, "solved": true, "title": "Alternative Proofs of Structural Completeness of Gödel–Dummett Logic"}
 {"fields": ["General Algebra"], "id": "mo-486574", "kind": "open", "prize": null, "solved": false, "title": "A question about the invariance of maximal commutative Poisson algebra of the standard Poisson algebra"}
 {"fields": ["Probability"], "id": "mo-486599", "kind": "open", "prize": null, "solved": false, "title": "Continuity of Wick powers of the GFF"}
 {"fields": ["Algebraic Geometry", "General Algebra"], "id": "mo-486617", "kind": "open", "prize": null, "solved": false, "title": "Tensor structure on quiver representations and coherent sheaves"}
-{"fields": ["General Algebra"], "id": "mo-486625", "kind": "open", "prize": null, "solved": false, "title": "Is ⨂_(i=1)^l SO(2) ⋊ S_l a maximal subgroup of SO(2^l)?"}
+{"fields": ["General Algebra"], "id": "mo-486625", "kind": "known", "prize": null, "solved": true, "title": "Is ⨂_(i=1)^l SO(2) ⋊ S_l a maximal subgroup of SO(2^l)?"}
 {"fields": ["Logic & Foundations"], "id": "mo-486627", "kind": "open", "prize": null, "solved": false, "title": "Strength of Delta-1-n determinacy"}
 {"fields": ["General Algebra"], "id": "mo-486629", "kind": "open", "prize": null, "solved": false, "title": "Why Schur modules are images of Young symmetrizers over characteristic zero?"}
 {"fields": ["General Topology", "Group Theory"], "id": "mo-486632", "kind": "open", "prize": null, "solved": false, "title": "Angle in a non-positively curved CAT(0) manifold"}
@@ -7475,7 +7473,7 @@
 {"fields": ["General Algebra"], "id": "mo-486673", "kind": "open", "prize": null, "solved": false, "title": "For which X has the matrix M = (I + X^T X A)⁻¹ X^T X dominant diagonal coefficients?"}
 {"fields": ["General Algebra", "Number Theory"], "id": "mo-486674", "kind": "open", "prize": null, "solved": false, "title": "Iwahori-Matsumoto decomposition as fiber map"}
 {"fields": ["Algebraic Geometry", "General Topology"], "id": "mo-486678", "kind": "open", "prize": null, "solved": false, "title": "Kirby diagrams for tom Dieck-Petrie surfaces"}
-{"fields": ["Differential Geometry"], "id": "mo-486686", "kind": "open", "prize": null, "solved": false, "title": "A somewhat simple looking question in complex geometry: Levi Civita vs. Chern connection"}
+{"fields": ["Differential Geometry"], "id": "mo-486686", "kind": "known", "prize": null, "solved": true, "title": "A somewhat simple looking question in complex geometry: Levi Civita vs. Chern connection"}
 {"fields": ["Algebraic Geometry", "General Algebra"], "id": "mo-486689", "kind": "open", "prize": null, "solved": false, "title": "Abelian category containing both vector spaces and profinite vector spaces"}
 {"fields": ["Number Theory"], "id": "mo-48669", "kind": "open", "prize": null, "solved": false, "title": "Infinitely many pairs of primes?"}
 {"fields": ["Algebraic Geometry", "Number Theory"], "id": "mo-486692", "kind": "open", "prize": null, "solved": false, "title": "Induced G-action on the Cartier dual of a formal group scheme"}
@@ -7584,7 +7582,7 @@
 {"fields": ["Algebraic Geometry", "General Algebra"], "id": "mo-487505", "kind": "open", "prize": null, "solved": false, "title": "Geometric versus categorical quotients in associated bundles to algebraic principal bundle"}
 {"fields": ["Algebraic Geometry", "General Algebra"], "id": "mo-487506", "kind": "open", "prize": null, "solved": false, "title": "Morphism of classifying stacks"}
 {"fields": ["Number Theory"], "id": "mo-487511", "kind": "open", "prize": null, "solved": false, "title": "How far can Chebyshev's bounds on ψ(x) go?"}
-{"fields": ["Algebraic Geometry", "Number Theory"], "id": "mo-487515", "kind": "open", "prize": null, "solved": false, "title": "Automorphisms of elliptic curves induced by automorphisms of the ambient space"}
+{"fields": ["Algebraic Geometry", "Number Theory"], "id": "mo-487515", "kind": "known", "prize": null, "solved": true, "title": "Automorphisms of elliptic curves induced by automorphisms of the ambient space"}
 {"fields": ["General Topology"], "id": "mo-487516", "kind": "open", "prize": null, "solved": false, "title": "Topology on the Milnor construction EG"}
 {"fields": ["Number Theory"], "id": "mo-487522", "kind": "open", "prize": null, "solved": false, "title": "Is a given non-CM divisor always disjoint from some CM divisor?"}
 {"fields": ["General Algebra", "Number Theory"], "id": "mo-487547", "kind": "open", "prize": null, "solved": false, "title": "How does Dirichlet's argument for arithmetic progressions break down over the Gaussian integers?"}
@@ -7633,7 +7631,7 @@
 {"fields": ["Uncategorised"], "id": "mo-488028", "kind": "open", "prize": null, "solved": false, "title": "Questions related to determinants of polynomials in terms of cross-ratios of their roots"}
 {"fields": ["Dynamical Systems", "Operator Theory"], "id": "mo-488033", "kind": "open", "prize": null, "solved": false, "title": "About three versions of the maximal ergodic theorem"}
 {"fields": ["Group Theory"], "id": "mo-488063", "kind": "open", "prize": null, "solved": false, "title": "Word problem for finite colimit of finite groups"}
-{"fields": ["General Algebra"], "id": "mo-488064", "kind": "open", "prize": null, "solved": false, "title": "Skew group algebra of semi-simple algebra by C₂ in characteristic 2"}
+{"fields": ["General Algebra"], "id": "mo-488064", "kind": "known", "prize": null, "solved": true, "title": "Skew group algebra of semi-simple algebra by C₂ in characteristic 2"}
 {"fields": ["Convex & Discrete Geometry", "General Algebra"], "id": "mo-488066", "kind": "open", "prize": null, "solved": false, "title": "Is it possible to solve the problem of doubling the cube using straightedge, compass, and the quadratrix?"}
 {"fields": ["Convex & Discrete Geometry", "Operator Theory"], "id": "mo-488068", "kind": "open", "prize": null, "solved": false, "title": "Closedness of the polynomials in the space of mean periodic functions given an inductive limit topology"}
 {"fields": ["General Algebra"], "id": "mo-488075", "kind": "open", "prize": null, "solved": false, "title": "An almost Koszul algebra"}
@@ -7794,7 +7792,7 @@
 {"fields": ["General Algebra"], "id": "mo-489579", "kind": "open", "prize": null, "solved": false, "title": "When does the softening of a reflector by a factorization system determine a reflector?"}
 {"fields": ["Combinatorics"], "id": "mo-489584", "kind": "open", "prize": null, "solved": false, "title": "Set S satisfies several conditions about the sumset, is S the set of powers of 2?"}
 {"fields": ["Uncategorised"], "id": "mo-489625", "kind": "open", "prize": null, "solved": false, "title": "Admissible variation of mixed Hodge structure and canonical extension"}
-{"fields": ["Dynamical Systems", "Harmonic Analysis"], "id": "mo-489640", "kind": "open", "prize": null, "solved": false, "title": "Convergence of local stable manifolds in the non-smooth case"}
+{"fields": ["Dynamical Systems", "Harmonic Analysis"], "id": "mo-489640", "kind": "known", "prize": null, "solved": true, "title": "Convergence of local stable manifolds in the non-smooth case"}
 {"fields": ["Differential Geometry"], "id": "mo-489655", "kind": "open", "prize": null, "solved": false, "title": "Intrinsic way of deriving vertical and horizontal lifts on TM"}
 {"fields": ["Harmonic Analysis"], "id": "mo-489658", "kind": "open", "prize": null, "solved": false, "title": "The relation between capacity and the Poincaré inequality"}
 {"fields": ["General Topology", "Logic & Foundations"], "id": "mo-489665", "kind": "open", "prize": null, "solved": false, "title": "Around Chertanov's problem"}
@@ -8121,7 +8119,7 @@
 {"fields": ["Combinatorics", "Group Theory"], "id": "mo-492660", "kind": "known", "prize": null, "solved": true, "title": "Set compression in ℤ₂ⁿ"}
 {"fields": ["Logic & Foundations"], "id": "mo-492686", "kind": "open", "prize": null, "solved": false, "title": "What is known about realizability model of the real analysis?"}
 {"fields": ["Number Theory"], "id": "mo-49269", "kind": "open", "prize": null, "solved": false, "title": "Iwasawa main conjectures vs Bloch-Kato conjectures"}
-{"fields": ["Harmonic Analysis"], "id": "mo-492695", "kind": "open", "prize": null, "solved": false, "title": "Closed-form Expression for Spherical Integral I(n, m)"}
+{"fields": ["Harmonic Analysis"], "id": "mo-492695", "kind": "known", "prize": null, "solved": true, "title": "Closed-form Expression for Spherical Integral I(n, m)"}
 {"fields": ["Algebraic Geometry"], "id": "mo-492698", "kind": "open", "prize": null, "solved": false, "title": "Connected components of real cubic hypersurfaces"}
 {"fields": ["General Algebra", "Logic & Foundations"], "id": "mo-492706", "kind": "open", "prize": null, "solved": false, "title": "When is every s-pure exact sequence pure, and every s-flat module flat?"}
 {"fields": ["Algebraic Geometry", "Logic & Foundations"], "id": "mo-492711", "kind": "open", "prize": null, "solved": false, "title": "Ext formulas of intersection cohomology sheaves"}
@@ -8718,7 +8716,7 @@
 {"fields": ["Group Theory"], "id": "mo-500282", "kind": "open", "prize": null, "solved": false, "title": "A question about the length function in affine Weyl groups"}
 {"fields": ["Convex & Discrete Geometry"], "id": "mo-500304", "kind": "open", "prize": null, "solved": false, "title": "Is every geodesic net in a NPC ball a minimizer?"}
 {"fields": ["Convex & Discrete Geometry"], "id": "mo-500316", "kind": "open", "prize": null, "solved": false, "title": "Changes to the Delaunay Triangulation after deleting a point inside the convex hull"}
-{"fields": ["Convex & Discrete Geometry"], "id": "mo-500323", "kind": "open", "prize": null, "solved": false, "title": "Tangent space on polyhedral spaces"}
+{"fields": ["Convex & Discrete Geometry"], "id": "mo-500323", "kind": "known", "prize": null, "solved": true, "title": "Tangent space on polyhedral spaces"}
 {"fields": ["Combinatorics", "Harmonic Analysis"], "id": "mo-500326", "kind": "open", "prize": null, "solved": false, "title": "Analytic continuation of algebraic functions"}
 {"fields": ["Combinatorics", "Logic & Foundations"], "id": "mo-500330", "kind": "unformalized", "prize": null, "solved": false, "title": "CH-preserving powerfully ccc forcing of size 2^(ℵ₁)"}
 {"fields": ["General Algebra"], "id": "mo-500353", "kind": "known", "prize": null, "solved": true, "title": "Ind completion functor"}
@@ -8887,7 +8885,7 @@
 {"fields": ["General Topology"], "id": "mo-502052", "kind": "open", "prize": null, "solved": false, "title": "On the existence of an embedding into S⁷"}
 {"fields": ["General Algebra"], "id": "mo-502111", "kind": "open", "prize": null, "solved": false, "title": "Faithful localization functors"}
 {"fields": ["General Algebra"], "id": "mo-50236", "kind": "open", "prize": null, "solved": false, "title": "For which dg-algebras is a dg-module with bounded cohomology quasi-isomorphic to a bounded dg-module?"}
-{"fields": ["General Algebra"], "id": "mo-50243", "kind": "open", "prize": null, "solved": false, "title": "questions on central simple algebras"}
+{"fields": ["General Algebra"], "id": "mo-50243", "kind": "known", "prize": null, "solved": true, "title": "questions on central simple algebras"}
 {"fields": ["General Algebra", "General Topology"], "id": "mo-50257", "kind": "open", "prize": null, "solved": false, "title": "homotopy domination that splits a non-split epimorphism and still wants to be a homotopy equivalence"}
 {"fields": ["Algebraic Geometry", "Operator Theory"], "id": "mo-50275", "kind": "open", "prize": null, "solved": false, "title": "A puzzling remark of Manin (ICM 1978)"}
 {"fields": ["Uncategorised"], "id": "mo-50289", "kind": "open", "prize": null, "solved": false, "title": "deformation of abelian varieties"}
@@ -9341,7 +9339,7 @@
 {"fields": ["General Algebra"], "id": "mo-508103", "kind": "open", "prize": null, "solved": false, "title": "Transcendental elements in matrix rings"}
 {"fields": ["Dynamical Systems"], "id": "mo-508109", "kind": "open", "prize": null, "solved": false, "title": "Mane's theorem for hyperbolicity for C^(1+BV) maps: clarification and a question"}
 {"fields": ["Number Theory"], "id": "mo-508114", "kind": "open", "prize": null, "solved": false, "title": "Sum of two prime powers equals a third"}
-{"fields": ["General Algebra"], "id": "mo-508118", "kind": "unformalized", "prize": null, "solved": false, "title": "Is there a proof of Schafer's theorem for alternative divisible rings of characteristic 2?"}
+{"fields": ["General Algebra"], "id": "mo-508118", "kind": "open", "prize": null, "solved": false, "title": "Is there a proof of Schafer's theorem for alternative divisible rings of characteristic 2?"}
 {"fields": ["Algebraic Geometry"], "id": "mo-508133", "kind": "open", "prize": null, "solved": false, "title": "G-equivariant coherent reflexive sheaves on X and coherent sheaves on X/G"}
 {"fields": ["General Algebra", "Logic & Foundations"], "id": "mo-508173", "kind": "open", "prize": null, "solved": false, "title": "Projectives and injectives in hom-finite abelian categories"}
 {"fields": ["Combinatorics", "Computational Complexity"], "id": "mo-508213", "kind": "open", "prize": null, "solved": false, "title": "Complexity of finding a permutation involving alternating sums"}
@@ -9361,7 +9359,7 @@
 {"fields": ["General Topology"], "id": "mo-508342", "kind": "open", "prize": null, "solved": false, "title": "Does the \"nerve functor\" from cubical sets to simplicial sets preserve weak equivalences?"}
 {"fields": ["Group Theory"], "id": "mo-508345", "kind": "open", "prize": null, "solved": false, "title": "On groups acting nicely on a contractible space"}
 {"fields": ["General Topology", "Logic & Foundations"], "id": "mo-508360", "kind": "open", "prize": null, "solved": false, "title": "A construction by P. Nyikos of a non-metrizable manifold"}
-{"fields": ["Algebraic Geometry", "General Topology"], "id": "mo-508363", "kind": "unformalized", "prize": null, "solved": false, "title": "Good groups for unipotent completions"}
+{"fields": ["Algebraic Geometry", "General Topology"], "id": "mo-508363", "kind": "open", "prize": null, "solved": false, "title": "Good groups for unipotent completions"}
 {"fields": ["Combinatorics"], "id": "mo-508368", "kind": "open", "prize": null, "solved": false, "title": "Counting functions on finite sets of given \"nilpotency index\""}
 {"fields": ["Number Theory"], "id": "mo-508373", "kind": "open", "prize": null, "solved": false, "title": "Question about \"specialization induces an injection on a finitely generated group\""}
 {"fields": ["Combinatorics", "Computational Complexity"], "id": "mo-508381", "kind": "open", "prize": null, "solved": false, "title": "Constructing hard to solve TSP instances"}
@@ -9397,7 +9395,7 @@
 {"fields": ["General Algebra"], "id": "mo-50867", "kind": "open", "prize": null, "solved": false, "title": "Embedding Quantum SL(2) into the Quantum Matrices"}
 {"fields": ["Operator Theory"], "id": "mo-508674", "kind": "open", "prize": null, "solved": false, "title": "Does equi-integrability in Lₚ exclude copies of ℓₚ?"}
 {"fields": ["Logic & Foundations"], "id": "mo-508677", "kind": "open", "prize": null, "solved": false, "title": "Existence of Kurepa trees, in the generic extension, of size larger than the forcing notion"}
-{"fields": ["General Algebra"], "id": "mo-508687", "kind": "unformalized", "prize": null, "solved": false, "title": "Lurie’s construction of Tor-spectral sequence"}
+{"fields": ["General Algebra"], "id": "mo-508687", "kind": "open", "prize": null, "solved": false, "title": "Lurie’s construction of Tor-spectral sequence"}
 {"fields": ["Convex & Discrete Geometry", "Harmonic Analysis"], "id": "mo-508711", "kind": "open", "prize": null, "solved": false, "title": "Geometric lemma in Mockenhaupt-Seeger-Sogge"}
 {"fields": ["Convex & Discrete Geometry"], "id": "mo-508744", "kind": "known", "prize": null, "solved": true, "title": "Possible numbers of integer points that an n-by-n square can cover"}
 {"fields": ["General Algebra"], "id": "mo-508770", "kind": "open", "prize": null, "solved": false, "title": "Classification of symmetric bilinear forms over Laurent polynomial ring under congruence and Schur complement"}
@@ -9453,7 +9451,7 @@
 {"fields": ["Algebraic Geometry", "Logic & Foundations"], "id": "mo-509294", "kind": "open", "prize": null, "solved": false, "title": "Filtration of a vector bundle on ℙ² using the Beilinson spectral sequence"}
 {"fields": ["Number Theory"], "id": "mo-509304", "kind": "open", "prize": null, "solved": false, "title": "Is the Hausdorff dimension of the Apollonian gasket irrational?"}
 {"fields": ["Algebraic Geometry", "General Algebra"], "id": "mo-509310", "kind": "open", "prize": null, "solved": false, "title": "Higher Chow groups of singular scheme over Z"}
-{"fields": ["Uncategorised"], "id": "mo-509327", "kind": "open", "prize": null, "solved": false, "title": "An old question on well-ordered sets of curves"}
+{"fields": ["Uncategorised"], "id": "mo-509327", "kind": "known", "prize": null, "solved": true, "title": "An old question on well-ordered sets of curves"}
 {"fields": ["Differential Geometry"], "id": "mo-509337", "kind": "open", "prize": null, "solved": false, "title": "Bottle-like Klein bottle"}
 {"fields": ["General Topology"], "id": "mo-509353", "kind": "open", "prize": null, "solved": false, "title": "Relationship between parametric pseudo-manifolds (Gallier) and topological pseudomanifolds"}
 {"fields": ["Harmonic Analysis", "Operator Theory"], "id": "mo-509359", "kind": "open", "prize": null, "solved": false, "title": "Is the one-sided concentration function of a non-neg­ative integrable function absolutely continuous?"}
@@ -9514,7 +9512,7 @@
 {"fields": ["Number Theory"], "id": "mo-509842", "kind": "open", "prize": null, "solved": false, "title": "How do you estimate this bilinear exponential sum?"}
 {"fields": ["Number Theory"], "id": "mo-509849", "kind": "known", "prize": null, "solved": true, "title": "Equality of two sequences from numbers of the form pⁿq^m"}
 {"fields": ["Differential Geometry", "General Topology"], "id": "mo-509860", "kind": "open", "prize": null, "solved": false, "title": "Smooth unknotting of noncompact manifolds in high codimension?"}
-{"fields": ["Logic & Foundations"], "id": "mo-509868", "kind": "unformalized", "prize": null, "solved": false, "title": "Is Z + Differentiable Functionality interpretable by ZFC?"}
+{"fields": ["Logic & Foundations"], "id": "mo-509868", "kind": "open", "prize": null, "solved": false, "title": "Is Z + Differentiable Functionality interpretable by ZFC?"}
 {"fields": ["Algebraic Geometry"], "id": "mo-509876", "kind": "open", "prize": null, "solved": false, "title": "Is there a characterization of coherent sheaves as H¹(X, G) analogous to that of locally free sheaves?"}
 {"fields": ["General Algebra"], "id": "mo-509886", "kind": "known", "prize": null, "solved": true, "title": "Sifted colimits in walking \"finite structure\" categories"}
 {"fields": ["General Algebra", "Logic & Foundations"], "id": "mo-509903", "kind": "open", "prize": null, "solved": false, "title": "What is the correct category of \"complete objects\"?"}
@@ -9528,7 +9526,7 @@
 {"fields": ["Number Theory"], "id": "mo-509986", "kind": "open", "prize": null, "solved": false, "title": "Smooth numbers near squarefree numbers"}
 {"fields": ["Number Theory"], "id": "mo-509987", "kind": "known", "prize": null, "solved": true, "title": "Sharp lower bounds for the Dedekind eta function as y → 0 in the upper half-plane"}
 {"fields": ["General Algebra", "Group Theory"], "id": "mo-509988", "kind": "known", "prize": null, "solved": true, "title": "Set-theoretic solutions to the Yang-Baxter equations and racks"}
-{"fields": ["Logic & Foundations"], "id": "mo-509991", "kind": "unformalized", "prize": null, "solved": false, "title": "Does IZF_(Rep) prove that L_(ω₁^(CK)) is a model of IKP (with Σ₀-collection)?"}
+{"fields": ["Logic & Foundations"], "id": "mo-509991", "kind": "open", "prize": null, "solved": false, "title": "Does IZF_(Rep) prove that L_(ω₁^(CK)) is a model of IKP (with Σ₀-collection)?"}
 {"fields": ["General Algebra", "Logic & Foundations"], "id": "mo-509992", "kind": "known", "prize": null, "solved": true, "title": "Confusion about the proof of lemma 2.4.3 from Kapranov's \"Heisenberg doubles and derived categories\""}
 {"fields": ["General Topology"], "id": "mo-509998", "kind": "open", "prize": null, "solved": false, "title": "Maximizing the Euler characteristic of a nullbordism"}
 {"fields": ["General Algebra", "Operator Theory"], "id": "mo-510001", "kind": "open", "prize": null, "solved": false, "title": "Odd spectral moments for conjugate subgroups"}
@@ -9750,7 +9748,7 @@
 {"fields": ["General Topology"], "id": "mo-512095", "kind": "open", "prize": null, "solved": false, "title": "Neat Embeddings of Manifolds with faces"}
 {"fields": ["Number Theory"], "id": "mo-512119", "kind": "open", "prize": null, "solved": false, "title": "Do there exist polynomials of degree and height M taking prime values at 1, 2, …, M?"}
 {"fields": ["Group Theory"], "id": "mo-512137", "kind": "open", "prize": null, "solved": false, "title": "Lifting a lemma from residually solvable groups to free-by-solvable groups"}
-{"fields": ["Uncategorised"], "id": "mo-512138", "kind": "unformalized", "prize": null, "solved": false, "title": "Teichmüller embeddings of T(S_(1,1)) preserving parabolic fixed-point sets"}
+{"fields": ["Uncategorised"], "id": "mo-512138", "kind": "open", "prize": null, "solved": false, "title": "Teichmüller embeddings of T(S_(1,1)) preserving parabolic fixed-point sets"}
 {"fields": ["Combinatorics"], "id": "mo-512148", "kind": "open", "prize": null, "solved": false, "title": "Lower bound for the number of generated sets #2"}
 {"fields": ["Algebraic Geometry", "General Topology"], "id": "mo-512149", "kind": "open", "prize": null, "solved": false, "title": "Descent on twisted complexes"}
 {"fields": ["Uncategorised"], "id": "mo-512153", "kind": "open", "prize": null, "solved": false, "title": "Continuous homomorphism from the real numbers to the group of diffeomorphisms"}
@@ -9885,7 +9883,7 @@
 {"fields": ["General Algebra", "Group Theory"], "id": "mo-513441", "kind": "open", "prize": null, "solved": false, "title": "Isomorphisms between certain twisted Chevalley groups and untwisted Chevalley groups"}
 {"fields": ["Combinatorics", "Logic & Foundations"], "id": "mo-513448", "kind": "open", "prize": null, "solved": false, "title": "Strength of clubsuit *(S) and its relatives"}
 {"fields": ["Number Theory"], "id": "mo-513451", "kind": "unformalized", "prize": null, "solved": false, "title": "Class number one problem for non-Galois cubic fields"}
-{"fields": ["Convex & Discrete Geometry"], "id": "mo-513505", "kind": "open", "prize": null, "solved": false, "title": "When is the envelope of a family of circles convex?"}
+{"fields": ["Convex & Discrete Geometry"], "id": "mo-513505", "kind": "known", "prize": null, "solved": true, "title": "When is the envelope of a family of circles convex?"}
 {"fields": ["Differential Geometry"], "id": "mo-513534", "kind": "open", "prize": null, "solved": false, "title": "Has anyone put a scalar field theory on a diffeological space?"}
 {"fields": ["Combinatorics", "Logic & Foundations"], "id": "mo-513538", "kind": "open", "prize": null, "solved": false, "title": "Fraïssé limit of the intersection-closed families of sets"}
 {"fields": ["Uncategorised"], "id": "mo-513563", "kind": "open", "prize": null, "solved": false, "title": "Prove (∑_(k=1)^mk^xlog k)/(∑ _(k=1)^mk^x)-(∑ _(k=1)^m(k-a)^x log (k-a))/(∑ _(k=1)^m(k-a)^x)≥log (m+a)/(m)"}
@@ -9953,7 +9951,7 @@
 {"fields": ["Combinatorics"], "id": "mo-514260", "kind": "open", "prize": null, "solved": false, "title": "Does the vertex-substitution argument actually prove the Reconstruction Conjecture?"}
 {"fields": ["Combinatorics"], "id": "mo-514277", "kind": "open", "prize": null, "solved": false, "title": "Vertex and minor critical graph"}
 {"fields": ["Number Theory"], "id": "mo-514279", "kind": "open", "prize": null, "solved": false, "title": "Efforts to obtain explicit results from “effectively computable” results"}
-{"fields": ["General Algebra"], "id": "mo-514280", "kind": "open", "prize": null, "solved": false, "title": "What property of Δᵢₙⱼ → Δ implies that the forgetful functor from categories to semicategories admits a right adjoint?"}
+{"fields": ["General Algebra"], "id": "mo-514280", "kind": "known", "prize": null, "solved": true, "title": "What property of Δᵢₙⱼ → Δ implies that the forgetful functor from categories to semicategories admits a right adjoint?"}
 {"fields": ["Differential Geometry", "General Algebra"], "id": "mo-514288", "kind": "open", "prize": null, "solved": false, "title": "Minkowski's existence theorem for polytopes with mixed causal facet normals?"}
 {"fields": ["Number Theory"], "id": "mo-514297", "kind": "open", "prize": null, "solved": false, "title": "Positive integer solutions to x⁴+3y⁴=z⁴+t⁴"}
 {"fields": ["Algebraic Geometry", "General Topology"], "id": "mo-514305", "kind": "open", "prize": null, "solved": false, "title": "Representability of the stack of (elliptic) curves by a spectral DM stack"}
@@ -9978,13 +9976,13 @@
 {"fields": ["Uncategorised"], "id": "mo-514559", "kind": "open", "prize": null, "solved": false, "title": "Closed form for the nimbers of this \"mesh\" game?"}
 {"fields": ["Combinatorics", "General Algebra"], "id": "mo-514575", "kind": "open", "prize": null, "solved": false, "title": "Is this rational function a Hilbert series?"}
 {"fields": ["Uncategorised"], "id": "mo-514585", "kind": "open", "prize": null, "solved": false, "title": "The Conway Normal Form and decreasing indices"}
-{"fields": ["Combinatorics", "Group Theory"], "id": "mo-514593", "kind": "open", "prize": null, "solved": false, "title": "Local conditions on vertex-transitive graphs that guarantee polynomial growth"}
+{"fields": ["Combinatorics", "Group Theory"], "id": "mo-514593", "kind": "known", "prize": null, "solved": false, "title": "Local conditions on vertex-transitive graphs that guarantee polynomial growth"}
 {"fields": ["Combinatorics"], "id": "mo-514605", "kind": "open", "prize": null, "solved": false, "title": "Is the geometric spacing of Collatz record breakers (ratio ≈ 4/3) known?"}
 {"fields": ["Number Theory"], "id": "mo-514611", "kind": "open", "prize": null, "solved": false, "title": "Galois group of x(x-1)…(x-p+1)+1"}
 {"fields": ["Combinatorics", "Number Theory"], "id": "mo-514613", "kind": "open", "prize": null, "solved": false, "title": "Are prime-difference matrices always nonsingular?"}
 {"fields": ["Combinatorics"], "id": "mo-514628", "kind": "open", "prize": null, "solved": false, "title": "Area of a union of parallelograms determined by a permutation"}
 {"fields": ["Combinatorics"], "id": "mo-514640", "kind": "open", "prize": null, "solved": false, "title": "Dimension metric of the Hamming graph H(4,6)"}
-{"fields": ["Combinatorics"], "id": "mo-514650", "kind": "known", "prize": null, "solved": false, "title": "Positivity of β-double Grothendieck polynomials in terms of double Schubert polynomials"}
+{"fields": ["Combinatorics"], "id": "mo-514650", "kind": "known", "prize": null, "solved": true, "title": "Positivity of β-double Grothendieck polynomials in terms of double Schubert polynomials"}
 {"fields": ["Operator Theory"], "id": "mo-514659", "kind": "open", "prize": null, "solved": false, "title": "Which Banach algebras are isomorphic to subalgebras of amenable Banach algebras?"}
 {"fields": ["Number Theory"], "id": "mo-514660", "kind": "open", "prize": null, "solved": false, "title": "On Kohnen's version of the Shimura lift"}
 {"fields": ["Algebraic Geometry", "General Algebra"], "id": "mo-51467", "kind": "open", "prize": null, "solved": false, "title": "Naturality of the associated sheaf"}
@@ -10139,7 +10137,7 @@
 {"fields": ["Harmonic Analysis"], "id": "mo-53067", "kind": "open", "prize": null, "solved": false, "title": "Question in complex analysis arising from large N gauge theory"}
 {"fields": ["Number Theory"], "id": "mo-53075", "kind": "open", "prize": null, "solved": false, "title": "Stickelberger's congruence for Gauss sums"}
 {"fields": ["Number Theory"], "id": "mo-53095", "kind": "open", "prize": null, "solved": false, "title": "Higher-dimensional analogs of the Farey sequence/Riemann hypothesis connection?"}
-{"fields": ["Algebraic Geometry"], "id": "mo-53097", "kind": "open", "prize": null, "solved": false, "title": "What is the nature of the zero locus of a section of a coherent sheaf?"}
+{"fields": ["Algebraic Geometry"], "id": "mo-53097", "kind": "known", "prize": null, "solved": true, "title": "What is the nature of the zero locus of a section of a coherent sheaf?"}
 {"fields": ["General Algebra"], "id": "mo-53109", "kind": "open", "prize": null, "solved": false, "title": "Something new in old question about sums of three polynomial cubes ?"}
 {"fields": ["General Algebra"], "id": "mo-53174", "kind": "open", "prize": null, "solved": false, "title": "A general theory of multiplicity-free actions of G× H?"}
 {"fields": ["General Algebra", "Operator Theory"], "id": "mo-532", "kind": "open", "prize": null, "solved": false, "title": "Pimsner-Popa Bases"}
@@ -10506,7 +10504,7 @@
 {"fields": ["Uncategorised"], "id": "mo-63555", "kind": "open", "prize": null, "solved": false, "title": "Cholesky Rank-1 downdate extension"}
 {"fields": ["Harmonic Analysis"], "id": "mo-63593", "kind": "open", "prize": null, "solved": false, "title": "Bounding the discrete l2 norm for polynomials."}
 {"fields": ["Group Theory"], "id": "mo-63626", "kind": "open", "prize": null, "solved": false, "title": "Sticking subgroups in different directions - symmetric group"}
-{"fields": ["Logic & Foundations"], "id": "mo-63636", "kind": "open", "prize": null, "solved": false, "title": "What groups are Lie groups?"}
+{"fields": ["Logic & Foundations"], "id": "mo-63636", "kind": "known", "prize": null, "solved": true, "title": "What groups are Lie groups?"}
 {"fields": ["Algebraic Geometry"], "id": "mo-63707", "kind": "open", "prize": null, "solved": false, "title": "Degree of a Variety"}
 {"fields": ["Real Functions"], "id": "mo-63743", "kind": "unformalized", "prize": null, "solved": false, "title": "Existence of solutions to elliptic PDE in undbounded domain"}
 {"fields": ["General Algebra", "Harmonic Analysis"], "id": "mo-63777", "kind": "open", "prize": null, "solved": false, "title": "Characterizing the surcomplex numbers"}
@@ -10632,7 +10630,7 @@
 {"fields": ["Algebraic Geometry", "General Algebra"], "id": "mo-67051", "kind": "open", "prize": null, "solved": false, "title": "Ext functor, filtered complexes and spectral sequences"}
 {"fields": ["Number Theory"], "id": "mo-67057", "kind": "open", "prize": null, "solved": false, "title": "Bounding the number of solutions of the Thue Equation"}
 {"fields": ["Uncategorised"], "id": "mo-67078", "kind": "open", "prize": null, "solved": false, "title": "Toric Kahler Manifolds"}
-{"fields": ["Number Theory"], "id": "mo-67085", "kind": "open", "prize": null, "solved": false, "title": "Points of bounded height in a number field"}
+{"fields": ["Number Theory"], "id": "mo-67085", "kind": "known", "prize": null, "solved": true, "title": "Points of bounded height in a number field"}
 {"fields": ["Algebraic Geometry", "General Algebra"], "id": "mo-67097", "kind": "open", "prize": null, "solved": false, "title": "Terminal quasi-affine varieties?"}
 {"fields": ["Differential Geometry", "Logic & Foundations"], "id": "mo-67112", "kind": "open", "prize": null, "solved": false, "title": "On homeomorphic compact connected topological groups"}
 {"fields": ["General Algebra"], "id": "mo-67121", "kind": "open", "prize": null, "solved": false, "title": "Sections of 2-vector bundles"}
@@ -10720,7 +10718,7 @@
 {"fields": ["Differential Geometry", "Dynamical Systems"], "id": "mo-69395", "kind": "open", "prize": null, "solved": false, "title": "volume entropy for manifolds with boundary?"}
 {"fields": ["General Algebra"], "id": "mo-69397", "kind": "open", "prize": null, "solved": false, "title": "p-groups as rational points of unipotent groups"}
 {"fields": ["Differential Geometry", "General Topology"], "id": "mo-69405", "kind": "unformalized", "prize": null, "solved": false, "title": "SFT gluing on chain level in Floer homology?"}
-{"fields": ["Uncategorised"], "id": "mo-69411", "kind": "open", "prize": null, "solved": false, "title": "Bound on the real part of roots of a polynomial"}
+{"fields": ["Uncategorised"], "id": "mo-69411", "kind": "known", "prize": null, "solved": true, "title": "Bound on the real part of roots of a polynomial"}
 {"fields": ["General Algebra", "Operator Theory"], "id": "mo-69419", "kind": "known", "prize": null, "solved": true, "title": "Spectrum of a symmetric Toeplitz operator"}
 {"fields": ["Algebraic Geometry"], "id": "mo-69426", "kind": "open", "prize": null, "solved": false, "title": "Integrating over the real points of an algebraic variety"}
 {"fields": ["Probability"], "id": "mo-69495", "kind": "open", "prize": null, "solved": false, "title": "Is there a problem with the Wishart distribution?"}
@@ -10899,7 +10897,7 @@
 {"fields": ["Group Theory"], "id": "mo-72990", "kind": "open", "prize": null, "solved": false, "title": "When do reflection groups act discretely on quadrics in indefinite/semi-Riemannian situation?"}
 {"fields": ["Uncategorised"], "id": "mo-73004", "kind": "open", "prize": null, "solved": false, "title": "Equivalence classes induced on binary strings by set of permutations"}
 {"fields": ["Convex & Discrete Geometry", "Differential Geometry"], "id": "mo-73010", "kind": "open", "prize": null, "solved": false, "title": "Sobolev type inequalities involving affine metric"}
-{"fields": ["Probability"], "id": "mo-73015", "kind": "open", "prize": null, "solved": false, "title": "Taylor approximation of a function of a random variable"}
+{"fields": ["Probability"], "id": "mo-73015", "kind": "known", "prize": null, "solved": true, "title": "Taylor approximation of a function of a random variable"}
 {"fields": ["Harmonic Analysis", "Probability"], "id": "mo-73019", "kind": "open", "prize": null, "solved": false, "title": "Numerically finding a Mercer expansion for a given covariance kernel"}
 {"fields": ["Differential Geometry"], "id": "mo-73027", "kind": "open", "prize": null, "solved": false, "title": "How many curves can fit on a sphere without intersecting?"}
 {"fields": ["Algebraic Geometry", "General Algebra"], "id": "mo-73029", "kind": "open", "prize": null, "solved": false, "title": "Computing Ext for toric divisors"}
@@ -10989,7 +10987,7 @@
 {"fields": ["Harmonic Analysis", "Operator Theory"], "id": "mo-75496", "kind": "open", "prize": null, "solved": false, "title": "Consequence of Modified Young's inequality"}
 {"fields": ["General Algebra", "Number Theory"], "id": "mo-75514", "kind": "open", "prize": null, "solved": false, "title": "L-function of an algebraic group defined over a function field"}
 {"fields": ["Logic & Foundations", "Number Theory"], "id": "mo-75518", "kind": "open", "prize": null, "solved": false, "title": "Lefschetz fixed point formula for arithmetic quotients in presence of torsion"}
-{"fields": ["Algebraic Geometry"], "id": "mo-75529", "kind": "open", "prize": null, "solved": false, "title": "On a fiber square flat pullback commutes with proper pushforward"}
+{"fields": ["Algebraic Geometry"], "id": "mo-75529", "kind": "known", "prize": null, "solved": true, "title": "On a fiber square flat pullback commutes with proper pushforward"}
 {"fields": ["General Algebra"], "id": "mo-75533", "kind": "open", "prize": null, "solved": false, "title": "K-Theory as a special λ-ring"}
 {"fields": ["Algebraic Geometry"], "id": "mo-75581", "kind": "open", "prize": null, "solved": false, "title": "An irreducible germ of holomorphic function at origin is still irreducible around the origin?"}
 {"fields": ["Combinatorics"], "id": "mo-75585", "kind": "open", "prize": null, "solved": false, "title": "Kruskal-Katona type question for union-closed families of sets"}
@@ -11015,7 +11013,7 @@
 {"fields": ["Uncategorised"], "id": "mo-76075", "kind": "open", "prize": null, "solved": false, "title": "Number of breakpoints in parametric maximum flow problems"}
 {"fields": ["Harmonic Analysis"], "id": "mo-76136", "kind": "open", "prize": null, "solved": false, "title": "proving fast decrease of Fourier transforms"}
 {"fields": ["General Algebra", "General Topology"], "id": "mo-76167", "kind": "open", "prize": null, "solved": false, "title": "Fine and acyclic sheaves on locales"}
-{"fields": ["Probability"], "id": "mo-76171", "kind": "open", "prize": null, "solved": false, "title": "Stochastic Green-Gauss Theorem"}
+{"fields": ["Probability"], "id": "mo-76171", "kind": "known", "prize": null, "solved": true, "title": "Stochastic Green-Gauss Theorem"}
 {"fields": ["Number Theory"], "id": "mo-76280", "kind": "open", "prize": null, "solved": false, "title": "Exact consistency-strength of \"all projective sets are Ramsey\""}
 {"fields": ["Probability"], "id": "mo-76324", "kind": "open", "prize": null, "solved": false, "title": "Forcing the existence of a Condorcet Winner"}
 {"fields": ["Algebraic Geometry", "General Algebra"], "id": "mo-76369", "kind": "open", "prize": null, "solved": false, "title": "How to decide if two surfaces occurring in Springer theory are isomorphic?"}
@@ -11206,7 +11204,7 @@
 {"fields": ["Algebraic Geometry", "General Topology"], "id": "mo-80344", "kind": "open", "prize": null, "solved": false, "title": "Infinity-groupoid on the etale site of a scheme."}
 {"fields": ["Convex & Discrete Geometry", "Probability"], "id": "mo-80345", "kind": "open", "prize": null, "solved": false, "title": "Terrain Generation: Infinite 2D space filled with Diffusion-limited aggregation clusters?"}
 {"fields": ["Uncategorised"], "id": "mo-80366", "kind": "open", "prize": null, "solved": false, "title": "Invariants of co-diagonalizability in real symmetric matrices"}
-{"fields": ["Differential Geometry", "General Topology"], "id": "mo-80373", "kind": "open", "prize": null, "solved": false, "title": "Smoothness of vector fields with smooth flow"}
+{"fields": ["Differential Geometry", "General Topology"], "id": "mo-80373", "kind": "known", "prize": null, "solved": true, "title": "Smoothness of vector fields with smooth flow"}
 {"fields": ["General Algebra"], "id": "mo-80383", "kind": "open", "prize": null, "solved": false, "title": "The role of \"minimal\" minimal primes"}
 {"fields": ["Harmonic Analysis"], "id": "mo-80529", "kind": "open", "prize": null, "solved": false, "title": "Characterizing essential singularities"}
 {"fields": ["Combinatorics"], "id": "mo-80532", "kind": "open", "prize": null, "solved": false, "title": "Maximum graph cut in directed planar graphs"}
@@ -11490,7 +11488,7 @@
 {"fields": ["Combinatorics"], "id": "mo-86067", "kind": "open", "prize": null, "solved": false, "title": "Bound on coefficients in Young tableuax"}
 {"fields": ["Algebraic Geometry"], "id": "mo-86094", "kind": "open", "prize": null, "solved": false, "title": "Do there exist weak Lefschetz-type statements that were proved for varieties over complex numbers, but were not proved in finite characteristic?"}
 {"fields": ["General Algebra"], "id": "mo-86096", "kind": "open", "prize": null, "solved": false, "title": "Hecke Operators for Γ₁(N) with character?"}
-{"fields": ["Harmonic Analysis"], "id": "mo-86097", "kind": "open", "prize": null, "solved": false, "title": "Construction of reals extended to Cesàro sequences"}
+{"fields": ["Harmonic Analysis"], "id": "mo-86097", "kind": "known", "prize": null, "solved": true, "title": "Construction of reals extended to Cesàro sequences"}
 {"fields": ["General Algebra", "Number Theory"], "id": "mo-86131", "kind": "open", "prize": null, "solved": false, "title": "is exponential diophantine over Qp"}
 {"fields": ["Algebraic Geometry"], "id": "mo-86150", "kind": "open", "prize": null, "solved": false, "title": "Numerical groups under birational morphisms"}
 {"fields": ["Logic & Foundations"], "id": "mo-86151", "kind": "open", "prize": null, "solved": false, "title": "Boolean-Valued Models vs. the Infinite-valued Logic of Lukasiewicz and set theory"}
@@ -11553,7 +11551,7 @@
 {"fields": ["Number Theory"], "id": "mo-87113", "kind": "open", "prize": null, "solved": false, "title": "Alternating sums of powers of the lngamma (small fₚ(x) = ∑ log(k!)^p xᵏ at small x=-1)"}
 {"fields": ["General Algebra"], "id": "mo-87120", "kind": "open", "prize": null, "solved": false, "title": "When do coproducts commute with filtered projective limits?"}
 {"fields": ["Algebraic Geometry", "Logic & Foundations"], "id": "mo-87132", "kind": "open", "prize": null, "solved": false, "title": "Fourier-Mukai bimodule"}
-{"fields": ["General Algebra"], "id": "mo-87146", "kind": "open", "prize": null, "solved": false, "title": "Algebras with supremum-founded subalgebra lattice"}
+{"fields": ["General Algebra"], "id": "mo-87146", "kind": "known", "prize": null, "solved": true, "title": "Algebras with supremum-founded subalgebra lattice"}
 {"fields": ["Algebraic Geometry"], "id": "mo-87150", "kind": "known", "prize": null, "solved": true, "title": "Zariski tangent space of a scheme as the vector space of derivations"}
 {"fields": ["Algebraic Geometry"], "id": "mo-87155", "kind": "open", "prize": null, "solved": false, "title": "limit of étale cohomology with supports"}
 {"fields": ["General Topology", "Probability"], "id": "mo-87204", "kind": "open", "prize": null, "solved": false, "title": "Products for probability theory using zero sets instead of open sets"}
@@ -11604,13 +11602,13 @@
 {"fields": ["Number Theory"], "id": "mo-88175", "kind": "open", "prize": null, "solved": false, "title": "Regarding the surjectivity of the class numbers"}
 {"fields": ["Algebraic Geometry"], "id": "mo-88182", "kind": "known", "prize": null, "solved": true, "title": "What is the dimension of a sheaf?"}
 {"fields": ["Algebraic Geometry", "General Algebra"], "id": "mo-88214", "kind": "open", "prize": null, "solved": false, "title": "Quantum dynamics on varieties: asymptotic quantum trace distance on SHL varieties"}
-{"fields": ["Number Theory"], "id": "mo-88242", "kind": "open", "prize": null, "solved": false, "title": "About Kummer Theory"}
+{"fields": ["Number Theory"], "id": "mo-88242", "kind": "known", "prize": null, "solved": true, "title": "About Kummer Theory"}
 {"fields": ["Uncategorised"], "id": "mo-88260", "kind": "open", "prize": null, "solved": false, "title": "Padé approximations of e"}
 {"fields": ["Algebraic Geometry"], "id": "mo-88286", "kind": "open", "prize": null, "solved": false, "title": "Does every Abelian variety have a finite resolution by Jacobians?"}
 {"fields": ["Combinatorics", "Probability"], "id": "mo-88382", "kind": "open", "prize": null, "solved": false, "title": "Another generalized coupon collector's problem"}
 {"fields": ["Dynamical Systems", "Group Theory"], "id": "mo-88441", "kind": "open", "prize": null, "solved": false, "title": "Centralizers of group actions"}
 {"fields": ["Uncategorised"], "id": "mo-88468", "kind": "open", "prize": null, "solved": false, "title": "Local splitting of modular Galois representations as p varies"}
-{"fields": ["Probability"], "id": "mo-88475", "kind": "open", "prize": null, "solved": false, "title": "first passage time, brownian motion"}
+{"fields": ["Probability"], "id": "mo-88475", "kind": "known", "prize": null, "solved": true, "title": "first passage time, brownian motion"}
 {"fields": ["Algebraic Geometry"], "id": "mo-88500", "kind": "open", "prize": null, "solved": false, "title": "Degree two subschemes of projective space"}
 {"fields": ["Combinatorics", "Probability"], "id": "mo-88503", "kind": "open", "prize": null, "solved": false, "title": "The mean number of vertices in small connected components of random geometric graphs"}
 {"fields": ["General Algebra"], "id": "mo-88509", "kind": "known", "prize": null, "solved": true, "title": "minimum rank of a general matrix"}
@@ -11826,7 +11824,7 @@
 {"fields": ["Uncategorised"], "id": "mo-92798", "kind": "known", "prize": null, "solved": true, "title": "Conditions ensuring an order betweenthe smallest eigenvalues of two positive definite Jacobi matrices"}
 {"fields": ["General Algebra", "Group Theory"], "id": "mo-92846", "kind": "open", "prize": null, "solved": false, "title": "normal form of antisymmetric matrices under pseudo-orthogonal transformations"}
 {"fields": ["General Algebra", "Number Theory"], "id": "mo-92855", "kind": "open", "prize": null, "solved": false, "title": "immanant of a matrix"}
-{"fields": ["Combinatorics", "Computational Complexity"], "id": "mo-92869", "kind": "open", "prize": null, "solved": false, "title": "Quick tests for Self complementary vertex transitive graphs"}
+{"fields": ["Combinatorics", "Computational Complexity"], "id": "mo-92869", "kind": "known", "prize": null, "solved": true, "title": "Quick tests for Self complementary vertex transitive graphs"}
 {"fields": ["Uncategorised"], "id": "mo-92873", "kind": "open", "prize": null, "solved": false, "title": "how to model a linear program with step-like cost function in the objective"}
 {"fields": ["General Topology"], "id": "mo-92878", "kind": "open", "prize": null, "solved": false, "title": "Is there a natural topology on the set of open sets ?"}
 {"fields": ["Computational Complexity"], "id": "mo-92882", "kind": "unformalized", "prize": null, "solved": false, "title": "Kolmogorov complexity with bounded ressources"}
@@ -11842,7 +11840,7 @@
 {"fields": ["Logic & Foundations"], "id": "mo-93067", "kind": "unformalized", "prize": null, "solved": false, "title": "A least model contains a given model and a given set"}
 {"fields": ["Logic & Foundations"], "id": "mo-93081", "kind": "open", "prize": null, "solved": false, "title": "Set theory with selective ultrafilter"}
 {"fields": ["General Algebra", "Group Theory"], "id": "mo-93091", "kind": "known", "prize": null, "solved": true, "title": "Free affine actions of Borel subgroups"}
-{"fields": ["General Algebra"], "id": "mo-9311", "kind": "open", "prize": null, "solved": false, "title": "Cubic spline of a two-variable function"}
+{"fields": ["General Algebra"], "id": "mo-9311", "kind": "known", "prize": null, "solved": true, "title": "Cubic spline of a two-variable function"}
 {"fields": ["Probability"], "id": "mo-93135", "kind": "open", "prize": null, "solved": false, "title": "Small Configurations in Random Hypergraphs"}
 {"fields": ["Convex & Discrete Geometry", "General Algebra"], "id": "mo-93149", "kind": "open", "prize": null, "solved": false, "title": "Generalizing inequality relating Euclidean distance & Frobenius norm to Bregman divergences such as relative entropy & von Neumann divergence"}
 {"fields": ["Dynamical Systems"], "id": "mo-93151", "kind": "open", "prize": null, "solved": false, "title": "Fixed point sets that carry topology"}
@@ -11867,7 +11865,7 @@
 {"fields": ["General Topology"], "id": "mo-93512", "kind": "open", "prize": null, "solved": false, "title": "Monoid structure of oriented manifolds with connect sum"}
 {"fields": ["General Algebra"], "id": "mo-93517", "kind": "open", "prize": null, "solved": false, "title": "∞-topos and localic ∞-groupoids?"}
 {"fields": ["Number Theory"], "id": "mo-93538", "kind": "open", "prize": null, "solved": false, "title": "Subject to some conditions, is it possible to conclude a subfield of an abelian extension generated by a unit is a cyclic extension"}
-{"fields": ["General Algebra"], "id": "mo-93567", "kind": "open", "prize": null, "solved": false, "title": "Exactness for sequential unions of monomorphisms?"}
+{"fields": ["General Algebra"], "id": "mo-93567", "kind": "known", "prize": null, "solved": true, "title": "Exactness for sequential unions of monomorphisms?"}
 {"fields": ["Number Theory"], "id": "mo-93591", "kind": "unformalized", "prize": null, "solved": false, "title": "false elliptic curves and principal polarizations"}
 {"fields": ["Convex & Discrete Geometry", "Logic & Foundations"], "id": "mo-93601", "kind": "open", "prize": null, "solved": false, "title": "Concerning proofs from the axiom of choice that ℝ³ admits surprising geometrical decompositions: Can we prove there is no Borel decomposition?"}
 {"fields": ["General Algebra"], "id": "mo-93626", "kind": "open", "prize": null, "solved": false, "title": "Harish-Chandra isomorphism for loop algebras. Is the image invariant with respect to affine Weyl group ? Is there relation - Miuru transformation - affine Weyl group ?"}
@@ -11879,7 +11877,7 @@
 {"fields": ["Algebraic Geometry"], "id": "mo-93851", "kind": "open", "prize": null, "solved": false, "title": "Do deformations of isolated hypersurface singularity naturally induce deformations of their divisors?"}
 {"fields": ["Algebraic Geometry", "Number Theory"], "id": "mo-93859", "kind": "open", "prize": null, "solved": false, "title": "An arithmetic analogue of the discriminant curve of a conic bundle threefold"}
 {"fields": ["General Algebra"], "id": "mo-93888", "kind": "open", "prize": null, "solved": false, "title": "quantization of Poisson manifolds/ bialgebras"}
-{"fields": ["Logic & Foundations", "Operator Theory"], "id": "mo-93897", "kind": "open", "prize": null, "solved": false, "title": "Why groups that admit Folner Sequences are amenable"}
+{"fields": ["Logic & Foundations", "Operator Theory"], "id": "mo-93897", "kind": "known", "prize": null, "solved": true, "title": "Why groups that admit Folner Sequences are amenable"}
 {"fields": ["Combinatorics", "General Algebra"], "id": "mo-93931", "kind": "open", "prize": null, "solved": false, "title": "Partitions limit shape and LDP"}
 {"fields": ["Combinatorics", "General Algebra"], "id": "mo-93972", "kind": "open", "prize": null, "solved": false, "title": "A maximum discrepancy hypergraph 2-colouring problem"}
 {"fields": ["Combinatorics"], "id": "mo-93973", "kind": "open", "prize": null, "solved": false, "title": "sum calculation"}
@@ -11943,7 +11941,7 @@
 {"fields": ["General Algebra", "Group Theory"], "id": "mo-95337", "kind": "open", "prize": null, "solved": false, "title": "Subgroups of M-groups"}
 {"fields": ["Uncategorised"], "id": "mo-95362", "kind": "known", "prize": null, "solved": true, "title": "Bezier Curves question"}
 {"fields": ["Algebraic Geometry", "General Algebra"], "id": "mo-95395", "kind": "known", "prize": null, "solved": true, "title": "Is a certain symmetric power reprsentation of GL(m) cyclically generated"}
-{"fields": ["General Topology"], "id": "mo-95452", "kind": "open", "prize": null, "solved": false, "title": "uniqueness of f-localization"}
+{"fields": ["General Topology"], "id": "mo-95452", "kind": "known", "prize": null, "solved": true, "title": "uniqueness of f-localization"}
 {"fields": ["General Algebra"], "id": "mo-95499", "kind": "open", "prize": null, "solved": false, "title": "Cell modules for type D Weyl group"}
 {"fields": ["Probability"], "id": "mo-9551", "kind": "open", "prize": null, "solved": false, "title": "Concentration of measure for gaussian inner products"}
 {"fields": ["Uncategorised"], "id": "mo-95568", "kind": "open", "prize": null, "solved": false, "title": "efficient methods to do summation"}

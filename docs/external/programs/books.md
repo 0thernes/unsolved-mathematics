@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Books) · 
 
-Targets 26 · card open 11 · mirrored open 11 · solved by kind (site claim): `known: 14` · kinds open/known/warmup/unformalized/other = 11/15/0/0/0 · snapshot `68c98aed5faf78d9` (`2026-12-26T11:15:40Z`).
+Targets 26 · card open 11 · mirrored open 11 · solved by kind (site claim): `known: 14` · kinds open/known/warmup/unformalized/other = 11/15/0/0/0 · snapshot `434a48994e4ffa7b` (`2026-12-27T07:43:15Z`).
 
 Back to [all programs](../PROGRAMS.md).
 

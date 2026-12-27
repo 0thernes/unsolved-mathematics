@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Mathematics%20Stack%20Exchange%20%28not%20formalized%29) · Open questions from Mathematics Stack Exchange, still without an accepted answer.
 
-Targets 394 · card open 234 · mirrored open 290 · solved by kind (site claim): `open: 21, known: 84` · kinds open/known/warmup/unformalized/other = 290/91/0/13/0 · snapshot `68c98aed5faf78d9` (`2026-12-26T11:15:40Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
+Targets 394 · card open 230 · mirrored open 294 · solved by kind (site claim): `open: 21, known: 84` · kinds open/known/warmup/unformalized/other = 294/91/0/9/0 · snapshot `434a48994e4ffa7b` (`2026-12-27T07:43:15Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
 
 Back to [all programs](../PROGRAMS.md).
 
@@ -26,7 +26,7 @@ Back to [all programs](../PROGRAMS.md).
 | 4 | [`mse-1054560`](https://lefttosolve.com/p/mse-1054560) | Dickson's (and Bunyakovsky's) conjecture with compositeness constraints | known | Number Theory |  | yes |
 | 5 | [`mse-1061115`](https://lefttosolve.com/p/mse-1061115) | On the problem of polynomial bijection from ℚ× ℚ to ℚ | open | General Algebra |  |  |
 | 6 | [`mse-1065941`](https://lefttosolve.com/p/mse-1065941) | Two conjectures regarding φ(n) | open | Number Theory |  |  |
-| 7 | [`mse-107395`](https://lefttosolve.com/p/mse-107395) | Open problems with practical outcome in a visible future? | unformalized | Number Theory |  |  |
+| 7 | [`mse-107395`](https://lefttosolve.com/p/mse-107395) | Open problems with practical outcome in a visible future? | open | Number Theory |  |  |
 | 8 | [`mse-1088563`](https://lefttosolve.com/p/mse-1088563) | On p^(log_q n), where p and q are distinct primes | open | Number Theory |  |  |
 | 9 | [`mse-1141526`](https://lefttosolve.com/p/mse-1141526) | Are all δ-hyperbolic groups CAT(0)? | open | General Algebra |  |  |
 | 10 | [`mse-1148543`](https://lefttosolve.com/p/mse-1148543) | Does any sum of twin primes, where the sum is greater than 12, also represents the sum of 2 other distinct primes? | open | Number Theory |  |  |
@@ -221,11 +221,11 @@ Back to [all programs](../PROGRAMS.md).
 | 199 | [`mse-3587363`](https://lefttosolve.com/p/mse-3587363) | For any k > 3, if n!+k is a perfect power then does there exist any n> k? | open | Number Theory |  |  |
 | 200 | [`mse-3589121`](https://lefttosolve.com/p/mse-3589121) | Pattern in Number of Conjugacy Classes of p-groups | open | General Algebra |  |  |
 | 201 | [`mse-359158`](https://lefttosolve.com/p/mse-359158) | How to classify principal bundles over a 2 dimensional surface? | open | General Topology |  |  |
-| 202 | [`mse-3611711`](https://lefttosolve.com/p/mse-3611711) | Open problems in Functions of One Complex Variable? | unformalized | Number Theory |  |  |
+| 202 | [`mse-3611711`](https://lefttosolve.com/p/mse-3611711) | Open problems in Functions of One Complex Variable? | open | Number Theory |  |  |
 | 203 | [`mse-3616238`](https://lefttosolve.com/p/mse-3616238) | Could be in mathematics an open problem solved by another open problem ?if yes any example? | open | Number Theory |  |  |
 | 204 | [`mse-3626640`](https://lefttosolve.com/p/mse-3626640) | How were the five large solutions to the Fermat-Catalan conjecture found? | known | Combinatorics |  |  |
 | 205 | [`mse-3626667`](https://lefttosolve.com/p/mse-3626667) | If qᵏ n² is an odd perfect number with special prime q, then k ≠ 1 (MSE version) | open | Number Theory |  |  |
-| 206 | [`mse-3630788`](https://lefttosolve.com/p/mse-3630788) | Open questions in Probability | unformalized | Number Theory |  |  |
+| 206 | [`mse-3630788`](https://lefttosolve.com/p/mse-3630788) | Open questions in Probability | open | Number Theory |  |  |
 | 207 | [`mse-3676029`](https://lefttosolve.com/p/mse-3676029) | Interpretation and Implications of the Abundance Conjecture | open | Number Theory |  |  |
 | 208 | [`mse-3679252`](https://lefttosolve.com/p/mse-3679252) | Closed Nowhere dense is frentier of an open set | known | Number Theory |  | yes |
 | 209 | [`mse-3683851`](https://lefttosolve.com/p/mse-3683851) | Grimm's Weak Conjecture | open | Number Theory |  |  |
@@ -237,7 +237,7 @@ Back to [all programs](../PROGRAMS.md).
 | 215 | [`mse-3720724`](https://lefttosolve.com/p/mse-3720724) | Conjecture on the sum of prime factors | open | Number Theory |  |  |
 | 216 | [`mse-3754342`](https://lefttosolve.com/p/mse-3754342) | Conjecture about rational numbers | open | Number Theory |  |  |
 | 217 | [`mse-3767162`](https://lefttosolve.com/p/mse-3767162) | Is it an open problem? (Sums of squares) | known | Number Theory |  | yes |
-| 218 | [`mse-3775949`](https://lefttosolve.com/p/mse-3775949) | What are the currently conjectures around symmetric group? | unformalized | General Algebra |  |  |
+| 218 | [`mse-3775949`](https://lefttosolve.com/p/mse-3775949) | What are the currently conjectures around symmetric group? | open | General Algebra |  |  |
 | 219 | [`mse-3779447`](https://lefttosolve.com/p/mse-3779447) | Does the equation σ(σ(x²))=2xσ(x) have any odd solutions? | open | Number Theory |  |  |
 | 220 | [`mse-380216`](https://lefttosolve.com/p/mse-380216) | The classifying space of a gauge group | open | General Topology, Group Theory |  |  |
 | 221 | [`mse-380643`](https://lefttosolve.com/p/mse-380643) | Is "P vs NP" problem solved? | open | Number Theory |  |  |

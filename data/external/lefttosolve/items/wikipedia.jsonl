@@ -436,7 +436,7 @@
 {"fields": ["Combinatorics"], "id": "RamseyNumbers.ramsey_number_four_four", "kind": "known", "prize": null, "solved": true, "title": "Ramsey numbers — ramsey number four four"}
 {"fields": ["Combinatorics"], "id": "RamseyNumbers.ramsey_number_six_six", "kind": "open", "prize": null, "solved": false, "title": "Ramsey numbers — ramsey number six six"}
 {"fields": ["Combinatorics"], "id": "RamseyNumbers.ramsey_number_six_six_lower_bound", "kind": "known", "prize": null, "solved": true, "title": "Ramsey numbers — ramsey number six six lower bound"}
-{"fields": ["Combinatorics"], "id": "RamseyNumbers.ramsey_number_six_six_upper_bound", "kind": "known", "prize": null, "solved": false, "title": "Ramsey numbers — ramsey number six six upper bound"}
+{"fields": ["Combinatorics"], "id": "RamseyNumbers.ramsey_number_six_six_upper_bound", "kind": "known", "prize": null, "solved": true, "title": "Ramsey numbers — ramsey number six six upper bound"}
 {"fields": ["Combinatorics"], "id": "RamseyNumbers.ramsey_number_three_eight", "kind": "known", "prize": null, "solved": false, "title": "Ramsey numbers — ramsey number three eight"}
 {"fields": ["Combinatorics"], "id": "RamseyNumbers.ramsey_number_three_five", "kind": "known", "prize": null, "solved": true, "title": "Ramsey numbers — ramsey number three five"}
 {"fields": ["Combinatorics"], "id": "RamseyNumbers.ramsey_number_three_four", "kind": "known", "prize": null, "solved": true, "title": "Ramsey numbers — ramsey number three four"}
@@ -529,7 +529,7 @@
 {"fields": ["Geometry"], "id": "SquarePacking.least_eleven_square_packing_in_square", "kind": "open", "prize": null, "solved": false, "title": "Packing — least eleven square packing in square"}
 {"fields": ["Geometry"], "id": "SquarePacking.least_fifteen_circle_packing_in_circle", "kind": "known", "prize": null, "solved": true, "title": "Packing — least fifteen circle packing in circle"}
 {"fields": ["Geometry"], "id": "SquarePacking.least_seventeen_square_packing_in_square", "kind": "open", "prize": null, "solved": false, "title": "Packing — least seventeen square packing in square"}
-{"fields": ["Geometry"], "id": "SquarePacking.least_twenty_one_circle_packing_in_square", "kind": "known", "prize": null, "solved": false, "title": "Packing — least twenty one circle packing in square"}
+{"fields": ["Geometry"], "id": "SquarePacking.least_twenty_one_circle_packing_in_square", "kind": "known", "prize": null, "solved": true, "title": "Packing — least twenty one circle packing in square"}
 {"fields": ["Geometry"], "id": "SquarePacking.seventeen_square_packing_in_square_bound", "kind": "known", "prize": null, "solved": true, "title": "Packing — seventeen square packing in square bound"}
 {"fields": ["Geometry"], "id": "SquarePacking.three_square_packing_in_circle_bound", "kind": "known", "prize": null, "solved": true, "title": "Packing — three square packing in circle bound"}
 {"fields": ["Geometry"], "id": "SquarePacking.twenty_one_circle_packing_in_square_bound", "kind": "known", "prize": null, "solved": true, "title": "Packing — twenty one circle packing in square bound"}

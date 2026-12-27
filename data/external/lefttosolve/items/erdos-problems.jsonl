@@ -306,8 +306,8 @@
 {"fields": ["Combinatorics", "Group Theory"], "id": "Erdos1162.erdos_1162.variants.roney_dougal_tracey_bounds", "kind": "known", "prize": null, "solved": false, "title": "Erdős Problem 1162 — roney dougal tracey bounds"}
 {"fields": ["Probability"], "id": "Erdos1164.erdos_1164", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 1164"}
 {"fields": ["Probability"], "id": "Erdos1164.erdos_1164.variants.dembo_peres_rosen_zeitouni", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 1164 — dembo peres rosen zeitouni"}
-{"fields": ["Probability"], "id": "Erdos1165.erdos_1165", "kind": "known", "prize": null, "solved": false, "title": "Erdős Problem 1165"}
-{"fields": ["Probability"], "id": "Erdos1165.erdos_1165.variants.hao_li_okada_zheng", "kind": "known", "prize": null, "solved": false, "title": "Erdős Problem 1165 — hao li okada zheng"}
+{"fields": ["Probability"], "id": "Erdos1165.erdos_1165", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 1165"}
+{"fields": ["Probability"], "id": "Erdos1165.erdos_1165.variants.hao_li_okada_zheng", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 1165 — hao li okada zheng"}
 {"fields": ["Probability"], "id": "Erdos1166.erdos_1166", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 1166"}
 {"fields": ["Probability"], "id": "Erdos1166.erdos_1166.variants.dembo_peres_rosen_zeitouni", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 1166 — dembo peres rosen zeitouni"}
 {"fields": ["Probability"], "id": "Erdos1166.erdos_1166.variants.erdos_taylor", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 1166 — erdos taylor"}
@@ -1681,7 +1681,7 @@
 {"fields": ["Combinatorics"], "id": "Erdos812.erdos_812.variants.lower_bound", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 812 — lower bound"}
 {"fields": ["Combinatorics"], "id": "Erdos813.erdos_813", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 813"}
 {"fields": ["Combinatorics"], "id": "Erdos813.erdos_813.variants.bucic_sudakov", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 813 — bucic sudakov"}
-{"fields": ["Combinatorics"], "id": "Erdos813.erdos_813.variants.erdos_hajnal", "kind": "known", "prize": null, "solved": false, "title": "Erdős Problem 813 — erdos hajnal"}
+{"fields": ["Combinatorics"], "id": "Erdos813.erdos_813.variants.erdos_hajnal", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 813 — erdos hajnal"}
 {"fields": ["Combinatorics"], "id": "Erdos813.erdos_813.variants.lower", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 813 — lower"}
 {"fields": ["Combinatorics"], "id": "Erdos813.erdos_813.variants.upper", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 813 — upper"}
 {"fields": ["Combinatorics"], "id": "Erdos814.erdos_814.variants.sauermann", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 814 — sauermann"}

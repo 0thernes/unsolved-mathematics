@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Open%20Problem%20Garden) · Problems from the Open Problem Garden, not yet stated in Lean.
 
-Targets 316 · card open 189 · mirrored open 222 · solved by kind (site claim): `open: 12, known: 85` · kinds open/known/warmup/unformalized/other = 222/94/0/0/0 · snapshot `68c98aed5faf78d9` (`2026-12-26T11:15:40Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
+Targets 316 · card open 187 · mirrored open 222 · solved by kind (site claim): `open: 12, known: 88` · kinds open/known/warmup/unformalized/other = 222/94/0/0/0 · snapshot `434a48994e4ffa7b` (`2026-12-27T07:43:15Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
 
 Back to [all programs](../PROGRAMS.md).
 
@@ -167,7 +167,7 @@ Back to [all programs](../PROGRAMS.md).
 | 145 | [`opg-generalized-path-connectedness-in-proximity-spaces`](https://lefttosolve.com/p/opg-generalized-path-connectedness-in-proximity-spaces) | Generalized path-connectedness in proximity spaces | open | General Topology |  |  |
 | 146 | [`opg-geodesic-cycles-and-tuttes-theorem`](https://lefttosolve.com/p/opg-geodesic-cycles-and-tuttes-theorem) | Geodesic cycles and Tutte's Theorem | known | Combinatorics |  | yes |
 | 147 | [`opg-giugas-conjecture-on-primality`](https://lefttosolve.com/p/opg-giugas-conjecture-on-primality) | Giuga's Conjecture on Primality | open | Number Theory |  |  |
-| 148 | [`opg-goldbergs-conjecture`](https://lefttosolve.com/p/opg-goldbergs-conjecture) | Goldberg's conjecture | known | Combinatorics |  |  |
+| 148 | [`opg-goldbergs-conjecture`](https://lefttosolve.com/p/opg-goldbergs-conjecture) | Goldberg's conjecture | known | Combinatorics |  | yes |
 | 149 | [`opg-good-edge-labelings`](https://lefttosolve.com/p/opg-good-edge-labelings) | Good Edge Labelings | known | Combinatorics |  | yes |
 | 150 | [`opg-grahams-conjecture-on-tree-reconstruction`](https://lefttosolve.com/p/opg-grahams-conjecture-on-tree-reconstruction) | Graham's conjecture on tree reconstruction | open | Combinatorics |  |  |
 | 151 | [`opg-graph-product-of-multifuncoids`](https://lefttosolve.com/p/opg-graph-product-of-multifuncoids) | Graph product of multifuncoids | open | General Topology |  |  |
@@ -263,7 +263,7 @@ Back to [all programs](../PROGRAMS.md).
 | 241 | [`opg-seagull-problem`](https://lefttosolve.com/p/opg-seagull-problem) | Seagull problem | open | Combinatorics |  |  |
 | 242 | [`opg-sets-with-distinct-subset-sums`](https://lefttosolve.com/p/opg-sets-with-distinct-subset-sums) | Sets with distinct subset sums | open | Number Theory |  |  |
 | 243 | [`opg-several-ways-to-apply-a-multivalued-multiargument-function-to-a-family-of-filter`](https://lefttosolve.com/p/opg-several-ways-to-apply-a-multivalued-multiargument-function-to-a-family-of-filter) | Several ways to apply a (multivalued) multiargument function to a family of filters | open | General Topology |  |  |
-| 244 | [`opg-seymours-r-graph-conjecture`](https://lefttosolve.com/p/opg-seymours-r-graph-conjecture) | Seymour's r-graph conjecture | known | Combinatorics |  |  |
+| 244 | [`opg-seymours-r-graph-conjecture`](https://lefttosolve.com/p/opg-seymours-r-graph-conjecture) | Seymour's r-graph conjecture | known | Combinatorics |  | yes |
 | 245 | [`opg-seymours-second-neighbourhood-conjecture`](https://lefttosolve.com/p/opg-seymours-second-neighbourhood-conjecture) | Seymour's Second Neighbourhood Conjecture | known | Combinatorics |  | yes |
 | 246 | [`opg-seymours-self-minor-conjecture`](https://lefttosolve.com/p/opg-seymours-self-minor-conjecture) | Seymour's self-minor conjecture | known | Combinatorics |  |  |
 | 247 | [`opg-shuffle-exchange-conjecture`](https://lefttosolve.com/p/opg-shuffle-exchange-conjecture) | Shuffle-Exchange Conjecture | known | Combinatorics |  | yes |
@@ -330,7 +330,7 @@ Back to [all programs](../PROGRAMS.md).
 | 308 | [`opg-weak-saturation-of-the-cube-in-the-clique`](https://lefttosolve.com/p/opg-weak-saturation-of-the-cube-in-the-clique) | Weak saturation of the cube in the clique | open | Combinatorics |  |  |
 | 309 | [`opg-what-are-hyperfuncoids-isomorphic-to`](https://lefttosolve.com/p/opg-what-are-hyperfuncoids-isomorphic-to) | What are hyperfuncoids isomorphic to? | open | General Topology |  |  |
 | 310 | [`opg-what-is-the-homotopy-type-of-the-group-of-diffeomorphisms-of-the-4-sphere`](https://lefttosolve.com/p/opg-what-is-the-homotopy-type-of-the-group-of-diffeomorphisms-of-the-4-sphere) | What is the homotopy type of the group of diffeomorphisms of the 4-sphere? | open | General Topology |  |  |
-| 311 | [`opg-what-is-the-largest-graph-of-positive-curvature`](https://lefttosolve.com/p/opg-what-is-the-largest-graph-of-positive-curvature) | What is the largest graph of positive curvature? | known | Combinatorics |  |  |
+| 311 | [`opg-what-is-the-largest-graph-of-positive-curvature`](https://lefttosolve.com/p/opg-what-is-the-largest-graph-of-positive-curvature) | What is the largest graph of positive curvature? | known | Combinatorics |  | yes |
 | 312 | [`opg-what-is-the-smallest-number-of-disjoint-spanning-trees-made-a-graph-hamiltonian`](https://lefttosolve.com/p/opg-what-is-the-smallest-number-of-disjoint-spanning-trees-made-a-graph-hamiltonian) | What is the smallest number of disjoint spanning trees made a graph Hamiltonian | known | Combinatorics |  | yes |
 | 313 | [`opg-what-outer-reloids-are-equal-to-inner-ones`](https://lefttosolve.com/p/opg-what-outer-reloids-are-equal-to-inner-ones) | Which outer reloids are equal to inner ones | open | General Topology |  |  |
 | 314 | [`opg-which-compact-boundaryless-3-manifolds-embed-smoothly-in-the-4-sphere`](https://lefttosolve.com/p/opg-which-compact-boundaryless-3-manifolds-embed-smoothly-in-the-4-sphere) | Which compact boundaryless 3-manifolds embed smoothly in the 4-sphere? | open | General Topology |  |  |

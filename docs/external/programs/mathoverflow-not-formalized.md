@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/MathOverflow%20%28not%20formalized%29) · Questions from MathOverflow without an accepted answer.
 
-Targets 35,777 · card open 12,495 · mirrored open 32,201 · solved by kind (site claim): `open: 391, known: 2396` · kinds open/known/warmup/unformalized/other = 32201/2541/0/1035/0 · snapshot `68c98aed5faf78d9` (`2026-12-26T11:15:40Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
+Targets 35,777 · card open 12,520 · mirrored open 31,976 · solved by kind (site claim): `open: 391, known: 2684` · kinds open/known/warmup/unformalized/other = 31976/2835/0/966/0 · snapshot `434a48994e4ffa7b` (`2026-12-27T07:43:15Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
 
 Back to [all programs](../PROGRAMS.md).
 
@@ -61,7 +61,7 @@ This program contains **35,777** mirrored items stored across **2** JSONL shard(
 | 8 | [`mo-100146`](https://lefttosolve.com/p/mo-100146) | When is the cohomology cross product square nonzero? | open | General Topology |
 | 9 | [`mo-100152`](https://lefttosolve.com/p/mo-100152) | Generating stationary, ergodic random fields on a homogeneous space | open | Dynamical Systems, Probability |
 | 10 | [`mo-100223`](https://lefttosolve.com/p/mo-100223) | Loop space: various manifold structure. | open | Differential Geometry |
-| 11 | [`mo-100254`](https://lefttosolve.com/p/mo-100254) | Positive estimator | open | Probability |
+| 11 | [`mo-100254`](https://lefttosolve.com/p/mo-100254) | Positive estimator | known | Probability |
 | 12 | [`mo-100261`](https://lefttosolve.com/p/mo-100261) | Convexity and probability | open | Convex & Discrete Geometry, Probability |
 | 13 | [`mo-10031`](https://lefttosolve.com/p/mo-10031) | Collapsing the medial axis of a polytope | open | Convex & Discrete Geometry, General Topology |
 | 14 | [`mo-100350`](https://lefttosolve.com/p/mo-100350) | Consistency of a system of linear equations | open | General Algebra |

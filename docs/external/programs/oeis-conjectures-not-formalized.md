@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/OEIS%20conjectures%20%28not%20formalized%29) · Conjectures from the On-Line Encyclopedia of Integer Sequences, not marked proved or refuted there.
 
-Targets 18,449 · card open 6,851 · mirrored open 13,479 · solved by kind (site claim): `open: 3166, known: 4946` · kinds open/known/warmup/unformalized/other = 13479/4964/0/6/0 · snapshot `68c98aed5faf78d9` (`2026-12-26T11:15:40Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
+Targets 18,449 · card open 6,827 · mirrored open 13,467 · solved by kind (site claim): `open: 3166, known: 4957` · kinds open/known/warmup/unformalized/other = 13467/4976/0/6/0 · snapshot `434a48994e4ffa7b` (`2026-12-27T07:43:15Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
 
 Back to [all programs](../PROGRAMS.md).
 
