@@ -23,7 +23,7 @@
 {"fields": ["PDEs"], "id": "DeGiorgi.DeGiorgi_eight", "kind": "open", "prize": null, "solved": false, "title": "De Giorgi's conjecture — DeGiorgi eight"}
 {"fields": ["PDEs"], "id": "DeGiorgi.DeGiorgi_five", "kind": "open", "prize": null, "solved": false, "title": "De Giorgi's conjecture — DeGiorgi five"}
 {"fields": ["PDEs"], "id": "DeGiorgi.DeGiorgi_four", "kind": "open", "prize": null, "solved": false, "title": "De Giorgi's conjecture — DeGiorgi four"}
-{"fields": ["PDEs"], "id": "DeGiorgi.DeGiorgi_ge_nine", "kind": "known", "prize": null, "solved": false, "title": "De Giorgi's conjecture — DeGiorgi ge nine"}
+{"fields": ["PDEs"], "id": "DeGiorgi.DeGiorgi_ge_nine", "kind": "known", "prize": null, "solved": true, "title": "De Giorgi's conjecture — DeGiorgi ge nine"}
 {"fields": ["PDEs"], "id": "DeGiorgi.DeGiorgi_le_eight", "kind": "open", "prize": null, "solved": false, "title": "De Giorgi's conjecture — DeGiorgi le eight"}
 {"fields": ["PDEs"], "id": "DeGiorgi.DeGiorgi_seven", "kind": "open", "prize": null, "solved": false, "title": "De Giorgi's conjecture — DeGiorgi seven"}
 {"fields": ["PDEs"], "id": "DeGiorgi.DeGiorgi_six", "kind": "open", "prize": null, "solved": false, "title": "De Giorgi's conjecture — DeGiorgi six"}

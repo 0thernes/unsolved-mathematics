@@ -1057,7 +1057,7 @@
 {"fields": ["Number Theory"], "id": "Erdos467.erdos_467", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 467"}
 {"fields": ["Number Theory"], "id": "Erdos470.erdos_470.parts.i", "kind": "open", "prize": "$10", "solved": false, "title": "Erdős Problem 470 — i"}
 {"fields": ["Number Theory"], "id": "Erdos470.erdos_470.parts.ii", "kind": "open", "prize": "$10", "solved": false, "title": "Erdős Problem 470 — ii"}
-{"fields": ["Number Theory"], "id": "Erdos470.erdos_470.variants.odd_weird_10_pow_21", "kind": "known", "prize": "$10", "solved": false, "title": "Erdős Problem 470 — odd weird 10 pow 21"}
+{"fields": ["Number Theory"], "id": "Erdos470.erdos_470.variants.odd_weird_10_pow_21", "kind": "known", "prize": "$10", "solved": true, "title": "Erdős Problem 470 — odd weird 10 pow 21"}
 {"fields": ["Number Theory"], "id": "Erdos470.erdos_470.variants.odd_weird_prime_div", "kind": "known", "prize": "$10", "solved": true, "title": "Erdős Problem 470 — odd weird prime div"}
 {"fields": ["Number Theory"], "id": "Erdos470.erdos_470.variants.prime_gap_imp_inf_prim_weird", "kind": "known", "prize": "$10", "solved": true, "title": "Erdős Problem 470 — prime gap imp inf prim weird"}
 {"fields": ["Number Theory"], "id": "Erdos470.erdos_470.variants.weird_pos_density", "kind": "known", "prize": "$10", "solved": true, "title": "Erdős Problem 470 — weird pos density"}
@@ -1083,8 +1083,8 @@
 {"fields": ["Linear Algebra"], "id": "Erdos499.erdos_499.variants.one_le", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 499 — one le"}
 {"fields": ["Linear Algebra"], "id": "Erdos499.vanDerWaerden", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 499"}
 {"fields": ["Number Theory"], "id": "Erdos5.erdos_5", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 5"}
-{"fields": ["Number Theory"], "id": "Erdos5.erdos_5.variants.banks_freiberg_maynard", "kind": "known", "prize": null, "solved": false, "title": "Erdős Problem 5 — banks freiberg maynard"}
-{"fields": ["Number Theory"], "id": "Erdos5.erdos_5.variants.banks_freiberg_maynard_measure", "kind": "known", "prize": null, "solved": false, "title": "Erdős Problem 5 — banks freiberg maynard measure"}
+{"fields": ["Number Theory"], "id": "Erdos5.erdos_5.variants.banks_freiberg_maynard", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 5 — banks freiberg maynard"}
+{"fields": ["Number Theory"], "id": "Erdos5.erdos_5.variants.banks_freiberg_maynard_measure", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 5 — banks freiberg maynard measure"}
 {"fields": ["Number Theory"], "id": "Erdos5.erdos_5.variants.dense", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 5 — dense"}
 {"fields": ["Number Theory"], "id": "Erdos5.erdos_5.variants.erdos_ricci", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 5 — erdos ricci"}
 {"fields": ["Number Theory"], "id": "Erdos5.erdos_5.variants.goldston_pintz_yildirim", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 5 — goldston pintz yildirim"}
@@ -1156,10 +1156,10 @@
 {"fields": ["Combinatorics", "Number Theory"], "id": "Erdos535.erdos_535", "kind": "known", "prize": null, "solved": false, "title": "Erdős Problem 535"}
 {"fields": ["Combinatorics", "Number Theory"], "id": "Erdos535.erdos_535.variants.abbott_hanson", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 535 — abbott hanson"}
 {"fields": ["Combinatorics", "Number Theory"], "id": "Erdos535.erdos_535.variants.erdos_upper_bound", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 535 — erdos upper bound"}
-{"fields": ["Combinatorics", "Number Theory"], "id": "Erdos535.erdos_535.variants.first_open_case", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 535 — first open case"}
+{"fields": ["Combinatorics", "Number Theory"], "id": "Erdos535.erdos_535.variants.first_open_case", "kind": "known", "prize": null, "solved": false, "title": "Erdős Problem 535 — first open case"}
 {"fields": ["Combinatorics", "Number Theory"], "id": "Erdos535.erdos_535.variants.lower_bound", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 535 — lower bound"}
 {"fields": ["Combinatorics", "Number Theory"], "id": "Erdos535.erdos_535.variants.sunflower_erdos_rado", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 535 — sunflower erdos rado"}
-{"fields": ["Combinatorics", "Number Theory"], "id": "Erdos535.erdos_535.variants.sunflower_strong", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 535 — sunflower strong"}
+{"fields": ["Combinatorics", "Number Theory"], "id": "Erdos535.erdos_535.variants.sunflower_strong", "kind": "known", "prize": null, "solved": false, "title": "Erdős Problem 535 — sunflower strong"}
 {"fields": ["Number Theory"], "id": "Erdos536.erdos_536", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 536"}
 {"fields": ["Number Theory"], "id": "Erdos538.erdos_538", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 538"}
 {"fields": ["Combinatorics", "Number Theory"], "id": "Erdos539.erdos_539", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 539"}
@@ -1550,7 +1550,7 @@
 {"fields": ["Combinatorics"], "id": "Erdos743.erdos_743.variants.all_but_two_stars", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 743 — all but two stars"}
 {"fields": ["Combinatorics"], "id": "Erdos743.erdos_743.variants.almost_linear_degree", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 743 — almost linear degree"}
 {"fields": ["Combinatorics"], "id": "Erdos743.erdos_743.variants.bollobas", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 743 — bollobas"}
-{"fields": ["Combinatorics"], "id": "Erdos743.erdos_743.variants.bounded_degree", "kind": "known", "prize": null, "solved": false, "title": "Erdős Problem 743 — bounded degree"}
+{"fields": ["Combinatorics"], "id": "Erdos743.erdos_743.variants.bounded_degree", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 743 — bounded degree"}
 {"fields": ["Combinatorics"], "id": "Erdos743.erdos_743.variants.fishburn", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 743 — fishburn"}
 {"fields": ["Combinatorics"], "id": "Erdos743.erdos_743.variants.largest_trees", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 743 — largest trees"}
 {"fields": ["Combinatorics"], "id": "Erdos743.erdos_743.variants.stars_or_paths", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 743 — stars or paths"}

@@ -3,7 +3,7 @@
 # Open Problem Garden — Left to Solve program mirror
 
 > [!IMPORTANT]
-> **Third-party data, mirrored daily (all 35 programs / all items).** Counts, kinds and "solved here" flags come from
+> **Third-party data, mirrored daily (all 36 programs / all items).** Counts, kinds and "solved here" flags come from
 > [lefttosolve.com](https://lefttosolve.com/programs) (formal Lean statements from
 > [google-deepmind/formal-conjectures](https://github.com/google-deepmind/formal-conjectures), Apache-2.0; titles from
 > MathOverflow, Math StackExchange, OEIS and Wikipedia remain under their upstream CC BY-SA 4.0 / source licenses and
@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Open%20Problem%20Garden) · Problems from the Open Problem Garden, not yet stated in Lean.
 
-Targets 316 · card open 187 · mirrored open 222 · solved by kind (site claim): `open: 12, known: 88` · kinds open/known/warmup/unformalized/other = 222/94/0/0/0 · snapshot `434a48994e4ffa7b` (`2026-12-27T07:43:15Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
+Targets 316 · card open 181 · mirrored open 221 · solved by kind (site claim): `open: 12, known: 89` · kinds open/known/warmup/unformalized/other = 221/95/0/0/0 · snapshot `47fb2c17a8865881` (`2026-12-28T07:45:12Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
 
 Back to [all programs](../PROGRAMS.md).
 
@@ -108,7 +108,7 @@ Back to [all programs](../PROGRAMS.md).
 | 86 | [`opg-cube-simplex-conjecture`](https://lefttosolve.com/p/opg-cube-simplex-conjecture) | Cube-Simplex conjecture | open | Geometry |  |  |
 | 87 | [`opg-cycle-double-covers-containing-predefined-2-regular-subgraphs`](https://lefttosolve.com/p/opg-cycle-double-covers-containing-predefined-2-regular-subgraphs) | Cycle Double Covers Containing Predefined 2-Regular Subgraphs | open | Combinatorics |  |  |
 | 88 | [`opg-cyclic-spanning-subdigraph-with-small-cyclomatic-number`](https://lefttosolve.com/p/opg-cyclic-spanning-subdigraph-with-small-cyclomatic-number) | Cyclic spanning subdigraph with small cyclomatic number | open | Combinatorics |  |  |
-| 89 | [`opg-d-urers-conjecture`](https://lefttosolve.com/p/opg-d-urers-conjecture) | Durer's Conjecture | known | Geometry |  |  |
+| 89 | [`opg-d-urers-conjecture`](https://lefttosolve.com/p/opg-d-urers-conjecture) | Durer's Conjecture | known | Geometry |  | yes |
 | 90 | [`opg-decomposing-a-connected-graph-into-paths`](https://lefttosolve.com/p/opg-decomposing-a-connected-graph-into-paths) | Decomposing a connected graph into paths. | open | Combinatorics |  |  |
 | 91 | [`opg-decomposing-an-eulerian-graph-into-cycles`](https://lefttosolve.com/p/opg-decomposing-an-eulerian-graph-into-cycles) | Decomposing an eulerian graph into cycles. | open | Combinatorics |  |  |
 | 92 | [`opg-decomposing-an-eulerian-graph-into-cycles-with-no-two-consecutives-edges-on-a-pr`](https://lefttosolve.com/p/opg-decomposing-an-eulerian-graph-into-cycles-with-no-two-consecutives-edges-on-a-pr) | Decomposing an eulerian graph into cycles with no two consecutives edges on a prescribed eulerian tour. | known | Combinatorics |  | yes |
@@ -157,7 +157,7 @@ Back to [all programs](../PROGRAMS.md).
 | 135 | [`opg-fixed-point-logic-with-counting`](https://lefttosolve.com/p/opg-fixed-point-logic-with-counting) | Fixed-point logic with counting | known | Logic & Foundations |  | yes |
 | 136 | [`opg-forcing-a-2-regular-minor`](https://lefttosolve.com/p/opg-forcing-a-2-regular-minor) | Forcing a 2-regular minor | known | Combinatorics |  | yes |
 | 137 | [`opg-forcing-a-k-6-minor`](https://lefttosolve.com/p/opg-forcing-a-k-6-minor) | Forcing a K₆-minor | open | Combinatorics |  |  |
-| 138 | [`opg-fractional-hadwiger`](https://lefttosolve.com/p/opg-fractional-hadwiger) | Fractional Hadwiger | open | Combinatorics |  |  |
+| 138 | [`opg-fractional-hadwiger`](https://lefttosolve.com/p/opg-fractional-hadwiger) | Fractional Hadwiger | known | Combinatorics |  |  |
 | 139 | [`opg-frankls-union-closed-sets-conjecture`](https://lefttosolve.com/p/opg-frankls-union-closed-sets-conjecture) | Frankl's union-closed sets conjecture | open | Combinatorics |  |  |
 | 140 | [`opg-friendly-partitions`](https://lefttosolve.com/p/opg-friendly-partitions) | Friendly partitions | open | Combinatorics |  |  |
 | 141 | [`opg-funcolidal-products-inside-an-inward-reloid`](https://lefttosolve.com/p/opg-funcolidal-products-inside-an-inward-reloid) | Funcoidal products inside an inward reloid | known | General Topology |  | yes |

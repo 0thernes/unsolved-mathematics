@@ -3,7 +3,7 @@
 # Books — Left to Solve program mirror
 
 > [!IMPORTANT]
-> **Third-party data, mirrored daily (all 35 programs / all items).** Counts, kinds and "solved here" flags come from
+> **Third-party data, mirrored daily (all 36 programs / all items).** Counts, kinds and "solved here" flags come from
 > [lefttosolve.com](https://lefttosolve.com/programs) (formal Lean statements from
 > [google-deepmind/formal-conjectures](https://github.com/google-deepmind/formal-conjectures), Apache-2.0; titles from
 > MathOverflow, Math StackExchange, OEIS and Wikipedia remain under their upstream CC BY-SA 4.0 / source licenses and
@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Books) · 
 
-Targets 26 · card open 11 · mirrored open 11 · solved by kind (site claim): `known: 14` · kinds open/known/warmup/unformalized/other = 11/15/0/0/0 · snapshot `434a48994e4ffa7b` (`2026-12-27T07:43:15Z`).
+Targets 26 · card open 10 · mirrored open 11 · solved by kind (site claim): `known: 15` · kinds open/known/warmup/unformalized/other = 11/15/0/0/0 · snapshot `47fb2c17a8865881` (`2026-12-28T07:45:12Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
 
 Back to [all programs](../PROGRAMS.md).
 
@@ -35,7 +35,7 @@ Back to [all programs](../PROGRAMS.md).
 | 13 | [`Bugeaud09.problem_10_9`](https://lefttosolve.com/p/Bugeaud09.problem_10_9) | Bugeaud Collection of Conjectures and Open Questions: Mahler's Z-numbers | open | Number Theory |  |  |
 | 14 | [`Bugeaud09.problem_10_9.variants.dimH_lt_one`](https://lefttosolve.com/p/Bugeaud09.problem_10_9.variants.dimH_lt_one) | Bugeaud Collection of Conjectures and Open Questions: Mahler's Z-numbers — dimH lt one | known | Number Theory |  | yes |
 | 15 | [`Bugeaud09.problem_10_9.variants.measure_zero`](https://lefttosolve.com/p/Bugeaud09.problem_10_9.variants.measure_zero) | Bugeaud Collection of Conjectures and Open Questions: Mahler's Z-numbers — measure zero | known | Number Theory |  | yes |
-| 16 | [`Bugeaud32.adamczewski_faverjon`](https://lefttosolve.com/p/Bugeaud32.adamczewski_faverjon) | Adamczewski–Faverjon | known | Computer Science, Number Theory |  |  |
+| 16 | [`Bugeaud32.adamczewski_faverjon`](https://lefttosolve.com/p/Bugeaud32.adamczewski_faverjon) | Adamczewski–Faverjon | known | Computer Science, Number Theory |  | yes |
 | 17 | [`Bugeaud53.problem_10_53`](https://lefttosolve.com/p/Bugeaud53.problem_10_53) | Bugeaud Collection of Conjectures and Open Questions: Simultaneously Small Entropies | known | Dynamical Systems, Number Theory |  | yes |
 | 18 | [`Bugeaud53.problem_10_53.variants.all_bases`](https://lefttosolve.com/p/Bugeaud53.problem_10_53.variants.all_bases) | Bugeaud Collection of Conjectures and Open Questions: Simultaneously Small Entropies — all bases | known | Dynamical Systems, Number Theory |  | yes |
 | 19 | [`Bugeaud53.problem_10_53.variants.temur`](https://lefttosolve.com/p/Bugeaud53.problem_10_53.variants.temur) | Bugeaud Collection of Conjectures and Open Questions: Simultaneously Small Entropies — temur | known | Dynamical Systems, Number Theory |  | yes |

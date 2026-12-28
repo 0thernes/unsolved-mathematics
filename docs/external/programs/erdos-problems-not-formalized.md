@@ -3,7 +3,7 @@
 # Erdős Problems (not formalized) — Left to Solve program mirror
 
 > [!IMPORTANT]
-> **Third-party data, mirrored daily (all 35 programs / all items).** Counts, kinds and "solved here" flags come from
+> **Third-party data, mirrored daily (all 36 programs / all items).** Counts, kinds and "solved here" flags come from
 > [lefttosolve.com](https://lefttosolve.com/programs) (formal Lean statements from
 > [google-deepmind/formal-conjectures](https://github.com/google-deepmind/formal-conjectures), Apache-2.0; titles from
 > MathOverflow, Math StackExchange, OEIS and Wikipedia remain under their upstream CC BY-SA 4.0 / source licenses and
@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Erd%C5%91s%20Problems%20%28not%20formalized%29) · Open Erdős problems that nobody has stated in Lean yet.
 
-Targets 115 · card open 51 · mirrored open 74 · solved by kind (site claim): `open: 1, known: 41` · kinds open/known/warmup/unformalized/other = 74/41/0/0/0 · snapshot `434a48994e4ffa7b` (`2026-12-27T07:43:15Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
+Targets 115 · card open 51 · mirrored open 74 · solved by kind (site claim): `open: 1, known: 41` · kinds open/known/warmup/unformalized/other = 74/41/0/0/0 · snapshot `47fb2c17a8865881` (`2026-12-28T07:45:12Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
 
 Back to [all programs](../PROGRAMS.md).
 

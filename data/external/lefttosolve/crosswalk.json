@@ -1,13 +1,13 @@
 {
   "schema_version": 2,
-  "snapshot_content_sha256": "434a48994e4ffa7bd79cb5f13ca8c68372dff85b42719237d928a8db15f2449b",
+  "snapshot_content_sha256": "47fb2c17a886588154de710bb79ec6ffd1c67a47f9878e7e988809015487e0db",
   "rule": "Across the 22 formal/curated programs (excluding raw Q&A/comment streams), an external item matches an Atlas problem when the NFKD-folded, lower-cased, punctuation-free item base title (text before ' — ') equals the Atlas title, optionally after stripping trailing generic words (conjecture/problem/hypothesis/theorem/question); data/external/crosswalk-overrides.yaml adds reviewed ids (optionally fixing their relation) or removes false positives. Default relation=primary iff the id has no '.variants.' segment and the title has no ' — ' suffix; 'related' links never raise status signals.",
   "summary": {
     "atlas_problems": 120,
     "problems_with_matches": 110,
     "problems_with_primary_match": 102,
     "total_matches": 186,
-    "problems_with_signals": 13
+    "problems_with_signals": 14
   },
   "problems": [
     {
@@ -1151,7 +1151,7 @@
           "program": "Wikipedia list (not formalized)",
           "program_slug": "wikipedia-list-not-formalized",
           "title": "Baum–Connes conjecture",
-          "kind": "unformalized",
+          "kind": "open",
           "site_solved_flag": false,
           "relation": "primary",
           "via": "normalized-title"
@@ -2485,13 +2485,15 @@
           "program": "Wikipedia list (not formalized)",
           "program_slug": "wikipedia-list-not-formalized",
           "title": "Telescope conjecture",
-          "kind": "unformalized",
+          "kind": "open",
           "site_solved_flag": false,
           "relation": "primary",
           "via": "normalized-title"
         }
       ],
-      "signals": []
+      "signals": [
+        "wp-telescope-conjecture: Left to Solve still lists the primary statement as `open` while the Atlas status is `recently-resolved`"
+      ]
     },
     {
       "slug": "erdos-szemeredi-asymptotic-bounds",

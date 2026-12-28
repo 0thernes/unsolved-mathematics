@@ -1,0 +1,63 @@
+{"fields": ["Dynamical Systems"], "id": "ctln-clique-rule-threshold-linear", "kind": "open", "prize": null, "solved": false, "title": "Do exceptions to the clique rule reach parameters that grow linearly with the number of neurons?"}
+{"fields": ["Dynamical Systems"], "id": "ctln-clique-rule-threshold-logarithmic", "kind": "open", "prize": null, "solved": false, "title": "Do exceptions to the clique rule reach parameters that grow at least like the logarithm of the number of neurons?"}
+{"fields": ["Dynamical Systems"], "id": "ctln-proper-sources-die", "kind": "open", "prize": null, "solved": false, "title": "Does a model neuron that no other neuron excites always fall silent?"}
+{"fields": ["Combinatorics"], "id": "neural-code-closed-dimension-exceeds-neurons", "kind": "open", "prize": null, "solved": false, "title": "Is there a neural code that needs more dimensions than it has neurons, with closed convex regions?"}
+{"fields": ["Combinatorics"], "id": "neural-code-convexity-decidable", "kind": "open", "prize": null, "solved": false, "title": "Is there an algorithm that decides whether a neural code is convex?"}
+{"fields": ["Combinatorics"], "id": "neural-code-decomposable-convexity", "kind": "open", "prize": null, "solved": false, "title": "Is a neural code that splits into two convex parts always convex?"}
+{"fields": ["Combinatorics"], "id": "neural-code-four-maximal-codewords-convex", "kind": "open", "prize": null, "solved": false, "title": "Is a neural code with at most four maximal codewords convex when it has no local obstruction and no wheel?"}
+{"fields": ["Combinatorics"], "id": "neural-code-max-closed-dimension-grows", "kind": "open", "prize": null, "solved": false, "title": "Does one more neuron always allow a code of larger closed embedding dimension?"}
+{"fields": ["Combinatorics"], "id": "neural-code-max-nondegenerate-dimension-grows", "kind": "open", "prize": null, "solved": false, "title": "Does one more neuron always allow a code of larger non-degenerate embedding dimension?"}
+{"fields": ["Combinatorics"], "id": "neural-code-max-open-dimension-grows", "kind": "open", "prize": null, "solved": false, "title": "Does one more neuron always allow a code of larger open embedding dimension?"}
+{"fields": ["Combinatorics"], "id": "neural-code-obstructions-and-wheels-suffice", "kind": "open", "prize": null, "solved": false, "title": "Is every neural code with no local obstruction and no wheel convex?"}
+{"fields": ["Combinatorics"], "id": "neural-code-six-neurons-5max-1", "kind": "open", "prize": null, "solved": false, "title": "Is this six-neuron code convex? Code A.1 (1) of the wheels paper"}
+{"fields": ["Combinatorics"], "id": "neural-code-six-neurons-5max-10", "kind": "open", "prize": null, "solved": false, "title": "Is this six-neuron code convex? Code A.1 (10) of the wheels paper"}
+{"fields": ["Combinatorics"], "id": "neural-code-six-neurons-5max-2", "kind": "open", "prize": null, "solved": false, "title": "Is this six-neuron code convex? Code A.1 (2) of the wheels paper"}
+{"fields": ["Combinatorics"], "id": "neural-code-six-neurons-5max-3", "kind": "open", "prize": null, "solved": false, "title": "Is this six-neuron code convex? Code A.1 (3) of the wheels paper"}
+{"fields": ["Combinatorics"], "id": "neural-code-six-neurons-5max-4", "kind": "open", "prize": null, "solved": false, "title": "Is this six-neuron code convex? Code A.1 (4) of the wheels paper"}
+{"fields": ["Combinatorics"], "id": "neural-code-six-neurons-5max-5", "kind": "open", "prize": null, "solved": false, "title": "Is this six-neuron code convex? Code A.1 (5) of the wheels paper"}
+{"fields": ["Combinatorics"], "id": "neural-code-six-neurons-5max-6", "kind": "open", "prize": null, "solved": false, "title": "Is this six-neuron code convex? Code A.1 (6) of the wheels paper"}
+{"fields": ["Combinatorics"], "id": "neural-code-six-neurons-5max-7", "kind": "open", "prize": null, "solved": false, "title": "Is this six-neuron code convex? Code A.1 (7) of the wheels paper"}
+{"fields": ["Combinatorics"], "id": "neural-code-six-neurons-5max-8", "kind": "open", "prize": null, "solved": false, "title": "Is this six-neuron code convex? Code A.1 (8) of the wheels paper"}
+{"fields": ["Combinatorics"], "id": "neural-code-six-neurons-5max-9", "kind": "open", "prize": null, "solved": false, "title": "Is this six-neuron code convex? Code A.1 (9) of the wheels paper"}
+{"fields": ["Combinatorics"], "id": "neural-code-six-neurons-6max-1", "kind": "open", "prize": null, "solved": false, "title": "Is this six-neuron code convex? Code A.2 (1) of the wheels paper"}
+{"fields": ["Combinatorics"], "id": "neural-code-six-neurons-6max-10", "kind": "open", "prize": null, "solved": false, "title": "Is this six-neuron code convex? Code A.2 (10) of the wheels paper"}
+{"fields": ["Combinatorics"], "id": "neural-code-six-neurons-6max-2", "kind": "open", "prize": null, "solved": false, "title": "Is this six-neuron code convex? Code A.2 (2) of the wheels paper"}
+{"fields": ["Combinatorics"], "id": "neural-code-six-neurons-6max-3", "kind": "open", "prize": null, "solved": false, "title": "Is this six-neuron code convex? Code A.2 (3) of the wheels paper"}
+{"fields": ["Combinatorics"], "id": "neural-code-six-neurons-6max-4", "kind": "open", "prize": null, "solved": false, "title": "Is this six-neuron code convex? Code A.2 (4) of the wheels paper"}
+{"fields": ["Combinatorics"], "id": "neural-code-six-neurons-6max-5", "kind": "open", "prize": null, "solved": false, "title": "Is this six-neuron code convex? Code A.2 (5) of the wheels paper"}
+{"fields": ["Combinatorics"], "id": "neural-code-six-neurons-6max-6", "kind": "open", "prize": null, "solved": false, "title": "Is this six-neuron code convex? Code A.2 (6) of the wheels paper"}
+{"fields": ["Combinatorics"], "id": "neural-code-six-neurons-6max-7", "kind": "open", "prize": null, "solved": false, "title": "Is this six-neuron code convex? Code A.2 (7) of the wheels paper"}
+{"fields": ["Combinatorics"], "id": "neural-code-six-neurons-6max-8", "kind": "open", "prize": null, "solved": false, "title": "Is this six-neuron code convex? Code A.2 (8) of the wheels paper"}
+{"fields": ["Combinatorics"], "id": "neural-code-six-neurons-6max-9", "kind": "open", "prize": null, "solved": false, "title": "Is this six-neuron code convex? Code A.2 (9) of the wheels paper"}
+{"fields": ["Combinatorics"], "id": "neural-code-six-neurons-7max-1", "kind": "open", "prize": null, "solved": false, "title": "Is this six-neuron code convex? Code A.3 (1) of the wheels paper"}
+{"fields": ["Combinatorics"], "id": "neural-code-six-neurons-7max-10", "kind": "open", "prize": null, "solved": false, "title": "Is this six-neuron code convex? Code A.3 (10) of the wheels paper"}
+{"fields": ["Combinatorics"], "id": "neural-code-six-neurons-7max-2", "kind": "open", "prize": null, "solved": false, "title": "Is this six-neuron code convex? Code A.3 (2) of the wheels paper"}
+{"fields": ["Combinatorics"], "id": "neural-code-six-neurons-7max-3", "kind": "open", "prize": null, "solved": false, "title": "Is this six-neuron code convex? Code A.3 (3) of the wheels paper"}
+{"fields": ["Combinatorics"], "id": "neural-code-six-neurons-7max-4", "kind": "open", "prize": null, "solved": false, "title": "Is this six-neuron code convex? Code A.3 (4) of the wheels paper"}
+{"fields": ["Combinatorics"], "id": "neural-code-six-neurons-7max-5", "kind": "open", "prize": null, "solved": false, "title": "Is this six-neuron code convex? Code A.3 (5) of the wheels paper"}
+{"fields": ["Combinatorics"], "id": "neural-code-six-neurons-7max-6", "kind": "open", "prize": null, "solved": false, "title": "Is this six-neuron code convex? Code A.3 (6) of the wheels paper"}
+{"fields": ["Combinatorics"], "id": "neural-code-six-neurons-7max-7", "kind": "open", "prize": null, "solved": false, "title": "Is this six-neuron code convex? Code A.3 (7) of the wheels paper"}
+{"fields": ["Combinatorics"], "id": "neural-code-six-neurons-7max-8", "kind": "open", "prize": null, "solved": false, "title": "Is this six-neuron code convex? Code A.3 (8) of the wheels paper"}
+{"fields": ["Combinatorics"], "id": "neural-code-six-neurons-7max-9", "kind": "open", "prize": null, "solved": false, "title": "Is this six-neuron code convex? Code A.3 (9) of the wheels paper"}
+{"fields": ["Combinatorics"], "id": "neural-code-six-neurons-quadruples-1", "kind": "open", "prize": null, "solved": false, "title": "Is this six-neuron code convex? Code B.2 (1) of the wheels paper"}
+{"fields": ["Combinatorics"], "id": "neural-code-six-neurons-quadruples-10", "kind": "open", "prize": null, "solved": false, "title": "Is this six-neuron code convex? Code B.2 (10) of the wheels paper"}
+{"fields": ["Combinatorics"], "id": "neural-code-six-neurons-quadruples-2", "kind": "open", "prize": null, "solved": false, "title": "Is this six-neuron code convex? Code B.2 (2) of the wheels paper"}
+{"fields": ["Combinatorics"], "id": "neural-code-six-neurons-quadruples-3", "kind": "open", "prize": null, "solved": false, "title": "Is this six-neuron code convex? Code B.2 (3) of the wheels paper"}
+{"fields": ["Combinatorics"], "id": "neural-code-six-neurons-quadruples-4", "kind": "open", "prize": null, "solved": false, "title": "Is this six-neuron code convex? Code B.2 (4) of the wheels paper"}
+{"fields": ["Combinatorics"], "id": "neural-code-six-neurons-quadruples-5", "kind": "open", "prize": null, "solved": false, "title": "Is this six-neuron code convex? Code B.2 (5) of the wheels paper"}
+{"fields": ["Combinatorics"], "id": "neural-code-six-neurons-quadruples-6", "kind": "open", "prize": null, "solved": false, "title": "Is this six-neuron code convex? Code B.2 (6) of the wheels paper"}
+{"fields": ["Combinatorics"], "id": "neural-code-six-neurons-quadruples-7", "kind": "open", "prize": null, "solved": false, "title": "Is this six-neuron code convex? Code B.2 (7) of the wheels paper"}
+{"fields": ["Combinatorics"], "id": "neural-code-six-neurons-quadruples-8", "kind": "open", "prize": null, "solved": false, "title": "Is this six-neuron code convex? Code B.2 (8) of the wheels paper"}
+{"fields": ["Combinatorics"], "id": "neural-code-six-neurons-quadruples-9", "kind": "open", "prize": null, "solved": false, "title": "Is this six-neuron code convex? Code B.2 (9) of the wheels paper"}
+{"fields": ["Combinatorics"], "id": "neural-code-six-neurons-triples-1", "kind": "open", "prize": null, "solved": false, "title": "Is this six-neuron code convex? Code B.1 (1) of the wheels paper"}
+{"fields": ["Combinatorics"], "id": "neural-code-six-neurons-triples-10", "kind": "open", "prize": null, "solved": false, "title": "Is this six-neuron code convex? Code B.1 (10) of the wheels paper"}
+{"fields": ["Combinatorics"], "id": "neural-code-six-neurons-triples-2", "kind": "open", "prize": null, "solved": false, "title": "Is this six-neuron code convex? Code B.1 (2) of the wheels paper"}
+{"fields": ["Combinatorics"], "id": "neural-code-six-neurons-triples-3", "kind": "open", "prize": null, "solved": false, "title": "Is this six-neuron code convex? Code B.1 (3) of the wheels paper"}
+{"fields": ["Combinatorics"], "id": "neural-code-six-neurons-triples-4", "kind": "open", "prize": null, "solved": false, "title": "Is this six-neuron code convex? Code B.1 (4) of the wheels paper"}
+{"fields": ["Combinatorics"], "id": "neural-code-six-neurons-triples-5", "kind": "open", "prize": null, "solved": false, "title": "Is this six-neuron code convex? Code B.1 (5) of the wheels paper"}
+{"fields": ["Combinatorics"], "id": "neural-code-six-neurons-triples-6", "kind": "open", "prize": null, "solved": false, "title": "Is this six-neuron code convex? Code B.1 (6) of the wheels paper"}
+{"fields": ["Combinatorics"], "id": "neural-code-six-neurons-triples-7", "kind": "open", "prize": null, "solved": false, "title": "Is this six-neuron code convex? Code B.1 (7) of the wheels paper"}
+{"fields": ["Combinatorics"], "id": "neural-code-six-neurons-triples-8", "kind": "open", "prize": null, "solved": false, "title": "Is this six-neuron code convex? Code B.1 (8) of the wheels paper"}
+{"fields": ["Combinatorics"], "id": "neural-code-six-neurons-triples-9", "kind": "open", "prize": null, "solved": false, "title": "Is this six-neuron code convex? Code B.1 (9) of the wheels paper"}
+{"fields": ["Combinatorics"], "id": "neural-code-wheel-bubbles-up", "kind": "open", "prize": null, "solved": false, "title": "If a neural code has a wheel, does it have one whose rim is an intersection of maximal codewords?"}
+{"fields": ["Combinatorics"], "id": "neural-code-wheel-rim-not-codeword", "kind": "open", "prize": null, "solved": false, "title": "Is the rim of a wheel of a neural code never a codeword?"}

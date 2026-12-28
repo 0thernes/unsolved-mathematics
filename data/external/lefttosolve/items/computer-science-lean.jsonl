@@ -98,7 +98,7 @@
 {"fields": ["Computer Science", "Logic & Foundations"], "id": "boolean-identity-implies-not-16", "kind": "open", "prize": null, "solved": false, "title": "Is there a shorter single equation for Boolean algebra in \"implies\" and \"not\"?"}
 {"fields": ["Computer Science", "Logic & Foundations"], "id": "boolean-identity-or-not-19", "kind": "open", "prize": null, "solved": false, "title": "Is there a shorter single equation for Boolean algebra in \"or\" and \"not\"?"}
 {"fields": ["Computer Science", "Logic & Foundations"], "id": "bounded-arithmetic-hierarchy", "kind": "open", "prize": null, "solved": false, "title": "Separate two levels of Buss bounded arithmetic"}
-{"fields": ["Computer Science"], "id": "bounded-cfl-inherent-ambiguity-decidable", "kind": "unformalized", "prize": null, "solved": false, "title": "Is inherent ambiguity decidable for bounded context-free languages?"}
+{"fields": ["Computer Science"], "id": "bounded-cfl-inherent-ambiguity-decidable", "kind": "open", "prize": null, "solved": false, "title": "Is inherent ambiguity decidable for bounded context-free languages?"}
 {"fields": ["Computational Complexity", "Computer Science"], "id": "bpp-in-subexp", "kind": "open", "prize": null, "solved": false, "title": "Is BPP in deterministic subexponential time unconditionally?"}
 {"fields": ["Computer Science", "Logic & Foundations"], "id": "c-reducible-implies-k-reducible", "kind": "open", "prize": null, "solved": false, "title": "Does \"simpler\" for plain programs imply \"simpler\" for self-delimiting ones?"}
 {"fields": ["Computer Science", "Logic & Foundations"], "id": "c2-interpolant-existence-decidable", "kind": "open", "prize": null, "solved": false, "title": "Is Craig interpolant existence decidable for C² (two-variable logic with counting)? (also: for FO² with one equivalence relation)"}
@@ -124,7 +124,7 @@
 {"fields": ["Computer Science"], "id": "e-byz-line-search", "kind": "open", "prize": null, "solved": false, "title": "Linear search with 3 robots, 1 Byzantine: optimal competitive ratio"}
 {"fields": ["Computer Science"], "id": "e-ccv-nc", "kind": "unformalized", "prize": null, "solved": false, "title": "Comparator circuit value (and stable marriage) in NC?"}
 {"fields": ["Computer Science"], "id": "e-clique-lb", "kind": "open", "prize": null, "solved": false, "title": "Explicit superconstant lower bound in the congested clique"}
-{"fields": ["Computer Science"], "id": "e-coloring-sqrt-delta", "kind": "unformalized", "prize": null, "solved": false, "title": "(Δ+1)-colouring in the LOCAL model below √Δ dependence"}
+{"fields": ["Computer Science"], "id": "e-coloring-sqrt-delta", "kind": "open", "prize": null, "solved": false, "title": "(Δ+1)-colouring in the LOCAL model below √Δ dependence"}
 {"fields": ["Computer Science"], "id": "e-congest-sssp", "kind": "unformalized", "prize": null, "solved": false, "title": "Exact SSSP in Õ(√n + D) CONGEST rounds"}
 {"fields": ["Computer Science", "Convex & Discrete Geometry"], "id": "e-deg3-emst-ratio", "kind": "open", "prize": null, "solved": false, "title": "Degree-3 vs unrestricted Euclidean MST in all dimensions: ratio between ≈1.447 and 1.514"}
 {"fields": ["Computer Science"], "id": "e-det-dyn-conn", "kind": "open", "prize": null, "solved": false, "title": "Deterministic fully dynamic connectivity with polylog worst-case update time"}
@@ -143,9 +143,9 @@
 {"fields": ["Computer Science", "Convex & Discrete Geometry"], "id": "e-freezetag-ratio", "kind": "open", "prize": null, "solved": false, "title": "Euclidean freeze-tag wake-up ratio"}
 {"fields": ["Computer Science"], "id": "e-incr-topo", "kind": "open", "prize": null, "solved": false, "title": "Incremental topological ordering in near-linear total time"}
 {"fields": ["Computer Science", "Convex & Discrete Geometry"], "id": "e-lions-grid", "kind": "open", "prize": null, "solved": false, "title": "Lions and contamination: can n−1 lions clear the n×n grid?"}
-{"fields": ["Computer Science"], "id": "e-lis-stream", "kind": "unformalized", "prize": null, "solved": false, "title": "Polylog-space one-pass streaming estimate of LIS length"}
-{"fields": ["Computer Science"], "id": "e-lll-loglog", "kind": "unformalized", "prize": null, "solved": false, "title": "Distributed Lovász Local Lemma in O(log log n) rounds"}
-{"fields": ["Computer Science"], "id": "e-local-subquadratic-colouring", "kind": "unformalized", "prize": null, "solved": false, "title": "O(Δ^(2−ε))-colouring in O(log* n) LOCAL rounds"}
+{"fields": ["Computer Science"], "id": "e-lis-stream", "kind": "open", "prize": null, "solved": false, "title": "Polylog-space one-pass streaming estimate of LIS length"}
+{"fields": ["Computer Science"], "id": "e-lll-loglog", "kind": "open", "prize": null, "solved": false, "title": "Distributed Lovász Local Lemma in O(log log n) rounds"}
+{"fields": ["Computer Science"], "id": "e-local-subquadratic-colouring", "kind": "open", "prize": null, "solved": false, "title": "O(Δ^(2−ε))-colouring in O(log* n) LOCAL rounds"}
 {"fields": ["Computer Science", "Convex & Discrete Geometry"], "id": "e-mdt-complexity", "kind": "open", "prize": null, "solved": false, "title": "Complexity of the minimum dilation triangulation"}
 {"fields": ["Computer Science", "Convex & Discrete Geometry"], "id": "e-misr-ptas", "kind": "open", "prize": null, "solved": false, "title": "A PTAS for maximum independent set of axis-parallel rectangles"}
 {"fields": ["Computer Science", "Convex & Discrete Geometry"], "id": "e-mwt-ptas", "kind": "open", "prize": null, "solved": false, "title": "A PTAS for minimum-weight triangulation"}
@@ -167,7 +167,7 @@
 {"fields": ["Computer Science", "Convex & Discrete Geometry"], "id": "e-topp16-polygonizations", "kind": "open", "prize": null, "solved": false, "title": "Counting simple polygonizations of a point set in polynomial time"}
 {"fields": ["Computer Science", "Convex & Discrete Geometry"], "id": "e-topp22-minlink", "kind": "open", "prize": null, "solved": false, "title": "Subquadratic minimum-link paths among polygonal obstacles"}
 {"fields": ["Computer Science", "Convex & Discrete Geometry"], "id": "e-topp29-ham-tetra", "kind": "open", "prize": null, "solved": false, "title": "Hamiltonian tetrahedralizations of convex polytopes"}
-{"fields": ["Computer Science", "Convex & Discrete Geometry"], "id": "e-topp35-freezetag-metric", "kind": "unformalized", "prize": null, "solved": false, "title": "Freeze-tag: o(log n) approximation in general metrics"}
+{"fields": ["Computer Science", "Convex & Discrete Geometry"], "id": "e-topp35-freezetag-metric", "kind": "open", "prize": null, "solved": false, "title": "Freeze-tag: o(log n) approximation in general metrics"}
 {"fields": ["Computer Science", "Convex & Discrete Geometry"], "id": "e-topp38-compatible-tri", "kind": "open", "prize": null, "solved": false, "title": "Compatible triangulations conjecture"}
 {"fields": ["Computer Science", "Convex & Discrete Geometry"], "id": "e-topp46-3d-orth-2bend", "kind": "open", "prize": null, "solved": false, "title": "3D orthogonal point-drawings with two bends per edge for max degree 6"}
 {"fields": ["Computer Science", "Convex & Discrete Geometry"], "id": "e-topp54-solid-grid-tsp", "kind": "open", "prize": null, "solved": false, "title": "TSP (shortest covering tour) in solid grid graphs"}
@@ -184,7 +184,7 @@
 {"fields": ["Computational Complexity", "Computer Science"], "id": "er-vs-np", "kind": "open", "prize": null, "solved": false, "title": "Existential theory of the reals versus NP"}
 {"fields": ["Computer Science"], "id": "erasing-pattern-language-equivalence", "kind": "open", "prize": null, "solved": false, "title": "Equivalence of erasing pattern languages"}
 {"fields": ["Computer Science", "Logic & Foundations"], "id": "every-real-k-below-random", "kind": "open", "prize": null, "solved": false, "title": "Is every infinite sequence below a random one?"}
-{"fields": ["Computational Complexity", "Computer Science"], "id": "exp-not-in-ppoly", "kind": "unformalized", "prize": null, "solved": false, "title": "Does EXP have polynomial-size circuits?"}
+{"fields": ["Computational Complexity", "Computer Science"], "id": "exp-not-in-ppoly", "kind": "open", "prize": null, "solved": false, "title": "Does EXP have polynomial-size circuits?"}
 {"fields": ["Combinatorics", "Computer Science"], "id": "explicit-vertex-expanders", "kind": "open", "prize": null, "solved": false, "title": "Explicit vertex expanders with expansion d−2−δ"}
 {"fields": ["Computer Science"], "id": "extremal-square-free-four-letters", "kind": "open", "prize": null, "solved": false, "title": "Can a square-free word on four letters be impossible to extend anywhere?"}
 {"fields": ["Computer Science", "Logic & Foundations"], "id": "fenrir-fractran-22", "kind": "open", "prize": null, "solved": false, "title": "Fenrir: the five fractions between us and the 22nd Fractran Busy Beaver"}
@@ -205,7 +205,7 @@
 {"fields": ["Computer Science"], "id": "g-condorcet-dimension-4-or-5", "kind": "open", "prize": null, "solved": false, "title": "Maximum Condorcet dimension: 4 or 5?"}
 {"fields": ["Combinatorics", "Computer Science"], "id": "g-conforti-cornuejols", "kind": "open", "prize": null, "solved": false, "title": "Conforti–Cornuéjols conjecture"}
 {"fields": ["Computer Science"], "id": "g-convex-volume-quadratic-oracle", "kind": "open", "prize": null, "solved": false, "title": "Nearly quadratic oracle complexity for convex-body volume"}
-{"fields": ["Computer Science"], "id": "g-dmn-metric-regularity", "kind": "unformalized", "prize": null, "solved": false, "title": "Does metric regularity force strong metric regularity at a local minimum?"}
+{"fields": ["Computer Science"], "id": "g-dmn-metric-regularity", "kind": "open", "prize": null, "solved": false, "title": "Does metric regularity force strong metric regularity at a local minimum?"}
 {"fields": ["Computer Science"], "id": "g-edit-distance-constant-polylog", "kind": "open", "prize": null, "solved": false, "title": "Constant-factor edit-distance approximation in O(n polylog n) time"}
 {"fields": ["Computer Science"], "id": "g-flip-maxcut-smoothed-poly", "kind": "unformalized", "prize": null, "solved": false, "title": "Polynomial smoothed complexity of FLIP for Max-Cut"}
 {"fields": ["Computer Science"], "id": "g-frank-wolfe-constant", "kind": "open", "prize": null, "solved": false, "title": "Best leading constant for projection-free smooth convex optimisation"}
@@ -214,7 +214,7 @@
 {"fields": ["Computer Science"], "id": "g-input-sparsity-spectral-lra", "kind": "open", "prize": null, "solved": false, "title": "Input-sparsity relative spectral low-rank approximation"}
 {"fields": ["Computer Science"], "id": "g-ip-proximity-delta-minus-1", "kind": "open", "prize": null, "solved": false, "title": "Is the integer-programming proximity bound exactly Delta-1?"}
 {"fields": ["Computer Science"], "id": "g-knyazev-argentati-sine", "kind": "open", "prize": null, "solved": false, "title": "Changes in Ritz values bounded by sines of angles times spectral spread"}
-{"fields": ["Computer Science"], "id": "g-l1-low-rank-constant-factor", "kind": "unformalized", "prize": null, "solved": false, "title": "Constant-factor entrywise ℓ₁ rank-k approximation with variable k"}
+{"fields": ["Computer Science"], "id": "g-l1-low-rank-constant-factor", "kind": "open", "prize": null, "solved": false, "title": "Constant-factor entrywise ℓ₁ rank-k approximation with variable k"}
 {"fields": ["Computer Science"], "id": "g-learn-intersection-halfspaces-cube", "kind": "open", "prize": null, "solved": false, "title": "Fully polynomial learning of halfspace intersections on the uniform Boolean cube"}
 {"fields": ["Computer Science"], "id": "g-learn-juntas-uniform", "kind": "open", "prize": null, "solved": false, "title": "Learning Boolean juntas from uniform random examples"}
 {"fields": ["Computer Science"], "id": "g-learn-separated-gaussian-mixtures", "kind": "open", "prize": null, "solved": false, "title": "Efficient learning of well-separated Gaussian mixtures"}
@@ -241,7 +241,7 @@
 {"fields": ["Computer Science"], "id": "g-sq-sparse-halfspaces", "kind": "open", "prize": null, "solved": false, "title": "Statistical-query complexity of sparse halfspaces"}
 {"fields": ["Computer Science"], "id": "g-submodular-minimization-randomized-lower-bound", "kind": "open", "prize": null, "solved": false, "title": "Superlinear randomized query lower bounds for submodular minimization"}
 {"fields": ["Computer Science"], "id": "g-suffix-tree-bwt-runs", "kind": "open", "prize": null, "solved": false, "title": "Fully functional suffix trees in BWT-run-linear total space"}
-{"fields": ["Computer Science"], "id": "g-symmetric-binary-perceptron-algorithmic-threshold", "kind": "unformalized", "prize": null, "solved": false, "title": "Algorithmic threshold for the symmetric binary perceptron"}
+{"fields": ["Computer Science"], "id": "g-symmetric-binary-perceptron-algorithmic-threshold", "kind": "open", "prize": null, "solved": false, "title": "Algorithmic threshold for the symmetric binary perceptron"}
 {"fields": ["Computer Science"], "id": "g-tensor-pca-threshold", "kind": "unformalized", "prize": null, "solved": false, "title": "Computational threshold for tensor PCA"}
 {"fields": ["Combinatorics", "Computer Science"], "id": "g-thomasse-charbit", "kind": "open", "prize": null, "solved": false, "title": "In-degree bound for alpha-majority digraphs"}
 {"fields": ["Computer Science"], "id": "g-tree-edit-distance-quadratic", "kind": "unformalized", "prize": null, "solved": false, "title": "Almost-quadratic unweighted tree edit distance"}
@@ -263,7 +263,7 @@
 {"fields": ["Combinatorics", "Computer Science"], "id": "k6-minor-free-hom-distinguishing-closed", "kind": "unformalized", "prize": null, "solved": false, "title": "Is the class of K6-minor-free graphs homomorphism-distinguishing closed?"}
 {"fields": ["Computational Complexity", "Computer Science"], "id": "knuth-mod3-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Knuth's conjecture: circuit size of MOD3 is exactly 3n−5−[(n+r)≡0 mod 3]"}
 {"fields": ["Computer Science"], "id": "kolakoski-complement", "kind": "unformalized", "prize": null, "solved": false, "title": "Can ones and twos be swapped in the Kolakoski sequence?"}
-{"fields": ["Computer Science"], "id": "kolakoski-recurrent", "kind": "unformalized", "prize": null, "solved": false, "title": "Does every block of the Kolakoski sequence come back?"}
+{"fields": ["Computer Science"], "id": "kolakoski-recurrent", "kind": "open", "prize": null, "solved": false, "title": "Does every block of the Kolakoski sequence come back?"}
 {"fields": ["Computational Complexity", "Computer Science"], "id": "krw-constant-loss", "kind": "open", "prize": null, "solved": false, "title": "KRW conjecture for formula size (constant loss)"}
 {"fields": ["Computational Complexity", "Computer Science"], "id": "l-vs-nl", "kind": "open", "prize": null, "solved": false, "title": "L versus NL"}
 {"fields": ["Computer Science", "Logic & Foundations"], "id": "lambda-74-bits", "kind": "open", "prize": null, "solved": false, "title": "A 74-bit lambda term nobody can normalise"}
@@ -274,19 +274,19 @@
 {"fields": ["Computer Science", "Logic & Foundations"], "id": "logic-capturing-ptime", "kind": "open", "prize": null, "solved": false, "title": "Is there a logic capturing polynomial time on unordered finite structures?"}
 {"fields": ["Computational Complexity", "Computer Science"], "id": "ls-simulates-cp", "kind": "open", "prize": null, "solved": false, "title": "Does Lovász–Schrijver simulate Cutting Planes?"}
 {"fields": ["Computational Complexity", "Computer Science"], "id": "ltf-degree1-weight-bks", "kind": "open", "prize": null, "solved": false, "title": "Benjamini–Kalai–Schramm conjecture: every linear threshold function has W^(≤1) ≥ 2/π"}
-{"fields": ["Computer Science", "Logic & Foundations"], "id": "ltl-in-ctl-decidable", "kind": "unformalized", "prize": null, "solved": false, "title": "Can one decide whether an LTL formula has a CTL equivalent?"}
+{"fields": ["Computer Science", "Logic & Foundations"], "id": "ltl-in-ctl-decidable", "kind": "open", "prize": null, "solved": false, "title": "Can one decide whether an LTL formula has a CTL equivalent?"}
 {"fields": ["Computer Science", "Logic & Foundations"], "id": "lucys-moonlight-bb6", "kind": "open", "prize": null, "solved": false, "title": "Lucy's Moonlight: prove that this machine finally halts"}
 {"fields": ["Computer Science"], "id": "madlener-otto-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Madlener–Otto conjecture: groups with finite convergent length-reducing presentations are plain (test case C4 *_(C2) D3)"}
 {"fields": ["Computational Complexity", "Computer Science"], "id": "majority-not-in-acc0", "kind": "open", "prize": null, "solved": false, "title": "Is MAJORITY outside ACC0?"}
-{"fields": ["Computational Complexity", "Computer Science"], "id": "mansour-conjecture", "kind": "unformalized", "prize": null, "solved": false, "title": "Mansour's conjecture on Fourier concentration of DNF"}
+{"fields": ["Computational Complexity", "Computer Science"], "id": "mansour-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Mansour's conjecture on Fourier concentration of DNF"}
 {"fields": ["Combinatorics", "Computer Science"], "id": "max-minimal-dominating-sets", "kind": "open", "prize": null, "solved": false, "title": "Maximum number of minimal dominating sets: 15^(n/6) ≈ 1.5704ⁿ versus 1.7159ⁿ"}
-{"fields": ["Computer Science"], "id": "mcfl-meets-indexed", "kind": "unformalized", "prize": null, "solved": false, "title": "Is every multiple context-free language that is indexed well-nested?"}
+{"fields": ["Computer Science"], "id": "mcfl-meets-indexed", "kind": "open", "prize": null, "solved": false, "title": "Is every multiple context-free language that is indexed well-nested?"}
 {"fields": ["Computational Complexity", "Computer Science"], "id": "mcsp-np-complete", "kind": "open", "prize": null, "solved": false, "title": "Is the Minimum Circuit Size Problem NP-complete?"}
 {"fields": ["Computer Science"], "id": "median-comparisons", "kind": "open", "prize": null, "solved": false, "title": "How many comparisons does the median really cost?"}
-{"fields": ["Computer Science", "Logic & Foundations"], "id": "minimal-k-degree", "kind": "unformalized", "prize": null, "solved": false, "title": "Is there a minimal K-degree?"}
-{"fields": ["Computer Science", "Logic & Foundations"], "id": "minimal-pair-delta2-k", "kind": "unformalized", "prize": null, "solved": false, "title": "A minimal pair of K-degrees below the halting problem"}
+{"fields": ["Computer Science", "Logic & Foundations"], "id": "minimal-k-degree", "kind": "open", "prize": null, "solved": false, "title": "Is there a minimal K-degree?"}
+{"fields": ["Computer Science", "Logic & Foundations"], "id": "minimal-pair-delta2-k", "kind": "open", "prize": null, "solved": false, "title": "A minimal pair of K-degrees below the halting problem"}
 {"fields": ["Computer Science"], "id": "mix-not-indexed", "kind": "open", "prize": null, "solved": false, "title": "Is MIX an indexed language?"}
-{"fields": ["Computer Science"], "id": "mix-not-well-nested", "kind": "unformalized", "prize": null, "solved": false, "title": "Kanazawa-Salvati: MIX is not a well-nested multiple context-free language"}
+{"fields": ["Computer Science"], "id": "mix-not-well-nested", "kind": "open", "prize": null, "solved": false, "title": "Kanazawa-Salvati: MIX is not a well-nested multiple context-free language"}
 {"fields": ["Computational Complexity", "Computer Science"], "id": "monotone-circuit-truly-exponential", "kind": "open", "prize": null, "solved": false, "title": "Truly exponential monotone circuit lower bound 2^(Ω(n)) for an explicit function"}
 {"fields": ["Computational Complexity", "Computer Science"], "id": "monotone-influence-vs-sensitivity", "kind": "open", "prize": null, "solved": false, "title": "Servedio–Tan conjecture: total influence of a monotone function is at most sens(f)^δ"}
 {"fields": ["Computer Science", "Logic & Foundations"], "id": "mother-of-giants-1rc", "kind": "open", "prize": null, "solved": false, "title": "Mother of Giants, child 1RC: does this 5-state machine ever settle into fewer states?"}
@@ -322,7 +322,7 @@
 {"fields": ["Computer Science", "Logic & Foundations"], "id": "positivity-order-6", "kind": "open", "prize": null, "solved": false, "title": "Is Positivity decidable for integer linear recurrences of order 6?"}
 {"fields": ["Computer Science", "Logic & Foundations"], "id": "positivity-order6-wildberger-sequences", "kind": "open", "prize": null, "solved": false, "title": "Wildberger-type order-6 sequences: a negative term for C = 10²⁰? infinitely many for C = 25?"}
 {"fields": ["Computational Complexity", "Computer Science"], "id": "ppad-in-pls", "kind": "open", "prize": null, "solved": false, "title": "Is PPAD contained in PLS?"}
-{"fields": ["Computer Science", "Quantum Theory"], "id": "ppt-squared-dim4", "kind": "unformalized", "prize": null, "solved": false, "title": "PPT-squared in dimension 4: is the composition of two PPT maps on M₄ always entanglement breaking?"}
+{"fields": ["Computer Science", "Quantum Theory"], "id": "ppt-squared-dim4", "kind": "open", "prize": null, "solved": false, "title": "PPT-squared in dimension 4: is the composition of two PPT maps on M₄ always entanglement breaking?"}
 {"fields": ["Computational Complexity", "Computer Science"], "id": "pr-vs-npr", "kind": "open", "prize": null, "solved": false, "title": "P versus NP over the reals (BSS model)"}
 {"fields": ["Computational Complexity", "Computer Science"], "id": "prg-ac0-parity", "kind": "open", "prize": null, "solved": false, "title": "PRGs for AC0[⊕] with subpolynomial seed"}
 {"fields": ["Computational Complexity", "Computer Science"], "id": "prg-from-hsg", "kind": "open", "prize": null, "solved": false, "title": "Do hitting-set generators imply pseudorandom generators (cryptographic regime)?"}
@@ -330,14 +330,14 @@
 {"fields": ["Computer Science"], "id": "primitive-words-not-cf", "kind": "open", "prize": null, "solved": false, "title": "Is the language of primitive words context-free?"}
 {"fields": ["Computer Science"], "id": "prioritized-borel-games-finite-memory", "kind": "open", "prize": null, "solved": false, "title": "Finite-memory determinacy of prioritized Borel games on the binary tree (Bojańczyk–Casares–Manthe–Parys conjecture), first open case: 3 priorities"}
 {"fields": ["Computer Science"], "id": "pure-dejean-words-all", "kind": "open", "prize": null, "solved": false, "title": "A cleaner form of Dejean's theorem"}
-{"fields": ["Computer Science", "Logic & Foundations"], "id": "pv1-sat-solvers", "kind": "unformalized", "prize": null, "solved": false, "title": "Can PV1 prove that some polynomial-time algorithm solves SAT?"}
+{"fields": ["Computer Science", "Logic & Foundations"], "id": "pv1-sat-solvers", "kind": "open", "prize": null, "solved": false, "title": "Can PV1 prove that some polynomial-time algorithm solves SAT?"}
 {"fields": ["Computational Complexity", "Computer Science"], "id": "quadratic-uncertainty-principle", "kind": "open", "prize": null, "solved": false, "title": "Quadratic uncertainty principle: AND needs 2^(Ω(n)) quadratic phases"}
 {"fields": ["Computer Science", "Logic & Foundations"], "id": "quadratic-word-equation-length-equalities-decidable", "kind": "open", "prize": null, "solved": false, "title": "Is satisfiability of a single quadratic word equation together with length equalities decidable?"}
 {"fields": ["Computer Science"], "id": "ranking-general-graphs", "kind": "open", "prize": null, "solved": false, "title": "How good is the Ranking algorithm for matchings?"}
 {"fields": ["Computer Science", "Logic & Foundations"], "id": "rational-matrix-zero-word-polynomial", "kind": "open", "prize": null, "solved": false, "title": "How many factors to reach the zero matrix?"}
 {"fields": ["Computer Science"], "id": "reset-word-in-nc", "kind": "open", "prize": null, "solved": false, "title": "Can a reset word be found in parallel?"}
 {"fields": ["Computational Complexity", "Computer Science"], "id": "resolution-weak-automatability", "kind": "open", "prize": null, "solved": false, "title": "Is Resolution weakly automatable?"}
-{"fields": ["Computer Science", "Logic & Foundations"], "id": "restricted-chase-termination-guarded-multihead", "kind": "unformalized", "prize": null, "solved": false, "title": "Is all-instances restricted chase termination decidable for guarded (multi-head) existential rules?"}
+{"fields": ["Computer Science", "Logic & Foundations"], "id": "restricted-chase-termination-guarded-multihead", "kind": "open", "prize": null, "solved": false, "title": "Is all-instances restricted chase termination decidable for guarded (multi-head) existential rules?"}
 {"fields": ["Computer Science", "Logic & Foundations"], "id": "reversible-3-states-3-symbols", "kind": "open", "prize": null, "solved": false, "title": "Can a reversible machine with 3 states and 3 symbols be a computer?"}
 {"fields": ["Computer Science", "Logic & Foundations"], "id": "reversible-3-states-fewer-600", "kind": "open", "prize": null, "solved": false, "title": "A universal reversible machine with 3 states and fewer than 600 symbols"}
 {"fields": ["Computer Science", "Logic & Foundations"], "id": "reversible-4-states-2-symbols", "kind": "open", "prize": null, "solved": false, "title": "Can a reversible machine with 4 states and 2 symbols be a computer?"}
@@ -437,12 +437,12 @@
 {"fields": ["Computer Science", "Logic & Foundations"], "id": "two-rule-termination", "kind": "open", "prize": null, "solved": false, "title": "Is termination of two-rule string rewriting decidable?"}
 {"fields": ["Computational Complexity", "Computer Science"], "id": "two-source-log-entropy", "kind": "open", "prize": null, "solved": false, "title": "Two-source extractors for entropy log n + O(1)"}
 {"fields": ["Computer Science", "Information & Communication"], "id": "type-ii-code-72", "kind": "open", "prize": null, "solved": false, "title": "Does a binary self-dual [72,36,16] code exist?"}
-{"fields": ["Computer Science"], "id": "ufa-complement-exponential", "kind": "unformalized", "prize": null, "solved": false, "title": "Exponential blow-up for complementing unambiguous automata?"}
+{"fields": ["Computer Science"], "id": "ufa-complement-exponential", "kind": "open", "prize": null, "solved": false, "title": "Exponential blow-up for complementing unambiguous automata?"}
 {"fields": ["Computer Science"], "id": "unambiguous-cfg-equivalence", "kind": "open", "prize": null, "solved": false, "title": "Is equivalence of unambiguous context-free grammars decidable?"}
 {"fields": ["Computer Science"], "id": "universal-gluing-smooth-words", "kind": "open", "prize": null, "solved": false, "title": "Can any two smooth words be joined?"}
 {"fields": ["Computational Complexity", "Computer Science"], "id": "valiant-rigid-matrices", "kind": "open", "prize": null, "solved": false, "title": "Explicit Valiant-rigid matrices"}
 {"fields": ["Computer Science", "Logic & Foundations"], "id": "vass4-pspace", "kind": "open", "prize": null, "solved": false, "title": "Four counters: is reachability in polynomial space?"}
-{"fields": ["Computer Science", "Logic & Foundations"], "id": "vass5-elementary", "kind": "unformalized", "prize": null, "solved": false, "title": "Five counters: is reachability elementary?"}
+{"fields": ["Computer Science", "Logic & Foundations"], "id": "vass5-elementary", "kind": "open", "prize": null, "solved": false, "title": "Five counters: is reachability elementary?"}
 {"fields": ["Computer Science"], "id": "vertex-enumeration-polytopes", "kind": "open", "prize": null, "solved": false, "title": "Output-polynomial vertex enumeration for bounded polyhedra"}
 {"fields": ["Computational Complexity", "Computer Science"], "id": "vpl-in-ac0-decidable", "kind": "open", "prize": null, "solved": false, "title": "Is it decidable whether a visibly pushdown language is in AC0?"}
 {"fields": ["Computer Science", "Logic & Foundations"], "id": "weak-2-random-upward-closed", "kind": "open", "prize": null, "solved": false, "title": "Is weak 2-randomness preserved by more complexity?"}

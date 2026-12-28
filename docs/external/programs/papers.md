@@ -3,7 +3,7 @@
 # Papers — Left to Solve program mirror
 
 > [!IMPORTANT]
-> **Third-party data, mirrored daily (all 35 programs / all items).** Counts, kinds and "solved here" flags come from
+> **Third-party data, mirrored daily (all 36 programs / all items).** Counts, kinds and "solved here" flags come from
 > [lefttosolve.com](https://lefttosolve.com/programs) (formal Lean statements from
 > [google-deepmind/formal-conjectures](https://github.com/google-deepmind/formal-conjectures), Apache-2.0; titles from
 > MathOverflow, Math StackExchange, OEIS and Wikipedia remain under their upstream CC BY-SA 4.0 / source licenses and
@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Papers) · 
 
-Targets 180 · card open 68 · mirrored open 74 · solved by kind (site claim): `open: 3, known: 85, warmup: 5` · kinds open/known/warmup/unformalized/other = 74/101/5/0/0 · snapshot `434a48994e4ffa7b` (`2026-12-27T07:43:15Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
+Targets 180 · card open 68 · mirrored open 74 · solved by kind (site claim): `open: 3, known: 86, warmup: 5` · kinds open/known/warmup/unformalized/other = 74/101/5/0/0 · snapshot `47fb2c17a8865881` (`2026-12-28T07:45:12Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
 
 Back to [all programs](../PROGRAMS.md).
 
@@ -45,7 +45,7 @@ Back to [all programs](../PROGRAMS.md).
 | 23 | [`DeGiorgi.DeGiorgi_eight`](https://lefttosolve.com/p/DeGiorgi.DeGiorgi_eight) | De Giorgi's conjecture — DeGiorgi eight | open | PDEs |  |  |
 | 24 | [`DeGiorgi.DeGiorgi_five`](https://lefttosolve.com/p/DeGiorgi.DeGiorgi_five) | De Giorgi's conjecture — DeGiorgi five | open | PDEs |  |  |
 | 25 | [`DeGiorgi.DeGiorgi_four`](https://lefttosolve.com/p/DeGiorgi.DeGiorgi_four) | De Giorgi's conjecture — DeGiorgi four | open | PDEs |  |  |
-| 26 | [`DeGiorgi.DeGiorgi_ge_nine`](https://lefttosolve.com/p/DeGiorgi.DeGiorgi_ge_nine) | De Giorgi's conjecture — DeGiorgi ge nine | known | PDEs |  |  |
+| 26 | [`DeGiorgi.DeGiorgi_ge_nine`](https://lefttosolve.com/p/DeGiorgi.DeGiorgi_ge_nine) | De Giorgi's conjecture — DeGiorgi ge nine | known | PDEs |  | yes |
 | 27 | [`DeGiorgi.DeGiorgi_le_eight`](https://lefttosolve.com/p/DeGiorgi.DeGiorgi_le_eight) | De Giorgi's conjecture — DeGiorgi le eight | open | PDEs |  |  |
 | 28 | [`DeGiorgi.DeGiorgi_seven`](https://lefttosolve.com/p/DeGiorgi.DeGiorgi_seven) | De Giorgi's conjecture — DeGiorgi seven | open | PDEs |  |  |
 | 29 | [`DeGiorgi.DeGiorgi_six`](https://lefttosolve.com/p/DeGiorgi.DeGiorgi_six) | De Giorgi's conjecture — DeGiorgi six | open | PDEs |  |  |

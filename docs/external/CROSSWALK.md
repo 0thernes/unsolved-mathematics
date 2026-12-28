@@ -3,7 +3,7 @@
 # Atlas ↔ Left to Solve Crosswalk
 
 > [!IMPORTANT]
-> **Third-party data, mirrored daily (all 35 programs / all items).** Counts, kinds and "solved here" flags come from
+> **Third-party data, mirrored daily (all 36 programs / all items).** Counts, kinds and "solved here" flags come from
 > [lefttosolve.com](https://lefttosolve.com/programs) (formal Lean statements from
 > [google-deepmind/formal-conjectures](https://github.com/google-deepmind/formal-conjectures), Apache-2.0; titles from
 > MathOverflow, Math StackExchange, OEIS and Wikipedia remain under their upstream CC BY-SA 4.0 / source licenses and
@@ -12,7 +12,7 @@
 > never misread as solved open conjectures. This Atlas has **not** verified external claims, and nothing in this mirror
 > modifies `data/problems.yaml`. Not affiliated with Left to Solve.
 
-Snapshot `434a48994e4ffa7b` (last content change `2026-12-27T07:43:15Z`). 110/120 Atlas problems matched (102 with a primary statement, 186 item links); 13 carry review signals.
+Snapshot `47fb2c17a8865881` (last content change `2026-12-28T07:45:12Z`). 110/120 Atlas problems matched (102 with a primary statement, 186 item links); 14 carry review signals.
 
 **Matching rule.** Across the 22 formal/curated programs (excluding raw Q&A/comment streams), an external item matches an Atlas problem when the NFKD-folded, lower-cased, punctuation-free item base title (text before ' — ') equals the Atlas title, optionally after stripping trailing generic words (conjecture/problem/hypothesis/theorem/question); data/external/crosswalk-overrides.yaml adds reviewed ids (optionally fixing their relation) or removes false positives. Default relation=primary iff the id has no '.variants.' segment and the title has no ' — ' suffix; 'related' links never raise status signals.
 
@@ -43,6 +43,8 @@ Snapshot `434a48994e4ffa7b` (last content change `2026-12-27T07:43:15Z`). 110/12
   - wp-ryser-s-conjecture: Left to Solve lists the primary statement as `known` while the Atlas status is `active-progress`
 - **Brennan's Conjecture** (`brennan-conjecture`, Atlas status `open`)
   - BrennanConjecture.brennan_universalSpectrumBounded: Left to Solve lists the primary statement as `known` while the Atlas status is `open`
+- **The Telescope Conjecture (Disproved 2023)** (`telescope-conjecture`, Atlas status `recently-resolved`)
+  - wp-telescope-conjecture: Left to Solve still lists the primary statement as `open` while the Atlas status is `recently-resolved`
 - **The Beck–Fiala Conjecture** (`beck-fiala-conjecture`, Atlas status `active-progress`)
   - BeckFiala.beck_fiala_conjecture: Left to Solve lists the primary statement as `known` while the Atlas status is `active-progress`
 
@@ -95,7 +97,7 @@ Snapshot `434a48994e4ffa7b` (last content change `2026-12-27T07:43:15Z`). 110/12
 | [Schinzel's Hypothesis H](../../problems/schinzel-hypothesis-h/README.md) | `open` | `Schinzel.schinzel_conjecture` · primary · open · [Wikipedia](programs/wikipedia.md) |
 | [The Inverse Galois Problem](../../problems/inverse-galois-problem/README.md) | `active-progress` | `InverseGalois.inverse_galois_problem` · primary · open · [Wikipedia](programs/wikipedia.md)<br>`InverseGalois.inverse_galois_problem.variants.abelian` · variant · known · site-solved flag · [Wikipedia](programs/wikipedia.md)<br>`InverseGalois.inverse_galois_problem.variants.complex_function_field` · variant · known · site-solved flag · [Wikipedia](programs/wikipedia.md)<br>`InverseGalois.inverse_galois_problem.variants.complex_rational_functions` · variant · known · site-solved flag · [Wikipedia](programs/wikipedia.md)<br>`InverseGalois.inverse_galois_problem.variants.cyclic` · variant · known · site-solved flag · [Wikipedia](programs/wikipedia.md) |
 | [The Novikov Conjecture](../../problems/novikov-conjecture/README.md) | `active-progress` | `wp-novikov-conjecture` · primary · open · [Wikipedia list (not formalized)](programs/wikipedia-list-not-formalized.md) |
-| [The Baum–Connes Conjecture](../../problems/baum-connes-conjecture/README.md) | `active-progress` | `wp-baum-connes-conjecture` · primary · unformalized · [Wikipedia list (not formalized)](programs/wikipedia-list-not-formalized.md) |
+| [The Baum–Connes Conjecture](../../problems/baum-connes-conjecture/README.md) | `active-progress` | `wp-baum-connes-conjecture` · primary · open · [Wikipedia list (not formalized)](programs/wikipedia-list-not-formalized.md) |
 | [The Unique Games Conjecture](../../problems/unique-games-conjecture/README.md) | `active-progress` | `wp-unique-games-conjecture` · primary · known · [Wikipedia list (not formalized)](programs/wikipedia-list-not-formalized.md) |
 | [The Whitehead Asphericity Conjecture](../../problems/whitehead-asphericity-conjecture/README.md) | `open` | `wp-whitehead-conjecture` · primary · open · [Wikipedia list (not formalized)](programs/wikipedia-list-not-formalized.md) |
 | [The Hilbert–Smith Conjecture](../../problems/hilbert-smith-conjecture/README.md) | `active-progress` | `Hilbert5.hilbert_smith_conjecture` · primary · open · [Hilbert's Problems](programs/hilbert-s-problems.md) |
@@ -155,7 +157,7 @@ Snapshot `434a48994e4ffa7b` (last content change `2026-12-27T07:43:15Z`). 110/12
 | [Grothendieck's Section Conjecture](../../problems/section-conjecture/README.md) | `open` | `wp-section-conjecture` · primary · open · [Wikipedia list (not formalized)](programs/wikipedia-list-not-formalized.md) |
 | [The Fontaine–Mazur Conjecture](../../problems/fontaine-mazur-conjecture/README.md) | `active-progress` | — (no mirrored formal statement matched) |
 | [Greenberg's Conjecture](../../problems/greenberg-conjecture/README.md) | `open` | — (no mirrored formal statement matched) |
-| [The Telescope Conjecture (Disproved 2023)](../../problems/telescope-conjecture/README.md) | `recently-resolved` | `wp-telescope-conjecture` · primary · unformalized · [Wikipedia list (not formalized)](programs/wikipedia-list-not-formalized.md) |
+| [The Telescope Conjecture (Disproved 2023)](../../problems/telescope-conjecture/README.md) | `recently-resolved` | `wp-telescope-conjecture` · primary · open · [Wikipedia list (not formalized)](programs/wikipedia-list-not-formalized.md) |
 | [Erdős Problem 142 (Asymptotic Density of k-AP-Free Sets)](../../problems/erdos-szemeredi-asymptotic-bounds/README.md) | `active-progress` | `Erdos142.erdos_142` · primary · open · [Erdős Problems](programs/erdos-problems.md)<br>`Erdos142.erdos_142.variants.isTheta` · variant · open · [Erdős Problems](programs/erdos-problems.md)<br>`Erdos142.erdos_142.variants.lower` · variant · known · [Erdős Problems](programs/erdos-problems.md)<br>`Erdos142.erdos_142.variants.three` · variant · open · [Erdős Problems](programs/erdos-problems.md) |
 | [The Erdős–Turán Conjecture on Additive Bases](../../problems/erdos-turan-additive-bases/README.md) | `open` | `Erdos28.erdos_28` · primary · open · [Erdős Problems](programs/erdos-problems.md) |
 | [The Erdős–Turán Sidon Set Conjecture (Erdős Problem 30)](../../problems/erdos-sidon-sets-problem-30/README.md) | `active-progress` | `Erdos30.erdos_30` · primary · open · [Erdős Problems](programs/erdos-problems.md)<br>`Erdos30.erdos_30.variants.O_one` · variant · open · [Erdős Problems](programs/erdos-problems.md)<br>`Erdos30.erdos_30.variants.balogh_furedi_roy` · variant · known · site-solved flag · [Erdős Problems](programs/erdos-problems.md) |

@@ -86,7 +86,7 @@
 {"fields": ["Geometry"], "id": "opg-cube-simplex-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Cube-Simplex conjecture"}
 {"fields": ["Combinatorics"], "id": "opg-cycle-double-covers-containing-predefined-2-regular-subgraphs", "kind": "open", "prize": null, "solved": false, "title": "Cycle Double Covers Containing Predefined 2-Regular Subgraphs"}
 {"fields": ["Combinatorics"], "id": "opg-cyclic-spanning-subdigraph-with-small-cyclomatic-number", "kind": "open", "prize": null, "solved": false, "title": "Cyclic spanning subdigraph with small cyclomatic number"}
-{"fields": ["Geometry"], "id": "opg-d-urers-conjecture", "kind": "known", "prize": null, "solved": false, "title": "Durer's Conjecture"}
+{"fields": ["Geometry"], "id": "opg-d-urers-conjecture", "kind": "known", "prize": null, "solved": true, "title": "Durer's Conjecture"}
 {"fields": ["Combinatorics"], "id": "opg-decomposing-a-connected-graph-into-paths", "kind": "open", "prize": null, "solved": false, "title": "Decomposing a connected graph into paths."}
 {"fields": ["Combinatorics"], "id": "opg-decomposing-an-eulerian-graph-into-cycles", "kind": "open", "prize": null, "solved": false, "title": "Decomposing an eulerian graph into cycles."}
 {"fields": ["Combinatorics"], "id": "opg-decomposing-an-eulerian-graph-into-cycles-with-no-two-consecutives-edges-on-a-pr", "kind": "known", "prize": null, "solved": true, "title": "Decomposing an eulerian graph into cycles with no two consecutives edges on a prescribed eulerian tour."}
@@ -135,7 +135,7 @@
 {"fields": ["Logic & Foundations"], "id": "opg-fixed-point-logic-with-counting", "kind": "known", "prize": null, "solved": true, "title": "Fixed-point logic with counting"}
 {"fields": ["Combinatorics"], "id": "opg-forcing-a-2-regular-minor", "kind": "known", "prize": null, "solved": true, "title": "Forcing a 2-regular minor"}
 {"fields": ["Combinatorics"], "id": "opg-forcing-a-k-6-minor", "kind": "open", "prize": null, "solved": false, "title": "Forcing a K₆-minor"}
-{"fields": ["Combinatorics"], "id": "opg-fractional-hadwiger", "kind": "open", "prize": null, "solved": false, "title": "Fractional Hadwiger"}
+{"fields": ["Combinatorics"], "id": "opg-fractional-hadwiger", "kind": "known", "prize": null, "solved": false, "title": "Fractional Hadwiger"}
 {"fields": ["Combinatorics"], "id": "opg-frankls-union-closed-sets-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Frankl's union-closed sets conjecture"}
 {"fields": ["Combinatorics"], "id": "opg-friendly-partitions", "kind": "open", "prize": null, "solved": false, "title": "Friendly partitions"}
 {"fields": ["General Topology"], "id": "opg-funcolidal-products-inside-an-inward-reloid", "kind": "known", "prize": null, "solved": true, "title": "Funcoidal products inside an inward reloid"}

@@ -3,7 +3,7 @@
 # MathOverflow (not formalized) — Left to Solve program mirror
 
 > [!IMPORTANT]
-> **Third-party data, mirrored daily (all 35 programs / all items).** Counts, kinds and "solved here" flags come from
+> **Third-party data, mirrored daily (all 36 programs / all items).** Counts, kinds and "solved here" flags come from
 > [lefttosolve.com](https://lefttosolve.com/programs) (formal Lean statements from
 > [google-deepmind/formal-conjectures](https://github.com/google-deepmind/formal-conjectures), Apache-2.0; titles from
 > MathOverflow, Math StackExchange, OEIS and Wikipedia remain under their upstream CC BY-SA 4.0 / source licenses and
@@ -14,11 +14,11 @@
 
 [Program page](https://lefttosolve.com/programs/MathOverflow%20%28not%20formalized%29) · Questions from MathOverflow without an accepted answer.
 
-Targets 35,777 · card open 12,520 · mirrored open 31,976 · solved by kind (site claim): `open: 391, known: 2684` · kinds open/known/warmup/unformalized/other = 31976/2835/0/966/0 · snapshot `434a48994e4ffa7b` (`2026-12-27T07:43:15Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
+Targets 35,778 · card open 6,957 · mirrored open 31,905 · solved by kind (site claim): `open: 396, known: 3018` · kinds open/known/warmup/unformalized/other = 31905/3031/0/842/0 · snapshot `47fb2c17a8865881` (`2026-12-28T07:45:12Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
 
 Back to [all programs](../PROGRAMS.md).
 
-This program contains **35,777** mirrored items stored across **2** JSONL shard(s) under `data/external/lefttosolve/items/` (each strictly < 5 MB). Search all items locally with `python scripts/search_all_problems.py --program "MathOverflow (not formalized)" --query "<term>"`.
+This program contains **35,778** mirrored items stored across **2** JSONL shard(s) under `data/external/lefttosolve/items/` (each strictly < 5 MB). Search all items locally with `python scripts/search_all_problems.py --program "MathOverflow (not formalized)" --query "<term>"`.
 
 ## JSONL Shards
 
@@ -29,10 +29,10 @@ This program contains **35,777** mirrored items stored across **2** JSONL shard(
 
 | Field | Items |
 |---|---:|
-| General Algebra | 8,813 |
+| General Algebra | 8,814 |
 | Algebraic Geometry | 6,140 |
 | Number Theory | 4,664 |
-| General Topology | 4,249 |
+| General Topology | 4,250 |
 | Combinatorics | 3,448 |
 | Operator Theory | 2,908 |
 | Logic & Foundations | 2,770 |
@@ -73,7 +73,7 @@ This program contains **35,777** mirrored items stored across **2** JSONL shard(
 | 20 | [`mo-100494`](https://lefttosolve.com/p/mo-100494) | Preduals of ℓ₁ | open | Operator Theory |
 | 21 | [`mo-100554`](https://lefttosolve.com/p/mo-100554) | Possible structures for minimal tiling sets | open | Combinatorics |
 | 22 | [`mo-100557`](https://lefttosolve.com/p/mo-100557) | Motivic DT-Invariants for the Algebro-Geophobic | open | Algebraic Geometry, General Algebra |
-| 23 | [`mo-100562`](https://lefttosolve.com/p/mo-100562) | English version of Manin's "Correspondences, motifs and monoidal transformations " | unformalized | Algebraic Geometry |
+| 23 | [`mo-100562`](https://lefttosolve.com/p/mo-100562) | English version of Manin's "Correspondences, motifs and monoidal transformations " | open | Algebraic Geometry |
 | 24 | [`mo-100595`](https://lefttosolve.com/p/mo-100595) | How about the Wadge rank of A union B when A and B are Wadge equivalent? | open | Logic & Foundations |
 | 25 | [`mo-100612`](https://lefttosolve.com/p/mo-100612) | contractible open sets | open | General Topology |
 | 26 | [`mo-100636`](https://lefttosolve.com/p/mo-100636) | Hodge numbers of a Calabi-Yau 3-fold via deformation theory | open | Algebraic Geometry |
@@ -81,7 +81,7 @@ This program contains **35,777** mirrored items stored across **2** JSONL shard(
 | 28 | [`mo-100645`](https://lefttosolve.com/p/mo-100645) | axiomatizing the abelian part of the topological fundamental groupoid functor on algebraic varieties | open | Algebraic Geometry, Logic & Foundations |
 | 29 | [`mo-100670`](https://lefttosolve.com/p/mo-100670) | On cyclic homology of Ginzburg's DG algebra | open | Algebraic Geometry, General Algebra |
 | 30 | [`mo-100687`](https://lefttosolve.com/p/mo-100687) | prove that flat shape maximizes a functional | open | Harmonic Analysis |
-| 31 | [`mo-100695`](https://lefttosolve.com/p/mo-100695) | H^(p,q)(CY singularity) vs H^(p,q)(its resolution) | unformalized | Algebraic Geometry |
+| 31 | [`mo-100695`](https://lefttosolve.com/p/mo-100695) | H^(p,q)(CY singularity) vs H^(p,q)(its resolution) | open | Algebraic Geometry |
 | 32 | [`mo-100712`](https://lefttosolve.com/p/mo-100712) | Proving generating functions equality | known | Combinatorics, Number Theory |
 | 33 | [`mo-100739`](https://lefttosolve.com/p/mo-100739) | Smoothness of the convolution of a singular measure with itself | open | Convex & Discrete Geometry, Harmonic Analysis |
 | 34 | [`mo-100747`](https://lefttosolve.com/p/mo-100747) | Vertex embeddings of quantum groups via quivers | open | General Algebra |

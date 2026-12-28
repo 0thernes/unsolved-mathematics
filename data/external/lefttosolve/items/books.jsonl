@@ -13,7 +13,7 @@
 {"fields": ["Number Theory"], "id": "Bugeaud09.problem_10_9", "kind": "open", "prize": null, "solved": false, "title": "Bugeaud Collection of Conjectures and Open Questions: Mahler's Z-numbers"}
 {"fields": ["Number Theory"], "id": "Bugeaud09.problem_10_9.variants.dimH_lt_one", "kind": "known", "prize": null, "solved": true, "title": "Bugeaud Collection of Conjectures and Open Questions: Mahler's Z-numbers — dimH lt one"}
 {"fields": ["Number Theory"], "id": "Bugeaud09.problem_10_9.variants.measure_zero", "kind": "known", "prize": null, "solved": true, "title": "Bugeaud Collection of Conjectures and Open Questions: Mahler's Z-numbers — measure zero"}
-{"fields": ["Computer Science", "Number Theory"], "id": "Bugeaud32.adamczewski_faverjon", "kind": "known", "prize": null, "solved": false, "title": "Adamczewski–Faverjon"}
+{"fields": ["Computer Science", "Number Theory"], "id": "Bugeaud32.adamczewski_faverjon", "kind": "known", "prize": null, "solved": true, "title": "Adamczewski–Faverjon"}
 {"fields": ["Dynamical Systems", "Number Theory"], "id": "Bugeaud53.problem_10_53", "kind": "known", "prize": null, "solved": true, "title": "Bugeaud Collection of Conjectures and Open Questions: Simultaneously Small Entropies"}
 {"fields": ["Dynamical Systems", "Number Theory"], "id": "Bugeaud53.problem_10_53.variants.all_bases", "kind": "known", "prize": null, "solved": true, "title": "Bugeaud Collection of Conjectures and Open Questions: Simultaneously Small Entropies — all bases"}
 {"fields": ["Dynamical Systems", "Number Theory"], "id": "Bugeaud53.problem_10_53.variants.temur", "kind": "known", "prize": null, "solved": true, "title": "Bugeaud Collection of Conjectures and Open Questions: Simultaneously Small Entropies — temur"}

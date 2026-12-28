@@ -3,7 +3,7 @@
 # Computer science (Lean) — Left to Solve program mirror
 
 > [!IMPORTANT]
-> **Third-party data, mirrored daily (all 35 programs / all items).** Counts, kinds and "solved here" flags come from
+> **Third-party data, mirrored daily (all 36 programs / all items).** Counts, kinds and "solved here" flags come from
 > [lefttosolve.com](https://lefttosolve.com/programs) (formal Lean statements from
 > [google-deepmind/formal-conjectures](https://github.com/google-deepmind/formal-conjectures), Apache-2.0; titles from
 > MathOverflow, Math StackExchange, OEIS and Wikipedia remain under their upstream CC BY-SA 4.0 / source licenses and
@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Computer%20science%20%28Lean%29) · Computer science problems answered by a Lean proof.
 
-Targets 453 · card open 364 · mirrored open 412 · solved by kind (site claim): `0` · kinds open/known/warmup/unformalized/other = 412/0/0/41/0 · snapshot `434a48994e4ffa7b` (`2026-12-27T07:43:15Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
+Targets 453 · card open 317 · mirrored open 434 · solved by kind (site claim): `0` · kinds open/known/warmup/unformalized/other = 434/0/0/19/0 · snapshot `47fb2c17a8865881` (`2026-12-28T07:45:12Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
 
 Back to [all programs](../PROGRAMS.md).
 
@@ -120,7 +120,7 @@ Back to [all programs](../PROGRAMS.md).
 | 98 | [`boolean-identity-implies-not-16`](https://lefttosolve.com/p/boolean-identity-implies-not-16) | Is there a shorter single equation for Boolean algebra in "implies" and "not"? | open | Computer Science, Logic & Foundations |  |  |
 | 99 | [`boolean-identity-or-not-19`](https://lefttosolve.com/p/boolean-identity-or-not-19) | Is there a shorter single equation for Boolean algebra in "or" and "not"? | open | Computer Science, Logic & Foundations |  |  |
 | 100 | [`bounded-arithmetic-hierarchy`](https://lefttosolve.com/p/bounded-arithmetic-hierarchy) | Separate two levels of Buss bounded arithmetic | open | Computer Science, Logic & Foundations |  |  |
-| 101 | [`bounded-cfl-inherent-ambiguity-decidable`](https://lefttosolve.com/p/bounded-cfl-inherent-ambiguity-decidable) | Is inherent ambiguity decidable for bounded context-free languages? | unformalized | Computer Science |  |  |
+| 101 | [`bounded-cfl-inherent-ambiguity-decidable`](https://lefttosolve.com/p/bounded-cfl-inherent-ambiguity-decidable) | Is inherent ambiguity decidable for bounded context-free languages? | open | Computer Science |  |  |
 | 102 | [`bpp-in-subexp`](https://lefttosolve.com/p/bpp-in-subexp) | Is BPP in deterministic subexponential time unconditionally? | open | Computational Complexity, Computer Science |  |  |
 | 103 | [`c-reducible-implies-k-reducible`](https://lefttosolve.com/p/c-reducible-implies-k-reducible) | Does "simpler" for plain programs imply "simpler" for self-delimiting ones? | open | Computer Science, Logic & Foundations |  |  |
 | 104 | [`c2-interpolant-existence-decidable`](https://lefttosolve.com/p/c2-interpolant-existence-decidable) | Is Craig interpolant existence decidable for C² (two-variable logic with counting)? (also: for FO² with one equivalence relation) | open | Computer Science, Logic & Foundations |  |  |
@@ -146,7 +146,7 @@ Back to [all programs](../PROGRAMS.md).
 | 124 | [`e-byz-line-search`](https://lefttosolve.com/p/e-byz-line-search) | Linear search with 3 robots, 1 Byzantine: optimal competitive ratio | open | Computer Science |  |  |
 | 125 | [`e-ccv-nc`](https://lefttosolve.com/p/e-ccv-nc) | Comparator circuit value (and stable marriage) in NC? | unformalized | Computer Science |  |  |
 | 126 | [`e-clique-lb`](https://lefttosolve.com/p/e-clique-lb) | Explicit superconstant lower bound in the congested clique | open | Computer Science |  |  |
-| 127 | [`e-coloring-sqrt-delta`](https://lefttosolve.com/p/e-coloring-sqrt-delta) | (Δ+1)-colouring in the LOCAL model below √Δ dependence | unformalized | Computer Science |  |  |
+| 127 | [`e-coloring-sqrt-delta`](https://lefttosolve.com/p/e-coloring-sqrt-delta) | (Δ+1)-colouring in the LOCAL model below √Δ dependence | open | Computer Science |  |  |
 | 128 | [`e-congest-sssp`](https://lefttosolve.com/p/e-congest-sssp) | Exact SSSP in Õ(√n + D) CONGEST rounds | unformalized | Computer Science |  |  |
 | 129 | [`e-deg3-emst-ratio`](https://lefttosolve.com/p/e-deg3-emst-ratio) | Degree-3 vs unrestricted Euclidean MST in all dimensions: ratio between ≈1.447 and 1.514 | open | Computer Science, Convex & Discrete Geometry |  |  |
 | 130 | [`e-det-dyn-conn`](https://lefttosolve.com/p/e-det-dyn-conn) | Deterministic fully dynamic connectivity with polylog worst-case update time | open | Computer Science |  |  |
@@ -165,9 +165,9 @@ Back to [all programs](../PROGRAMS.md).
 | 143 | [`e-freezetag-ratio`](https://lefttosolve.com/p/e-freezetag-ratio) | Euclidean freeze-tag wake-up ratio | open | Computer Science, Convex & Discrete Geometry |  |  |
 | 144 | [`e-incr-topo`](https://lefttosolve.com/p/e-incr-topo) | Incremental topological ordering in near-linear total time | open | Computer Science |  |  |
 | 145 | [`e-lions-grid`](https://lefttosolve.com/p/e-lions-grid) | Lions and contamination: can n−1 lions clear the n×n grid? | open | Computer Science, Convex & Discrete Geometry |  |  |
-| 146 | [`e-lis-stream`](https://lefttosolve.com/p/e-lis-stream) | Polylog-space one-pass streaming estimate of LIS length | unformalized | Computer Science |  |  |
-| 147 | [`e-lll-loglog`](https://lefttosolve.com/p/e-lll-loglog) | Distributed Lovász Local Lemma in O(log log n) rounds | unformalized | Computer Science |  |  |
-| 148 | [`e-local-subquadratic-colouring`](https://lefttosolve.com/p/e-local-subquadratic-colouring) | O(Δ^(2−ε))-colouring in O(log* n) LOCAL rounds | unformalized | Computer Science |  |  |
+| 146 | [`e-lis-stream`](https://lefttosolve.com/p/e-lis-stream) | Polylog-space one-pass streaming estimate of LIS length | open | Computer Science |  |  |
+| 147 | [`e-lll-loglog`](https://lefttosolve.com/p/e-lll-loglog) | Distributed Lovász Local Lemma in O(log log n) rounds | open | Computer Science |  |  |
+| 148 | [`e-local-subquadratic-colouring`](https://lefttosolve.com/p/e-local-subquadratic-colouring) | O(Δ^(2−ε))-colouring in O(log* n) LOCAL rounds | open | Computer Science |  |  |
 | 149 | [`e-mdt-complexity`](https://lefttosolve.com/p/e-mdt-complexity) | Complexity of the minimum dilation triangulation | open | Computer Science, Convex & Discrete Geometry |  |  |
 | 150 | [`e-misr-ptas`](https://lefttosolve.com/p/e-misr-ptas) | A PTAS for maximum independent set of axis-parallel rectangles | open | Computer Science, Convex & Discrete Geometry |  |  |
 | 151 | [`e-mwt-ptas`](https://lefttosolve.com/p/e-mwt-ptas) | A PTAS for minimum-weight triangulation | open | Computer Science, Convex & Discrete Geometry |  |  |
@@ -189,7 +189,7 @@ Back to [all programs](../PROGRAMS.md).
 | 167 | [`e-topp16-polygonizations`](https://lefttosolve.com/p/e-topp16-polygonizations) | Counting simple polygonizations of a point set in polynomial time | open | Computer Science, Convex & Discrete Geometry |  |  |
 | 168 | [`e-topp22-minlink`](https://lefttosolve.com/p/e-topp22-minlink) | Subquadratic minimum-link paths among polygonal obstacles | open | Computer Science, Convex & Discrete Geometry |  |  |
 | 169 | [`e-topp29-ham-tetra`](https://lefttosolve.com/p/e-topp29-ham-tetra) | Hamiltonian tetrahedralizations of convex polytopes | open | Computer Science, Convex & Discrete Geometry |  |  |
-| 170 | [`e-topp35-freezetag-metric`](https://lefttosolve.com/p/e-topp35-freezetag-metric) | Freeze-tag: o(log n) approximation in general metrics | unformalized | Computer Science, Convex & Discrete Geometry |  |  |
+| 170 | [`e-topp35-freezetag-metric`](https://lefttosolve.com/p/e-topp35-freezetag-metric) | Freeze-tag: o(log n) approximation in general metrics | open | Computer Science, Convex & Discrete Geometry |  |  |
 | 171 | [`e-topp38-compatible-tri`](https://lefttosolve.com/p/e-topp38-compatible-tri) | Compatible triangulations conjecture | open | Computer Science, Convex & Discrete Geometry |  |  |
 | 172 | [`e-topp46-3d-orth-2bend`](https://lefttosolve.com/p/e-topp46-3d-orth-2bend) | 3D orthogonal point-drawings with two bends per edge for max degree 6 | open | Computer Science, Convex & Discrete Geometry |  |  |
 | 173 | [`e-topp54-solid-grid-tsp`](https://lefttosolve.com/p/e-topp54-solid-grid-tsp) | TSP (shortest covering tour) in solid grid graphs | open | Computer Science, Convex & Discrete Geometry |  |  |
@@ -206,7 +206,7 @@ Back to [all programs](../PROGRAMS.md).
 | 184 | [`er-vs-np`](https://lefttosolve.com/p/er-vs-np) | Existential theory of the reals versus NP | open | Computational Complexity, Computer Science |  |  |
 | 185 | [`erasing-pattern-language-equivalence`](https://lefttosolve.com/p/erasing-pattern-language-equivalence) | Equivalence of erasing pattern languages | open | Computer Science |  |  |
 | 186 | [`every-real-k-below-random`](https://lefttosolve.com/p/every-real-k-below-random) | Is every infinite sequence below a random one? | open | Computer Science, Logic & Foundations |  |  |
-| 187 | [`exp-not-in-ppoly`](https://lefttosolve.com/p/exp-not-in-ppoly) | Does EXP have polynomial-size circuits? | unformalized | Computational Complexity, Computer Science |  |  |
+| 187 | [`exp-not-in-ppoly`](https://lefttosolve.com/p/exp-not-in-ppoly) | Does EXP have polynomial-size circuits? | open | Computational Complexity, Computer Science |  |  |
 | 188 | [`explicit-vertex-expanders`](https://lefttosolve.com/p/explicit-vertex-expanders) | Explicit vertex expanders with expansion d−2−δ | open | Combinatorics, Computer Science |  |  |
 | 189 | [`extremal-square-free-four-letters`](https://lefttosolve.com/p/extremal-square-free-four-letters) | Can a square-free word on four letters be impossible to extend anywhere? | open | Computer Science |  |  |
 | 190 | [`fenrir-fractran-22`](https://lefttosolve.com/p/fenrir-fractran-22) | Fenrir: the five fractions between us and the 22nd Fractran Busy Beaver | open | Computer Science, Logic & Foundations |  |  |
@@ -227,7 +227,7 @@ Back to [all programs](../PROGRAMS.md).
 | 205 | [`g-condorcet-dimension-4-or-5`](https://lefttosolve.com/p/g-condorcet-dimension-4-or-5) | Maximum Condorcet dimension: 4 or 5? | open | Computer Science |  |  |
 | 206 | [`g-conforti-cornuejols`](https://lefttosolve.com/p/g-conforti-cornuejols) | Conforti–Cornuéjols conjecture | open | Combinatorics, Computer Science |  |  |
 | 207 | [`g-convex-volume-quadratic-oracle`](https://lefttosolve.com/p/g-convex-volume-quadratic-oracle) | Nearly quadratic oracle complexity for convex-body volume | open | Computer Science |  |  |
-| 208 | [`g-dmn-metric-regularity`](https://lefttosolve.com/p/g-dmn-metric-regularity) | Does metric regularity force strong metric regularity at a local minimum? | unformalized | Computer Science |  |  |
+| 208 | [`g-dmn-metric-regularity`](https://lefttosolve.com/p/g-dmn-metric-regularity) | Does metric regularity force strong metric regularity at a local minimum? | open | Computer Science |  |  |
 | 209 | [`g-edit-distance-constant-polylog`](https://lefttosolve.com/p/g-edit-distance-constant-polylog) | Constant-factor edit-distance approximation in O(n polylog n) time | open | Computer Science |  |  |
 | 210 | [`g-flip-maxcut-smoothed-poly`](https://lefttosolve.com/p/g-flip-maxcut-smoothed-poly) | Polynomial smoothed complexity of FLIP for Max-Cut | unformalized | Computer Science |  |  |
 | 211 | [`g-frank-wolfe-constant`](https://lefttosolve.com/p/g-frank-wolfe-constant) | Best leading constant for projection-free smooth convex optimisation | open | Computer Science |  |  |
@@ -236,7 +236,7 @@ Back to [all programs](../PROGRAMS.md).
 | 214 | [`g-input-sparsity-spectral-lra`](https://lefttosolve.com/p/g-input-sparsity-spectral-lra) | Input-sparsity relative spectral low-rank approximation | open | Computer Science |  |  |
 | 215 | [`g-ip-proximity-delta-minus-1`](https://lefttosolve.com/p/g-ip-proximity-delta-minus-1) | Is the integer-programming proximity bound exactly Delta-1? | open | Computer Science |  |  |
 | 216 | [`g-knyazev-argentati-sine`](https://lefttosolve.com/p/g-knyazev-argentati-sine) | Changes in Ritz values bounded by sines of angles times spectral spread | open | Computer Science |  |  |
-| 217 | [`g-l1-low-rank-constant-factor`](https://lefttosolve.com/p/g-l1-low-rank-constant-factor) | Constant-factor entrywise ℓ₁ rank-k approximation with variable k | unformalized | Computer Science |  |  |
+| 217 | [`g-l1-low-rank-constant-factor`](https://lefttosolve.com/p/g-l1-low-rank-constant-factor) | Constant-factor entrywise ℓ₁ rank-k approximation with variable k | open | Computer Science |  |  |
 | 218 | [`g-learn-intersection-halfspaces-cube`](https://lefttosolve.com/p/g-learn-intersection-halfspaces-cube) | Fully polynomial learning of halfspace intersections on the uniform Boolean cube | open | Computer Science |  |  |
 | 219 | [`g-learn-juntas-uniform`](https://lefttosolve.com/p/g-learn-juntas-uniform) | Learning Boolean juntas from uniform random examples | open | Computer Science |  |  |
 | 220 | [`g-learn-separated-gaussian-mixtures`](https://lefttosolve.com/p/g-learn-separated-gaussian-mixtures) | Efficient learning of well-separated Gaussian mixtures | open | Computer Science |  |  |
@@ -263,7 +263,7 @@ Back to [all programs](../PROGRAMS.md).
 | 241 | [`g-sq-sparse-halfspaces`](https://lefttosolve.com/p/g-sq-sparse-halfspaces) | Statistical-query complexity of sparse halfspaces | open | Computer Science |  |  |
 | 242 | [`g-submodular-minimization-randomized-lower-bound`](https://lefttosolve.com/p/g-submodular-minimization-randomized-lower-bound) | Superlinear randomized query lower bounds for submodular minimization | open | Computer Science |  |  |
 | 243 | [`g-suffix-tree-bwt-runs`](https://lefttosolve.com/p/g-suffix-tree-bwt-runs) | Fully functional suffix trees in BWT-run-linear total space | open | Computer Science |  |  |
-| 244 | [`g-symmetric-binary-perceptron-algorithmic-threshold`](https://lefttosolve.com/p/g-symmetric-binary-perceptron-algorithmic-threshold) | Algorithmic threshold for the symmetric binary perceptron | unformalized | Computer Science |  |  |
+| 244 | [`g-symmetric-binary-perceptron-algorithmic-threshold`](https://lefttosolve.com/p/g-symmetric-binary-perceptron-algorithmic-threshold) | Algorithmic threshold for the symmetric binary perceptron | open | Computer Science |  |  |
 | 245 | [`g-tensor-pca-threshold`](https://lefttosolve.com/p/g-tensor-pca-threshold) | Computational threshold for tensor PCA | unformalized | Computer Science |  |  |
 | 246 | [`g-thomasse-charbit`](https://lefttosolve.com/p/g-thomasse-charbit) | In-degree bound for alpha-majority digraphs | open | Combinatorics, Computer Science |  |  |
 | 247 | [`g-tree-edit-distance-quadratic`](https://lefttosolve.com/p/g-tree-edit-distance-quadratic) | Almost-quadratic unweighted tree edit distance | unformalized | Computer Science |  |  |
@@ -285,7 +285,7 @@ Back to [all programs](../PROGRAMS.md).
 | 263 | [`k6-minor-free-hom-distinguishing-closed`](https://lefttosolve.com/p/k6-minor-free-hom-distinguishing-closed) | Is the class of K6-minor-free graphs homomorphism-distinguishing closed? | unformalized | Combinatorics, Computer Science |  |  |
 | 264 | [`knuth-mod3-conjecture`](https://lefttosolve.com/p/knuth-mod3-conjecture) | Knuth's conjecture: circuit size of MOD3 is exactly 3n−5−[(n+r)≡0 mod 3] | open | Computational Complexity, Computer Science |  |  |
 | 265 | [`kolakoski-complement`](https://lefttosolve.com/p/kolakoski-complement) | Can ones and twos be swapped in the Kolakoski sequence? | unformalized | Computer Science |  |  |
-| 266 | [`kolakoski-recurrent`](https://lefttosolve.com/p/kolakoski-recurrent) | Does every block of the Kolakoski sequence come back? | unformalized | Computer Science |  |  |
+| 266 | [`kolakoski-recurrent`](https://lefttosolve.com/p/kolakoski-recurrent) | Does every block of the Kolakoski sequence come back? | open | Computer Science |  |  |
 | 267 | [`krw-constant-loss`](https://lefttosolve.com/p/krw-constant-loss) | KRW conjecture for formula size (constant loss) | open | Computational Complexity, Computer Science |  |  |
 | 268 | [`l-vs-nl`](https://lefttosolve.com/p/l-vs-nl) | L versus NL | open | Computational Complexity, Computer Science |  |  |
 | 269 | [`lambda-74-bits`](https://lefttosolve.com/p/lambda-74-bits) | A 74-bit lambda term nobody can normalise | open | Computer Science, Logic & Foundations |  |  |
@@ -296,19 +296,19 @@ Back to [all programs](../PROGRAMS.md).
 | 274 | [`logic-capturing-ptime`](https://lefttosolve.com/p/logic-capturing-ptime) | Is there a logic capturing polynomial time on unordered finite structures? | open | Computer Science, Logic & Foundations |  |  |
 | 275 | [`ls-simulates-cp`](https://lefttosolve.com/p/ls-simulates-cp) | Does Lovász–Schrijver simulate Cutting Planes? | open | Computational Complexity, Computer Science |  |  |
 | 276 | [`ltf-degree1-weight-bks`](https://lefttosolve.com/p/ltf-degree1-weight-bks) | Benjamini–Kalai–Schramm conjecture: every linear threshold function has W^(≤1) ≥ 2/π | open | Computational Complexity, Computer Science |  |  |
-| 277 | [`ltl-in-ctl-decidable`](https://lefttosolve.com/p/ltl-in-ctl-decidable) | Can one decide whether an LTL formula has a CTL equivalent? | unformalized | Computer Science, Logic & Foundations |  |  |
+| 277 | [`ltl-in-ctl-decidable`](https://lefttosolve.com/p/ltl-in-ctl-decidable) | Can one decide whether an LTL formula has a CTL equivalent? | open | Computer Science, Logic & Foundations |  |  |
 | 278 | [`lucys-moonlight-bb6`](https://lefttosolve.com/p/lucys-moonlight-bb6) | Lucy's Moonlight: prove that this machine finally halts | open | Computer Science, Logic & Foundations |  |  |
 | 279 | [`madlener-otto-conjecture`](https://lefttosolve.com/p/madlener-otto-conjecture) | Madlener–Otto conjecture: groups with finite convergent length-reducing presentations are plain (test case C4 *_(C2) D3) | open | Computer Science |  |  |
 | 280 | [`majority-not-in-acc0`](https://lefttosolve.com/p/majority-not-in-acc0) | Is MAJORITY outside ACC0? | open | Computational Complexity, Computer Science |  |  |
-| 281 | [`mansour-conjecture`](https://lefttosolve.com/p/mansour-conjecture) | Mansour's conjecture on Fourier concentration of DNF | unformalized | Computational Complexity, Computer Science |  |  |
+| 281 | [`mansour-conjecture`](https://lefttosolve.com/p/mansour-conjecture) | Mansour's conjecture on Fourier concentration of DNF | open | Computational Complexity, Computer Science |  |  |
 | 282 | [`max-minimal-dominating-sets`](https://lefttosolve.com/p/max-minimal-dominating-sets) | Maximum number of minimal dominating sets: 15^(n/6) ≈ 1.5704ⁿ versus 1.7159ⁿ | open | Combinatorics, Computer Science |  |  |
-| 283 | [`mcfl-meets-indexed`](https://lefttosolve.com/p/mcfl-meets-indexed) | Is every multiple context-free language that is indexed well-nested? | unformalized | Computer Science |  |  |
+| 283 | [`mcfl-meets-indexed`](https://lefttosolve.com/p/mcfl-meets-indexed) | Is every multiple context-free language that is indexed well-nested? | open | Computer Science |  |  |
 | 284 | [`mcsp-np-complete`](https://lefttosolve.com/p/mcsp-np-complete) | Is the Minimum Circuit Size Problem NP-complete? | open | Computational Complexity, Computer Science |  |  |
 | 285 | [`median-comparisons`](https://lefttosolve.com/p/median-comparisons) | How many comparisons does the median really cost? | open | Computer Science |  |  |
-| 286 | [`minimal-k-degree`](https://lefttosolve.com/p/minimal-k-degree) | Is there a minimal K-degree? | unformalized | Computer Science, Logic & Foundations |  |  |
-| 287 | [`minimal-pair-delta2-k`](https://lefttosolve.com/p/minimal-pair-delta2-k) | A minimal pair of K-degrees below the halting problem | unformalized | Computer Science, Logic & Foundations |  |  |
+| 286 | [`minimal-k-degree`](https://lefttosolve.com/p/minimal-k-degree) | Is there a minimal K-degree? | open | Computer Science, Logic & Foundations |  |  |
+| 287 | [`minimal-pair-delta2-k`](https://lefttosolve.com/p/minimal-pair-delta2-k) | A minimal pair of K-degrees below the halting problem | open | Computer Science, Logic & Foundations |  |  |
 | 288 | [`mix-not-indexed`](https://lefttosolve.com/p/mix-not-indexed) | Is MIX an indexed language? | open | Computer Science |  |  |
-| 289 | [`mix-not-well-nested`](https://lefttosolve.com/p/mix-not-well-nested) | Kanazawa-Salvati: MIX is not a well-nested multiple context-free language | unformalized | Computer Science |  |  |
+| 289 | [`mix-not-well-nested`](https://lefttosolve.com/p/mix-not-well-nested) | Kanazawa-Salvati: MIX is not a well-nested multiple context-free language | open | Computer Science |  |  |
 | 290 | [`monotone-circuit-truly-exponential`](https://lefttosolve.com/p/monotone-circuit-truly-exponential) | Truly exponential monotone circuit lower bound 2^(Ω(n)) for an explicit function | open | Computational Complexity, Computer Science |  |  |
 | 291 | [`monotone-influence-vs-sensitivity`](https://lefttosolve.com/p/monotone-influence-vs-sensitivity) | Servedio–Tan conjecture: total influence of a monotone function is at most sens(f)^δ | open | Computational Complexity, Computer Science |  |  |
 | 292 | [`mother-of-giants-1rc`](https://lefttosolve.com/p/mother-of-giants-1rc) | Mother of Giants, child 1RC: does this 5-state machine ever settle into fewer states? | open | Computer Science, Logic & Foundations |  |  |
@@ -344,7 +344,7 @@ Back to [all programs](../PROGRAMS.md).
 | 322 | [`positivity-order-6`](https://lefttosolve.com/p/positivity-order-6) | Is Positivity decidable for integer linear recurrences of order 6? | open | Computer Science, Logic & Foundations |  |  |
 | 323 | [`positivity-order6-wildberger-sequences`](https://lefttosolve.com/p/positivity-order6-wildberger-sequences) | Wildberger-type order-6 sequences: a negative term for C = 10²⁰? infinitely many for C = 25? | open | Computer Science, Logic & Foundations |  |  |
 | 324 | [`ppad-in-pls`](https://lefttosolve.com/p/ppad-in-pls) | Is PPAD contained in PLS? | open | Computational Complexity, Computer Science |  |  |
-| 325 | [`ppt-squared-dim4`](https://lefttosolve.com/p/ppt-squared-dim4) | PPT-squared in dimension 4: is the composition of two PPT maps on M₄ always entanglement breaking? | unformalized | Computer Science, Quantum Theory |  |  |
+| 325 | [`ppt-squared-dim4`](https://lefttosolve.com/p/ppt-squared-dim4) | PPT-squared in dimension 4: is the composition of two PPT maps on M₄ always entanglement breaking? | open | Computer Science, Quantum Theory |  |  |
 | 326 | [`pr-vs-npr`](https://lefttosolve.com/p/pr-vs-npr) | P versus NP over the reals (BSS model) | open | Computational Complexity, Computer Science |  |  |
 | 327 | [`prg-ac0-parity`](https://lefttosolve.com/p/prg-ac0-parity) | PRGs for AC0[⊕] with subpolynomial seed | open | Computational Complexity, Computer Science |  |  |
 | 328 | [`prg-from-hsg`](https://lefttosolve.com/p/prg-from-hsg) | Do hitting-set generators imply pseudorandom generators (cryptographic regime)? | open | Computational Complexity, Computer Science |  |  |
@@ -352,14 +352,14 @@ Back to [all programs](../PROGRAMS.md).
 | 330 | [`primitive-words-not-cf`](https://lefttosolve.com/p/primitive-words-not-cf) | Is the language of primitive words context-free? | open | Computer Science |  |  |
 | 331 | [`prioritized-borel-games-finite-memory`](https://lefttosolve.com/p/prioritized-borel-games-finite-memory) | Finite-memory determinacy of prioritized Borel games on the binary tree (Bojańczyk–Casares–Manthe–Parys conjecture), first open case: 3 priorities | open | Computer Science |  |  |
 | 332 | [`pure-dejean-words-all`](https://lefttosolve.com/p/pure-dejean-words-all) | A cleaner form of Dejean's theorem | open | Computer Science |  |  |
-| 333 | [`pv1-sat-solvers`](https://lefttosolve.com/p/pv1-sat-solvers) | Can PV1 prove that some polynomial-time algorithm solves SAT? | unformalized | Computer Science, Logic & Foundations |  |  |
+| 333 | [`pv1-sat-solvers`](https://lefttosolve.com/p/pv1-sat-solvers) | Can PV1 prove that some polynomial-time algorithm solves SAT? | open | Computer Science, Logic & Foundations |  |  |
 | 334 | [`quadratic-uncertainty-principle`](https://lefttosolve.com/p/quadratic-uncertainty-principle) | Quadratic uncertainty principle: AND needs 2^(Ω(n)) quadratic phases | open | Computational Complexity, Computer Science |  |  |
 | 335 | [`quadratic-word-equation-length-equalities-decidable`](https://lefttosolve.com/p/quadratic-word-equation-length-equalities-decidable) | Is satisfiability of a single quadratic word equation together with length equalities decidable? | open | Computer Science, Logic & Foundations |  |  |
 | 336 | [`ranking-general-graphs`](https://lefttosolve.com/p/ranking-general-graphs) | How good is the Ranking algorithm for matchings? | open | Computer Science |  |  |
 | 337 | [`rational-matrix-zero-word-polynomial`](https://lefttosolve.com/p/rational-matrix-zero-word-polynomial) | How many factors to reach the zero matrix? | open | Computer Science, Logic & Foundations |  |  |
 | 338 | [`reset-word-in-nc`](https://lefttosolve.com/p/reset-word-in-nc) | Can a reset word be found in parallel? | open | Computer Science |  |  |
 | 339 | [`resolution-weak-automatability`](https://lefttosolve.com/p/resolution-weak-automatability) | Is Resolution weakly automatable? | open | Computational Complexity, Computer Science |  |  |
-| 340 | [`restricted-chase-termination-guarded-multihead`](https://lefttosolve.com/p/restricted-chase-termination-guarded-multihead) | Is all-instances restricted chase termination decidable for guarded (multi-head) existential rules? | unformalized | Computer Science, Logic & Foundations |  |  |
+| 340 | [`restricted-chase-termination-guarded-multihead`](https://lefttosolve.com/p/restricted-chase-termination-guarded-multihead) | Is all-instances restricted chase termination decidable for guarded (multi-head) existential rules? | open | Computer Science, Logic & Foundations |  |  |
 | 341 | [`reversible-3-states-3-symbols`](https://lefttosolve.com/p/reversible-3-states-3-symbols) | Can a reversible machine with 3 states and 3 symbols be a computer? | open | Computer Science, Logic & Foundations |  |  |
 | 342 | [`reversible-3-states-fewer-600`](https://lefttosolve.com/p/reversible-3-states-fewer-600) | A universal reversible machine with 3 states and fewer than 600 symbols | open | Computer Science, Logic & Foundations |  |  |
 | 343 | [`reversible-4-states-2-symbols`](https://lefttosolve.com/p/reversible-4-states-2-symbols) | Can a reversible machine with 4 states and 2 symbols be a computer? | open | Computer Science, Logic & Foundations |  |  |
@@ -459,12 +459,12 @@ Back to [all programs](../PROGRAMS.md).
 | 437 | [`two-rule-termination`](https://lefttosolve.com/p/two-rule-termination) | Is termination of two-rule string rewriting decidable? | open | Computer Science, Logic & Foundations |  |  |
 | 438 | [`two-source-log-entropy`](https://lefttosolve.com/p/two-source-log-entropy) | Two-source extractors for entropy log n + O(1) | open | Computational Complexity, Computer Science |  |  |
 | 439 | [`type-ii-code-72`](https://lefttosolve.com/p/type-ii-code-72) | Does a binary self-dual [72,36,16] code exist? | open | Computer Science, Information & Communication |  |  |
-| 440 | [`ufa-complement-exponential`](https://lefttosolve.com/p/ufa-complement-exponential) | Exponential blow-up for complementing unambiguous automata? | unformalized | Computer Science |  |  |
+| 440 | [`ufa-complement-exponential`](https://lefttosolve.com/p/ufa-complement-exponential) | Exponential blow-up for complementing unambiguous automata? | open | Computer Science |  |  |
 | 441 | [`unambiguous-cfg-equivalence`](https://lefttosolve.com/p/unambiguous-cfg-equivalence) | Is equivalence of unambiguous context-free grammars decidable? | open | Computer Science |  |  |
 | 442 | [`universal-gluing-smooth-words`](https://lefttosolve.com/p/universal-gluing-smooth-words) | Can any two smooth words be joined? | open | Computer Science |  |  |
 | 443 | [`valiant-rigid-matrices`](https://lefttosolve.com/p/valiant-rigid-matrices) | Explicit Valiant-rigid matrices | open | Computational Complexity, Computer Science |  |  |
 | 444 | [`vass4-pspace`](https://lefttosolve.com/p/vass4-pspace) | Four counters: is reachability in polynomial space? | open | Computer Science, Logic & Foundations |  |  |
-| 445 | [`vass5-elementary`](https://lefttosolve.com/p/vass5-elementary) | Five counters: is reachability elementary? | unformalized | Computer Science, Logic & Foundations |  |  |
+| 445 | [`vass5-elementary`](https://lefttosolve.com/p/vass5-elementary) | Five counters: is reachability elementary? | open | Computer Science, Logic & Foundations |  |  |
 | 446 | [`vertex-enumeration-polytopes`](https://lefttosolve.com/p/vertex-enumeration-polytopes) | Output-polynomial vertex enumeration for bounded polyhedra | open | Computer Science |  |  |
 | 447 | [`vpl-in-ac0-decidable`](https://lefttosolve.com/p/vpl-in-ac0-decidable) | Is it decidable whether a visibly pushdown language is in AC0? | open | Computational Complexity, Computer Science |  |  |
 | 448 | [`weak-2-random-upward-closed`](https://lefttosolve.com/p/weak-2-random-upward-closed) | Is weak 2-randomness preserved by more complexity? | open | Computer Science, Logic & Foundations |  |  |

@@ -160,7 +160,7 @@
 {"fields": ["Number Theory"], "id": "OeisA212334.conjecture_1", "kind": "known", "prize": null, "solved": true, "title": "Balanced walks on a 4-dimensional cubic lattice with neighbor steps — conjecture 1"}
 {"fields": ["Number Theory"], "id": "OeisA212334.conjecture_2", "kind": "known", "prize": null, "solved": true, "title": "Balanced walks on a 4-dimensional cubic lattice with neighbor steps — conjecture 2"}
 {"fields": ["Number Theory"], "id": "OeisA212496.conjecture_1", "kind": "known", "prize": null, "solved": false, "title": "Partial sums of (-1)^(k - Ω(k)) — conjecture 1"}
-{"fields": ["Number Theory"], "id": "OeisA212496.conjecture_2", "kind": "known", "prize": null, "solved": false, "title": "Partial sums of (-1)^(k - Ω(k)) — conjecture 2"}
+{"fields": ["Number Theory"], "id": "OeisA212496.conjecture_2", "kind": "known", "prize": null, "solved": true, "title": "Partial sums of (-1)^(k - Ω(k)) — conjecture 2"}
 {"fields": ["Number Theory"], "id": "OeisA212496.conjecture_3", "kind": "open", "prize": null, "solved": false, "title": "Partial sums of (-1)^(k - Ω(k)) — conjecture 3"}
 {"fields": ["Number Theory"], "id": "OeisA212496.conjecture_4", "kind": "known", "prize": null, "solved": false, "title": "Partial sums of (-1)^(k - Ω(k)) — conjecture 4"}
 {"fields": ["Number Theory"], "id": "OeisA212496.conjecture_5", "kind": "known", "prize": null, "solved": false, "title": "Partial sums of (-1)^(k - Ω(k)) — conjecture 5"}

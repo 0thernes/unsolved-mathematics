@@ -35,7 +35,7 @@
 {"fields": ["Combinatorics"], "id": "wp-barnette-s-conjecture", "kind": "known", "prize": null, "solved": true, "title": "Barnette's conjecture"}
 {"fields": ["Algebraic Geometry"], "id": "wp-bass-conjecture-on-the-finite-generation-of-certain-algebraic-k-groups", "kind": "open", "prize": null, "solved": false, "title": "Bass conjecture on the finite generation of certain algebraic K-groups."}
 {"fields": ["Algebraic Geometry"], "id": "wp-bass-quillen-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Bass–Quillen conjecture"}
-{"fields": ["General Topology"], "id": "wp-baum-connes-conjecture", "kind": "unformalized", "prize": null, "solved": false, "title": "Baum–Connes conjecture"}
+{"fields": ["General Topology"], "id": "wp-baum-connes-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Baum–Connes conjecture"}
 {"fields": ["Geometry"], "id": "wp-bellman-s-lost-in-a-forest-problem", "kind": "open", "prize": null, "solved": false, "title": "Bellman's lost-in-a-forest problem"}
 {"fields": ["General Topology"], "id": "wp-berge-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Berge conjecture"}
 {"fields": ["Dynamical Systems"], "id": "wp-berry-tabor-conjecture-in-quantum-chaos", "kind": "open", "prize": null, "solved": false, "title": "Berry–Tabor conjecture in quantum chaos"}
@@ -128,7 +128,7 @@
 {"fields": ["Algebraic Geometry"], "id": "wp-froberg-conjecture-on-the-hilbert-functions-of-a-set-of-forms", "kind": "open", "prize": null, "solved": false, "title": "Fröberg conjecture on the Hilbert functions of a set of forms."}
 {"fields": ["Algebraic Geometry"], "id": "wp-fujita-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Fujita conjecture"}
 {"fields": ["Dynamical Systems"], "id": "wp-furstenberg", "kind": "open", "prize": null, "solved": false, "title": "Furstenberg's ×2 ×3 conjecture"}
-{"fields": ["Number Theory"], "id": "wp-gan-gross-prasad-conjecture", "kind": "unformalized", "prize": null, "solved": false, "title": "Gan–Gross–Prasad conjecture"}
+{"fields": ["Number Theory"], "id": "wp-gan-gross-prasad-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Gan–Gross–Prasad conjecture"}
 {"fields": ["Number Theory"], "id": "wp-gaussian-moat-problem", "kind": "known", "prize": null, "solved": true, "title": "Gaussian moat problem"}
 {"fields": ["Algebraic Geometry"], "id": "wp-general-elephant-problem", "kind": "open", "prize": null, "solved": false, "title": "General elephant problem"}
 {"fields": ["Logic & Foundations"], "id": "wp-generalized-continuum-hypothesis", "kind": "open", "prize": null, "solved": false, "title": "Does GCH imply diamondsuit (E^(λ⁺)_(cf(λ))) for every singular cardinal λ?"}
@@ -228,7 +228,7 @@
 {"fields": ["Combinatorics"], "id": "wp-perfect-1-factorization-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Perfect 1-factorization conjecture"}
 {"fields": ["Number Theory"], "id": "wp-pillai-s-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Pillai's conjecture"}
 {"fields": ["Number Theory"], "id": "wp-piltz-divisor-problem-on-bounding-delta-k-x-d-k-x-xp-k-log-x", "kind": "open", "prize": null, "solved": false, "title": "Piltz divisor problem on bounding Δₖ(x) = Dₖ(x) - xPₖ(log(x))"}
-{"fields": ["Logic & Foundations"], "id": "wp-problem-of-finding-the-ultimate-core-model-one-that-contains-all-large-cardinals", "kind": "unformalized", "prize": null, "solved": false, "title": "Problem of finding the ultimate core model, one that contains all large cardinals."}
+{"fields": ["Logic & Foundations"], "id": "wp-problem-of-finding-the-ultimate-core-model-one-that-contains-all-large-cardinals", "kind": "open", "prize": null, "solved": false, "title": "Problem of finding the ultimate core model, one that contains all large cardinals."}
 {"fields": ["Logic & Foundations"], "id": "wp-proof-theoretic-ordinal", "kind": "open", "prize": null, "solved": false, "title": "Proof-theoretic ordinals of second-order arithmetic and ZFC"}
 {"fields": ["Combinatorics"], "id": "wp-property-b", "kind": "open", "prize": null, "solved": false, "title": "Property B"}
 {"fields": ["General Topology"], "id": "wp-quadrisecants-of-wild-knots", "kind": "open", "prize": null, "solved": false, "title": "Quadrisecants of wild knots"}
@@ -273,7 +273,7 @@
 {"fields": ["Combinatorics"], "id": "wp-szymanski-s-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Szymanski's conjecture"}
 {"fields": ["Convex & Discrete Geometry"], "id": "wp-tammes-problem-for-numbers-of-nodes-greater-than-14-except-24", "kind": "open", "prize": null, "solved": false, "title": "Tammes problem for numbers of nodes greater than 14 (except 24)."}
 {"fields": ["Algebraic Geometry"], "id": "wp-tate-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Tate conjecture"}
-{"fields": ["General Topology"], "id": "wp-telescope-conjecture", "kind": "unformalized", "prize": null, "solved": false, "title": "Telescope conjecture"}
+{"fields": ["General Topology"], "id": "wp-telescope-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Telescope conjecture"}
 {"fields": ["Combinatorics"], "id": "wp-teschner-s-bondage-number-conjecture", "kind": "known", "prize": null, "solved": true, "title": "Teschner's bondage number conjecture"}
 {"fields": ["Geometry"], "id": "wp-thomson-problem", "kind": "open", "prize": null, "solved": false, "title": "Thomson problem"}
 {"fields": ["Geometry"], "id": "wp-torsion-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Torsion conjecture"}

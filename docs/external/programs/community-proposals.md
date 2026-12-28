@@ -3,7 +3,7 @@
 # Community proposals — Left to Solve program mirror
 
 > [!IMPORTANT]
-> **Third-party data, mirrored daily (all 35 programs / all items).** Counts, kinds and "solved here" flags come from
+> **Third-party data, mirrored daily (all 36 programs / all items).** Counts, kinds and "solved here" flags come from
 > [lefttosolve.com](https://lefttosolve.com/programs) (formal Lean statements from
 > [google-deepmind/formal-conjectures](https://github.com/google-deepmind/formal-conjectures), Apache-2.0; titles from
 > MathOverflow, Math StackExchange, OEIS and Wikipedia remain under their upstream CC BY-SA 4.0 / source licenses and
@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Community%20proposals) · Open problems proposed by visitors and contributors.
 
-Targets 502 · card open 337 · mirrored open 450 · solved by kind (site claim): `open: 1` · kinds open/known/warmup/unformalized/other = 450/0/0/52/0 · snapshot `434a48994e4ffa7b` (`2026-12-27T07:43:15Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
+Targets 502 · card open 316 · mirrored open 453 · solved by kind (site claim): `open: 1` · kinds open/known/warmup/unformalized/other = 453/0/0/49/0 · snapshot `47fb2c17a8865881` (`2026-12-28T07:45:12Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
 
 Back to [all programs](../PROGRAMS.md).
 
@@ -284,8 +284,8 @@ Back to [all programs](../PROGRAMS.md).
 | 262 | [`menger-sponge-six-cycle-conjecture`](https://lefttosolve.com/p/menger-sponge-six-cycle-conjecture) | Menger Sponge Six-Cycle Conjecture | open | Dynamical Systems, Number Theory |  |  |
 | 263 | [`meridional-rank-conjecture-knots`](https://lefttosolve.com/p/meridional-rank-conjecture-knots) | Meridional rank equals bridge number for every knot | open | Algebraic Topology, Geometry |  |  |
 | 264 | [`metric-tsp-subtour-lp-integrality-gap`](https://lefttosolve.com/p/metric-tsp-subtour-lp-integrality-gap) | Integrality gap of the subtour-elimination linear program for metric TSP | open | Combinatorics, Computer Science, Graph Theory |  |  |
-| 265 | [`minc-brualdi-characterize-barycentric-matrices`](https://lefttosolve.com/p/minc-brualdi-characterize-barycentric-matrices) | Characterize Brualdi's barycentric binary matrices | unformalized | Combinatorics, Convex & Discrete Geometry, Linear Algebra |  |  |
-| 266 | [`minc-brualdi-characterize-cohesive-matrices`](https://lefttosolve.com/p/minc-brualdi-characterize-cohesive-matrices) | Characterize Brualdi's cohesive binary matrices | unformalized | Combinatorics, Convex & Discrete Geometry, Linear Algebra |  |  |
+| 265 | [`minc-brualdi-characterize-barycentric-matrices`](https://lefttosolve.com/p/minc-brualdi-characterize-barycentric-matrices) | Characterize Brualdi's barycentric binary matrices | open | Combinatorics, Convex & Discrete Geometry, Linear Algebra |  |  |
+| 266 | [`minc-brualdi-characterize-cohesive-matrices`](https://lefttosolve.com/p/minc-brualdi-characterize-cohesive-matrices) | Characterize Brualdi's cohesive binary matrices | open | Combinatorics, Convex & Discrete Geometry, Linear Algebra |  |  |
 | 267 | [`minc-brualdi-cohesiveness-almost-all-ones-matrix`](https://lefttosolve.com/p/minc-brualdi-cohesiveness-almost-all-ones-matrix) | Cohesiveness of Brualdi's nearly all-ones matrix family | open | Combinatorics, Linear Algebra |  |  |
 | 268 | [`minc-greenstein-permanent-spectrum-cubic-zero-one`](https://lefttosolve.com/p/minc-greenstein-permanent-spectrum-cubic-zero-one) | Greenstein's permanent spectrum of 3-regular zero-one matrices of order 13 | open | Combinatorics, Linear Algebra |  |  |
 | 269 | [`minc-gyires-permanent-ratio-inequality`](https://lefttosolve.com/p/minc-gyires-permanent-ratio-inequality) | Gyires's permanent ratio inequality for doubly stochastic matrices | open | Combinatorics, Linear Algebra |  |  |
@@ -468,7 +468,7 @@ Back to [all programs](../PROGRAMS.md).
 | 446 | [`sundaram-partial-row-sums-character-table-symmetric-group`](https://lefttosolve.com/p/sundaram-partial-row-sums-character-table-symmetric-group) | Sundaram's conjecture: are all reverse-lexicographic partial row sums of the character table of Sₙ nonnegative? | open | Combinatorics, Group Theory, Representation Theory |  |  |
 | 447 | [`superpermutation-eight-symbol-minimum`](https://lefttosolve.com/p/superpermutation-eight-symbol-minimum) | Minimum length of an eight-symbol superpermutation | open | Combinatorics |  |  |
 | 448 | [`superpermutation-eleven-symbol-minimum`](https://lefttosolve.com/p/superpermutation-eleven-symbol-minimum) | Minimum length of an eleven-symbol superpermutation | unformalized | Combinatorics |  |  |
-| 449 | [`superpermutation-nine-symbol-minimum`](https://lefttosolve.com/p/superpermutation-nine-symbol-minimum) | Minimum length of a nine-symbol superpermutation | unformalized | Combinatorics |  |  |
+| 449 | [`superpermutation-nine-symbol-minimum`](https://lefttosolve.com/p/superpermutation-nine-symbol-minimum) | Minimum length of a nine-symbol superpermutation | open | Combinatorics |  |  |
 | 450 | [`superpermutation-thirteen-symbol-minimum`](https://lefttosolve.com/p/superpermutation-thirteen-symbol-minimum) | Minimum length of a thirteen-symbol superpermutation | open | Combinatorics |  |  |
 | 451 | [`swm-committee-probability-three-valued-approval-complexity`](https://lefttosolve.com/p/swm-committee-probability-three-valued-approval-complexity) | Polynomial-time solvability of maximizing welfare-optimal committee probability under three-valued approval | open | Computational Complexity, Computer Science, Game Theory & Economics |  |  |
 | 452 | [`symplectic-zauner-conjecture`](https://lefttosolve.com/p/symplectic-zauner-conjecture) | Symplectic Zauner conjecture for real symplectic equiangular tight frames | open | Combinatorics, Geometry, Linear Algebra |  |  |

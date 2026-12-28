@@ -3,7 +3,7 @@
 # Wikipedia list (not formalized) — Left to Solve program mirror
 
 > [!IMPORTANT]
-> **Third-party data, mirrored daily (all 35 programs / all items).** Counts, kinds and "solved here" flags come from
+> **Third-party data, mirrored daily (all 36 programs / all items).** Counts, kinds and "solved here" flags come from
 > [lefttosolve.com](https://lefttosolve.com/programs) (formal Lean statements from
 > [google-deepmind/formal-conjectures](https://github.com/google-deepmind/formal-conjectures), Apache-2.0; titles from
 > MathOverflow, Math StackExchange, OEIS and Wikipedia remain under their upstream CC BY-SA 4.0 / source licenses and
@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Wikipedia%20list%20%28not%20formalized%29) · Unsolved problems and conjectures from Wikipedia, not yet stated in Lean.
 
-Targets 322 · card open 266 · mirrored open 281 · solved by kind (site claim): `known: 31` · kinds open/known/warmup/unformalized/other = 281/37/0/4/0 · snapshot `434a48994e4ffa7b` (`2026-12-27T07:43:15Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
+Targets 322 · card open 258 · mirrored open 285 · solved by kind (site claim): `known: 31` · kinds open/known/warmup/unformalized/other = 285/37/0/0/0 · snapshot `47fb2c17a8865881` (`2026-12-28T07:45:12Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
 
 Back to [all programs](../PROGRAMS.md).
 
@@ -57,7 +57,7 @@ Back to [all programs](../PROGRAMS.md).
 | 35 | [`wp-barnette-s-conjecture`](https://lefttosolve.com/p/wp-barnette-s-conjecture) | Barnette's conjecture | known | Combinatorics |  | yes |
 | 36 | [`wp-bass-conjecture-on-the-finite-generation-of-certain-algebraic-k-groups`](https://lefttosolve.com/p/wp-bass-conjecture-on-the-finite-generation-of-certain-algebraic-k-groups) | Bass conjecture on the finite generation of certain algebraic K-groups. | open | Algebraic Geometry |  |  |
 | 37 | [`wp-bass-quillen-conjecture`](https://lefttosolve.com/p/wp-bass-quillen-conjecture) | Bass–Quillen conjecture | open | Algebraic Geometry |  |  |
-| 38 | [`wp-baum-connes-conjecture`](https://lefttosolve.com/p/wp-baum-connes-conjecture) | Baum–Connes conjecture | unformalized | General Topology |  |  |
+| 38 | [`wp-baum-connes-conjecture`](https://lefttosolve.com/p/wp-baum-connes-conjecture) | Baum–Connes conjecture | open | General Topology |  |  |
 | 39 | [`wp-bellman-s-lost-in-a-forest-problem`](https://lefttosolve.com/p/wp-bellman-s-lost-in-a-forest-problem) | Bellman's lost-in-a-forest problem | open | Geometry |  |  |
 | 40 | [`wp-berge-conjecture`](https://lefttosolve.com/p/wp-berge-conjecture) | Berge conjecture | open | General Topology |  |  |
 | 41 | [`wp-berry-tabor-conjecture-in-quantum-chaos`](https://lefttosolve.com/p/wp-berry-tabor-conjecture-in-quantum-chaos) | Berry–Tabor conjecture in quantum chaos | open | Dynamical Systems |  |  |
@@ -150,7 +150,7 @@ Back to [all programs](../PROGRAMS.md).
 | 128 | [`wp-froberg-conjecture-on-the-hilbert-functions-of-a-set-of-forms`](https://lefttosolve.com/p/wp-froberg-conjecture-on-the-hilbert-functions-of-a-set-of-forms) | Fröberg conjecture on the Hilbert functions of a set of forms. | open | Algebraic Geometry |  |  |
 | 129 | [`wp-fujita-conjecture`](https://lefttosolve.com/p/wp-fujita-conjecture) | Fujita conjecture | open | Algebraic Geometry |  |  |
 | 130 | [`wp-furstenberg`](https://lefttosolve.com/p/wp-furstenberg) | Furstenberg's ×2 ×3 conjecture | open | Dynamical Systems |  |  |
-| 131 | [`wp-gan-gross-prasad-conjecture`](https://lefttosolve.com/p/wp-gan-gross-prasad-conjecture) | Gan–Gross–Prasad conjecture | unformalized | Number Theory |  |  |
+| 131 | [`wp-gan-gross-prasad-conjecture`](https://lefttosolve.com/p/wp-gan-gross-prasad-conjecture) | Gan–Gross–Prasad conjecture | open | Number Theory |  |  |
 | 132 | [`wp-gaussian-moat-problem`](https://lefttosolve.com/p/wp-gaussian-moat-problem) | Gaussian moat problem | known | Number Theory |  | yes |
 | 133 | [`wp-general-elephant-problem`](https://lefttosolve.com/p/wp-general-elephant-problem) | General elephant problem | open | Algebraic Geometry |  |  |
 | 134 | [`wp-generalized-continuum-hypothesis`](https://lefttosolve.com/p/wp-generalized-continuum-hypothesis) | Does GCH imply diamondsuit (E^(λ⁺)_(cf(λ))) for every singular cardinal λ? | open | Logic & Foundations |  |  |
@@ -250,7 +250,7 @@ Back to [all programs](../PROGRAMS.md).
 | 228 | [`wp-perfect-1-factorization-conjecture`](https://lefttosolve.com/p/wp-perfect-1-factorization-conjecture) | Perfect 1-factorization conjecture | open | Combinatorics |  |  |
 | 229 | [`wp-pillai-s-conjecture`](https://lefttosolve.com/p/wp-pillai-s-conjecture) | Pillai's conjecture | open | Number Theory |  |  |
 | 230 | [`wp-piltz-divisor-problem-on-bounding-delta-k-x-d-k-x-xp-k-log-x`](https://lefttosolve.com/p/wp-piltz-divisor-problem-on-bounding-delta-k-x-d-k-x-xp-k-log-x) | Piltz divisor problem on bounding Δₖ(x) = Dₖ(x) - xPₖ(log(x)) | open | Number Theory |  |  |
-| 231 | [`wp-problem-of-finding-the-ultimate-core-model-one-that-contains-all-large-cardinals`](https://lefttosolve.com/p/wp-problem-of-finding-the-ultimate-core-model-one-that-contains-all-large-cardinals) | Problem of finding the ultimate core model, one that contains all large cardinals. | unformalized | Logic & Foundations |  |  |
+| 231 | [`wp-problem-of-finding-the-ultimate-core-model-one-that-contains-all-large-cardinals`](https://lefttosolve.com/p/wp-problem-of-finding-the-ultimate-core-model-one-that-contains-all-large-cardinals) | Problem of finding the ultimate core model, one that contains all large cardinals. | open | Logic & Foundations |  |  |
 | 232 | [`wp-proof-theoretic-ordinal`](https://lefttosolve.com/p/wp-proof-theoretic-ordinal) | Proof-theoretic ordinals of second-order arithmetic and ZFC | open | Logic & Foundations |  |  |
 | 233 | [`wp-property-b`](https://lefttosolve.com/p/wp-property-b) | Property B | open | Combinatorics |  |  |
 | 234 | [`wp-quadrisecants-of-wild-knots`](https://lefttosolve.com/p/wp-quadrisecants-of-wild-knots) | Quadrisecants of wild knots | open | General Topology |  |  |
@@ -295,7 +295,7 @@ Back to [all programs](../PROGRAMS.md).
 | 273 | [`wp-szymanski-s-conjecture`](https://lefttosolve.com/p/wp-szymanski-s-conjecture) | Szymanski's conjecture | open | Combinatorics |  |  |
 | 274 | [`wp-tammes-problem-for-numbers-of-nodes-greater-than-14-except-24`](https://lefttosolve.com/p/wp-tammes-problem-for-numbers-of-nodes-greater-than-14-except-24) | Tammes problem for numbers of nodes greater than 14 (except 24). | open | Convex & Discrete Geometry |  |  |
 | 275 | [`wp-tate-conjecture`](https://lefttosolve.com/p/wp-tate-conjecture) | Tate conjecture | open | Algebraic Geometry |  |  |
-| 276 | [`wp-telescope-conjecture`](https://lefttosolve.com/p/wp-telescope-conjecture) | Telescope conjecture | unformalized | General Topology |  |  |
+| 276 | [`wp-telescope-conjecture`](https://lefttosolve.com/p/wp-telescope-conjecture) | Telescope conjecture | open | General Topology |  |  |
 | 277 | [`wp-teschner-s-bondage-number-conjecture`](https://lefttosolve.com/p/wp-teschner-s-bondage-number-conjecture) | Teschner's bondage number conjecture | known | Combinatorics |  | yes |
 | 278 | [`wp-thomson-problem`](https://lefttosolve.com/p/wp-thomson-problem) | Thomson problem | open | Geometry |  |  |
 | 279 | [`wp-torsion-conjecture`](https://lefttosolve.com/p/wp-torsion-conjecture) | Torsion conjecture | open | Geometry |  |  |
