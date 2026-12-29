@@ -135,7 +135,7 @@
 {"fields": ["Logic & Foundations"], "id": "opg-fixed-point-logic-with-counting", "kind": "known", "prize": null, "solved": true, "title": "Fixed-point logic with counting"}
 {"fields": ["Combinatorics"], "id": "opg-forcing-a-2-regular-minor", "kind": "known", "prize": null, "solved": true, "title": "Forcing a 2-regular minor"}
 {"fields": ["Combinatorics"], "id": "opg-forcing-a-k-6-minor", "kind": "open", "prize": null, "solved": false, "title": "Forcing a K₆-minor"}
-{"fields": ["Combinatorics"], "id": "opg-fractional-hadwiger", "kind": "known", "prize": null, "solved": false, "title": "Fractional Hadwiger"}
+{"fields": ["Combinatorics"], "id": "opg-fractional-hadwiger", "kind": "known", "prize": null, "solved": true, "title": "Fractional Hadwiger"}
 {"fields": ["Combinatorics"], "id": "opg-frankls-union-closed-sets-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Frankl's union-closed sets conjecture"}
 {"fields": ["Combinatorics"], "id": "opg-friendly-partitions", "kind": "open", "prize": null, "solved": false, "title": "Friendly partitions"}
 {"fields": ["General Topology"], "id": "opg-funcolidal-products-inside-an-inward-reloid", "kind": "known", "prize": null, "solved": true, "title": "Funcoidal products inside an inward reloid"}

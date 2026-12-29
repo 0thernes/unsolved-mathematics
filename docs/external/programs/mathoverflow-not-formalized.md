@@ -14,11 +14,11 @@
 
 [Program page](https://lefttosolve.com/programs/MathOverflow%20%28not%20formalized%29) · Questions from MathOverflow without an accepted answer.
 
-Targets 35,778 · card open 6,957 · mirrored open 31,905 · solved by kind (site claim): `open: 396, known: 3018` · kinds open/known/warmup/unformalized/other = 31905/3031/0/842/0 · snapshot `47fb2c17a8865881` (`2026-12-28T07:45:12Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
+Targets 36,156 · card open 7,022 · mirrored open 32,116 · solved by kind (site claim): `open: 396, known: 3343` · kinds open/known/warmup/unformalized/other = 32116/3355/0/685/0 · snapshot `43f62ce032fdebcd` (`2026-12-29T07:45:31Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
 
 Back to [all programs](../PROGRAMS.md).
 
-This program contains **35,778** mirrored items stored across **2** JSONL shard(s) under `data/external/lefttosolve/items/` (each strictly < 5 MB). Search all items locally with `python scripts/search_all_problems.py --program "MathOverflow (not formalized)" --query "<term>"`.
+This program contains **36,156** mirrored items stored across **2** JSONL shard(s) under `data/external/lefttosolve/items/` (each strictly < 5 MB). Search all items locally with `python scripts/search_all_problems.py --program "MathOverflow (not formalized)" --query "<term>"`.
 
 ## JSONL Shards
 
@@ -29,23 +29,23 @@ This program contains **35,778** mirrored items stored across **2** JSONL shard(
 
 | Field | Items |
 |---|---:|
-| General Algebra | 8,814 |
-| Algebraic Geometry | 6,140 |
-| Number Theory | 4,664 |
-| General Topology | 4,250 |
-| Combinatorics | 3,448 |
-| Operator Theory | 2,908 |
-| Logic & Foundations | 2,770 |
-| Differential Geometry | 2,721 |
-| Probability | 2,550 |
-| Harmonic Analysis | 2,438 |
-| Uncategorised | 2,314 |
-| Group Theory | 1,908 |
-| Convex & Discrete Geometry | 1,617 |
-| Real Functions | 1,392 |
-| Dynamical Systems | 631 |
-| Computational Complexity | 565 |
-| Geometry | 17 |
+| General Algebra | 8,903 |
+| Algebraic Geometry | 6,168 |
+| Number Theory | 4,737 |
+| General Topology | 4,277 |
+| Combinatorics | 3,501 |
+| Operator Theory | 2,949 |
+| Logic & Foundations | 2,792 |
+| Differential Geometry | 2,743 |
+| Probability | 2,578 |
+| Harmonic Analysis | 2,479 |
+| Uncategorised | 2,346 |
+| Group Theory | 1,930 |
+| Convex & Discrete Geometry | 1,628 |
+| Real Functions | 1,403 |
+| Dynamical Systems | 639 |
+| Computational Complexity | 567 |
+| Geometry | 21 |
 
 ## First 50 Items (Sample)
 

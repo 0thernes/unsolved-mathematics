@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Papers) · 
 
-Targets 180 · card open 68 · mirrored open 74 · solved by kind (site claim): `open: 3, known: 86, warmup: 5` · kinds open/known/warmup/unformalized/other = 74/101/5/0/0 · snapshot `47fb2c17a8865881` (`2026-12-28T07:45:12Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
+Targets 180 · card open 67 · mirrored open 74 · solved by kind (site claim): `open: 3, known: 88, warmup: 5` · kinds open/known/warmup/unformalized/other = 74/101/5/0/0 · snapshot `43f62ce032fdebcd` (`2026-12-29T07:45:31Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
 
 Back to [all programs](../PROGRAMS.md).
 
@@ -86,7 +86,7 @@ Back to [all programs](../PROGRAMS.md).
 | 64 | [`KaplanskyUInvariant.u_invariant_values.variants.fifteen`](https://lefttosolve.com/p/KaplanskyUInvariant.u_invariant_values.variants.fifteen) | Kaplansky's problem on the values of the u-invariant — fifteen | open | Field Theory, Number Theory |  |  |
 | 65 | [`KaplanskyUInvariant.u_invariant_values.variants.kaplansky_conjecture`](https://lefttosolve.com/p/KaplanskyUInvariant.u_invariant_values.variants.kaplansky_conjecture) | Kaplansky's conjecture | known | Field Theory, Number Theory |  | yes |
 | 66 | [`KaplanskyUInvariant.u_invariant_values.variants.karpenko`](https://lefttosolve.com/p/KaplanskyUInvariant.u_invariant_values.variants.karpenko) | Karpenko's theorem | known | Field Theory, Number Theory |  |  |
-| 67 | [`KaplanskyUInvariant.u_invariant_values.variants.nine`](https://lefttosolve.com/p/KaplanskyUInvariant.u_invariant_values.variants.nine) | Izhboldin's theorem | known | Field Theory, Number Theory |  |  |
+| 67 | [`KaplanskyUInvariant.u_invariant_values.variants.nine`](https://lefttosolve.com/p/KaplanskyUInvariant.u_invariant_values.variants.nine) | Izhboldin's theorem | known | Field Theory, Number Theory |  | yes |
 | 68 | [`KaplanskyUInvariant.u_invariant_values.variants.not_five`](https://lefttosolve.com/p/KaplanskyUInvariant.u_invariant_values.variants.not_five) | Kaplansky's problem on the values of the u-invariant — not five | known | Field Theory, Number Theory |  | yes |
 | 69 | [`KaplanskyUInvariant.u_invariant_values.variants.not_seven`](https://lefttosolve.com/p/KaplanskyUInvariant.u_invariant_values.variants.not_seven) | Kaplansky's problem on the values of the u-invariant — not seven | known | Field Theory, Number Theory |  | yes |
 | 70 | [`KaplanskyUInvariant.u_invariant_values.variants.not_three`](https://lefttosolve.com/p/KaplanskyUInvariant.u_invariant_values.variants.not_three) | Kaplansky's problem on the values of the u-invariant — not three | known | Field Theory, Number Theory |  | yes |
@@ -132,7 +132,7 @@ Back to [all programs](../PROGRAMS.md).
 | 110 | [`NLSCritical.NLS_apriori`](https://lefttosolve.com/p/NLSCritical.NLS_apriori) | Energy-critical NLS in three dimensions. | known | PDEs |  |  |
 | 111 | [`OneTwoThreeConjecture.one_two_three_conjecture`](https://lefttosolve.com/p/OneTwoThreeConjecture.one_two_three_conjecture) | The 1-2-3 conjecture (Karoński–Łuczak–Thomason 2004), proved by Keusch (2024). | known | Combinatorics |  | yes |
 | 112 | [`PartitionParity.ahlgren.even`](https://lefttosolve.com/p/PartitionParity.ahlgren.even) | Parities of partition numbers — even | known | Number Theory |  | yes |
-| 113 | [`PartitionParity.ahlgren.odd`](https://lefttosolve.com/p/PartitionParity.ahlgren.odd) | Parities of partition numbers — odd | known | Number Theory |  |  |
+| 113 | [`PartitionParity.ahlgren.odd`](https://lefttosolve.com/p/PartitionParity.ahlgren.odd) | Parities of partition numbers — odd | known | Number Theory |  | yes |
 | 114 | [`PartitionParity.bellaiche_green_soundararajan.odd`](https://lefttosolve.com/p/PartitionParity.bellaiche_green_soundararajan.odd) | Parities of partition numbers — odd | known | Number Theory |  | yes |
 | 115 | [`PartitionParity.bellaiche_nicolas.even`](https://lefttosolve.com/p/PartitionParity.bellaiche_nicolas.even) | Parities of partition numbers — even | known | Number Theory |  | yes |
 | 116 | [`PartitionParity.bellaiche_nicolas.even_explicit`](https://lefttosolve.com/p/PartitionParity.bellaiche_nicolas.even_explicit) | Parities of partition numbers — even explicit | known | Number Theory |  | yes |

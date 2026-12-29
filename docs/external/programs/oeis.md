@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/OEIS) · Conjectures from the On-Line Encyclopedia of Integer Sequences.
 
-Targets 461 · card open 334 · mirrored open 353 · solved by kind (site claim): `open: 16, known: 62, warmup: 42` · kinds open/known/warmup/unformalized/other = 353/66/42/0/0 · snapshot `47fb2c17a8865881` (`2026-12-28T07:45:12Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
+Targets 461 · card open 332 · mirrored open 353 · solved by kind (site claim): `open: 16, known: 62, warmup: 42` · kinds open/known/warmup/unformalized/other = 353/66/42/0/0 · snapshot `43f62ce032fdebcd` (`2026-12-29T07:45:31Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
 
 Back to [all programs](../PROGRAMS.md).
 

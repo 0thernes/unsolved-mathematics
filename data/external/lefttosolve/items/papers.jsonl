@@ -64,7 +64,7 @@
 {"fields": ["Field Theory", "Number Theory"], "id": "KaplanskyUInvariant.u_invariant_values.variants.fifteen", "kind": "open", "prize": null, "solved": false, "title": "Kaplansky's problem on the values of the u-invariant — fifteen"}
 {"fields": ["Field Theory", "Number Theory"], "id": "KaplanskyUInvariant.u_invariant_values.variants.kaplansky_conjecture", "kind": "known", "prize": null, "solved": true, "title": "Kaplansky's conjecture"}
 {"fields": ["Field Theory", "Number Theory"], "id": "KaplanskyUInvariant.u_invariant_values.variants.karpenko", "kind": "known", "prize": null, "solved": false, "title": "Karpenko's theorem"}
-{"fields": ["Field Theory", "Number Theory"], "id": "KaplanskyUInvariant.u_invariant_values.variants.nine", "kind": "known", "prize": null, "solved": false, "title": "Izhboldin's theorem"}
+{"fields": ["Field Theory", "Number Theory"], "id": "KaplanskyUInvariant.u_invariant_values.variants.nine", "kind": "known", "prize": null, "solved": true, "title": "Izhboldin's theorem"}
 {"fields": ["Field Theory", "Number Theory"], "id": "KaplanskyUInvariant.u_invariant_values.variants.not_five", "kind": "known", "prize": null, "solved": true, "title": "Kaplansky's problem on the values of the u-invariant — not five"}
 {"fields": ["Field Theory", "Number Theory"], "id": "KaplanskyUInvariant.u_invariant_values.variants.not_seven", "kind": "known", "prize": null, "solved": true, "title": "Kaplansky's problem on the values of the u-invariant — not seven"}
 {"fields": ["Field Theory", "Number Theory"], "id": "KaplanskyUInvariant.u_invariant_values.variants.not_three", "kind": "known", "prize": null, "solved": true, "title": "Kaplansky's problem on the values of the u-invariant — not three"}
@@ -110,7 +110,7 @@
 {"fields": ["PDEs"], "id": "NLSCritical.NLS_apriori", "kind": "known", "prize": null, "solved": false, "title": "Energy-critical NLS in three dimensions."}
 {"fields": ["Combinatorics"], "id": "OneTwoThreeConjecture.one_two_three_conjecture", "kind": "known", "prize": null, "solved": true, "title": "The 1-2-3 conjecture (Karoński–Łuczak–Thomason 2004), proved by Keusch (2024)."}
 {"fields": ["Number Theory"], "id": "PartitionParity.ahlgren.even", "kind": "known", "prize": null, "solved": true, "title": "Parities of partition numbers — even"}
-{"fields": ["Number Theory"], "id": "PartitionParity.ahlgren.odd", "kind": "known", "prize": null, "solved": false, "title": "Parities of partition numbers — odd"}
+{"fields": ["Number Theory"], "id": "PartitionParity.ahlgren.odd", "kind": "known", "prize": null, "solved": true, "title": "Parities of partition numbers — odd"}
 {"fields": ["Number Theory"], "id": "PartitionParity.bellaiche_green_soundararajan.odd", "kind": "known", "prize": null, "solved": true, "title": "Parities of partition numbers — odd"}
 {"fields": ["Number Theory"], "id": "PartitionParity.bellaiche_nicolas.even", "kind": "known", "prize": null, "solved": true, "title": "Parities of partition numbers — even"}
 {"fields": ["Number Theory"], "id": "PartitionParity.bellaiche_nicolas.even_explicit", "kind": "known", "prize": null, "solved": true, "title": "Parities of partition numbers — even explicit"}

@@ -9,6 +9,7 @@
 {"fields": ["Combinatorics"], "id": "wp-apex-graph", "kind": "open", "prize": null, "solved": false, "title": "Jørgensen's conjecture"}
 {"fields": ["Number Theory"], "id": "wp-are-all-mersenne-numbers-of-prime-index-square-free", "kind": "open", "prize": null, "solved": false, "title": "Are all Mersenne numbers of prime index square-free?"}
 {"fields": ["Algebraic Geometry"], "id": "wp-are-infinite-sequences-of-flips-possible-in-dimensions-greater-than-3", "kind": "open", "prize": null, "solved": false, "title": "Are infinite sequences of flips possible in dimensions greater than 3?"}
+{"fields": ["Algebraic Geometry"], "id": "wp-are-infinite-sequences-of-flips-possible-in-dimensions-greater-than-3-c2", "kind": "open", "prize": null, "solved": false, "title": "Are infinite sequences of flips possible in dimensions greater than 3?"}
 {"fields": ["Game Theory & Economics"], "id": "wp-are-the-nim-sequences-of-all-finite-octal-games-eventually-periodic", "kind": "open", "prize": null, "solved": false, "title": "Are the nim-sequences of all finite octal games eventually periodic?"}
 {"fields": ["Number Theory"], "id": "wp-are-there-any-pairs-of-relatively-prime-amicable-numbers", "kind": "open", "prize": null, "solved": false, "title": "Are there any pairs of relatively prime amicable numbers?"}
 {"fields": ["Number Theory"], "id": "wp-are-there-any-wall-sun-sun-primes", "kind": "open", "prize": null, "solved": false, "title": "Are there any Wall–Sun–Sun primes?"}
@@ -19,6 +20,7 @@
 {"fields": ["Number Theory"], "id": "wp-are-there-infinitely-many-giuga-numbers", "kind": "open", "prize": null, "solved": false, "title": "Are there infinitely many Giuga numbers?"}
 {"fields": ["Number Theory"], "id": "wp-are-there-infinitely-many-kummer-primes", "kind": "open", "prize": null, "solved": false, "title": "Are there infinitely many Kummer primes?"}
 {"fields": ["Real Functions"], "id": "wp-are-there-infinitely-many-lehmer-pairs", "kind": "open", "prize": null, "solved": false, "title": "Are there infinitely many Lehmer pairs?"}
+{"fields": ["Real Functions"], "id": "wp-are-there-infinitely-many-lehmer-pairs-c2", "kind": "open", "prize": null, "solved": false, "title": "Are there infinitely many Lehmer pairs?"}
 {"fields": ["Number Theory"], "id": "wp-are-there-infinitely-many-lucas-primes", "kind": "open", "prize": null, "solved": false, "title": "Are there infinitely many Lucas primes?"}
 {"fields": ["Number Theory"], "id": "wp-are-there-infinitely-many-newman-shanks-williams-primes", "kind": "open", "prize": null, "solved": false, "title": "Are there infinitely many Newman–Shanks–Williams primes?"}
 {"fields": ["Number Theory"], "id": "wp-are-there-infinitely-many-palindromic-primes-to-every-base", "kind": "open", "prize": null, "solved": false, "title": "Are there infinitely many palindromic primes to every base?"}
@@ -94,6 +96,7 @@
 {"fields": ["Number Theory"], "id": "wp-do-any-taxicab-5-2-n-exist-for-n-1", "kind": "open", "prize": null, "solved": false, "title": "Do any Taxicab(5, 2, n) exist for n > 1?"}
 {"fields": ["Logic & Foundations"], "id": "wp-do-the-henson-graphs-have-the-finite-model-property", "kind": "known", "prize": null, "solved": true, "title": "Do the Henson graphs have the finite model property?"}
 {"fields": ["Number Theory"], "id": "wp-do-the-ulam-numbers-have-a-positive-density", "kind": "open", "prize": null, "solved": false, "title": "Do the Ulam numbers have a positive density?"}
+{"fields": ["Number Theory"], "id": "wp-do-the-ulam-numbers-have-a-positive-density-c2", "kind": "open", "prize": null, "solved": false, "title": "Do the Ulam numbers have a positive density?"}
 {"fields": ["Combinatorics"], "id": "wp-does-a-moore-graph-with-girth-5-and-degree-57-exist", "kind": "open", "prize": null, "solved": false, "title": "Does a Moore graph with girth 5 and degree 57 exist?"}
 {"fields": ["Geometry"], "id": "wp-does-every-convex-polyhedron-have-rupert-s-property", "kind": "known", "prize": null, "solved": true, "title": "Does every convex polyhedron have Rupert's property?"}
 {"fields": ["Number Theory"], "id": "wp-does-every-rational-number-with-an-odd-denominator-have-an-odd-greedy-expansion", "kind": "open", "prize": null, "solved": false, "title": "Does every rational number with an odd denominator have an odd greedy expansion?"}
@@ -139,7 +142,7 @@
 {"fields": ["Combinatorics"], "id": "wp-give-a-combinatorial-interpretation-of-the-kronecker-coefficients", "kind": "open", "prize": null, "solved": false, "title": "Give a combinatorial interpretation of the Kronecker coefficients"}
 {"fields": ["Combinatorics"], "id": "wp-gnrs-conjecture", "kind": "open", "prize": null, "solved": false, "title": "GNRS conjecture"}
 {"fields": ["Order Theory"], "id": "wp-gold-partition-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Gold partition conjecture"}
-{"fields": ["Combinatorics"], "id": "wp-goldberg-seymour-conjecture", "kind": "known", "prize": null, "solved": false, "title": "Goldberg–Seymour conjecture"}
+{"fields": ["Combinatorics"], "id": "wp-goldberg-seymour-conjecture", "kind": "known", "prize": null, "solved": true, "title": "Goldberg–Seymour conjecture"}
 {"fields": ["General Algebra"], "id": "wp-goncharov-conjecture-on-the-cohomology-of-certain-motivic-complexes", "kind": "open", "prize": null, "solved": false, "title": "Goncharov conjecture on the cohomology of certain motivic complexes."}
 {"fields": ["Combinatorics"], "id": "wp-graham-s-pebbling-conjecture-on-the-pebbling-number-of-cartesian-products-of-gra", "kind": "open", "prize": null, "solved": false, "title": "Graham's pebbling conjecture on the pebbling number of Cartesian products of graphs"}
 {"fields": ["Number Theory"], "id": "wp-grand-riemann-hypothesis", "kind": "open", "prize": null, "solved": false, "title": "Grand Riemann hypothesis"}
@@ -232,6 +235,7 @@
 {"fields": ["Logic & Foundations"], "id": "wp-proof-theoretic-ordinal", "kind": "open", "prize": null, "solved": false, "title": "Proof-theoretic ordinals of second-order arithmetic and ZFC"}
 {"fields": ["Combinatorics"], "id": "wp-property-b", "kind": "open", "prize": null, "solved": false, "title": "Property B"}
 {"fields": ["General Topology"], "id": "wp-quadrisecants-of-wild-knots", "kind": "open", "prize": null, "solved": false, "title": "Quadrisecants of wild knots"}
+{"fields": ["General Topology"], "id": "wp-quadrisecants-of-wild-knots-c2", "kind": "open", "prize": null, "solved": false, "title": "Quadrisecants of wild knots"}
 {"fields": ["Computational Complexity"], "id": "wp-quantum-pcp-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Quantum PCP conjecture"}
 {"fields": ["Dynamical Systems"], "id": "wp-quantum-unique-ergodicity-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Quantum unique ergodicity conjecture"}
 {"fields": ["Number Theory"], "id": "wp-rational-dense-problem", "kind": "open", "prize": null, "solved": false, "title": "Rational dense problem"}
@@ -307,6 +311,7 @@
 {"fields": ["Combinatorics"], "id": "wp-what-is-the-largest-possible-pathwidth-of-an-vertex-cubic-graph", "kind": "open", "prize": null, "solved": false, "title": "What is the largest possible pathwidth of an n-vertex cubic graph?"}
 {"fields": ["Geometry"], "id": "wp-what-is-the-lowest-number-of-faces-possible-for-a-holyhedron", "kind": "open", "prize": null, "solved": false, "title": "What is the lowest number of faces possible for a holyhedron?"}
 {"fields": ["Game Theory & Economics"], "id": "wp-what-is-the-maximum-number-of-givens-for-a-minimal-puzzle", "kind": "open", "prize": null, "solved": false, "title": "What is the maximum number of givens for a minimal puzzle?"}
+{"fields": ["Game Theory & Economics"], "id": "wp-what-is-the-maximum-number-of-givens-for-a-minimal-puzzle-c2", "kind": "open", "prize": null, "solved": false, "title": "What is the maximum number of givens for a minimal puzzle?"}
 {"fields": ["Game Theory & Economics"], "id": "wp-what-is-the-perfect-value-of-komi", "kind": "open", "prize": null, "solved": false, "title": "What is the perfect value of Komi?"}
 {"fields": ["Number Theory"], "id": "wp-what-is-the-smallest-skewes-s-number", "kind": "open", "prize": null, "solved": false, "title": "What is the smallest Skewes's number?"}
 {"fields": ["Number Theory"], "id": "wp-which-transcendental-numbers-are-exponential-periods", "kind": "open", "prize": null, "solved": false, "title": "Which transcendental numbers are (exponential) periods?"}

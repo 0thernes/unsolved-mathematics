@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Open%20Problem%20Garden) · Problems from the Open Problem Garden, not yet stated in Lean.
 
-Targets 316 · card open 181 · mirrored open 221 · solved by kind (site claim): `open: 12, known: 89` · kinds open/known/warmup/unformalized/other = 221/95/0/0/0 · snapshot `47fb2c17a8865881` (`2026-12-28T07:45:12Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
+Targets 316 · card open 176 · mirrored open 221 · solved by kind (site claim): `open: 12, known: 90` · kinds open/known/warmup/unformalized/other = 221/95/0/0/0 · snapshot `43f62ce032fdebcd` (`2026-12-29T07:45:31Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
 
 Back to [all programs](../PROGRAMS.md).
 
@@ -157,7 +157,7 @@ Back to [all programs](../PROGRAMS.md).
 | 135 | [`opg-fixed-point-logic-with-counting`](https://lefttosolve.com/p/opg-fixed-point-logic-with-counting) | Fixed-point logic with counting | known | Logic & Foundations |  | yes |
 | 136 | [`opg-forcing-a-2-regular-minor`](https://lefttosolve.com/p/opg-forcing-a-2-regular-minor) | Forcing a 2-regular minor | known | Combinatorics |  | yes |
 | 137 | [`opg-forcing-a-k-6-minor`](https://lefttosolve.com/p/opg-forcing-a-k-6-minor) | Forcing a K₆-minor | open | Combinatorics |  |  |
-| 138 | [`opg-fractional-hadwiger`](https://lefttosolve.com/p/opg-fractional-hadwiger) | Fractional Hadwiger | known | Combinatorics |  |  |
+| 138 | [`opg-fractional-hadwiger`](https://lefttosolve.com/p/opg-fractional-hadwiger) | Fractional Hadwiger | known | Combinatorics |  | yes |
 | 139 | [`opg-frankls-union-closed-sets-conjecture`](https://lefttosolve.com/p/opg-frankls-union-closed-sets-conjecture) | Frankl's union-closed sets conjecture | open | Combinatorics |  |  |
 | 140 | [`opg-friendly-partitions`](https://lefttosolve.com/p/opg-friendly-partitions) | Friendly partitions | open | Combinatorics |  |  |
 | 141 | [`opg-funcolidal-products-inside-an-inward-reloid`](https://lefttosolve.com/p/opg-funcolidal-products-inside-an-inward-reloid) | Funcoidal products inside an inward reloid | known | General Topology |  | yes |

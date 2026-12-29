@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Kourovka%20Notebook) · Unsolved problems in group theory from the Kourovka Notebook.
 
-Targets 9 · card open 4 · mirrored open 4 · solved by kind (site claim): `known: 3` · kinds open/known/warmup/unformalized/other = 4/5/0/0/0 · snapshot `47fb2c17a8865881` (`2026-12-28T07:45:12Z`).
+Targets 9 · card open 4 · mirrored open 4 · solved by kind (site claim): `known: 4` · kinds open/known/warmup/unformalized/other = 4/5/0/0/0 · snapshot `43f62ce032fdebcd` (`2026-12-29T07:45:31Z`).
 
 Back to [all programs](../PROGRAMS.md).
 
@@ -27,5 +27,5 @@ Back to [all programs](../PROGRAMS.md).
 | 5 | [`Kourovka.19.25.kourovka_19_25`](https://lefttosolve.com/p/Kourovka.19.25.kourovka_19_25) | Conjecture 19.25 | known | Group Theory |  | yes |
 | 6 | [`Kourovka.20.51.kourovka_20_51`](https://lefttosolve.com/p/Kourovka.20.51.kourovka_20_51) | Conjecture 20.51 | open | Group Theory |  |  |
 | 7 | [`Kourovka.20.76.kourovka_20_76`](https://lefttosolve.com/p/Kourovka.20.76.kourovka_20_76) | Conjecture 20.76 | known | Group Theory |  | yes |
-| 8 | [`Kourovka.8.8.kourovka_8_8a`](https://lefttosolve.com/p/Kourovka.8.8.kourovka_8_8a) | Conjecture 8.8 — kourovka 8 8a | known | Group Theory |  |  |
+| 8 | [`Kourovka.8.8.kourovka_8_8a`](https://lefttosolve.com/p/Kourovka.8.8.kourovka_8_8a) | Conjecture 8.8 — kourovka 8 8a | known | Group Theory |  | yes |
 | 9 | [`Kourovka.8.8.kourovka_8_8b`](https://lefttosolve.com/p/Kourovka.8.8.kourovka_8_8b) | Conjecture 8.8 — kourovka 8 8b | open | Group Theory |  |  |

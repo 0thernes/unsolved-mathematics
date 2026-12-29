@@ -145,6 +145,7 @@
 {"fields": ["Computer Science", "Convex & Discrete Geometry"], "id": "e-lions-grid", "kind": "open", "prize": null, "solved": false, "title": "Lions and contamination: can n−1 lions clear the n×n grid?"}
 {"fields": ["Computer Science"], "id": "e-lis-stream", "kind": "open", "prize": null, "solved": false, "title": "Polylog-space one-pass streaming estimate of LIS length"}
 {"fields": ["Computer Science"], "id": "e-lll-loglog", "kind": "open", "prize": null, "solved": false, "title": "Distributed Lovász Local Lemma in O(log log n) rounds"}
+{"fields": ["Computer Science"], "id": "e-lll-loglog-c2", "kind": "open", "prize": null, "solved": false, "title": "Distributed Lovász Local Lemma in O(log log n) rounds"}
 {"fields": ["Computer Science"], "id": "e-local-subquadratic-colouring", "kind": "open", "prize": null, "solved": false, "title": "O(Δ^(2−ε))-colouring in O(log* n) LOCAL rounds"}
 {"fields": ["Computer Science", "Convex & Discrete Geometry"], "id": "e-mdt-complexity", "kind": "open", "prize": null, "solved": false, "title": "Complexity of the minimum dilation triangulation"}
 {"fields": ["Computer Science", "Convex & Discrete Geometry"], "id": "e-misr-ptas", "kind": "open", "prize": null, "solved": false, "title": "A PTAS for maximum independent set of axis-parallel rectangles"}
@@ -171,6 +172,7 @@
 {"fields": ["Computer Science", "Convex & Discrete Geometry"], "id": "e-topp38-compatible-tri", "kind": "open", "prize": null, "solved": false, "title": "Compatible triangulations conjecture"}
 {"fields": ["Computer Science", "Convex & Discrete Geometry"], "id": "e-topp46-3d-orth-2bend", "kind": "open", "prize": null, "solved": false, "title": "3D orthogonal point-drawings with two bends per edge for max degree 6"}
 {"fields": ["Computer Science", "Convex & Discrete Geometry"], "id": "e-topp54-solid-grid-tsp", "kind": "open", "prize": null, "solved": false, "title": "TSP (shortest covering tour) in solid grid graphs"}
+{"fields": ["Computer Science", "Convex & Discrete Geometry"], "id": "e-topp54-solid-grid-tsp-c2", "kind": "open", "prize": null, "solved": false, "title": "TSP (shortest covering tour) in solid grid graphs"}
 {"fields": ["Computer Science", "Convex & Discrete Geometry"], "id": "e-topp64-polycube-unfold", "kind": "open", "prize": null, "solved": false, "title": "Edge-unfolding genus-0 polycubes along cube edges"}
 {"fields": ["Computer Science", "Convex & Discrete Geometry"], "id": "e-topp77-zipper", "kind": "open", "prize": null, "solved": false, "title": "Zipper unfoldings of convex polyhedra"}
 {"fields": ["Combinatorics", "Computer Science"], "id": "e-track-number-planar", "kind": "open", "prize": null, "solved": false, "title": "Track number of planar graphs: between 8 and 180"}
