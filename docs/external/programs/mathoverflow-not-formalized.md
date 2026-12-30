@@ -14,11 +14,11 @@
 
 [Program page](https://lefttosolve.com/programs/MathOverflow%20%28not%20formalized%29) · Questions from MathOverflow without an accepted answer.
 
-Targets 36,156 · card open 7,022 · mirrored open 32,116 · solved by kind (site claim): `open: 396, known: 3343` · kinds open/known/warmup/unformalized/other = 32116/3355/0/685/0 · snapshot `43f62ce032fdebcd` (`2026-12-29T07:45:31Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
+Targets 36,299 · card open 7,186 · mirrored open 31,967 · solved by kind (site claim): `open: 396, known: 3670` · kinds open/known/warmup/unformalized/other = 31967/3679/0/654/0 · snapshot `2cac08a5a69d4d2c` (`2026-12-30T07:44:57Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
 
 Back to [all programs](../PROGRAMS.md).
 
-This program contains **36,156** mirrored items stored across **2** JSONL shard(s) under `data/external/lefttosolve/items/` (each strictly < 5 MB). Search all items locally with `python scripts/search_all_problems.py --program "MathOverflow (not formalized)" --query "<term>"`.
+This program contains **36,300** mirrored items stored across **2** JSONL shard(s) under `data/external/lefttosolve/items/` (each strictly < 5 MB). Search all items locally with `python scripts/search_all_problems.py --program "MathOverflow (not formalized)" --query "<term>"`.
 
 ## JSONL Shards
 
@@ -29,22 +29,22 @@ This program contains **36,156** mirrored items stored across **2** JSONL shard(
 
 | Field | Items |
 |---|---:|
-| General Algebra | 8,903 |
-| Algebraic Geometry | 6,168 |
-| Number Theory | 4,737 |
-| General Topology | 4,277 |
-| Combinatorics | 3,501 |
-| Operator Theory | 2,949 |
-| Logic & Foundations | 2,792 |
-| Differential Geometry | 2,743 |
-| Probability | 2,578 |
-| Harmonic Analysis | 2,479 |
-| Uncategorised | 2,346 |
-| Group Theory | 1,930 |
-| Convex & Discrete Geometry | 1,628 |
-| Real Functions | 1,403 |
-| Dynamical Systems | 639 |
-| Computational Complexity | 567 |
+| General Algebra | 8,943 |
+| Algebraic Geometry | 6,183 |
+| Number Theory | 4,753 |
+| General Topology | 4,288 |
+| Combinatorics | 3,521 |
+| Operator Theory | 2,967 |
+| Logic & Foundations | 2,799 |
+| Differential Geometry | 2,748 |
+| Probability | 2,586 |
+| Harmonic Analysis | 2,487 |
+| Uncategorised | 2,361 |
+| Group Theory | 1,946 |
+| Convex & Discrete Geometry | 1,639 |
+| Real Functions | 1,407 |
+| Dynamical Systems | 641 |
+| Computational Complexity | 569 |
 | Geometry | 21 |
 
 ## First 50 Items (Sample)
@@ -70,7 +70,7 @@ This program contains **36,156** mirrored items stored across **2** JSONL shard(
 | 17 | [`mo-100387`](https://lefttosolve.com/p/mo-100387) | Is the solution of this linear system always positive definite? | known | General Algebra |
 | 18 | [`mo-100397`](https://lefttosolve.com/p/mo-100397) | local deformation rings and Hecke algebras | open | General Algebra, Number Theory |
 | 19 | [`mo-100423`](https://lefttosolve.com/p/mo-100423) | More familiar description of wonderful compactification of SLₙ/S(GL₂ × GLₙ-2) | open | Algebraic Geometry, General Algebra |
-| 20 | [`mo-100494`](https://lefttosolve.com/p/mo-100494) | Preduals of ℓ₁ | open | Operator Theory |
+| 20 | [`mo-100494`](https://lefttosolve.com/p/mo-100494) | Preduals of ℓ₁ | known | Operator Theory |
 | 21 | [`mo-100554`](https://lefttosolve.com/p/mo-100554) | Possible structures for minimal tiling sets | open | Combinatorics |
 | 22 | [`mo-100557`](https://lefttosolve.com/p/mo-100557) | Motivic DT-Invariants for the Algebro-Geophobic | open | Algebraic Geometry, General Algebra |
 | 23 | [`mo-100562`](https://lefttosolve.com/p/mo-100562) | English version of Manin's "Correspondences, motifs and monoidal transformations " | open | Algebraic Geometry |
@@ -83,7 +83,7 @@ This program contains **36,156** mirrored items stored across **2** JSONL shard(
 | 30 | [`mo-100687`](https://lefttosolve.com/p/mo-100687) | prove that flat shape maximizes a functional | open | Harmonic Analysis |
 | 31 | [`mo-100695`](https://lefttosolve.com/p/mo-100695) | H^(p,q)(CY singularity) vs H^(p,q)(its resolution) | open | Algebraic Geometry |
 | 32 | [`mo-100712`](https://lefttosolve.com/p/mo-100712) | Proving generating functions equality | known | Combinatorics, Number Theory |
-| 33 | [`mo-100739`](https://lefttosolve.com/p/mo-100739) | Smoothness of the convolution of a singular measure with itself | open | Convex & Discrete Geometry, Harmonic Analysis |
+| 33 | [`mo-100739`](https://lefttosolve.com/p/mo-100739) | Smoothness of the convolution of a singular measure with itself | known | Convex & Discrete Geometry, Harmonic Analysis |
 | 34 | [`mo-100747`](https://lefttosolve.com/p/mo-100747) | Vertex embeddings of quantum groups via quivers | open | General Algebra |
 | 35 | [`mo-100776`](https://lefttosolve.com/p/mo-100776) | braids and dynamics of roots of a polynomial | open | Algebraic Geometry, General Algebra |
 | 36 | [`mo-100804`](https://lefttosolve.com/p/mo-100804) | Deforming isometric embeddings in low codimension | open | Differential Geometry |

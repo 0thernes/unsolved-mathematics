@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Mathematics%20Stack%20Exchange%20%28not%20formalized%29) · Open questions from Mathematics Stack Exchange, still without an accepted answer.
 
-Targets 409 · card open 230 · mirrored open 310 · solved by kind (site claim): `open: 21, known: 84` · kinds open/known/warmup/unformalized/other = 310/91/0/8/0 · snapshot `43f62ce032fdebcd` (`2026-12-29T07:45:31Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
+Targets 409 · card open 229 · mirrored open 310 · solved by kind (site claim): `open: 21, known: 85` · kinds open/known/warmup/unformalized/other = 310/92/0/7/0 · snapshot `2cac08a5a69d4d2c` (`2026-12-30T07:44:57Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
 
 Back to [all programs](../PROGRAMS.md).
 
@@ -128,7 +128,7 @@ Back to [all programs](../PROGRAMS.md).
 | 106 | [`mse-2359790`](https://lefttosolve.com/p/mse-2359790) | k-tuple Admissibility? | open | Number Theory |  | yes |
 | 107 | [`mse-2360165`](https://lefttosolve.com/p/mse-2360165) | Euler Totient of Numbers Between Twin Primes. | open | Number Theory |  |  |
 | 108 | [`mse-2363374`](https://lefttosolve.com/p/mse-2363374) | Number of monomials in aₙ=aₙ₋₁+(aₙ₋₂)² with a₁=a, a₂=b | known | Number Theory |  | yes |
-| 109 | [`mse-2378141`](https://lefttosolve.com/p/mse-2378141) | A characterization of the "Direct Integral" construction in terms of the properties it satisfies? | unformalized | Functional Analysis, Measure & Integration |  |  |
+| 109 | [`mse-2378141`](https://lefttosolve.com/p/mse-2378141) | A characterization of the "Direct Integral" construction in terms of the properties it satisfies? | open | Functional Analysis, Measure & Integration |  |  |
 | 110 | [`mse-2390542`](https://lefttosolve.com/p/mse-2390542) | A conjecture about an unlimited path | open | Number Theory |  |  |
 | 111 | [`mse-2392150`](https://lefttosolve.com/p/mse-2392150) | Yet an other conjecture about odd numbers n=a+b such that a²+b² is prime | open | Number Theory |  |  |
 | 112 | [`mse-23945`](https://lefttosolve.com/p/mse-23945) | Reconstruction Conjecture and Partial 2-trees | open | Combinatorics |  |  |
@@ -277,7 +277,7 @@ Back to [all programs](../PROGRAMS.md).
 | 255 | [`mse-4190405`](https://lefttosolve.com/p/mse-4190405) | Asymptotic behavior of recurrence xₙ₊₁=Stdev(x₁,…,xₙ) | open | Probability, Sequences & Series |  | yes |
 | 256 | [`mse-4191460`](https://lefttosolve.com/p/mse-4191460) | Does this "improvement" to I(m) < 2, if pᵏ m² is an odd perfect number with special prime p, work? | open | Number Theory |  |  |
 | 257 | [`mse-4191843`](https://lefttosolve.com/p/mse-4191843) | Another 6 points circle associated with a triangle? | open | Geometry |  |  |
-| 258 | [`mse-4226512`](https://lefttosolve.com/p/mse-4226512) | What's the link between de Bruijn-Newman constant and RH | open | Number Theory |  |  |
+| 258 | [`mse-4226512`](https://lefttosolve.com/p/mse-4226512) | What's the link between de Bruijn-Newman constant and RH | known | Number Theory |  | yes |
 | 259 | [`mse-4238053`](https://lefttosolve.com/p/mse-4238053) | Trying to prove the Erdős–Straus conjecture | open | Number Theory |  |  |
 | 260 | [`mse-4248961`](https://lefttosolve.com/p/mse-4248961) | Open problems in Proof theory and Logic | unformalized | Number Theory |  |  |
 | 261 | [`mse-4250823`](https://lefttosolve.com/p/mse-4250823) | Is there any reason to consider the bounded derived category? | open | Algebraic Geometry, Logic & Foundations |  |  |

@@ -302,7 +302,7 @@
 {"fields": ["Group Theory"], "id": "Erdos1160.erdos_1160.variants.sum", "kind": "known", "prize": null, "solved": false, "title": "Erdős Problem 1160 — sum"}
 {"fields": ["Combinatorics", "Group Theory"], "id": "Erdos1162.erdos_1162", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 1162"}
 {"fields": ["Combinatorics", "Group Theory"], "id": "Erdos1162.erdos_1162.variants.pyber", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 1162 — pyber"}
-{"fields": ["Combinatorics", "Group Theory"], "id": "Erdos1162.erdos_1162.variants.roney_dougal_tracey", "kind": "known", "prize": null, "solved": false, "title": "Erdős Problem 1162 — roney dougal tracey"}
+{"fields": ["Combinatorics", "Group Theory"], "id": "Erdos1162.erdos_1162.variants.roney_dougal_tracey", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 1162 — roney dougal tracey"}
 {"fields": ["Combinatorics", "Group Theory"], "id": "Erdos1162.erdos_1162.variants.roney_dougal_tracey_bounds", "kind": "known", "prize": null, "solved": false, "title": "Erdős Problem 1162 — roney dougal tracey bounds"}
 {"fields": ["Probability"], "id": "Erdos1164.erdos_1164", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 1164"}
 {"fields": ["Probability"], "id": "Erdos1164.erdos_1164.variants.dembo_peres_rosen_zeitouni", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 1164 — dembo peres rosen zeitouni"}
@@ -445,7 +445,7 @@
 {"fields": ["Number Theory"], "id": "Erdos137.erdos_137.variants.perfect_power", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 137 — perfect power"}
 {"fields": ["Number Theory"], "id": "Erdos138.erdos_138.variants.prime", "kind": "known", "prize": "$500", "solved": true, "title": "Erdős Problem 138 — prime"}
 {"fields": ["Number Theory"], "id": "Erdos138.erdos_138.variants.quotient", "kind": "open", "prize": "$500 (main problem)", "solved": false, "title": "Erdős Problem 138 — quotient"}
-{"fields": ["Number Theory"], "id": "Erdos138.erdos_138.variants.upper", "kind": "known", "prize": "$500", "solved": false, "title": "Erdős Problem 138 — upper"}
+{"fields": ["Number Theory"], "id": "Erdos138.erdos_138.variants.upper", "kind": "known", "prize": "$500", "solved": true, "title": "Erdős Problem 138 — upper"}
 {"fields": ["Number Theory"], "id": "Erdos138.monoAP_guarantee_set_nonempty", "kind": "known", "prize": "$500", "solved": true, "title": "Erdős Problem 138"}
 {"fields": ["Number Theory"], "id": "Erdos14.erdos_14.parts.i", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 14 — i"}
 {"fields": ["Number Theory"], "id": "Erdos14.erdos_14.parts.ii", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 14 — ii"}
@@ -971,7 +971,7 @@
 {"fields": ["Number Theory"], "id": "Erdos416.erdos_416.parts.ii", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 416 — ii"}
 {"fields": ["Number Theory"], "id": "Erdos416.erdos_416.variants.Erdos", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 416 — Erdos"}
 {"fields": ["Number Theory"], "id": "Erdos416.erdos_416.variants.Ford", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 416 — Ford"}
-{"fields": ["Number Theory"], "id": "Erdos416.erdos_416.variants.Maier_Pomerance", "kind": "known", "prize": null, "solved": false, "title": "Erdős Problem 416 — Maier Pomerance"}
+{"fields": ["Number Theory"], "id": "Erdos416.erdos_416.variants.Maier_Pomerance", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 416 — Maier Pomerance"}
 {"fields": ["Number Theory"], "id": "Erdos416.erdos_416.variants.Pillai", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 416 — Pillai"}
 {"fields": ["Number Theory"], "id": "Erdos417.erdos_417.parts.i", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 417 — i"}
 {"fields": ["Number Theory"], "id": "Erdos417.erdos_417.parts.ii", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 417 — ii"}
@@ -2034,7 +2034,7 @@
 {"fields": ["Number Theory"], "id": "Erdos977.erdos_977.variants.factorial", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 977 — factorial"}
 {"fields": ["Number Theory"], "id": "Erdos977.erdos_977.variants.lai", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 977 — lai"}
 {"fields": ["Number Theory"], "id": "Erdos977.erdos_977.variants.schinzel", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 977 — schinzel"}
-{"fields": ["Number Theory"], "id": "Erdos977.erdos_977.variants.stewart", "kind": "known", "prize": null, "solved": false, "title": "Erdős Problem 977 — stewart"}
+{"fields": ["Number Theory"], "id": "Erdos977.erdos_977.variants.stewart", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 977 — stewart"}
 {"fields": ["Number Theory"], "id": "Erdos978.erdos_978.parts.i", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 978 — i"}
 {"fields": ["Number Theory"], "id": "Erdos978.erdos_978.variants.sub_one", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 978 — sub one"}
 {"fields": ["Number Theory"], "id": "Erdos978.erdos_978.variants.sub_two", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 978 — sub two"}

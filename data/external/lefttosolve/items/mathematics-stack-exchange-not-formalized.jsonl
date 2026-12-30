@@ -106,7 +106,7 @@
 {"fields": ["Number Theory"], "id": "mse-2359790", "kind": "open", "prize": null, "solved": true, "title": "k-tuple Admissibility?"}
 {"fields": ["Number Theory"], "id": "mse-2360165", "kind": "open", "prize": null, "solved": false, "title": "Euler Totient of Numbers Between Twin Primes."}
 {"fields": ["Number Theory"], "id": "mse-2363374", "kind": "known", "prize": null, "solved": true, "title": "Number of monomials in aₙ=aₙ₋₁+(aₙ₋₂)² with a₁=a, a₂=b"}
-{"fields": ["Functional Analysis", "Measure & Integration"], "id": "mse-2378141", "kind": "unformalized", "prize": null, "solved": false, "title": "A characterization of the \"Direct Integral\" construction in terms of the properties it satisfies?"}
+{"fields": ["Functional Analysis", "Measure & Integration"], "id": "mse-2378141", "kind": "open", "prize": null, "solved": false, "title": "A characterization of the \"Direct Integral\" construction in terms of the properties it satisfies?"}
 {"fields": ["Number Theory"], "id": "mse-2390542", "kind": "open", "prize": null, "solved": false, "title": "A conjecture about an unlimited path"}
 {"fields": ["Number Theory"], "id": "mse-2392150", "kind": "open", "prize": null, "solved": false, "title": "Yet an other conjecture about odd numbers n=a+b such that a²+b² is prime"}
 {"fields": ["Combinatorics"], "id": "mse-23945", "kind": "open", "prize": null, "solved": false, "title": "Reconstruction Conjecture and Partial 2-trees"}
@@ -255,7 +255,7 @@
 {"fields": ["Probability", "Sequences & Series"], "id": "mse-4190405", "kind": "open", "prize": null, "solved": true, "title": "Asymptotic behavior of recurrence xₙ₊₁=Stdev(x₁,…,xₙ)"}
 {"fields": ["Number Theory"], "id": "mse-4191460", "kind": "open", "prize": null, "solved": false, "title": "Does this \"improvement\" to I(m) < 2, if pᵏ m² is an odd perfect number with special prime p, work?"}
 {"fields": ["Geometry"], "id": "mse-4191843", "kind": "open", "prize": null, "solved": false, "title": "Another 6 points circle associated with a triangle?"}
-{"fields": ["Number Theory"], "id": "mse-4226512", "kind": "open", "prize": null, "solved": false, "title": "What's the link between de Bruijn-Newman constant and RH"}
+{"fields": ["Number Theory"], "id": "mse-4226512", "kind": "known", "prize": null, "solved": true, "title": "What's the link between de Bruijn-Newman constant and RH"}
 {"fields": ["Number Theory"], "id": "mse-4238053", "kind": "open", "prize": null, "solved": false, "title": "Trying to prove the Erdős–Straus conjecture"}
 {"fields": ["Number Theory"], "id": "mse-4248961", "kind": "unformalized", "prize": null, "solved": false, "title": "Open problems in Proof theory and Logic"}
 {"fields": ["Algebraic Geometry", "Logic & Foundations"], "id": "mse-4250823", "kind": "open", "prize": null, "solved": false, "title": "Is there any reason to consider the bounded derived category?"}

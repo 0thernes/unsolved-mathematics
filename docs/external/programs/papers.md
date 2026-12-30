@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Papers) · 
 
-Targets 180 · card open 67 · mirrored open 74 · solved by kind (site claim): `open: 3, known: 88, warmup: 5` · kinds open/known/warmup/unformalized/other = 74/101/5/0/0 · snapshot `43f62ce032fdebcd` (`2026-12-29T07:45:31Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
+Targets 180 · card open 67 · mirrored open 74 · solved by kind (site claim): `open: 3, known: 89, warmup: 5` · kinds open/known/warmup/unformalized/other = 74/101/5/0/0 · snapshot `2cac08a5a69d4d2c` (`2026-12-30T07:44:57Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
 
 Back to [all programs](../PROGRAMS.md).
 
@@ -144,7 +144,7 @@ Back to [all programs](../PROGRAMS.md).
 | 122 | [`PartitionParity.ono_swaminathan.quadratic`](https://lefttosolve.com/p/PartitionParity.ono_swaminathan.quadratic) | Parities of partition numbers — quadratic | known | Number Theory |  |  |
 | 123 | [`PartitionParity.parkin_shanks`](https://lefttosolve.com/p/PartitionParity.parkin_shanks) | Parities of partition numbers — parkin shanks | open | Number Theory |  |  |
 | 124 | [`PartitionParity.subbarao.even`](https://lefttosolve.com/p/PartitionParity.subbarao.even) | Parities of partition numbers — even | known | Number Theory |  | yes |
-| 125 | [`PartitionParity.subbarao.odd`](https://lefttosolve.com/p/PartitionParity.subbarao.odd) | Parities of partition numbers — odd | known | Number Theory |  |  |
+| 125 | [`PartitionParity.subbarao.odd`](https://lefttosolve.com/p/PartitionParity.subbarao.odd) | Parities of partition numbers — odd | known | Number Theory |  | yes |
 | 126 | [`PartitionParity.zheng.odd`](https://lefttosolve.com/p/PartitionParity.zheng.odd) | Parities of partition numbers — odd | known | Number Theory |  | yes |
 | 127 | [`PfisterPythagorasNumber.pfister_problem`](https://lefttosolve.com/p/PfisterPythagorasNumber.pfister_problem) | Pfister's problem | open | Algebraic Geometry, Field Theory, Number Theory |  |  |
 | 128 | [`PfisterPythagorasNumber.pfister_problem.variants.eq_two_pow`](https://lefttosolve.com/p/PfisterPythagorasNumber.pfister_problem.variants.eq_two_pow) | Pfister's problem on the Pythagoras number of ℝ(X₁, …, Xₙ) — eq two pow | open | Algebraic Geometry, Field Theory, Number Theory |  |  |

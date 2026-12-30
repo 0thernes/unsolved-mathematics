@@ -122,7 +122,7 @@
 {"fields": ["Number Theory"], "id": "PartitionParity.ono_swaminathan.quadratic", "kind": "known", "prize": null, "solved": false, "title": "Parities of partition numbers — quadratic"}
 {"fields": ["Number Theory"], "id": "PartitionParity.parkin_shanks", "kind": "open", "prize": null, "solved": false, "title": "Parities of partition numbers — parkin shanks"}
 {"fields": ["Number Theory"], "id": "PartitionParity.subbarao.even", "kind": "known", "prize": null, "solved": true, "title": "Parities of partition numbers — even"}
-{"fields": ["Number Theory"], "id": "PartitionParity.subbarao.odd", "kind": "known", "prize": null, "solved": false, "title": "Parities of partition numbers — odd"}
+{"fields": ["Number Theory"], "id": "PartitionParity.subbarao.odd", "kind": "known", "prize": null, "solved": true, "title": "Parities of partition numbers — odd"}
 {"fields": ["Number Theory"], "id": "PartitionParity.zheng.odd", "kind": "known", "prize": null, "solved": true, "title": "Parities of partition numbers — odd"}
 {"fields": ["Algebraic Geometry", "Field Theory", "Number Theory"], "id": "PfisterPythagorasNumber.pfister_problem", "kind": "open", "prize": null, "solved": false, "title": "Pfister's problem"}
 {"fields": ["Algebraic Geometry", "Field Theory", "Number Theory"], "id": "PfisterPythagorasNumber.pfister_problem.variants.eq_two_pow", "kind": "open", "prize": null, "solved": false, "title": "Pfister's problem on the Pythagoras number of ℝ(X₁, …, Xₙ) — eq two pow"}

@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Neurology%20%28Lean%29) · 
 
-Targets 63 · card open 1 · mirrored open 63 · solved by kind (site claim): `0` · kinds open/known/warmup/unformalized/other = 63/0/0/0/0 · snapshot `43f62ce032fdebcd` (`2026-12-29T07:45:31Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
+Targets 63 · card open 1 · mirrored open 63 · solved by kind (site claim): `0` · kinds open/known/warmup/unformalized/other = 63/0/0/0/0 · snapshot `2cac08a5a69d4d2c` (`2026-12-30T07:44:57Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
 
 Back to [all programs](../PROGRAMS.md).
 

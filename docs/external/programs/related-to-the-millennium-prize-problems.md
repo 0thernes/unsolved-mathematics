@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Related%20to%20the%20Millennium%20Prize%20problems) · Problems close to the Clay Millennium Prize problems. They carry no Clay prize.
 
-Targets 15 · card open 6 · mirrored open 6 · solved by kind (site claim): `warmup: 2` · kinds open/known/warmup/unformalized/other = 6/7/2/0/0 · snapshot `43f62ce032fdebcd` (`2026-12-29T07:45:31Z`).
+Targets 15 · card open 6 · mirrored open 6 · solved by kind (site claim): `known: 1, warmup: 2` · kinds open/known/warmup/unformalized/other = 6/7/2/0/0 · snapshot `2cac08a5a69d4d2c` (`2026-12-30T07:44:57Z`).
 
 Back to [all programs](../PROGRAMS.md).
 
@@ -26,7 +26,7 @@ Back to [all programs](../PROGRAMS.md).
 | 4 | [`ComplexityTheory.coP_eq_P`](https://lefttosolve.com/p/ComplexityTheory.coP_eq_P) | Conjectures in Complexity Theory — coP eq P | warmup | Computer Science |  | yes |
 | 5 | [`ERH.extended_riemann_hypothesis`](https://lefttosolve.com/p/ERH.extended_riemann_hypothesis) | Riemann Hypothesis and its generalizations | open | Number Theory |  |  |
 | 6 | [`PoincareConjecture.poincare_conjecture.variants.dimension_four`](https://lefttosolve.com/p/PoincareConjecture.poincare_conjecture.variants.dimension_four) | PoincareConjecture — dimension four | known | General Topology, Manifolds |  |  |
-| 7 | [`PoincareConjecture.poincare_conjecture.variants.dimension_ge_five`](https://lefttosolve.com/p/PoincareConjecture.poincare_conjecture.variants.dimension_ge_five) | PoincareConjecture — dimension ge five | known | General Topology, Manifolds |  |  |
+| 7 | [`PoincareConjecture.poincare_conjecture.variants.dimension_ge_five`](https://lefttosolve.com/p/PoincareConjecture.poincare_conjecture.variants.dimension_ge_five) | PoincareConjecture — dimension ge five | known | General Topology, Manifolds |  | yes |
 | 8 | [`PoincareConjecture.poincare_conjecture.variants.dimension_two`](https://lefttosolve.com/p/PoincareConjecture.poincare_conjecture.variants.dimension_two) | PoincareConjecture — dimension two | known | General Topology, Manifolds |  |  |
 | 9 | [`PoincareConjecture.poincare_conjecture.variants.smooth_dimension_four`](https://lefttosolve.com/p/PoincareConjecture.poincare_conjecture.variants.smooth_dimension_four) | PoincareConjecture — smooth dimension four | known | General Topology, Manifolds |  |  |
 | 10 | [`PoincareConjecture.poincare_conjecture.variants.smooth_for_three`](https://lefttosolve.com/p/PoincareConjecture.poincare_conjecture.variants.smooth_for_three) | PoincareConjecture — smooth for three | known | General Topology, Manifolds |  |  |

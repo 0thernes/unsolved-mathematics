@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Erd%C5%91s%20Problems%20%28not%20formalized%29) · Open Erdős problems that nobody has stated in Lean yet.
 
-Targets 115 · card open 49 · mirrored open 74 · solved by kind (site claim): `open: 1, known: 41` · kinds open/known/warmup/unformalized/other = 74/41/0/0/0 · snapshot `43f62ce032fdebcd` (`2026-12-29T07:45:31Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
+Targets 115 · card open 47 · mirrored open 73 · solved by kind (site claim): `open: 1, known: 42` · kinds open/known/warmup/unformalized/other = 73/42/0/0/0 · snapshot `2cac08a5a69d4d2c` (`2026-12-30T07:44:57Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
 
 Back to [all programs](../PROGRAMS.md).
 
@@ -124,7 +124,7 @@ Back to [all programs](../PROGRAMS.md).
 | 102 | [`erdos-811`](https://lefttosolve.com/p/erdos-811) | Erdős Problem 811 | open | Combinatorics |  |  |
 | 103 | [`erdos-836`](https://lefttosolve.com/p/erdos-836) | Erdős Problem 836 | known | Combinatorics |  | yes |
 | 104 | [`erdos-84`](https://lefttosolve.com/p/erdos-84) | Erdős Problem 84 | open | Combinatorics |  |  |
-| 105 | [`erdos-866`](https://lefttosolve.com/p/erdos-866) | Erdős Problem 866 | open | Combinatorics, Number Theory |  |  |
+| 105 | [`erdos-866`](https://lefttosolve.com/p/erdos-866) | Erdős Problem 866 | known | Combinatorics, Number Theory |  | yes |
 | 106 | [`erdos-870`](https://lefttosolve.com/p/erdos-870) | Erdős Problem 870 | open | Number Theory |  |  |
 | 107 | [`erdos-879`](https://lefttosolve.com/p/erdos-879) | Erdős Problem 879 | open | Number Theory |  |  |
 | 108 | [`erdos-892`](https://lefttosolve.com/p/erdos-892) | Erdős Problem 892 | open | Number Theory |  |  |

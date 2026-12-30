@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Optimization%20Constants) · 
 
-Targets 31 · card open 6 · mirrored open 7 · solved by kind (site claim): `known: 19` · kinds open/known/warmup/unformalized/other = 7/24/0/0/0 · snapshot `43f62ce032fdebcd` (`2026-12-29T07:45:31Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
+Targets 31 · card open 5 · mirrored open 7 · solved by kind (site claim): `known: 22` · kinds open/known/warmup/unformalized/other = 7/24/0/0/0 · snapshot `2cac08a5a69d4d2c` (`2026-12-30T07:44:57Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
 
 Back to [all programs](../PROGRAMS.md).
 
@@ -23,12 +23,12 @@ Back to [all programs](../PROGRAMS.md).
 | 1 | [`Constant14.c14_ge_4`](https://lefttosolve.com/p/Constant14.c14_ge_4) | Tao's Optimization Constant 14 / Smallest n for which the value of BB(n) is undecidable — c14 ge 4 | known | Computer Science, Logic & Foundations |  | yes |
 | 2 | [`Constant14.c14_ge_5`](https://lefttosolve.com/p/Constant14.c14_ge_5) | Tao's Optimization Constant 14 / Smallest n for which the value of BB(n) is undecidable — c14 ge 5 | known | Computer Science, Logic & Foundations |  | yes |
 | 3 | [`Constant14.c14_le_20`](https://lefttosolve.com/p/Constant14.c14_le_20) | Tao's Optimization Constant 14 / Smallest n for which the value of BB(n) is undecidable — c14 le 20 | open | Computer Science, Logic & Foundations |  |  |
-| 4 | [`Constant14.c14_le_432`](https://lefttosolve.com/p/Constant14.c14_le_432) | Tao's Optimization Constant 14 / Smallest n for which the value of BB(n) is undecidable — c14 le 432 | known | Computer Science, Logic & Foundations |  |  |
-| 5 | [`Constant14.c14_le_748`](https://lefttosolve.com/p/Constant14.c14_le_748) | Tao's Optimization Constant 14 / Smallest n for which the value of BB(n) is undecidable — c14 le 748 | known | Computer Science, Logic & Foundations |  |  |
+| 4 | [`Constant14.c14_le_432`](https://lefttosolve.com/p/Constant14.c14_le_432) | Tao's Optimization Constant 14 / Smallest n for which the value of BB(n) is undecidable — c14 le 432 | known | Computer Science, Logic & Foundations |  | yes |
+| 5 | [`Constant14.c14_le_748`](https://lefttosolve.com/p/Constant14.c14_le_748) | Tao's Optimization Constant 14 / Smallest n for which the value of BB(n) is undecidable — c14 le 748 | known | Computer Science, Logic & Foundations |  | yes |
 | 6 | [`Constant14.c14_le_7910`](https://lefttosolve.com/p/Constant14.c14_le_7910) | Tao's Optimization Constant 14 / Smallest n for which the value of BB(n) is undecidable — c14 le 7910 | known | Computer Science, Logic & Foundations |  | yes |
 | 7 | [`Constant14.c14_lower_bound`](https://lefttosolve.com/p/Constant14.c14_lower_bound) | Tao's Optimization Constant 14 / Smallest n for which the value of BB(n) is undecidable — c14 lower bound | known | Computer Science, Logic & Foundations |  |  |
 | 8 | [`Constant14.c14_lower_bound_improved`](https://lefttosolve.com/p/Constant14.c14_lower_bound_improved) | Tao's Optimization Constant 14 / Smallest n for which the value of BB(n) is undecidable — c14 lower bound improved | open | Computer Science, Logic & Foundations |  |  |
-| 9 | [`Constant14.c14_upper_bound`](https://lefttosolve.com/p/Constant14.c14_upper_bound) | Tao's Optimization Constant 14 / Smallest n for which the value of BB(n) is undecidable — c14 upper bound | known | Computer Science, Logic & Foundations |  |  |
+| 9 | [`Constant14.c14_upper_bound`](https://lefttosolve.com/p/Constant14.c14_upper_bound) | Tao's Optimization Constant 14 / Smallest n for which the value of BB(n) is undecidable — c14 upper bound | known | Computer Science, Logic & Foundations |  | yes |
 | 10 | [`Constant14.c14_upper_bound_improved`](https://lefttosolve.com/p/Constant14.c14_upper_bound_improved) | Tao's Optimization Constant 14 / Smallest n for which the value of BB(n) is undecidable — c14 upper bound improved | known | Computer Science, Logic & Foundations |  |  |
 | 11 | [`Constant1a.c1a_eq`](https://lefttosolve.com/p/Constant1a.c1a_eq) | Tao's Optimization constant 1a / An autocorrelation constant related to Sidon sets — c1a eq | open | Combinatorics, Number Theory, Real Functions |  |  |
 | 12 | [`Constant1a.c1a_lower_bound`](https://lefttosolve.com/p/Constant1a.c1a_lower_bound) | Tao's Optimization constant 1a / An autocorrelation constant related to Sidon sets — c1a lower bound | known | Combinatorics, Number Theory, Real Functions |  | yes |

@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Green%27s%20100%20Open%20Problems) · Ben Green's list of 100 open problems in additive combinatorics and related areas.
 
-Targets 283 · card open 75 · mirrored open 109 · solved by kind (site claim): `known: 164` · kinds open/known/warmup/unformalized/other = 109/174/0/0/0 · snapshot `43f62ce032fdebcd` (`2026-12-29T07:45:31Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
+Targets 283 · card open 72 · mirrored open 109 · solved by kind (site claim): `known: 166` · kinds open/known/warmup/unformalized/other = 109/174/0/0/0 · snapshot `2cac08a5a69d4d2c` (`2026-12-30T07:44:57Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
 
 Back to [all programs](../PROGRAMS.md).
 
@@ -112,7 +112,7 @@ Back to [all programs](../PROGRAMS.md).
 | 90 | [`Green22.green_22.variants.green_sawhney_bound`](https://lefttosolve.com/p/Green22.green_22.variants.green_sawhney_bound) | Green's Open Problem 22 — green sawhney bound | known | Combinatorics, Number Theory |  | yes |
 | 91 | [`Green22.green_22.variants.lower_nine`](https://lefttosolve.com/p/Green22.green_22.variants.lower_nine) | Green's Open Problem 22 — lower nine | known | Combinatorics, Number Theory |  | yes |
 | 92 | [`Green22.green_22.variants.moreira_infinite`](https://lefttosolve.com/p/Green22.green_22.variants.moreira_infinite) | Green's Open Problem 22 — moreira infinite | known | Combinatorics, Number Theory |  | yes |
-| 93 | [`Green23.green_23`](https://lefttosolve.com/p/Green23.green_23) | Green's Open Problem 23 | known | Combinatorics, Number Theory |  |  |
+| 93 | [`Green23.green_23`](https://lefttosolve.com/p/Green23.green_23) | Green's Open Problem 23 | known | Combinatorics, Number Theory |  | yes |
 | 94 | [`Green24.green_24`](https://lefttosolve.com/p/Green24.green_24) | Green's Open Problem 24 | open | Combinatorics, Number Theory |  |  |
 | 95 | [`Green24.variants.conjecture`](https://lefttosolve.com/p/Green24.variants.conjecture) | Green's Open Problem 24 — conjecture | open | Combinatorics, Number Theory |  |  |
 | 96 | [`Green24.variants.lower_HL`](https://lefttosolve.com/p/Green24.variants.lower_HL) | Green's Open Problem 24 — lower HL | known | Combinatorics, Number Theory |  | yes |
@@ -225,7 +225,7 @@ Back to [all programs](../PROGRAMS.md).
 | 203 | [`Green54.green_54_known_case`](https://lefttosolve.com/p/Green54.green_54_known_case) | Ben Green's Open Problem 54 — green 54 known case | known | Convex & Discrete Geometry, Functional Analysis, Probability |  | yes |
 | 204 | [`Green55.green_55`](https://lefttosolve.com/p/Green55.green_55) | Ben Green's Open Problem 55 | open | Combinatorics, Number Theory |  |  |
 | 205 | [`Green58.green_58`](https://lefttosolve.com/p/Green58.green_58) | Ben Green's Open Problem 58 | open | Combinatorics, Number Theory |  |  |
-| 206 | [`Green59.green_59.variants.balog`](https://lefttosolve.com/p/Green59.green_59.variants.balog) | Balog's theorem. | known | Number Theory |  |  |
+| 206 | [`Green59.green_59.variants.balog`](https://lefttosolve.com/p/Green59.green_59.variants.balog) | Balog's theorem. | known | Number Theory |  | yes |
 | 207 | [`Green60.green_60`](https://lefttosolve.com/p/Green60.green_60) | Ben Green's Open Problem 60 | open | Number Theory |  |  |
 | 208 | [`Green61.green_61`](https://lefttosolve.com/p/Green61.green_61) | Ben Green's Open Problem 61 | open | Number Theory |  |  |
 | 209 | [`Green62.green_62`](https://lefttosolve.com/p/Green62.green_62) | Ben Green's Open Problem 62 | open | Number Theory |  |  |

@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Wikipedia) · Problems from Wikipedia's list of unsolved problems in mathematics.
 
-Targets 614 · card open 299 · mirrored open 315 · solved by kind (site claim): `open: 2, known: 250, warmup: 5` · kinds open/known/warmup/unformalized/other = 315/294/5/0/0 · snapshot `43f62ce032fdebcd` (`2026-12-29T07:45:31Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
+Targets 614 · card open 298 · mirrored open 315 · solved by kind (site claim): `open: 2, known: 254, warmup: 5` · kinds open/known/warmup/unformalized/other = 315/294/5/0/0 · snapshot `2cac08a5a69d4d2c` (`2026-12-30T07:44:57Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
 
 Back to [all programs](../PROGRAMS.md).
 
@@ -38,7 +38,7 @@ Back to [all programs](../PROGRAMS.md).
 | 16 | [`Algebra.exists_quadraticAlgebra_of_isQuadraticExtension`](https://lefttosolve.com/p/Algebra.exists_quadraticAlgebra_of_isQuadraticExtension) | Infinitude of Wall–Sun–Sun primes — exists quadraticAlgebra of isQuadraticExtension | known | Number Theory |  | yes |
 | 17 | [`AlgebraicGeometry.exists_not_hasResolution_of_not_perfectField`](https://lefttosolve.com/p/AlgebraicGeometry.exists_not_hasResolution_of_not_perfectField) | Resolution of singularities fails over imperfect fields. | known | Algebraic Geometry |  | yes |
 | 18 | [`AlgebraicGeometry.resolution_of_singularities`](https://lefttosolve.com/p/AlgebraicGeometry.resolution_of_singularities) | Resolution of singularities in positive characteristic. | open | Algebraic Geometry |  |  |
-| 19 | [`AlgebraicGeometry.resolution_of_singularities_of_charZero`](https://lefttosolve.com/p/AlgebraicGeometry.resolution_of_singularities_of_charZero) | Hironaka's theorem. | known | Algebraic Geometry |  |  |
+| 19 | [`AlgebraicGeometry.resolution_of_singularities_of_charZero`](https://lefttosolve.com/p/AlgebraicGeometry.resolution_of_singularities_of_charZero) | Hironaka's theorem. | known | Algebraic Geometry |  | yes |
 | 20 | [`AlgebraicGeometry.resolution_of_singularities_of_topologicalKrullDim_le_three`](https://lefttosolve.com/p/AlgebraicGeometry.resolution_of_singularities_of_topologicalKrullDim_le_three) | Resolution of singularities | known | Algebraic Geometry |  |  |
 | 21 | [`AlgebraicNormality.irrational_algebraic_absolutely_normal`](https://lefttosolve.com/p/AlgebraicNormality.irrational_algebraic_absolutely_normal) | Normality of Irrational Algebraic Numbers — irrational algebraic absolutely normal | open | Approximation, Field Theory, Number Theory |  |  |
 | 22 | [`AlgebraicNormality.irrational_algebraic_normal_in_some_base`](https://lefttosolve.com/p/AlgebraicNormality.irrational_algebraic_normal_in_some_base) | Normality of Irrational Algebraic Numbers — irrational algebraic normal in some base | open | Approximation, Field Theory, Number Theory |  |  |
@@ -218,7 +218,7 @@ Back to [all programs](../PROGRAMS.md).
 | 196 | [`Fermat.infinite_fermat_composite`](https://lefttosolve.com/p/Fermat.infinite_fermat_composite) | Open questions about Fermat numbers — infinite fermat composite | open | Number Theory |  |  |
 | 197 | [`Fermat.infinite_fermat_primes`](https://lefttosolve.com/p/Fermat.infinite_fermat_primes) | Open questions about Fermat numbers — infinite fermat primes | open | Number Theory |  |  |
 | 198 | [`FermatCatalanConjecture.fermat_catalan`](https://lefttosolve.com/p/FermatCatalanConjecture.fermat_catalan) | Fermat-Catalan conjecture | open | Number Theory |  |  |
-| 199 | [`FermatCatalanConjecture.fermat_catalan.variants.darmon_granville`](https://lefttosolve.com/p/FermatCatalanConjecture.fermat_catalan.variants.darmon_granville) | Fermat-Catalan conjecture — darmon granville | known | Number Theory |  |  |
+| 199 | [`FermatCatalanConjecture.fermat_catalan.variants.darmon_granville`](https://lefttosolve.com/p/FermatCatalanConjecture.fermat_catalan.variants.darmon_granville) | Fermat-Catalan conjecture — darmon granville | known | Number Theory |  | yes |
 | 200 | [`FibonacciPrimes.fib_primes_infinite`](https://lefttosolve.com/p/FibonacciPrimes.fib_primes_infinite) | Fibonacci Primes | open | Number Theory |  |  |
 | 201 | [`FibonacciPrimes.fib_primes_infinite.variant`](https://lefttosolve.com/p/FibonacciPrimes.fib_primes_infinite.variant) | Fibonacci Primes — variant | open | Number Theory |  |  |
 | 202 | [`Firoozbakht.firoozbakht_conjecture`](https://lefttosolve.com/p/Firoozbakht.firoozbakht_conjecture) | Firoozbakht's conjecture — firoozbakht conjecture | open | Number Theory |  |  |
@@ -337,7 +337,7 @@ Back to [all programs](../PROGRAMS.md).
 | 315 | [`LittlewoodConjecture.littlewood_conjecture`](https://lefttosolve.com/p/LittlewoodConjecture.littlewood_conjecture) | Littlewood conjectures | open | Number Theory |  |  |
 | 316 | [`LittlewoodConjecture.padic_littlewood_conjecture`](https://lefttosolve.com/p/LittlewoodConjecture.padic_littlewood_conjecture) | Littlewood conjectures — padic littlewood conjecture | open | Number Theory |  |  |
 | 317 | [`LocalUniformization.local_uniformization`](https://lefttosolve.com/p/LocalUniformization.local_uniformization) | Local uniformization in positive characteristic. | open | Algebraic Geometry, Commutative Algebra, Field Theory |  |  |
-| 318 | [`LocalUniformization.local_uniformization_after_finite_extension`](https://lefttosolve.com/p/LocalUniformization.local_uniformization_after_finite_extension) | Local uniformization after a finite extension. | known | Algebraic Geometry, Commutative Algebra, Field Theory |  |  |
+| 318 | [`LocalUniformization.local_uniformization_after_finite_extension`](https://lefttosolve.com/p/LocalUniformization.local_uniformization_after_finite_extension) | Local uniformization after a finite extension. | known | Algebraic Geometry, Commutative Algebra, Field Theory |  | yes |
 | 319 | [`LocalUniformization.local_uniformization_of_charZero`](https://lefttosolve.com/p/LocalUniformization.local_uniformization_of_charZero) | Zariski's local uniformization theorem. | known | Algebraic Geometry, Commutative Algebra, Field Theory |  |  |
 | 320 | [`LocalUniformization.local_uniformization_of_trdeg_le_three`](https://lefttosolve.com/p/LocalUniformization.local_uniformization_of_trdeg_le_three) | Local uniformization | known | Algebraic Geometry, Commutative Algebra, Field Theory |  |  |
 | 321 | [`LonelyRunnerConjecture.lonely_runner_conjecture`](https://lefttosolve.com/p/LonelyRunnerConjecture.lonely_runner_conjecture) | Lonely runner conjecture | open | Number Theory |  |  |
@@ -502,7 +502,7 @@ Back to [all programs](../PROGRAMS.md).
 | 480 | [`Selfridge.selfridge_seq_conjecture`](https://lefttosolve.com/p/Selfridge.selfridge_seq_conjecture) | Selfridge's conjectures | open | Number Theory |  |  |
 | 481 | [`Sendov.sendov_conjecture.variants.eventually_true`](https://lefttosolve.com/p/Sendov.sendov_conjecture.variants.eventually_true) | Sendov's conjecture — eventually true | known | Complex Analysis, Convex & Discrete Geometry, Field Theory |  | yes |
 | 482 | [`Sendov.sendov_conjecture.variants.le_eight`](https://lefttosolve.com/p/Sendov.sendov_conjecture.variants.le_eight) | Sendov's conjecture — le eight | known | Complex Analysis, Convex & Discrete Geometry, Field Theory |  | yes |
-| 483 | [`SerreMultiplicityConjectures.intersectionMultiplicity_eq_zero_of_lt`](https://lefttosolve.com/p/SerreMultiplicityConjectures.intersectionMultiplicity_eq_zero_of_lt) | Vanishing | known | Algebraic Geometry, Commutative Algebra |  |  |
+| 483 | [`SerreMultiplicityConjectures.intersectionMultiplicity_eq_zero_of_lt`](https://lefttosolve.com/p/SerreMultiplicityConjectures.intersectionMultiplicity_eq_zero_of_lt) | Vanishing | known | Algebraic Geometry, Commutative Algebra |  | yes |
 | 484 | [`SerreMultiplicityConjectures.intersectionMultiplicity_nonneg`](https://lefttosolve.com/p/SerreMultiplicityConjectures.intersectionMultiplicity_nonneg) | Non-negativity | known | Algebraic Geometry, Commutative Algebra |  |  |
 | 485 | [`SerreMultiplicityConjectures.intersectionMultiplicity_pos`](https://lefttosolve.com/p/SerreMultiplicityConjectures.intersectionMultiplicity_pos) | Positivity conjecture. | open | Algebraic Geometry, Commutative Algebra |  |  |
 | 486 | [`SerreMultiplicityConjectures.intersectionMultiplicity_pos_of_equalCharacteristic`](https://lefttosolve.com/p/SerreMultiplicityConjectures.intersectionMultiplicity_pos_of_equalCharacteristic) | Serre's multiplicity conjectures — intersectionMultiplicity pos of equalCharacteristic | known | Algebraic Geometry, Commutative Algebra |  | yes |

@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Open%20Problem%20Garden) · Problems from the Open Problem Garden, not yet stated in Lean.
 
-Targets 316 · card open 176 · mirrored open 221 · solved by kind (site claim): `open: 12, known: 90` · kinds open/known/warmup/unformalized/other = 221/95/0/0/0 · snapshot `43f62ce032fdebcd` (`2026-12-29T07:45:31Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
+Targets 316 · card open 174 · mirrored open 221 · solved by kind (site claim): `open: 12, known: 90` · kinds open/known/warmup/unformalized/other = 221/95/0/0/0 · snapshot `2cac08a5a69d4d2c` (`2026-12-30T07:44:57Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
 
 Back to [all programs](../PROGRAMS.md).
 

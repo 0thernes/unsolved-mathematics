@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Wikipedia%20list%20%28not%20formalized%29) · Unsolved problems and conjectures from Wikipedia, not yet stated in Lean.
 
-Targets 327 · card open 256 · mirrored open 290 · solved by kind (site claim): `known: 32` · kinds open/known/warmup/unformalized/other = 290/37/0/0/0 · snapshot `43f62ce032fdebcd` (`2026-12-29T07:45:31Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
+Targets 327 · card open 251 · mirrored open 290 · solved by kind (site claim): `known: 32` · kinds open/known/warmup/unformalized/other = 290/37/0/0/0 · snapshot `2cac08a5a69d4d2c` (`2026-12-30T07:44:57Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
 
 Back to [all programs](../PROGRAMS.md).
 

@@ -102,7 +102,7 @@
 {"fields": ["Combinatorics"], "id": "erdos-811", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 811"}
 {"fields": ["Combinatorics"], "id": "erdos-836", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 836"}
 {"fields": ["Combinatorics"], "id": "erdos-84", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 84"}
-{"fields": ["Combinatorics", "Number Theory"], "id": "erdos-866", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 866"}
+{"fields": ["Combinatorics", "Number Theory"], "id": "erdos-866", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 866"}
 {"fields": ["Number Theory"], "id": "erdos-870", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 870"}
 {"fields": ["Number Theory"], "id": "erdos-879", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 879"}
 {"fields": ["Number Theory"], "id": "erdos-892", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 892"}

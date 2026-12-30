@@ -16,7 +16,7 @@
 {"fields": ["Number Theory"], "id": "Algebra.exists_quadraticAlgebra_of_isQuadraticExtension", "kind": "known", "prize": null, "solved": true, "title": "Infinitude of Wall–Sun–Sun primes — exists quadraticAlgebra of isQuadraticExtension"}
 {"fields": ["Algebraic Geometry"], "id": "AlgebraicGeometry.exists_not_hasResolution_of_not_perfectField", "kind": "known", "prize": null, "solved": true, "title": "Resolution of singularities fails over imperfect fields."}
 {"fields": ["Algebraic Geometry"], "id": "AlgebraicGeometry.resolution_of_singularities", "kind": "open", "prize": null, "solved": false, "title": "Resolution of singularities in positive characteristic."}
-{"fields": ["Algebraic Geometry"], "id": "AlgebraicGeometry.resolution_of_singularities_of_charZero", "kind": "known", "prize": null, "solved": false, "title": "Hironaka's theorem."}
+{"fields": ["Algebraic Geometry"], "id": "AlgebraicGeometry.resolution_of_singularities_of_charZero", "kind": "known", "prize": null, "solved": true, "title": "Hironaka's theorem."}
 {"fields": ["Algebraic Geometry"], "id": "AlgebraicGeometry.resolution_of_singularities_of_topologicalKrullDim_le_three", "kind": "known", "prize": null, "solved": false, "title": "Resolution of singularities"}
 {"fields": ["Approximation", "Field Theory", "Number Theory"], "id": "AlgebraicNormality.irrational_algebraic_absolutely_normal", "kind": "open", "prize": null, "solved": false, "title": "Normality of Irrational Algebraic Numbers — irrational algebraic absolutely normal"}
 {"fields": ["Approximation", "Field Theory", "Number Theory"], "id": "AlgebraicNormality.irrational_algebraic_normal_in_some_base", "kind": "open", "prize": null, "solved": false, "title": "Normality of Irrational Algebraic Numbers — irrational algebraic normal in some base"}
@@ -196,7 +196,7 @@
 {"fields": ["Number Theory"], "id": "Fermat.infinite_fermat_composite", "kind": "open", "prize": null, "solved": false, "title": "Open questions about Fermat numbers — infinite fermat composite"}
 {"fields": ["Number Theory"], "id": "Fermat.infinite_fermat_primes", "kind": "open", "prize": null, "solved": false, "title": "Open questions about Fermat numbers — infinite fermat primes"}
 {"fields": ["Number Theory"], "id": "FermatCatalanConjecture.fermat_catalan", "kind": "open", "prize": null, "solved": false, "title": "Fermat-Catalan conjecture"}
-{"fields": ["Number Theory"], "id": "FermatCatalanConjecture.fermat_catalan.variants.darmon_granville", "kind": "known", "prize": null, "solved": false, "title": "Fermat-Catalan conjecture — darmon granville"}
+{"fields": ["Number Theory"], "id": "FermatCatalanConjecture.fermat_catalan.variants.darmon_granville", "kind": "known", "prize": null, "solved": true, "title": "Fermat-Catalan conjecture — darmon granville"}
 {"fields": ["Number Theory"], "id": "FibonacciPrimes.fib_primes_infinite", "kind": "open", "prize": null, "solved": false, "title": "Fibonacci Primes"}
 {"fields": ["Number Theory"], "id": "FibonacciPrimes.fib_primes_infinite.variant", "kind": "open", "prize": null, "solved": false, "title": "Fibonacci Primes — variant"}
 {"fields": ["Number Theory"], "id": "Firoozbakht.firoozbakht_conjecture", "kind": "open", "prize": null, "solved": false, "title": "Firoozbakht's conjecture — firoozbakht conjecture"}
@@ -315,7 +315,7 @@
 {"fields": ["Number Theory"], "id": "LittlewoodConjecture.littlewood_conjecture", "kind": "open", "prize": null, "solved": false, "title": "Littlewood conjectures"}
 {"fields": ["Number Theory"], "id": "LittlewoodConjecture.padic_littlewood_conjecture", "kind": "open", "prize": null, "solved": false, "title": "Littlewood conjectures — padic littlewood conjecture"}
 {"fields": ["Algebraic Geometry", "Commutative Algebra", "Field Theory"], "id": "LocalUniformization.local_uniformization", "kind": "open", "prize": null, "solved": false, "title": "Local uniformization in positive characteristic."}
-{"fields": ["Algebraic Geometry", "Commutative Algebra", "Field Theory"], "id": "LocalUniformization.local_uniformization_after_finite_extension", "kind": "known", "prize": null, "solved": false, "title": "Local uniformization after a finite extension."}
+{"fields": ["Algebraic Geometry", "Commutative Algebra", "Field Theory"], "id": "LocalUniformization.local_uniformization_after_finite_extension", "kind": "known", "prize": null, "solved": true, "title": "Local uniformization after a finite extension."}
 {"fields": ["Algebraic Geometry", "Commutative Algebra", "Field Theory"], "id": "LocalUniformization.local_uniformization_of_charZero", "kind": "known", "prize": null, "solved": false, "title": "Zariski's local uniformization theorem."}
 {"fields": ["Algebraic Geometry", "Commutative Algebra", "Field Theory"], "id": "LocalUniformization.local_uniformization_of_trdeg_le_three", "kind": "known", "prize": null, "solved": false, "title": "Local uniformization"}
 {"fields": ["Number Theory"], "id": "LonelyRunnerConjecture.lonely_runner_conjecture", "kind": "open", "prize": null, "solved": false, "title": "Lonely runner conjecture"}
@@ -480,7 +480,7 @@
 {"fields": ["Number Theory"], "id": "Selfridge.selfridge_seq_conjecture", "kind": "open", "prize": null, "solved": false, "title": "Selfridge's conjectures"}
 {"fields": ["Complex Analysis", "Convex & Discrete Geometry", "Field Theory"], "id": "Sendov.sendov_conjecture.variants.eventually_true", "kind": "known", "prize": null, "solved": true, "title": "Sendov's conjecture — eventually true"}
 {"fields": ["Complex Analysis", "Convex & Discrete Geometry", "Field Theory"], "id": "Sendov.sendov_conjecture.variants.le_eight", "kind": "known", "prize": null, "solved": true, "title": "Sendov's conjecture — le eight"}
-{"fields": ["Algebraic Geometry", "Commutative Algebra"], "id": "SerreMultiplicityConjectures.intersectionMultiplicity_eq_zero_of_lt", "kind": "known", "prize": null, "solved": false, "title": "Vanishing"}
+{"fields": ["Algebraic Geometry", "Commutative Algebra"], "id": "SerreMultiplicityConjectures.intersectionMultiplicity_eq_zero_of_lt", "kind": "known", "prize": null, "solved": true, "title": "Vanishing"}
 {"fields": ["Algebraic Geometry", "Commutative Algebra"], "id": "SerreMultiplicityConjectures.intersectionMultiplicity_nonneg", "kind": "known", "prize": null, "solved": false, "title": "Non-negativity"}
 {"fields": ["Algebraic Geometry", "Commutative Algebra"], "id": "SerreMultiplicityConjectures.intersectionMultiplicity_pos", "kind": "open", "prize": null, "solved": false, "title": "Positivity conjecture."}
 {"fields": ["Algebraic Geometry", "Commutative Algebra"], "id": "SerreMultiplicityConjectures.intersectionMultiplicity_pos_of_equalCharacteristic", "kind": "known", "prize": null, "solved": true, "title": "Serre's multiplicity conjectures — intersectionMultiplicity pos of equalCharacteristic"}

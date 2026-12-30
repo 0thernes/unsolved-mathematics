@@ -90,7 +90,7 @@
 {"fields": ["Combinatorics", "Number Theory"], "id": "Green22.green_22.variants.green_sawhney_bound", "kind": "known", "prize": null, "solved": true, "title": "Green's Open Problem 22 — green sawhney bound"}
 {"fields": ["Combinatorics", "Number Theory"], "id": "Green22.green_22.variants.lower_nine", "kind": "known", "prize": null, "solved": true, "title": "Green's Open Problem 22 — lower nine"}
 {"fields": ["Combinatorics", "Number Theory"], "id": "Green22.green_22.variants.moreira_infinite", "kind": "known", "prize": null, "solved": true, "title": "Green's Open Problem 22 — moreira infinite"}
-{"fields": ["Combinatorics", "Number Theory"], "id": "Green23.green_23", "kind": "known", "prize": null, "solved": false, "title": "Green's Open Problem 23"}
+{"fields": ["Combinatorics", "Number Theory"], "id": "Green23.green_23", "kind": "known", "prize": null, "solved": true, "title": "Green's Open Problem 23"}
 {"fields": ["Combinatorics", "Number Theory"], "id": "Green24.green_24", "kind": "open", "prize": null, "solved": false, "title": "Green's Open Problem 24"}
 {"fields": ["Combinatorics", "Number Theory"], "id": "Green24.variants.conjecture", "kind": "open", "prize": null, "solved": false, "title": "Green's Open Problem 24 — conjecture"}
 {"fields": ["Combinatorics", "Number Theory"], "id": "Green24.variants.lower_HL", "kind": "known", "prize": null, "solved": true, "title": "Green's Open Problem 24 — lower HL"}
@@ -203,7 +203,7 @@
 {"fields": ["Convex & Discrete Geometry", "Functional Analysis", "Probability"], "id": "Green54.green_54_known_case", "kind": "known", "prize": null, "solved": true, "title": "Ben Green's Open Problem 54 — green 54 known case"}
 {"fields": ["Combinatorics", "Number Theory"], "id": "Green55.green_55", "kind": "open", "prize": null, "solved": false, "title": "Ben Green's Open Problem 55"}
 {"fields": ["Combinatorics", "Number Theory"], "id": "Green58.green_58", "kind": "open", "prize": null, "solved": false, "title": "Ben Green's Open Problem 58"}
-{"fields": ["Number Theory"], "id": "Green59.green_59.variants.balog", "kind": "known", "prize": null, "solved": false, "title": "Balog's theorem."}
+{"fields": ["Number Theory"], "id": "Green59.green_59.variants.balog", "kind": "known", "prize": null, "solved": true, "title": "Balog's theorem."}
 {"fields": ["Number Theory"], "id": "Green60.green_60", "kind": "open", "prize": null, "solved": false, "title": "Ben Green's Open Problem 60"}
 {"fields": ["Number Theory"], "id": "Green61.green_61", "kind": "open", "prize": null, "solved": false, "title": "Ben Green's Open Problem 61"}
 {"fields": ["Number Theory"], "id": "Green62.green_62", "kind": "open", "prize": null, "solved": false, "title": "Ben Green's Open Problem 62"}

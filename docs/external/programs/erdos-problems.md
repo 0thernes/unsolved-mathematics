@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Erd%C5%91s%20Problems) · Paul Erdős's problems, many with cash prizes, as catalogued on erdosproblems.com by Thomas Bloom.
 
-Targets 2,068 · card open 599 · mirrored open 711 · solved by kind (site claim): `open: 11, known: 1293, warmup: 14` · kinds open/known/warmup/unformalized/other = 711/1343/14/0/0 · snapshot `43f62ce032fdebcd` (`2026-12-29T07:45:31Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
+Targets 2,068 · card open 592 · mirrored open 711 · solved by kind (site claim): `open: 11, known: 1297, warmup: 14` · kinds open/known/warmup/unformalized/other = 711/1343/14/0/0 · snapshot `2cac08a5a69d4d2c` (`2026-12-30T07:44:57Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
 
 Back to [all programs](../PROGRAMS.md).
 
@@ -324,7 +324,7 @@ Back to [all programs](../PROGRAMS.md).
 | 302 | [`Erdos1160.erdos_1160.variants.sum`](https://lefttosolve.com/p/Erdos1160.erdos_1160.variants.sum) | Erdős Problem 1160 — sum | known | Group Theory |  |  |
 | 303 | [`Erdos1162.erdos_1162`](https://lefttosolve.com/p/Erdos1162.erdos_1162) | Erdős Problem 1162 | open | Combinatorics, Group Theory |  |  |
 | 304 | [`Erdos1162.erdos_1162.variants.pyber`](https://lefttosolve.com/p/Erdos1162.erdos_1162.variants.pyber) | Erdős Problem 1162 — pyber | known | Combinatorics, Group Theory |  | yes |
-| 305 | [`Erdos1162.erdos_1162.variants.roney_dougal_tracey`](https://lefttosolve.com/p/Erdos1162.erdos_1162.variants.roney_dougal_tracey) | Erdős Problem 1162 — roney dougal tracey | known | Combinatorics, Group Theory |  |  |
+| 305 | [`Erdos1162.erdos_1162.variants.roney_dougal_tracey`](https://lefttosolve.com/p/Erdos1162.erdos_1162.variants.roney_dougal_tracey) | Erdős Problem 1162 — roney dougal tracey | known | Combinatorics, Group Theory |  | yes |
 | 306 | [`Erdos1162.erdos_1162.variants.roney_dougal_tracey_bounds`](https://lefttosolve.com/p/Erdos1162.erdos_1162.variants.roney_dougal_tracey_bounds) | Erdős Problem 1162 — roney dougal tracey bounds | known | Combinatorics, Group Theory |  |  |
 | 307 | [`Erdos1164.erdos_1164`](https://lefttosolve.com/p/Erdos1164.erdos_1164) | Erdős Problem 1164 | known | Probability |  | yes |
 | 308 | [`Erdos1164.erdos_1164.variants.dembo_peres_rosen_zeitouni`](https://lefttosolve.com/p/Erdos1164.erdos_1164.variants.dembo_peres_rosen_zeitouni) | Erdős Problem 1164 — dembo peres rosen zeitouni | known | Probability |  | yes |
@@ -467,7 +467,7 @@ Back to [all programs](../PROGRAMS.md).
 | 445 | [`Erdos137.erdos_137.variants.perfect_power`](https://lefttosolve.com/p/Erdos137.erdos_137.variants.perfect_power) | Erdős Problem 137 — perfect power | known | Number Theory |  | yes |
 | 446 | [`Erdos138.erdos_138.variants.prime`](https://lefttosolve.com/p/Erdos138.erdos_138.variants.prime) | Erdős Problem 138 — prime | known | Number Theory | $500 | yes |
 | 447 | [`Erdos138.erdos_138.variants.quotient`](https://lefttosolve.com/p/Erdos138.erdos_138.variants.quotient) | Erdős Problem 138 — quotient | open | Number Theory | $500 (main problem) |  |
-| 448 | [`Erdos138.erdos_138.variants.upper`](https://lefttosolve.com/p/Erdos138.erdos_138.variants.upper) | Erdős Problem 138 — upper | known | Number Theory | $500 |  |
+| 448 | [`Erdos138.erdos_138.variants.upper`](https://lefttosolve.com/p/Erdos138.erdos_138.variants.upper) | Erdős Problem 138 — upper | known | Number Theory | $500 | yes |
 | 449 | [`Erdos138.monoAP_guarantee_set_nonempty`](https://lefttosolve.com/p/Erdos138.monoAP_guarantee_set_nonempty) | Erdős Problem 138 | known | Number Theory | $500 | yes |
 | 450 | [`Erdos14.erdos_14.parts.i`](https://lefttosolve.com/p/Erdos14.erdos_14.parts.i) | Erdős Problem 14 — i | known | Number Theory |  | yes |
 | 451 | [`Erdos14.erdos_14.parts.ii`](https://lefttosolve.com/p/Erdos14.erdos_14.parts.ii) | Erdős Problem 14 — ii | known | Number Theory |  | yes |
@@ -993,7 +993,7 @@ Back to [all programs](../PROGRAMS.md).
 | 971 | [`Erdos416.erdos_416.parts.ii`](https://lefttosolve.com/p/Erdos416.erdos_416.parts.ii) | Erdős Problem 416 — ii | open | Number Theory |  |  |
 | 972 | [`Erdos416.erdos_416.variants.Erdos`](https://lefttosolve.com/p/Erdos416.erdos_416.variants.Erdos) | Erdős Problem 416 — Erdos | known | Number Theory |  | yes |
 | 973 | [`Erdos416.erdos_416.variants.Ford`](https://lefttosolve.com/p/Erdos416.erdos_416.variants.Ford) | Erdős Problem 416 — Ford | known | Number Theory |  | yes |
-| 974 | [`Erdos416.erdos_416.variants.Maier_Pomerance`](https://lefttosolve.com/p/Erdos416.erdos_416.variants.Maier_Pomerance) | Erdős Problem 416 — Maier Pomerance | known | Number Theory |  |  |
+| 974 | [`Erdos416.erdos_416.variants.Maier_Pomerance`](https://lefttosolve.com/p/Erdos416.erdos_416.variants.Maier_Pomerance) | Erdős Problem 416 — Maier Pomerance | known | Number Theory |  | yes |
 | 975 | [`Erdos416.erdos_416.variants.Pillai`](https://lefttosolve.com/p/Erdos416.erdos_416.variants.Pillai) | Erdős Problem 416 — Pillai | known | Number Theory |  | yes |
 | 976 | [`Erdos417.erdos_417.parts.i`](https://lefttosolve.com/p/Erdos417.erdos_417.parts.i) | Erdős Problem 417 — i | open | Number Theory |  |  |
 | 977 | [`Erdos417.erdos_417.parts.ii`](https://lefttosolve.com/p/Erdos417.erdos_417.parts.ii) | Erdős Problem 417 — ii | open | Number Theory |  |  |
@@ -2056,7 +2056,7 @@ Back to [all programs](../PROGRAMS.md).
 | 2034 | [`Erdos977.erdos_977.variants.factorial`](https://lefttosolve.com/p/Erdos977.erdos_977.variants.factorial) | Erdős Problem 977 — factorial | open | Number Theory |  |  |
 | 2035 | [`Erdos977.erdos_977.variants.lai`](https://lefttosolve.com/p/Erdos977.erdos_977.variants.lai) | Erdős Problem 977 — lai | known | Number Theory |  | yes |
 | 2036 | [`Erdos977.erdos_977.variants.schinzel`](https://lefttosolve.com/p/Erdos977.erdos_977.variants.schinzel) | Erdős Problem 977 — schinzel | known | Number Theory |  | yes |
-| 2037 | [`Erdos977.erdos_977.variants.stewart`](https://lefttosolve.com/p/Erdos977.erdos_977.variants.stewart) | Erdős Problem 977 — stewart | known | Number Theory |  |  |
+| 2037 | [`Erdos977.erdos_977.variants.stewart`](https://lefttosolve.com/p/Erdos977.erdos_977.variants.stewart) | Erdős Problem 977 — stewart | known | Number Theory |  | yes |
 | 2038 | [`Erdos978.erdos_978.parts.i`](https://lefttosolve.com/p/Erdos978.erdos_978.parts.i) | Erdős Problem 978 — i | known | Number Theory |  | yes |
 | 2039 | [`Erdos978.erdos_978.variants.sub_one`](https://lefttosolve.com/p/Erdos978.erdos_978.variants.sub_one) | Erdős Problem 978 — sub one | known | Number Theory |  | yes |
 | 2040 | [`Erdos978.erdos_978.variants.sub_two`](https://lefttosolve.com/p/Erdos978.erdos_978.variants.sub_two) | Erdős Problem 978 — sub two | known | Number Theory |  | yes |
