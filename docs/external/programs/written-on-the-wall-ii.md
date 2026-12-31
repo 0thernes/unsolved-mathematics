@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Written%20on%20the%20Wall%20II) · 
 
-Targets 31 · card open 3 · mirrored open 4 · solved by kind (site claim): `known: 20, warmup: 7` · kinds open/known/warmup/unformalized/other = 4/20/7/0/0 · snapshot `2cac08a5a69d4d2c` (`2026-12-30T07:44:57Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
+Targets 31 · card open 3 · mirrored open 4 · solved by kind (site claim): `known: 20, warmup: 7` · kinds open/known/warmup/unformalized/other = 4/20/7/0/0 · snapshot `638b5ab8aa656d6a` (`2026-12-31T07:48:48Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
 
 Back to [all programs](../PROGRAMS.md).
 

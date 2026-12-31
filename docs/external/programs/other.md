@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Other) · 
 
-Targets 29 · card open 11 · mirrored open 15 · solved by kind (site claim): `open: 2, known: 14` · kinds open/known/warmup/unformalized/other = 15/14/0/0/0 · snapshot `2cac08a5a69d4d2c` (`2026-12-30T07:44:57Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
+Targets 29 · card open 11 · mirrored open 15 · solved by kind (site claim): `open: 2, known: 14` · kinds open/known/warmup/unformalized/other = 15/14/0/0/0 · snapshot `638b5ab8aa656d6a` (`2026-12-31T07:48:48Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
 
 Back to [all programs](../PROGRAMS.md).
 

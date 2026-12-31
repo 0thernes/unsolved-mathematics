@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Papers) · 
 
-Targets 180 · card open 67 · mirrored open 74 · solved by kind (site claim): `open: 3, known: 89, warmup: 5` · kinds open/known/warmup/unformalized/other = 74/101/5/0/0 · snapshot `2cac08a5a69d4d2c` (`2026-12-30T07:44:57Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
+Targets 180 · card open 67 · mirrored open 74 · solved by kind (site claim): `open: 3, known: 90, warmup: 5` · kinds open/known/warmup/unformalized/other = 74/101/5/0/0 · snapshot `638b5ab8aa656d6a` (`2026-12-31T07:48:48Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
 
 Back to [all programs](../PROGRAMS.md).
 
@@ -136,7 +136,7 @@ Back to [all programs](../PROGRAMS.md).
 | 114 | [`PartitionParity.bellaiche_green_soundararajan.odd`](https://lefttosolve.com/p/PartitionParity.bellaiche_green_soundararajan.odd) | Parities of partition numbers — odd | known | Number Theory |  | yes |
 | 115 | [`PartitionParity.bellaiche_nicolas.even`](https://lefttosolve.com/p/PartitionParity.bellaiche_nicolas.even) | Parities of partition numbers — even | known | Number Theory |  | yes |
 | 116 | [`PartitionParity.bellaiche_nicolas.even_explicit`](https://lefttosolve.com/p/PartitionParity.bellaiche_nicolas.even_explicit) | Parities of partition numbers — even explicit | known | Number Theory |  | yes |
-| 117 | [`PartitionParity.bellaiche_nicolas.odd_explicit`](https://lefttosolve.com/p/PartitionParity.bellaiche_nicolas.odd_explicit) | Parities of partition numbers — odd explicit | known | Number Theory |  |  |
+| 117 | [`PartitionParity.bellaiche_nicolas.odd_explicit`](https://lefttosolve.com/p/PartitionParity.bellaiche_nicolas.odd_explicit) | Parities of partition numbers — odd explicit | known | Number Theory |  | yes |
 | 118 | [`PartitionParity.classNumber_eq_ncard_reducedForms`](https://lefttosolve.com/p/PartitionParity.classNumber_eq_ncard_reducedForms) | Parities of partition numbers — classNumber eq ncard reducedForms | known | Number Theory |  | yes |
 | 119 | [`PartitionParity.kolberg`](https://lefttosolve.com/p/PartitionParity.kolberg) | Parities of partition numbers — kolberg | known | Number Theory |  | yes |
 | 120 | [`PartitionParity.ono.polynomial`](https://lefttosolve.com/p/PartitionParity.ono.polynomial) | Parities of partition numbers — polynomial | open | Number Theory |  |  |

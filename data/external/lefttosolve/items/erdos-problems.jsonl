@@ -157,7 +157,7 @@
 {"fields": ["Combinatorics"], "id": "Erdos1079.erdos_1079", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 1079"}
 {"fields": ["Combinatorics"], "id": "Erdos108.erdos_108", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 108"}
 {"fields": ["Number Theory"], "id": "Erdos1081.erdos_1081", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 1081"}
-{"fields": ["Number Theory"], "id": "Erdos1081.erdos_1081.variants.blomer_granville", "kind": "known", "prize": null, "solved": false, "title": "Erdős Problem 1081 — blomer granville"}
+{"fields": ["Number Theory"], "id": "Erdos1081.erdos_1081.variants.blomer_granville", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 1081 — blomer granville"}
 {"fields": ["Geometry"], "id": "Erdos1082.erdos_1082.parts.i", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 1082 — i"}
 {"fields": ["Convex & Discrete Geometry"], "id": "Erdos1083.erdos_1083", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 1083"}
 {"fields": ["Convex & Discrete Geometry"], "id": "Erdos1084.erdos_1084.variants.easy_upper_d2", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 1084 — easy upper d2"}

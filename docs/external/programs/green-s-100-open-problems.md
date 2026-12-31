@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Green%27s%20100%20Open%20Problems) · Ben Green's list of 100 open problems in additive combinatorics and related areas.
 
-Targets 283 · card open 72 · mirrored open 109 · solved by kind (site claim): `known: 166` · kinds open/known/warmup/unformalized/other = 109/174/0/0/0 · snapshot `2cac08a5a69d4d2c` (`2026-12-30T07:44:57Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
+Targets 283 · card open 72 · mirrored open 109 · solved by kind (site claim): `known: 167` · kinds open/known/warmup/unformalized/other = 109/174/0/0/0 · snapshot `638b5ab8aa656d6a` (`2026-12-31T07:48:48Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
 
 Back to [all programs](../PROGRAMS.md).
 
@@ -301,5 +301,5 @@ Back to [all programs](../PROGRAMS.md).
 | 279 | [`Green97.green_97.variants.alpha`](https://lefttosolve.com/p/Green97.green_97.variants.alpha) | Ben Green's Open Problem 97 — alpha | open | Combinatorics |  |  |
 | 280 | [`Green97.green_97.variants.bowtell_keevash`](https://lefttosolve.com/p/Green97.green_97.variants.bowtell_keevash) | Bowtell and Keevash. | known | Combinatorics |  | yes |
 | 281 | [`Green97.green_97.variants.eberhard_manners_mrazovic`](https://lefttosolve.com/p/Green97.green_97.variants.eberhard_manners_mrazovic) | Eberhard, Manners and Mrazović. | known | Combinatorics |  | yes |
-| 282 | [`Green97.green_97.variants.simkin`](https://lefttosolve.com/p/Green97.green_97.variants.simkin) | Simkin's theorem. | known | Combinatorics |  |  |
+| 282 | [`Green97.green_97.variants.simkin`](https://lefttosolve.com/p/Green97.green_97.variants.simkin) | Simkin's theorem. | known | Combinatorics |  | yes |
 | 283 | [`Green97.green_97.variants.toroidal`](https://lefttosolve.com/p/Green97.green_97.variants.toroidal) | Ben Green's Open Problem 97 — toroidal | open | Combinatorics |  |  |

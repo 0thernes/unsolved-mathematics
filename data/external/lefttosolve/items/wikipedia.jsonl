@@ -67,7 +67,7 @@
 {"fields": ["Convex & Discrete Geometry"], "id": "Borsuk.borsuk_conjecture.four.eight_parts", "kind": "known", "prize": null, "solved": true, "title": "Partial result in dimension 4 — eight parts"}
 {"fields": ["Convex & Discrete Geometry"], "id": "Borsuk.borsuk_conjecture.four.nine_parts", "kind": "known", "prize": null, "solved": true, "title": "Partial result in dimension 4 — nine parts"}
 {"fields": ["Convex & Discrete Geometry"], "id": "Borsuk.borsuk_conjecture.not_of_nine_le", "kind": "known", "prize": null, "solved": true, "title": "Borsuk's conjecture — not of nine le"}
-{"fields": ["Group Theory"], "id": "BoundedBurnsideProblem.bounded_burnside_problem", "kind": "known", "prize": null, "solved": false, "title": "Bounded Burnside problem"}
+{"fields": ["Group Theory"], "id": "BoundedBurnsideProblem.bounded_burnside_problem", "kind": "known", "prize": null, "solved": true, "title": "Bounded Burnside problem"}
 {"fields": ["Complex Analysis"], "id": "BrennanConjecture.brennan_universalSpectrumBounded", "kind": "known", "prize": null, "solved": true, "title": "Brennan's Conjecture"}
 {"fields": ["Number Theory"], "id": "Brocard.brocard_conjecture", "kind": "open", "prize": null, "solved": false, "title": "Brocard's Conjecture"}
 {"fields": ["Number Theory"], "id": "Brocard.brocard_conjecture.ferreira_large_n", "kind": "known", "prize": null, "solved": false, "title": "Brocard's Conjecture — ferreira large n"}
@@ -94,8 +94,8 @@
 {"fields": ["Number Theory"], "id": "ChebyshevBias.rubinstein_sarnak_unconditional_chebyshev_bias", "kind": "open", "prize": null, "solved": false, "title": "Chebyshev's bias — rubinstein sarnak unconditional chebyshev bias"}
 {"fields": ["Number Theory"], "id": "ChebyshevBias.rubinstein_sarnak_unconditional_chebyshev_bias.variants.general_modulus", "kind": "open", "prize": null, "solved": false, "title": "Chebyshev's bias — general modulus"}
 {"fields": ["Number Theory"], "id": "ChowlaLiouvilleConjecture.chowla_liouville_conjecture", "kind": "known", "prize": null, "solved": false, "title": "Chowla's Conjecture"}
-{"fields": ["Number Theory"], "id": "ChowlaLiouvilleConjecture.chowla_liouville_conjecture.variants.averaged_two_point", "kind": "known", "prize": null, "solved": false, "title": "Shift-Averaged Two-Point Chowla Theorem"}
-{"fields": ["Number Theory"], "id": "ChowlaLiouvilleConjecture.chowla_liouville_conjecture.variants.averaged_two_point_uniform", "kind": "known", "prize": null, "solved": false, "title": "Uniform Shift-Averaged Two-Point Chowla Theorem"}
+{"fields": ["Number Theory"], "id": "ChowlaLiouvilleConjecture.chowla_liouville_conjecture.variants.averaged_two_point", "kind": "known", "prize": null, "solved": true, "title": "Shift-Averaged Two-Point Chowla Theorem"}
+{"fields": ["Number Theory"], "id": "ChowlaLiouvilleConjecture.chowla_liouville_conjecture.variants.averaged_two_point_uniform", "kind": "known", "prize": null, "solved": true, "title": "Uniform Shift-Averaged Two-Point Chowla Theorem"}
 {"fields": ["Number Theory"], "id": "ChowlaLiouvilleConjecture.chowla_liouville_conjecture.variants.logarithmic_two_point", "kind": "known", "prize": null, "solved": false, "title": "Logarithmically Averaged Two-Point Chowla Theorem"}
 {"fields": ["Number Theory"], "id": "ChowlaLiouvilleConjecture.chowla_liouville_conjecture.variants.one_point", "kind": "known", "prize": null, "solved": true, "title": "One-Point Liouville Average"}
 {"fields": ["Number Theory"], "id": "ClassNumberProblem.class_number_problem", "kind": "open", "prize": null, "solved": false, "title": "Class number problem for real quadratic fields"}
@@ -316,7 +316,7 @@
 {"fields": ["Number Theory"], "id": "LittlewoodConjecture.padic_littlewood_conjecture", "kind": "open", "prize": null, "solved": false, "title": "Littlewood conjectures — padic littlewood conjecture"}
 {"fields": ["Algebraic Geometry", "Commutative Algebra", "Field Theory"], "id": "LocalUniformization.local_uniformization", "kind": "open", "prize": null, "solved": false, "title": "Local uniformization in positive characteristic."}
 {"fields": ["Algebraic Geometry", "Commutative Algebra", "Field Theory"], "id": "LocalUniformization.local_uniformization_after_finite_extension", "kind": "known", "prize": null, "solved": true, "title": "Local uniformization after a finite extension."}
-{"fields": ["Algebraic Geometry", "Commutative Algebra", "Field Theory"], "id": "LocalUniformization.local_uniformization_of_charZero", "kind": "known", "prize": null, "solved": false, "title": "Zariski's local uniformization theorem."}
+{"fields": ["Algebraic Geometry", "Commutative Algebra", "Field Theory"], "id": "LocalUniformization.local_uniformization_of_charZero", "kind": "known", "prize": null, "solved": true, "title": "Zariski's local uniformization theorem."}
 {"fields": ["Algebraic Geometry", "Commutative Algebra", "Field Theory"], "id": "LocalUniformization.local_uniformization_of_trdeg_le_three", "kind": "known", "prize": null, "solved": false, "title": "Local uniformization"}
 {"fields": ["Number Theory"], "id": "LonelyRunnerConjecture.lonely_runner_conjecture", "kind": "open", "prize": null, "solved": false, "title": "Lonely runner conjecture"}
 {"fields": ["Number Theory"], "id": "LonelyRunnerConjecture.lonely_runner_conjecture.variants.tao_2017", "kind": "known", "prize": null, "solved": true, "title": "Theorem 1.3 (Tao, 2017; arXiv:1701.02048)."}

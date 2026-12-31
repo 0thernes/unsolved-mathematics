@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Erd%C5%91s%20Problems) · Paul Erdős's problems, many with cash prizes, as catalogued on erdosproblems.com by Thomas Bloom.
 
-Targets 2,068 · card open 592 · mirrored open 711 · solved by kind (site claim): `open: 11, known: 1297, warmup: 14` · kinds open/known/warmup/unformalized/other = 711/1343/14/0/0 · snapshot `2cac08a5a69d4d2c` (`2026-12-30T07:44:57Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
+Targets 2,068 · card open 589 · mirrored open 711 · solved by kind (site claim): `open: 11, known: 1298, warmup: 14` · kinds open/known/warmup/unformalized/other = 711/1343/14/0/0 · snapshot `638b5ab8aa656d6a` (`2026-12-31T07:48:48Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
 
 Back to [all programs](../PROGRAMS.md).
 
@@ -179,7 +179,7 @@ Back to [all programs](../PROGRAMS.md).
 | 157 | [`Erdos1079.erdos_1079`](https://lefttosolve.com/p/Erdos1079.erdos_1079) | Erdős Problem 1079 | known | Combinatorics |  | yes |
 | 158 | [`Erdos108.erdos_108`](https://lefttosolve.com/p/Erdos108.erdos_108) | Erdős Problem 108 | known | Combinatorics |  | yes |
 | 159 | [`Erdos1081.erdos_1081`](https://lefttosolve.com/p/Erdos1081.erdos_1081) | Erdős Problem 1081 | known | Number Theory |  | yes |
-| 160 | [`Erdos1081.erdos_1081.variants.blomer_granville`](https://lefttosolve.com/p/Erdos1081.erdos_1081.variants.blomer_granville) | Erdős Problem 1081 — blomer granville | known | Number Theory |  |  |
+| 160 | [`Erdos1081.erdos_1081.variants.blomer_granville`](https://lefttosolve.com/p/Erdos1081.erdos_1081.variants.blomer_granville) | Erdős Problem 1081 — blomer granville | known | Number Theory |  | yes |
 | 161 | [`Erdos1082.erdos_1082.parts.i`](https://lefttosolve.com/p/Erdos1082.erdos_1082.parts.i) | Erdős Problem 1082 — i | open | Geometry |  |  |
 | 162 | [`Erdos1083.erdos_1083`](https://lefttosolve.com/p/Erdos1083.erdos_1083) | Erdős Problem 1083 | open | Convex & Discrete Geometry |  |  |
 | 163 | [`Erdos1084.erdos_1084.variants.easy_upper_d2`](https://lefttosolve.com/p/Erdos1084.erdos_1084.variants.easy_upper_d2) | Erdős Problem 1084 — easy upper d2 | known | Convex & Discrete Geometry |  | yes |

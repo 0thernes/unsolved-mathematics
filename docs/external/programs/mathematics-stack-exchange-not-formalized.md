@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Mathematics%20Stack%20Exchange%20%28not%20formalized%29) · Open questions from Mathematics Stack Exchange, still without an accepted answer.
 
-Targets 409 · card open 229 · mirrored open 310 · solved by kind (site claim): `open: 21, known: 85` · kinds open/known/warmup/unformalized/other = 310/92/0/7/0 · snapshot `2cac08a5a69d4d2c` (`2026-12-30T07:44:57Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
+Targets 413 · card open 226 · mirrored open 313 · solved by kind (site claim): `open: 21, known: 87` · kinds open/known/warmup/unformalized/other = 313/94/0/6/0 · snapshot `638b5ab8aa656d6a` (`2026-12-31T07:48:48Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
 
 Back to [all programs](../PROGRAMS.md).
 
@@ -127,305 +127,309 @@ Back to [all programs](../PROGRAMS.md).
 | 105 | [`mse-2347403`](https://lefttosolve.com/p/mse-2347403) | On an inequality for a sequence involving twin primes, on assumption of the Twin Prime conjecture | open | Number Theory |  |  |
 | 106 | [`mse-2359790`](https://lefttosolve.com/p/mse-2359790) | k-tuple Admissibility? | open | Number Theory |  | yes |
 | 107 | [`mse-2360165`](https://lefttosolve.com/p/mse-2360165) | Euler Totient of Numbers Between Twin Primes. | open | Number Theory |  |  |
-| 108 | [`mse-2363374`](https://lefttosolve.com/p/mse-2363374) | Number of monomials in aₙ=aₙ₋₁+(aₙ₋₂)² with a₁=a, a₂=b | known | Number Theory |  | yes |
-| 109 | [`mse-2378141`](https://lefttosolve.com/p/mse-2378141) | A characterization of the "Direct Integral" construction in terms of the properties it satisfies? | open | Functional Analysis, Measure & Integration |  |  |
-| 110 | [`mse-2390542`](https://lefttosolve.com/p/mse-2390542) | A conjecture about an unlimited path | open | Number Theory |  |  |
-| 111 | [`mse-2392150`](https://lefttosolve.com/p/mse-2392150) | Yet an other conjecture about odd numbers n=a+b such that a²+b² is prime | open | Number Theory |  |  |
-| 112 | [`mse-23945`](https://lefttosolve.com/p/mse-23945) | Reconstruction Conjecture and Partial 2-trees | open | Combinatorics |  |  |
-| 113 | [`mse-23945-c2`](https://lefttosolve.com/p/mse-23945-c2) | Reconstruction Conjecture and Partial 2-trees | open | Combinatorics |  |  |
-| 114 | [`mse-2397343`](https://lefttosolve.com/p/mse-2397343) | 2-in-3-SAT vs. Gaussian elimination | known | Number Theory |  | yes |
-| 115 | [`mse-2410720`](https://lefttosolve.com/p/mse-2410720) | Even numbers has the form a+b where (a²+b²)/(2) is prime | open | Number Theory |  |  |
-| 116 | [`mse-2431879`](https://lefttosolve.com/p/mse-2431879) | Two new conjectures related to Lemoine's and Goldbach's | open | Number Theory |  |  |
-| 117 | [`mse-2476338`](https://lefttosolve.com/p/mse-2476338) | Conjectured continued fraction for the Generalized Rogers-Ramanujan continued fraction | known | Number Theory |  | yes |
-| 118 | [`mse-2490483`](https://lefttosolve.com/p/mse-2490483) | The set of numbers of the form q₁+q₂²+q₃³+q₄⁴+q₅⁵ where all qₖ are primes. | open | Number Theory |  |  |
-| 119 | [`mse-2493889`](https://lefttosolve.com/p/mse-2493889) | The fractal dimension of the Kolakoski sequence is 2-1/e | open | Number Theory |  |  |
-| 120 | [`mse-2494916`](https://lefttosolve.com/p/mse-2494916) | Consequences of the Classification of Finite Simple Groups | open | General Algebra |  |  |
-| 121 | [`mse-253518`](https://lefttosolve.com/p/mse-253518) | Dissecting a polyomino to tile a copy rotated 45^∘ and scaled by √2 | open | Geometry |  |  |
-| 122 | [`mse-2577336`](https://lefttosolve.com/p/mse-2577336) | Is there a closed form for ₄ F₃(1,1,1,3; 3/2,5/2,5/2;1)? | open | Measure & Integration, Sequences & Series |  |  |
-| 123 | [`mse-2580732`](https://lefttosolve.com/p/mse-2580732) | Is there a concept of a 'measurable manifold'? | open | General Topology, Measure & Integration |  |  |
-| 124 | [`mse-2581541`](https://lefttosolve.com/p/mse-2581541) | On super-logarithmic Collatz numbers | open | Number Theory |  |  |
-| 125 | [`mse-2615963`](https://lefttosolve.com/p/mse-2615963) | A congruence involving Chebyshev polynomials | open | Number Theory |  |  |
-| 126 | [`mse-2621776`](https://lefttosolve.com/p/mse-2621776) | The sequence aₙ=⌊ eⁿ⌋ contains infinitely many odd and infinitely many even terms | open | Real Functions, Sequences & Series |  |  |
-| 127 | [`mse-263131`](https://lefttosolve.com/p/mse-263131) | Is there a Steiner system S(6,9,45)? | open | Combinatorics |  |  |
-| 128 | [`mse-2633765`](https://lefttosolve.com/p/mse-2633765) | à la Shafarevich conjecture for the moduli space of Calabi-Yau manifolds | unformalized | Algebraic Geometry, Manifolds |  |  |
-| 129 | [`mse-2637546`](https://lefttosolve.com/p/mse-2637546) | What is the name of the conjecture related to what Matt Parker has called "The Square-Sum Problem"? | known | Number Theory |  | yes |
-| 130 | [`mse-2645263`](https://lefttosolve.com/p/mse-2645263) | On the conjecture that, for every n, ⌊ e^((p_(n²)#)/(p_(n² + 1)))⌋ is a square number. | open | Number Theory |  |  |
-| 131 | [`mse-2668341`](https://lefttosolve.com/p/mse-2668341) | Can I define the Julia and Fatou sets of a complex non rational function? If not, how can I characterize this fractal? | open | Dynamical Systems |  |  |
-| 132 | [`mse-2674160`](https://lefttosolve.com/p/mse-2674160) | Is there an endofunctor of the category of sets that maps κ to κ⁺? | open | Category Theory, Logic & Foundations |  |  |
-| 133 | [`mse-2689843`](https://lefttosolve.com/p/mse-2689843) | Has it yet been proven that xₙ₊₁=xₙ-(1)/(xₙ) with x₀=2 is unbounded? | open | Number Theory |  |  |
-| 134 | [`mse-2692080`](https://lefttosolve.com/p/mse-2692080) | Conjecture over this series, and its generalisation | known | Number Theory |  | yes |
-| 135 | [`mse-2700254`](https://lefttosolve.com/p/mse-2700254) | Are there infinite many positive integers n such that n² + n +1 is prime? | open | Number Theory |  |  |
-| 136 | [`mse-2722327`](https://lefttosolve.com/p/mse-2722327) | A limit involving the Thue–Morse sequence | known | Number Theory |  | yes |
-| 137 | [`mse-2728171`](https://lefttosolve.com/p/mse-2728171) | The étale topos of a scheme is the classifying topos of...? | open | Algebraic Geometry, General Topology |  |  |
-| 138 | [`mse-2730611`](https://lefttosolve.com/p/mse-2730611) | A congruence involving Fibonacci polynomials | open | Number Theory |  |  |
-| 139 | [`mse-2749067`](https://lefttosolve.com/p/mse-2749067) | Disprove m!=100x²+20x using an estimation for factorial. | open | Number Theory |  |  |
-| 140 | [`mse-2751545`](https://lefttosolve.com/p/mse-2751545) | A conjecture about 8n+6 | open | Number Theory |  |  |
-| 141 | [`mse-2751881`](https://lefttosolve.com/p/mse-2751881) | Why 9k ± 4 can't be written as sum of four cubes | open | Number Theory |  |  |
-| 142 | [`mse-2822876`](https://lefttosolve.com/p/mse-2822876) | Is there a non-constant h ∈ ℂ[x₁, …, xₙ ] that divides every element of this given ideal? | known | Commutative Algebra, Group Theory |  | yes |
-| 143 | [`mse-282747`](https://lefttosolve.com/p/mse-282747) | Characterization of Sequences with Integral Binomial Coefficients | open | Combinatorics |  |  |
-| 144 | [`mse-283960`](https://lefttosolve.com/p/mse-283960) | Question regarding the status of Erdős' conjectures | open | Real Functions |  |  |
-| 145 | [`mse-2861089`](https://lefttosolve.com/p/mse-2861089) | Is there any function whose limit at x₀ is unknown? | open | Number Theory |  |  |
-| 146 | [`mse-2886597`](https://lefttosolve.com/p/mse-2886597) | Question about a result on odd perfect numbers | open | Number Theory |  |  |
-| 147 | [`mse-2903100`](https://lefttosolve.com/p/mse-2903100) | A conjecture on the closeness of twin primes | open | Number Theory |  |  |
-| 148 | [`mse-2908755`](https://lefttosolve.com/p/mse-2908755) | Probability of a coin of 1 cm diameter landing completely on a square cloth of side 2 cm? | open | Number Theory |  |  |
-| 149 | [`mse-2922967`](https://lefttosolve.com/p/mse-2922967) | A conjecture on the Lyapunov equation | open | Linear Algebra |  | yes |
-| 150 | [`mse-2931716`](https://lefttosolve.com/p/mse-2931716) | Is there are similar conjecture like this?? | open | Number Theory |  |  |
-| 151 | [`mse-2937341`](https://lefttosolve.com/p/mse-2937341) | Is there a well-behaved finitely additive “measure” on ℚ ? | known | Measure & Integration |  | yes |
-| 152 | [`mse-2944333`](https://lefttosolve.com/p/mse-2944333) | Dividing a polynomial by a polynomial of higher degree | open | General Algebra |  |  |
-| 153 | [`mse-2960850`](https://lefttosolve.com/p/mse-2960850) | Could a Fermat prime divide an odd perfect number? | open | Number Theory |  |  |
-| 154 | [`mse-298217`](https://lefttosolve.com/p/mse-298217) | What turmite runs the longest before becoming predictable? | open | General Algebra |  |  |
-| 155 | [`mse-2986503`](https://lefttosolve.com/p/mse-2986503) | Does there exist a continuous path between two sets of oriented basis for a vector space out of a collection of subspaces? | open | General Topology, Linear Algebra |  | yes |
-| 156 | [`mse-2993076`](https://lefttosolve.com/p/mse-2993076) | A conjecture about the connection between a Penrose tiling and the Fibonacci word fractal | open | Geometry, Sequences & Series |  |  |
-| 157 | [`mse-2994725`](https://lefttosolve.com/p/mse-2994725) | Is there a categorification of "(virtually) solvable"? | open | Category Theory, Group Theory |  |  |
-| 158 | [`mse-3040258`](https://lefttosolve.com/p/mse-3040258) | Is there any two variable function which has no representation of the form ∑_(n=1)^(∞) fₙ(x)gₙ(y)? | known | Real Functions |  |  |
-| 159 | [`mse-3043380`](https://lefttosolve.com/p/mse-3043380) | Is there a substitution which transforms every Fermat curve into an elliptic curve? | open | Algebraic Geometry, Number Theory |  |  |
-| 160 | [`mse-3070332`](https://lefttosolve.com/p/mse-3070332) | Can Erdős-Turán 5/8 theorem be generalised that way? | open | Combinatorics, Group Theory |  |  |
-| 161 | [`mse-3089560`](https://lefttosolve.com/p/mse-3089560) | Does the Graceful tree conjecture refer to all or only some trees? | open | Combinatorics |  |  |
-| 162 | [`mse-3099983`](https://lefttosolve.com/p/mse-3099983) | 5 × 5 "square additive set" | open | Number Theory |  |  |
-| 163 | [`mse-3117996`](https://lefttosolve.com/p/mse-3117996) | Balanced weight perfect matching | known | Combinatorics |  | yes |
-| 164 | [`mse-3131506`](https://lefttosolve.com/p/mse-3131506) | Which other unsolved problems, have necessary restrictions on the prime gaps? | open | Number Theory |  |  |
-| 165 | [`mse-3134700`](https://lefttosolve.com/p/mse-3134700) | Almost a prime number recurrence relation | known | Number Theory |  | yes |
-| 166 | [`mse-3142145`](https://lefttosolve.com/p/mse-3142145) | How is this not a proof of the Jacobian conjecture in the complex case? | known | Number Theory |  | yes |
-| 167 | [`mse-3145465`](https://lefttosolve.com/p/mse-3145465) | Proof of Validity of My Polynomial Time Algorithm for co-NP Complete Problem | open | General Algebra |  |  |
-| 168 | [`mse-3163862`](https://lefttosolve.com/p/mse-3163862) | Constraint diophantine equations (open problem) | open | Number Theory |  |  |
-| 169 | [`mse-3193902`](https://lefttosolve.com/p/mse-3193902) | For every b in the power a^b, does there exist an a such that the digit sum of this power is equal to a? | open | Number Theory |  |  |
-| 170 | [`mse-3193902-c2`](https://lefttosolve.com/p/mse-3193902-c2) | For every b in the power a^b, does there exist an a such that the digit sum of this power is equal to a? | open | Number Theory |  |  |
-| 171 | [`mse-3196785`](https://lefttosolve.com/p/mse-3196785) | Are there infinitely many solutions such that the digit sum of a prime power is a smaller power of the same prime? | open | Number Theory |  |  |
-| 172 | [`mse-3197125`](https://lefttosolve.com/p/mse-3197125) | Are 2, 3 the only prime numbers that don't have the digit 1 and are palindromes whose squares are also palindromes? | known | Number Theory |  | yes |
-| 173 | [`mse-3198101`](https://lefttosolve.com/p/mse-3198101) | Pairs of palindromic primes without 1 and have a palindromic product | open | Number Theory |  |  |
-| 174 | [`mse-3200433`](https://lefttosolve.com/p/mse-3200433) | New results on Identical Binomial Coefficient? | open | Real Functions |  |  |
-| 175 | [`mse-3202090`](https://lefttosolve.com/p/mse-3202090) | Prove there is only one solution to the Diophantine equation pⁿ - p = q^m - q where p and q are odd primes p> q | open | Number Theory |  |  |
-| 176 | [`mse-3206134`](https://lefttosolve.com/p/mse-3206134) | Can the product of n positive integers, where n > 5 in A.P. be a palindrome? | open | Number Theory |  |  |
-| 177 | [`mse-3219050`](https://lefttosolve.com/p/mse-3219050) | Are 3, 9 the only natural numbers n for which both 2ⁿ-n and 2ⁿ+n are prime? | open | Number Theory |  |  |
-| 178 | [`mse-3230707`](https://lefttosolve.com/p/mse-3230707) | Is there a maximum number of consecutive sexy prime pair sums that are all divisible by 10? | open | Number Theory |  |  |
-| 179 | [`mse-3230707-c2`](https://lefttosolve.com/p/mse-3230707-c2) | Is there a maximum number of consecutive sexy prime pair sums that are all divisible by 10? | open | Number Theory |  |  |
-| 180 | [`mse-3241568`](https://lefttosolve.com/p/mse-3241568) | An asymptotic series for small ∏_(k=n)^∞ sinc(2⁻ᵏπ), n→∞ | known | Number Theory |  | yes |
-| 181 | [`mse-3257042`](https://lefttosolve.com/p/mse-3257042) | Is there an identity between the Clausen function $\\rm{Cl}_8\\left(\\frac\\pi3\\right)$ and $\\sum_{n=1}^\\infty \\frac{1}{n^9\\,\\binom {2n}n}$? | open | Measure & Integration, Special Functions |  |  |
-| 182 | [`mse-3257373`](https://lefttosolve.com/p/mse-3257373) | Is ⌊ ζ(-n) ⌋ only prime for n=23? | open | Number Theory |  |  |
-| 183 | [`mse-3261953`](https://lefttosolve.com/p/mse-3261953) | Refinement of Bertrand's Postulate | open | Number Theory |  |  |
-| 184 | [`mse-3268475`](https://lefttosolve.com/p/mse-3268475) | Collatz conjecture, Tao-Collatz remainder and mod n. | open | Number Theory |  |  |
-| 185 | [`mse-3271457`](https://lefttosolve.com/p/mse-3271457) | Conjectures on the primality of ∑_(i=1)ⁿ pᵢ^(pᵢ) and ∑_(i=1)ⁿ (-1)ⁱpᵢ^(pᵢ) | open | Number Theory |  |  |
-| 186 | [`mse-3283519`](https://lefttosolve.com/p/mse-3283519) | Conjectured formula for the Fabius function | open | Number Theory |  |  |
-| 187 | [`mse-3283519-c2`](https://lefttosolve.com/p/mse-3283519-c2) | Conjectured formula for the Fabius function | open | Number Theory |  |  |
-| 188 | [`mse-3286093`](https://lefttosolve.com/p/mse-3286093) | Conjecture: No positive integer can be written as a^b+b^a in more than one way | open | Number Theory |  |  |
-| 189 | [`mse-3290080`](https://lefttosolve.com/p/mse-3290080) | Conjecture: Is the identity 2⁵-5²=2+5 unique? | known | Number Theory |  | yes |
-| 190 | [`mse-3325995`](https://lefttosolve.com/p/mse-3325995) | Is there a integer that makes e^(π√n) closer to an integer than 163? | open | Number Theory |  |  |
-| 191 | [`mse-3336724`](https://lefttosolve.com/p/mse-3336724) | Are there any 3-Fermat-pseudoprimes of the form k⁴+1? | open | Number Theory |  |  |
-| 192 | [`mse-3358067`](https://lefttosolve.com/p/mse-3358067) | Conjecture: There is no n≠3 such that arctan (1)+arctan (2)+…+arctan (n)=(kπ)/(2), with k integer. | known | Real Functions |  | yes |
-| 193 | [`mse-3369746`](https://lefttosolve.com/p/mse-3369746) | Rare gaps between integers having the same number of co-primes | open | Number Theory |  |  |
-| 194 | [`mse-3371305`](https://lefttosolve.com/p/mse-3371305) | Given n, exist k such that 2ᵏ contains n as string. | known | General Algebra |  | yes |
-| 195 | [`mse-3385196`](https://lefttosolve.com/p/mse-3385196) | A generalization of the abc-conjecture? | open | Number Theory |  |  |
-| 196 | [`mse-3398377`](https://lefttosolve.com/p/mse-3398377) | Proof verification upper bound on the Mondrian Art Problem | open | Number Theory |  |  |
-| 197 | [`mse-3400484`](https://lefttosolve.com/p/mse-3400484) | Is it true that φ(μ)=μ F(μ)²-∫_(μ)^(v̄)F(v)[1-F(v)]dv≥ 0? | open | Probability, Real Functions |  | yes |
-| 198 | [`mse-3459480`](https://lefttosolve.com/p/mse-3459480) | Is there a notion of polynomial ring in "one half variable"? | open | Commutative Algebra |  | yes |
-| 199 | [`mse-3477463`](https://lefttosolve.com/p/mse-3477463) | 2'nd Law of thermodynamics in a relativistic gas? | unformalized | Number Theory |  |  |
-| 200 | [`mse-3506375`](https://lefttosolve.com/p/mse-3506375) | Are there any known Collatz-like results? | open | Number Theory |  |  |
-| 201 | [`mse-3531282`](https://lefttosolve.com/p/mse-3531282) | Is there a volume-preserving diffeomorphism of the disk with prescribed singular values? | open | Manifolds, Real Functions |  |  |
-| 202 | [`mse-3534503`](https://lefttosolve.com/p/mse-3534503) | Conjecture: an odd perfect square n>1 raised to the m-th power is never divisible by the sum of n's divisors | open | Number Theory |  |  |
-| 203 | [`mse-3543357`](https://lefttosolve.com/p/mse-3543357) | Is it true that Lebesgue's differentiation theorem follows from Lebesgue's density theorem? | open | Measure & Integration |  |  |
-| 204 | [`mse-3550096`](https://lefttosolve.com/p/mse-3550096) | Minimal counterexample to (p - 1)/(p²)-conjecture | open | Number Theory |  |  |
-| 205 | [`mse-3563821`](https://lefttosolve.com/p/mse-3563821) | Possible relationship between non-divisors of odd perfect numbers and coefficients of corresponding cyclotomic polynomials? | open | Number Theory |  |  |
-| 206 | [`mse-3566033`](https://lefttosolve.com/p/mse-3566033) | Is there an example of a Baer ring R for which R/J(R) is not Baer? | open | Commutative Algebra, Group Theory |  | yes |
-| 207 | [`mse-3566870`](https://lefttosolve.com/p/mse-3566870) | Improvement on the concept of separating families for the union-closed sets conjecture? | open | Combinatorics |  |  |
-| 208 | [`mse-3578846`](https://lefttosolve.com/p/mse-3578846) | Is there a well-defined ‘uniform' distribution on C([0, 1])? | known | Probability |  | yes |
-| 209 | [`mse-3587363`](https://lefttosolve.com/p/mse-3587363) | For any k > 3, if n!+k is a perfect power then does there exist any n> k? | open | Number Theory |  |  |
-| 210 | [`mse-3589121`](https://lefttosolve.com/p/mse-3589121) | Pattern in Number of Conjugacy Classes of p-groups | open | General Algebra |  |  |
-| 211 | [`mse-359158`](https://lefttosolve.com/p/mse-359158) | How to classify principal bundles over a 2 dimensional surface? | open | General Topology |  |  |
-| 212 | [`mse-3611711`](https://lefttosolve.com/p/mse-3611711) | Open problems in Functions of One Complex Variable? | open | Number Theory |  |  |
-| 213 | [`mse-3616238`](https://lefttosolve.com/p/mse-3616238) | Could be in mathematics an open problem solved by another open problem ?if yes any example? | open | Number Theory |  |  |
-| 214 | [`mse-3626640`](https://lefttosolve.com/p/mse-3626640) | How were the five large solutions to the Fermat-Catalan conjecture found? | known | Combinatorics |  |  |
-| 215 | [`mse-3626667`](https://lefttosolve.com/p/mse-3626667) | If qᵏ n² is an odd perfect number with special prime q, then k ≠ 1 (MSE version) | open | Number Theory |  |  |
-| 216 | [`mse-3630788`](https://lefttosolve.com/p/mse-3630788) | Open questions in Probability | open | Number Theory |  |  |
-| 217 | [`mse-3676029`](https://lefttosolve.com/p/mse-3676029) | Interpretation and Implications of the Abundance Conjecture | open | Number Theory |  |  |
-| 218 | [`mse-3679252`](https://lefttosolve.com/p/mse-3679252) | Closed Nowhere dense is frentier of an open set | known | Number Theory |  | yes |
-| 219 | [`mse-3683851`](https://lefttosolve.com/p/mse-3683851) | Grimm's Weak Conjecture | open | Number Theory |  |  |
-| 220 | [`mse-3692582`](https://lefttosolve.com/p/mse-3692582) | What is the current status of the snark theorem? | open | Combinatorics |  |  |
-| 221 | [`mse-3707101`](https://lefttosolve.com/p/mse-3707101) | Searching for unsolved problems in the field of stability | open | General Algebra |  |  |
-| 222 | [`mse-3707157`](https://lefttosolve.com/p/mse-3707157) | To prove the existence of solution(s) of (a)/(b+c)+(b)/(a+c)+(c)/(a+b)=4 | known | Number Theory |  | yes |
-| 223 | [`mse-3709724`](https://lefttosolve.com/p/mse-3709724) | Conjectured upper bound (Γ(x+n))/(Γ(x)) and limit at infinity | known | Number Theory |  | yes |
-| 224 | [`mse-3713941`](https://lefttosolve.com/p/mse-3713941) | Current Open Problems Similar to the Basel Problem? | open | Number Theory |  |  |
-| 225 | [`mse-3720724`](https://lefttosolve.com/p/mse-3720724) | Conjecture on the sum of prime factors | open | Number Theory |  |  |
-| 226 | [`mse-3754342`](https://lefttosolve.com/p/mse-3754342) | Conjecture about rational numbers | open | Number Theory |  |  |
-| 227 | [`mse-3767162`](https://lefttosolve.com/p/mse-3767162) | Is it an open problem? (Sums of squares) | known | Number Theory |  | yes |
-| 228 | [`mse-3775949`](https://lefttosolve.com/p/mse-3775949) | What are the currently conjectures around symmetric group? | open | General Algebra |  |  |
-| 229 | [`mse-3779447`](https://lefttosolve.com/p/mse-3779447) | Does the equation σ(σ(x²))=2xσ(x) have any odd solutions? | open | Number Theory |  |  |
-| 230 | [`mse-380216`](https://lefttosolve.com/p/mse-380216) | The classifying space of a gauge group | open | General Topology, Group Theory |  |  |
-| 231 | [`mse-380643`](https://lefttosolve.com/p/mse-380643) | Is "P vs NP" problem solved? | open | Number Theory |  |  |
-| 232 | [`mse-3821760`](https://lefttosolve.com/p/mse-3821760) | A Fundamental Theorem of Algebra type Result | known | Number Theory |  | yes |
-| 233 | [`mse-3834247`](https://lefttosolve.com/p/mse-3834247) | A Question Regarding Euler's Phi Function and Composite N | known | Number Theory |  | yes |
-| 234 | [`mse-383606`](https://lefttosolve.com/p/mse-383606) | A Problem on Time Complexity of Algorithms | open | Number Theory |  |  |
-| 235 | [`mse-3839696`](https://lefttosolve.com/p/mse-3839696) | Van der Pol's identity for the sum of divisors and a quartic polynomial equation for odd perfect numbers | open | Number Theory |  |  |
-| 236 | [`mse-384902`](https://lefttosolve.com/p/mse-384902) | Classification of local Artin (commutative) rings which are finite over an algebraically closed field | open | Algebraic Geometry, Commutative Algebra |  |  |
-| 237 | [`mse-3867716`](https://lefttosolve.com/p/mse-3867716) | Open problems that can be stated in Presburger arithmetic | open | Logic & Foundations, Number Theory |  |  |
-| 238 | [`mse-3880570`](https://lefttosolve.com/p/mse-3880570) | Open questions in algebraic geometry that need insights from computations | open | Number Theory |  |  |
-| 239 | [`mse-3897185`](https://lefttosolve.com/p/mse-3897185) | Is X = (n-1)ⁿ + n always composite for n ≥ 4 ∈ ℤ? | open | Number Theory |  |  |
-| 240 | [`mse-391917`](https://lefttosolve.com/p/mse-391917) | Is there a general algorithm to find a primitive element of a given finite extension (with a finite number of intermediate fields)?) | open | Commutative Algebra, Group Theory |  |  |
-| 241 | [`mse-3925067`](https://lefttosolve.com/p/mse-3925067) | Is there a group G for which Aut(G) ≃ (ℝ,+)? | open | Group Theory |  |  |
-| 242 | [`mse-4013811`](https://lefttosolve.com/p/mse-4013811) | A combinatorial sieve for a specific setup | open | Number Theory |  |  |
-| 243 | [`mse-4029655`](https://lefttosolve.com/p/mse-4029655) | Small question about the Lonely runner conjecture | known | Number Theory |  | yes |
-| 244 | [`mse-403786`](https://lefttosolve.com/p/mse-403786) | Are there infinitely many primes pₖ such that (pₖ-1)!+pₖ is a also prime? | open | Number Theory |  |  |
-| 245 | [`mse-4075523`](https://lefttosolve.com/p/mse-4075523) | Existence of continued fraction √n with any period k | known | Number Theory |  | yes |
-| 246 | [`mse-4084662`](https://lefttosolve.com/p/mse-4084662) | Is there a topological space of cardinality κ containing all metric spaces of cardinality κ? | open | General Topology, Logic & Foundations |  |  |
-| 247 | [`mse-4107563`](https://lefttosolve.com/p/mse-4107563) | Frankl for infinite set | known | Number Theory |  | yes |
-| 248 | [`mse-4110221`](https://lefttosolve.com/p/mse-4110221) | Continued fraction for Apéry's constant conjectured by The Ramanujan Machine | known | Number Theory |  | yes |
-| 249 | [`mse-4157573`](https://lefttosolve.com/p/mse-4157573) | On odd perfect numbers pᵏ m² with special prime p, satisfying m² - pᵏ = 2^r t | open | Number Theory |  |  |
-| 250 | [`mse-4157573-c2`](https://lefttosolve.com/p/mse-4157573-c2) | On odd perfect numbers pᵏ m² with special prime p, satisfying m² - pᵏ = 2^r t | open | Number Theory |  |  |
-| 251 | [`mse-4170595`](https://lefttosolve.com/p/mse-4170595) | On odd perfect numbers pᵏ m² with special prime p satisfying m² - pᵏ = 2^r t - Part II | open | Number Theory |  |  |
-| 252 | [`mse-4173323`](https://lefttosolve.com/p/mse-4173323) | Is there an ellipse with rational major and minor axes which has a "simple" closed form perimeter? | open | Geometry |  |  |
-| 253 | [`mse-4185558`](https://lefttosolve.com/p/mse-4185558) | Is there any "nice" representation for algebraic numbers of degree 3 (or higher)? | open | Number Theory, Sequences & Series |  |  |
-| 254 | [`mse-419004`](https://lefttosolve.com/p/mse-419004) | Are there infinitely many semi primes of the form x² + 2x for integral x? | open | Number Theory |  |  |
-| 255 | [`mse-4190405`](https://lefttosolve.com/p/mse-4190405) | Asymptotic behavior of recurrence xₙ₊₁=Stdev(x₁,…,xₙ) | open | Probability, Sequences & Series |  | yes |
-| 256 | [`mse-4191460`](https://lefttosolve.com/p/mse-4191460) | Does this "improvement" to I(m) < 2, if pᵏ m² is an odd perfect number with special prime p, work? | open | Number Theory |  |  |
-| 257 | [`mse-4191843`](https://lefttosolve.com/p/mse-4191843) | Another 6 points circle associated with a triangle? | open | Geometry |  |  |
-| 258 | [`mse-4226512`](https://lefttosolve.com/p/mse-4226512) | What's the link between de Bruijn-Newman constant and RH | known | Number Theory |  | yes |
-| 259 | [`mse-4238053`](https://lefttosolve.com/p/mse-4238053) | Trying to prove the Erdős–Straus conjecture | open | Number Theory |  |  |
-| 260 | [`mse-4248961`](https://lefttosolve.com/p/mse-4248961) | Open problems in Proof theory and Logic | unformalized | Number Theory |  |  |
-| 261 | [`mse-4250823`](https://lefttosolve.com/p/mse-4250823) | Is there any reason to consider the bounded derived category? | open | Algebraic Geometry, Logic & Foundations |  |  |
-| 262 | [`mse-4263930`](https://lefttosolve.com/p/mse-4263930) | On odd perfect numbers pᵏ m² with special prime p satisfying m² - pᵏ = 2^r t - Part IV | open | Number Theory |  |  |
-| 263 | [`mse-4265002`](https://lefttosolve.com/p/mse-4265002) | On odd perfect numbers pᵏ m² with special prime p satisfying m² - pᵏ = 2^r t - Part V | open | Number Theory |  |  |
-| 264 | [`mse-4265952`](https://lefttosolve.com/p/mse-4265952) | Inequality conjecture for convex pentagons | known | Geometry |  | yes |
-| 265 | [`mse-4269988`](https://lefttosolve.com/p/mse-4269988) | On odd perfect numbers pᵏ m² with special prime p satisfying m² - pᵏ = 2^r t - Part VI | open | Number Theory |  |  |
-| 266 | [`mse-4269988-c2`](https://lefttosolve.com/p/mse-4269988-c2) | On odd perfect numbers pᵏ m² with special prime p satisfying m² - pᵏ = 2^r t - Part VI | open | Number Theory |  |  |
-| 267 | [`mse-4325531`](https://lefttosolve.com/p/mse-4325531) | Is there any condition that makes a measure zero set necessarily countable? | open | Measure & Integration, Real Functions |  |  |
-| 268 | [`mse-4361332`](https://lefttosolve.com/p/mse-4361332) | Is there a function that is the envelope of the sum of ceilings of reciprocal functions | open | Real Functions |  |  |
-| 269 | [`mse-437110`](https://lefttosolve.com/p/mse-437110) | Odd perfect squares whose decimal representation consist only of 1's and 0's | open | Number Theory |  |  |
-| 270 | [`mse-4373284`](https://lefttosolve.com/p/mse-4373284) | Conjecture: between any two consecutive squares, there are integers matching each of 2p, 3p, and 4p; also, more terms with higher degrees | open | Number Theory |  |  |
-| 271 | [`mse-4385468`](https://lefttosolve.com/p/mse-4385468) | Does there exist any p >0 such that (1)/(n^p sin(n)) → 0,n→+∞? | known | Real Functions, Sequences & Series |  | yes |
-| 272 | [`mse-4398439`](https://lefttosolve.com/p/mse-4398439) | (Dis)prove (4(3√2-4))/(a+b+c+d)+∑_(cyc)(1)/(√ a)≥3√2 for positive a, b, c, d with ∑_(cyc)(1)/(1+a)=2 | known | Number Theory |  | yes |
-| 273 | [`mse-4399939`](https://lefttosolve.com/p/mse-4399939) | Prove or disprove that the power of positive term polynomial will be eventually single peak | known | Commutative Algebra, Real Functions |  | yes |
-| 274 | [`mse-440720`](https://lefttosolve.com/p/mse-440720) | Throw a die three times, and get maximum number of different sums. | open | General Algebra |  |  |
-| 275 | [`mse-4439933`](https://lefttosolve.com/p/mse-4439933) | Is there a generalized solution to the "Freshman's dream" of derivatives equation? | known | Measure & Integration |  | yes |
-| 276 | [`mse-4445539`](https://lefttosolve.com/p/mse-4445539) | Is there an open subset A of [0,1]² with measure >1/100 that satisfies this property? | known | Measure & Integration, Real Functions |  | yes |
-| 277 | [`mse-4447984`](https://lefttosolve.com/p/mse-4447984) | Questions about density of { (k+ 1/2)ⁿ } in [0,1] | known | Number Theory |  | yes |
-| 278 | [`mse-4452078`](https://lefttosolve.com/p/mse-4452078) | Is there any function such that the limit of its derivative divided by its value to the nth power diverges? | known | Real Functions |  | yes |
-| 279 | [`mse-4462775`](https://lefttosolve.com/p/mse-4462775) | Show that dim(Y)<∞, application of the Hahn-Banach theorem. | known | Number Theory |  | yes |
-| 280 | [`mse-447334`](https://lefttosolve.com/p/mse-447334) | Asymptotics of the lower approximation of a pair of natural numbers by a coprime pair | open | Number Theory |  |  |
-| 281 | [`mse-4498168`](https://lefttosolve.com/p/mse-4498168) | On the eighth powers A⁸+B⁸=C⁸+D⁸. Are there non-trivial solutions to it? | open | Number Theory |  |  |
-| 282 | [`mse-4499061`](https://lefttosolve.com/p/mse-4499061) | Is there any other known relationship between even perfect numbers and odd perfect numbers, apart from their multiplicative forms? | open | Number Theory |  |  |
-| 283 | [`mse-4507749`](https://lefttosolve.com/p/mse-4507749) | Are there conjectured closed forms for factorial rational zeta series? | open | Number Theory |  |  |
-| 284 | [`mse-4520132`](https://lefttosolve.com/p/mse-4520132) | Express any positive integer as ⌊ (√)^m (4(!ⁿ))⌋? | open | Number Theory |  |  |
-| 285 | [`mse-4522800`](https://lefttosolve.com/p/mse-4522800) | Another generalization of open mapping theorem | known | Number Theory |  | yes |
-| 286 | [`mse-453261`](https://lefttosolve.com/p/mse-453261) | tan (n) > n for infinitely many positive integers | open | Number Theory |  |  |
-| 287 | [`mse-453864`](https://lefttosolve.com/p/mse-453864) | A conjecture about Lucas series | open | Number Theory |  |  |
-| 288 | [`mse-4549942`](https://lefttosolve.com/p/mse-4549942) | Are there infinitely many composite Euclid numbers of the second kind (Kummer numbers)? | open | Number Theory |  |  |
-| 289 | [`mse-4551928`](https://lefttosolve.com/p/mse-4551928) | The same order type groups | known | General Algebra |  | yes |
-| 290 | [`mse-4553718`](https://lefttosolve.com/p/mse-4553718) | How many time do we need to shuffle two decks red and blue to get back to initial colors? | known | Combinatorics |  | yes |
-| 291 | [`mse-4571438`](https://lefttosolve.com/p/mse-4571438) | Coman's Last Conjecture stating that every prime q ≥ 11 can be written as 3 · (p₁-1) + p₂, where both p₁ and p₂ are prime numbers. | open | Number Theory |  |  |
-| 292 | [`mse-4632595`](https://lefttosolve.com/p/mse-4632595) | Conjecture about difference of Fibonacci numbers and primes | open | Number Theory |  |  |
-| 293 | [`mse-4636083`](https://lefttosolve.com/p/mse-4636083) | Is there a subgroup of the general linear group isomorphic to the general linear group? | known | Group Theory, Linear Algebra |  | yes |
-| 294 | [`mse-4644698`](https://lefttosolve.com/p/mse-4644698) | Every twin prime average x > 6 is the sum of two twin prime averages (Code checked up to x ≤ 1,000,000). | open | Number Theory |  |  |
-| 295 | [`mse-4649148`](https://lefttosolve.com/p/mse-4649148) | Are there an infinity of consecutive primes that have no common digit? | open | Number Theory |  |  |
-| 296 | [`mse-4655227`](https://lefttosolve.com/p/mse-4655227) | Marjorie Senechal (2011): "The question of packing tetrahedra is still unsolved" Is it still unsolved? | open | Combinatorics |  |  |
-| 297 | [`mse-468037`](https://lefttosolve.com/p/mse-468037) | Can an odd perfect number be divisible by 101? | open | Number Theory |  |  |
-| 298 | [`mse-4690736`](https://lefttosolve.com/p/mse-4690736) | Does Han-Kobayashi attain the maximal rate-sum of a discrete memoryless very weak interference channel? | open | Number Theory |  |  |
-| 299 | [`mse-470527`](https://lefttosolve.com/p/mse-470527) | Does the sum ∑_(n=1)^(∞)(tan n)/(n²) converge? | open | Number Theory |  |  |
-| 300 | [`mse-4740065`](https://lefttosolve.com/p/mse-4740065) | Five new results on Conway's 99-graph problem | open | Combinatorics |  |  |
-| 301 | [`mse-4745174`](https://lefttosolve.com/p/mse-4745174) | Can all primes greater than 5 be decomposed into the difference of a primorial and a prime? | open | Number Theory |  |  |
-| 302 | [`mse-4750578`](https://lefttosolve.com/p/mse-4750578) | Asymptotic of specific type of recurrence using Riemann integral approximation | open | Real Functions |  |  |
-| 303 | [`mse-4756846`](https://lefttosolve.com/p/mse-4756846) | Conjecture about prime numbers and fibonacci numbers | open | Number Theory |  |  |
-| 304 | [`mse-4767550`](https://lefttosolve.com/p/mse-4767550) | A Number-theoretic Generalization of the Union-closed Sets Conjecture | open | Number Theory |  |  |
-| 305 | [`mse-4769164`](https://lefttosolve.com/p/mse-4769164) | Is there a metric on the plane for which (unit) circles are triangles? | open | Geometry |  |  |
-| 306 | [`mse-4781908`](https://lefttosolve.com/p/mse-4781908) | Is there an algorithm for this variant of the dominating set problem? | known | Combinatorics |  |  |
-| 307 | [`mse-4781942`](https://lefttosolve.com/p/mse-4781942) | Conjecture: If a₁∈ ℤ and aₙ=sec (aₙ₋₁) then the proportion of positive terms approaches (1)/(√(2π)) as n→∞. | open | Dynamical Systems, Sequences & Series |  |  |
-| 308 | [`mse-4782732`](https://lefttosolve.com/p/mse-4782732) | Is the weak Goldbach conjecture proved? | known | Number Theory |  |  |
-| 309 | [`mse-4804070`](https://lefttosolve.com/p/mse-4804070) | Does My Conjecture on Selecting 'Special Nodes' in TSP Matrices to Eliminate 97-99% of Edges Hold Potential for Polynomial Time Solutions? | known | Combinatorics |  | yes |
-| 310 | [`mse-4805933`](https://lefttosolve.com/p/mse-4805933) | Galois theory in combinatorics | open | Combinatorics |  |  |
-| 311 | [`mse-4806891`](https://lefttosolve.com/p/mse-4806891) | Does there exist a midsquare with natural sides and diagonal? | open | Geometry, Number Theory |  |  |
-| 312 | [`mse-4815847`](https://lefttosolve.com/p/mse-4815847) | Can this be done? Split Pascal's triangle (without the 1s) with a straight line into two regions of equal sums. | open | Geometry, Sequences & Series |  |  |
-| 313 | [`mse-4818235`](https://lefttosolve.com/p/mse-4818235) | Does a 3D random walk visit infinitely many primes almost surely? | known | Probability |  | yes |
-| 314 | [`mse-4848183`](https://lefttosolve.com/p/mse-4848183) | Minimum number of edges for a tree that joins the 27 nodes of a 3 × 3 × 3 regular grid | open | Combinatorics |  |  |
-| 315 | [`mse-4848183-c2`](https://lefttosolve.com/p/mse-4848183-c2) | Minimum number of edges for a tree that joins the 27 nodes of a 3 × 3 × 3 regular grid | open | Combinatorics |  |  |
-| 316 | [`mse-4857428`](https://lefttosolve.com/p/mse-4857428) | Is there a rotation formula for the gamma function: Γ(e^(iθ) z) = Γ(z)· F_z(θ), 0≤ θ <2π? | open | Complex Analysis, Special Functions |  |  |
-| 317 | [`mse-4877902`](https://lefttosolve.com/p/mse-4877902) | Are there infinitely many primes that are a highly composite number ± 1? | open | Number Theory |  |  |
-| 318 | [`mse-4887134`](https://lefttosolve.com/p/mse-4887134) | Is N=3· 2ᵏ+1 prime if and only if 2^(N-1)≡ 1 (mod N)? | open | Number Theory |  |  |
-| 319 | [`mse-4891945`](https://lefttosolve.com/p/mse-4891945) | How do you find constants in an k-Tuple conjectures? | open | Number Theory |  |  |
-| 320 | [`mse-4893052`](https://lefttosolve.com/p/mse-4893052) | Conjecture: Two different random triangles (both based on random points on a circle) have the same distribution of side length ratios. | known | Geometry |  | yes |
-| 321 | [`mse-490449`](https://lefttosolve.com/p/mse-490449) | What are some characterizations of the strong and total variation topologies on measures? | known | Functional Analysis, General Topology |  | yes |
-| 322 | [`mse-4906692`](https://lefttosolve.com/p/mse-4906692) | The convergence of the Flint Hills series vs the convergence of lim_(n→∞)(1)/(n³sin²(n)) | open | Number Theory |  |  |
-| 323 | [`mse-4912917`](https://lefttosolve.com/p/mse-4912917) | Is there a path-connected, "anti-convex" subset of ℝ² containing (ℝ∖ ℚ)²? | known | General Topology, Real Functions |  | yes |
-| 324 | [`mse-4930059`](https://lefttosolve.com/p/mse-4930059) | For each integer k, does there exist a k-tuple of primes, (pₙ)_(n=1)ᵏ, s.t. for each n, pₙ₊₁=2pₙ- 1 or pₙ₊₁ =2pₙ+1? | known | Number Theory |  | yes |
-| 325 | [`mse-4932316`](https://lefttosolve.com/p/mse-4932316) | The n-th number open problems | open | Combinatorics |  |  |
-| 326 | [`mse-4932367`](https://lefttosolve.com/p/mse-4932367) | Implications of having access to the Busy Beaver oracle | open | Number Theory |  |  |
-| 327 | [`mse-4934709`](https://lefttosolve.com/p/mse-4934709) | The 27 dots problem | open | Combinatorics |  |  |
-| 328 | [`mse-4937560`](https://lefttosolve.com/p/mse-4937560) | Does the Sequence formed by Intersecting Angle Bisector in a Pentagon converges? | open | Geometry, Sequences & Series |  |  |
-| 329 | [`mse-4941096`](https://lefttosolve.com/p/mse-4941096) | Is there a digraph with these 3 properties? | open | Combinatorics |  |  |
-| 330 | [`mse-4945262`](https://lefttosolve.com/p/mse-4945262) | Is there a "nice" description of Bousfield localisation at H ℤ? | open | General Topology |  |  |
-| 331 | [`mse-4946715`](https://lefttosolve.com/p/mse-4946715) | Collatz sequence but multiplying by a large odd number rather than 3. What is the simplest way to prove that a sequence goes off to infinity? | open | Number Theory |  |  |
-| 332 | [`mse-4948667`](https://lefttosolve.com/p/mse-4948667) | T/F: If α∈ ℝ_(>1) is not Pisot, then {⌊αⁿ⌋:n∈ ℕ} contains infinitely many odd and even integers | known | Number Theory |  | yes |
-| 333 | [`mse-4948679`](https://lefttosolve.com/p/mse-4948679) | Is there a Log-Sobolev inequality for Lebesgue measure on [0,1] on compact subsets of ℝⁿ? | known | Functional Analysis, Real Functions |  | yes |
-| 334 | [`mse-49627`](https://lefttosolve.com/p/mse-49627) | Weak version of Fortune's conjecture | open | Number Theory |  |  |
-| 335 | [`mse-4968637`](https://lefttosolve.com/p/mse-4968637) | Do there exist 4th+ order ODEs whose solutions are closed under composition? | known | Complex Analysis, PDEs |  | yes |
-| 336 | [`mse-4969667`](https://lefttosolve.com/p/mse-4969667) | Can Dickson's conjecture with bᵢ=1 be proven for one n, given that there are no obvious divisibility restrictions preventing this from happening? | open | Number Theory |  |  |
-| 337 | [`mse-4973515`](https://lefttosolve.com/p/mse-4973515) | Could the Relativity of Time Impact the P vs NP Problem? | known | Number Theory |  | yes |
-| 338 | [`mse-4977548`](https://lefttosolve.com/p/mse-4977548) | Conjecture: Every Non-Zero Integer as the Difference of a Semiprime and a Prime | open | Number Theory |  |  |
-| 339 | [`mse-4984647`](https://lefttosolve.com/p/mse-4984647) | Prove or disprove: ∀ a ≠ k², ∃ b, a³ - b² ∈ ℙ | open | Number Theory |  |  |
-| 340 | [`mse-4987006`](https://lefttosolve.com/p/mse-4987006) | Are cage graphs Hamiltonian? | open | Combinatorics |  |  |
-| 341 | [`mse-4989540`](https://lefttosolve.com/p/mse-4989540) | Conjecture: the integer cosets of ideals are Noetherian | known | Number Theory |  | yes |
-| 342 | [`mse-5008052`](https://lefttosolve.com/p/mse-5008052) | Is it known that all primes can be expressed as a square number minus a prime number? | open | Number Theory |  |  |
-| 343 | [`mse-5011086`](https://lefttosolve.com/p/mse-5011086) | Is there a formula to generate all n - step odd numbers that all reduce to 1? | open | Number Theory |  |  |
-| 344 | [`mse-5011183`](https://lefttosolve.com/p/mse-5011183) | Is there a ring whose unit group is the p-Prüfer group? | known | Commutative Algebra, Group Theory |  | yes |
-| 345 | [`mse-5025318`](https://lefttosolve.com/p/mse-5025318) | Is there a surjective polynomial function ℕ²→ ℤ²? | open | Commutative Algebra, Real Functions |  | yes |
-| 346 | [`mse-5038841`](https://lefttosolve.com/p/mse-5038841) | Is this "easier" Collatz conjecture (in particular, it is the Collatz conjecture with an additional rule) provable by elementary means? | open | Number Theory |  |  |
-| 347 | [`mse-5042058`](https://lefttosolve.com/p/mse-5042058) | Are there infinitely many primes of the form p + q + 1 where p and q are (not necessarily distinct) primes? | known | Number Theory |  | yes |
-| 348 | [`mse-5042704`](https://lefttosolve.com/p/mse-5042704) | Is there a standard algorithm to recover a representation of U(n) from its character? | open | Group Theory, Linear Algebra |  |  |
-| 349 | [`mse-5049175`](https://lefttosolve.com/p/mse-5049175) | Conjecture about gcd of Faulhaber's Polynomials. | open | General Algebra |  |  |
-| 350 | [`mse-5079681`](https://lefttosolve.com/p/mse-5079681) | Is the leading digit of the decimal expansion of the prime zeta function at n equal to the first digit of 5ⁿ, for all integers n ≥ 10? | open | Number Theory |  | yes |
-| 351 | [`mse-5091826`](https://lefttosolve.com/p/mse-5091826) | Riemann-Liouville fractional integral operator norm and related singular value problem | open | Number Theory |  |  |
-| 352 | [`mse-5094186`](https://lefttosolve.com/p/mse-5094186) | On the difference between consecutive maximal prime gaps | open | Number Theory |  |  |
-| 353 | [`mse-5095518`](https://lefttosolve.com/p/mse-5095518) | What makes one p-adic isometry be rational preserving, and another not? | open | Number Theory |  |  |
-| 354 | [`mse-5097283`](https://lefttosolve.com/p/mse-5097283) | Are 1,2,5,10 the only solutions of 3ⁿ⁺¹ (mod 2ⁿ) > 2ⁿ-1.5ⁿ? | open | Number Theory |  |  |
-| 355 | [`mse-5099016`](https://lefttosolve.com/p/mse-5099016) | Removing Vertices from Graphs by Reductions - a Continuation of an Unsolved Problem | known | Combinatorics |  | yes |
-| 356 | [`mse-5099977`](https://lefttosolve.com/p/mse-5099977) | For every whole number n ≥ 2, there is at least one k with 1 ≤ k ≤ n such that n + k and nk + 1 are prime numbers. | open | Number Theory |  |  |
-| 357 | [`mse-5100758`](https://lefttosolve.com/p/mse-5100758) | Is it true that the sequence {n sin(nⁿ/2)} is unbounded but doesn't tend to infinity? | open | Number Theory, Real Functions |  |  |
-| 358 | [`mse-5102549`](https://lefttosolve.com/p/mse-5102549) | Is there is a Jordan curve that approximates a circle, so that any “square inscribed in the curve” must be a tiny square and cannot be a large one? | open | Geometry |  |  |
-| 359 | [`mse-5109464`](https://lefttosolve.com/p/mse-5109464) | Rational points and sections on a family of genus-2 hyperelliptic curves | open | Number Theory |  |  |
-| 360 | [`mse-5112273`](https://lefttosolve.com/p/mse-5112273) | Do there exist α, β ∈ (0, π/2) that are distinct rational multiples of π such that (sin α)/(sin β) is rational? | known | Real Functions |  | yes |
-| 361 | [`mse-5113277`](https://lefttosolve.com/p/mse-5113277) | What is the physical sense of "no blowups" in Navier-Stokes? | open | Number Theory |  |  |
-| 362 | [`mse-511378`](https://lefttosolve.com/p/mse-511378) | Apery's constant | open | Number Theory |  |  |
-| 363 | [`mse-511378-c2`](https://lefttosolve.com/p/mse-511378-c2) | Apery's constant | open | Number Theory |  |  |
-| 364 | [`mse-5116875`](https://lefttosolve.com/p/mse-5116875) | Exotic Smooth/PL Structures on Projective Spaces | open | Number Theory |  |  |
-| 365 | [`mse-511808`](https://lefttosolve.com/p/mse-511808) | Using the Brun Sieve to show very weak approximation to twin prime conjecture | known | Number Theory |  | yes |
-| 366 | [`mse-5120935`](https://lefttosolve.com/p/mse-5120935) | Behavior of polynomial roots when removing a single term. | known | Commutative Algebra, Complex Analysis |  | yes |
-| 367 | [`mse-5124478`](https://lefttosolve.com/p/mse-5124478) | Is there a classification of ℵ₀-categorical varieties? | open | Logic & Foundations |  |  |
-| 368 | [`mse-5124478-c2`](https://lefttosolve.com/p/mse-5124478-c2) | Is there a classification of ℵ₀-categorical varieties? | open | Logic & Foundations |  |  |
-| 369 | [`mse-5127397`](https://lefttosolve.com/p/mse-5127397) | Characterization of complete ultrametric vector space | known | General Topology |  | yes |
-| 370 | [`mse-5129856`](https://lefttosolve.com/p/mse-5129856) | How small is Pr (TU=TV) for a random Toeplitz matrix over ℤ? | open | General Algebra |  |  |
-| 371 | [`mse-5131524`](https://lefttosolve.com/p/mse-5131524) | How did Birch and Swinnerton-Dyer arrive at their conjecture? | open | Algebraic Geometry, Number Theory |  |  |
-| 372 | [`mse-5133875`](https://lefttosolve.com/p/mse-5133875) | Signs of polynomials in e and π | open | General Algebra |  |  |
-| 373 | [`mse-5135958`](https://lefttosolve.com/p/mse-5135958) | A conjecture on twin prime indices within the interval of their squares: ((6k-1)², (6k+1)²) | open | Number Theory |  |  |
-| 374 | [`mse-5142361`](https://lefttosolve.com/p/mse-5142361) | Do there exist finitely many primes p such that there exists k ∈ [1,p] with ordₚ(k) = q such that k^(p-1) ≡ 1 (mod p²)? | open | Number Theory |  |  |
-| 375 | [`mse-5150281`](https://lefttosolve.com/p/mse-5150281) | A simple sum of powers conjecture ∑_(i=1)^p aᵢ^p = u | open | Number Theory |  |  |
-| 376 | [`mse-5150791`](https://lefttosolve.com/p/mse-5150791) | Is every prime P ≥ 5 of the form ab + c − 1 with a, b, c prime? (Marnell's prime + semiprime conjecture for n = P + 1) | open | Number Theory |  |  |
-| 377 | [`mse-5153000`](https://lefttosolve.com/p/mse-5153000) | Are twin prime middles m = pₖ+1 = pₖ₊₁-1 > 348 always midpoints of two other twin prime middles? | open | Number Theory |  |  |
-| 378 | [`mse-5153990`](https://lefttosolve.com/p/mse-5153990) | Is there a Fibonacci number that is the area of a right triangle with integer sides? (Mohanty–Mohanty Conjecture 4) | open | Number Theory |  |  |
-| 379 | [`mse-5154430`](https://lefttosolve.com/p/mse-5154430) | Are there any known counterexamples or heuristics for a prime in (n², n² + ⌊(n+1)/2⌋] for n ≠ 5? | open | Number Theory |  |  |
-| 380 | [`mse-537719`](https://lefttosolve.com/p/mse-537719) | A characterization of Henselian rings | open | Algebraic Geometry, Commutative Algebra |  | yes |
-| 381 | [`mse-548549`](https://lefttosolve.com/p/mse-548549) | When is a number like "ddd...ddd"+1 (where d is a digit) a perfect square or a prime? | open | Number Theory |  |  |
-| 382 | [`mse-550021`](https://lefttosolve.com/p/mse-550021) | Characterization of Convex Polygons | known | Geometry |  | yes |
-| 383 | [`mse-604121`](https://lefttosolve.com/p/mse-604121) | qsin q is small | open | Number Theory |  |  |
-| 384 | [`mse-608898`](https://lefttosolve.com/p/mse-608898) | A light beam enters a closed room. What is the maximal number of reflections? | open | Number Theory |  |  |
-| 385 | [`mse-622434`](https://lefttosolve.com/p/mse-622434) | Perfect cuboid cube | known | Number Theory |  | yes |
-| 386 | [`mse-69180`](https://lefttosolve.com/p/mse-69180) | Can the 57-cell be made in vZome without strut crossings? | open | Combinatorics |  |  |
-| 387 | [`mse-69325`](https://lefttosolve.com/p/mse-69325) | Social Golfer Problem - Quintets | open | Combinatorics |  |  |
-| 388 | [`mse-698138`](https://lefttosolve.com/p/mse-698138) | Can the twin prime conjecture be solved in this way? | known | Number Theory |  |  |
-| 389 | [`mse-698186`](https://lefttosolve.com/p/mse-698186) | Conjecture related to the Erdős discrepancy problem | open | Number Theory |  | yes |
-| 390 | [`mse-705193`](https://lefttosolve.com/p/mse-705193) | Does there exist a vector field s.t. all orbits are dense on ℝ² | known | General Topology, Manifolds |  | yes |
-| 391 | [`mse-74502`](https://lefttosolve.com/p/mse-74502) | Is there a ccc but not separable space X with a zeroset-diagonal, that isn't submetrizable? | open | Number Theory |  |  |
-| 392 | [`mse-788687`](https://lefttosolve.com/p/mse-788687) | Prove that there exists an m such that for any n>m there exists at least one prime between cₙ and n | known | Number Theory |  | yes |
-| 393 | [`mse-807649`](https://lefttosolve.com/p/mse-807649) | Why the proof of Catalan's conjecture is not easily generalizable? | open | Combinatorics |  |  |
-| 394 | [`mse-821275`](https://lefttosolve.com/p/mse-821275) | Coding Forcing Notions by Ordinal Numbers: A Possible Approach to Shelah-Foreman-Magidor Conjecture | unformalized | Number Theory |  |  |
-| 395 | [`mse-823134`](https://lefttosolve.com/p/mse-823134) | Zhang's theorem and Polignac's conjecture | open | Number Theory |  |  |
-| 396 | [`mse-833507`](https://lefttosolve.com/p/mse-833507) | What do we know about Sorli's Conjecture and Odd Perfect Numbers? | open | Number Theory |  |  |
-| 397 | [`mse-861865`](https://lefttosolve.com/p/mse-861865) | Research Topics Needed | unformalized | Combinatorics |  |  |
-| 398 | [`mse-870912`](https://lefttosolve.com/p/mse-870912) | Open problems in Federer's Geometric Measure Theory | known | Measure & Integration |  | yes |
-| 399 | [`mse-872918`](https://lefttosolve.com/p/mse-872918) | Mathematical conjectures believed to be false | open | Number Theory |  |  |
-| 400 | [`mse-882559`](https://lefttosolve.com/p/mse-882559) | On the indivisibility of odd perfect numbers by small numbers | open | Number Theory |  |  |
-| 401 | [`mse-886041`](https://lefttosolve.com/p/mse-886041) | Conjecture---Identity for Sieve of Eratosthenes collisions. | open | Number Theory |  | yes |
-| 402 | [`mse-8921`](https://lefttosolve.com/p/mse-8921) | A conjecture of parallelogram inside convex and central symmetric curve | known | Number Theory |  | yes |
-| 403 | [`mse-89895`](https://lefttosolve.com/p/mse-89895) | Panel structure on epi F** | open | Number Theory |  |  |
-| 404 | [`mse-903936`](https://lefttosolve.com/p/mse-903936) | Problem solving: project crashing time | open | Number Theory |  |  |
-| 405 | [`mse-922134`](https://lefttosolve.com/p/mse-922134) | Is it true that γ_(⌊logΓ(x)⌋)∼ 2π x? | open | Number Theory, Special Functions |  |  |
-| 406 | [`mse-948616`](https://lefttosolve.com/p/mse-948616) | A variation of Fermat's little theorem in the form a^(n-d)≡ a (mod p). | known | Number Theory |  | yes |
-| 407 | [`mse-95119`](https://lefttosolve.com/p/mse-95119) | Are there infinitely many primes of the form 6²ⁿ+1 or only finitely many? | open | Number Theory |  |  |
-| 408 | [`mse-956720`](https://lefttosolve.com/p/mse-956720) | Sum on digits of powers of two is not too large | known | Number Theory |  | yes |
-| 409 | [`mse-997604`](https://lefttosolve.com/p/mse-997604) | likely open number theory problem: finite sum of ζ(2) equal to a square of rationals | open | Number Theory |  | yes |
+| 108 | [`mse-2360165-c2`](https://lefttosolve.com/p/mse-2360165-c2) | Euler Totient of Numbers Between Twin Primes. | open | Number Theory |  |  |
+| 109 | [`mse-2363374`](https://lefttosolve.com/p/mse-2363374) | Number of monomials in aₙ=aₙ₋₁+(aₙ₋₂)² with a₁=a, a₂=b | known | Number Theory |  | yes |
+| 110 | [`mse-2363374-c2`](https://lefttosolve.com/p/mse-2363374-c2) | Number of monomials in aₙ=aₙ₋₁+(aₙ₋₂)² with a₁=a, a₂=b | known | Number Theory |  | yes |
+| 111 | [`mse-2378141`](https://lefttosolve.com/p/mse-2378141) | A characterization of the "Direct Integral" construction in terms of the properties it satisfies? | open | Functional Analysis, Measure & Integration |  |  |
+| 112 | [`mse-2390542`](https://lefttosolve.com/p/mse-2390542) | A conjecture about an unlimited path | open | Number Theory |  |  |
+| 113 | [`mse-2392150`](https://lefttosolve.com/p/mse-2392150) | Yet an other conjecture about odd numbers n=a+b such that a²+b² is prime | open | Number Theory |  |  |
+| 114 | [`mse-23945`](https://lefttosolve.com/p/mse-23945) | Reconstruction Conjecture and Partial 2-trees | open | Combinatorics |  |  |
+| 115 | [`mse-23945-c2`](https://lefttosolve.com/p/mse-23945-c2) | Reconstruction Conjecture and Partial 2-trees | open | Combinatorics |  |  |
+| 116 | [`mse-2397343`](https://lefttosolve.com/p/mse-2397343) | 2-in-3-SAT vs. Gaussian elimination | known | Number Theory |  | yes |
+| 117 | [`mse-2410720`](https://lefttosolve.com/p/mse-2410720) | Even numbers has the form a+b where (a²+b²)/(2) is prime | open | Number Theory |  |  |
+| 118 | [`mse-2431879`](https://lefttosolve.com/p/mse-2431879) | Two new conjectures related to Lemoine's and Goldbach's | open | Number Theory |  |  |
+| 119 | [`mse-2476338`](https://lefttosolve.com/p/mse-2476338) | Conjectured continued fraction for the Generalized Rogers-Ramanujan continued fraction | known | Number Theory |  | yes |
+| 120 | [`mse-2490483`](https://lefttosolve.com/p/mse-2490483) | The set of numbers of the form q₁+q₂²+q₃³+q₄⁴+q₅⁵ where all qₖ are primes. | open | Number Theory |  |  |
+| 121 | [`mse-2493889`](https://lefttosolve.com/p/mse-2493889) | The fractal dimension of the Kolakoski sequence is 2-1/e | open | Number Theory |  |  |
+| 122 | [`mse-2494916`](https://lefttosolve.com/p/mse-2494916) | Consequences of the Classification of Finite Simple Groups | open | General Algebra |  |  |
+| 123 | [`mse-253518`](https://lefttosolve.com/p/mse-253518) | Dissecting a polyomino to tile a copy rotated 45^∘ and scaled by √2 | open | Geometry |  |  |
+| 124 | [`mse-253518-c2`](https://lefttosolve.com/p/mse-253518-c2) | Dissecting a polyomino to tile a copy rotated 45^∘ and scaled by √2 | open | Geometry |  |  |
+| 125 | [`mse-2577336`](https://lefttosolve.com/p/mse-2577336) | Is there a closed form for ₄ F₃(1,1,1,3; 3/2,5/2,5/2;1)? | open | Measure & Integration, Sequences & Series |  |  |
+| 126 | [`mse-2580732`](https://lefttosolve.com/p/mse-2580732) | Is there a concept of a 'measurable manifold'? | open | General Topology, Measure & Integration |  |  |
+| 127 | [`mse-2581541`](https://lefttosolve.com/p/mse-2581541) | On super-logarithmic Collatz numbers | open | Number Theory |  |  |
+| 128 | [`mse-2615963`](https://lefttosolve.com/p/mse-2615963) | A congruence involving Chebyshev polynomials | open | Number Theory |  |  |
+| 129 | [`mse-2621776`](https://lefttosolve.com/p/mse-2621776) | The sequence aₙ=⌊ eⁿ⌋ contains infinitely many odd and infinitely many even terms | open | Real Functions, Sequences & Series |  |  |
+| 130 | [`mse-263131`](https://lefttosolve.com/p/mse-263131) | Is there a Steiner system S(6,9,45)? | open | Combinatorics |  |  |
+| 131 | [`mse-2633765`](https://lefttosolve.com/p/mse-2633765) | à la Shafarevich conjecture for the moduli space of Calabi-Yau manifolds | open | Algebraic Geometry, Manifolds |  |  |
+| 132 | [`mse-2637546`](https://lefttosolve.com/p/mse-2637546) | What is the name of the conjecture related to what Matt Parker has called "The Square-Sum Problem"? | known | Number Theory |  | yes |
+| 133 | [`mse-2645263`](https://lefttosolve.com/p/mse-2645263) | On the conjecture that, for every n, ⌊ e^((p_(n²)#)/(p_(n² + 1)))⌋ is a square number. | open | Number Theory |  |  |
+| 134 | [`mse-2668341`](https://lefttosolve.com/p/mse-2668341) | Can I define the Julia and Fatou sets of a complex non rational function? If not, how can I characterize this fractal? | open | Dynamical Systems |  |  |
+| 135 | [`mse-2674160`](https://lefttosolve.com/p/mse-2674160) | Is there an endofunctor of the category of sets that maps κ to κ⁺? | open | Category Theory, Logic & Foundations |  |  |
+| 136 | [`mse-2689843`](https://lefttosolve.com/p/mse-2689843) | Has it yet been proven that xₙ₊₁=xₙ-(1)/(xₙ) with x₀=2 is unbounded? | open | Number Theory |  |  |
+| 137 | [`mse-2692080`](https://lefttosolve.com/p/mse-2692080) | Conjecture over this series, and its generalisation | known | Number Theory |  | yes |
+| 138 | [`mse-2700254`](https://lefttosolve.com/p/mse-2700254) | Are there infinite many positive integers n such that n² + n +1 is prime? | open | Number Theory |  |  |
+| 139 | [`mse-2722327`](https://lefttosolve.com/p/mse-2722327) | A limit involving the Thue–Morse sequence | known | Number Theory |  | yes |
+| 140 | [`mse-2728171`](https://lefttosolve.com/p/mse-2728171) | The étale topos of a scheme is the classifying topos of...? | open | Algebraic Geometry, General Topology |  |  |
+| 141 | [`mse-2730611`](https://lefttosolve.com/p/mse-2730611) | A congruence involving Fibonacci polynomials | open | Number Theory |  |  |
+| 142 | [`mse-2749067`](https://lefttosolve.com/p/mse-2749067) | Disprove m!=100x²+20x using an estimation for factorial. | open | Number Theory |  |  |
+| 143 | [`mse-2751545`](https://lefttosolve.com/p/mse-2751545) | A conjecture about 8n+6 | open | Number Theory |  |  |
+| 144 | [`mse-2751881`](https://lefttosolve.com/p/mse-2751881) | Why 9k ± 4 can't be written as sum of four cubes | open | Number Theory |  |  |
+| 145 | [`mse-2822876`](https://lefttosolve.com/p/mse-2822876) | Is there a non-constant h ∈ ℂ[x₁, …, xₙ ] that divides every element of this given ideal? | known | Commutative Algebra, Group Theory |  | yes |
+| 146 | [`mse-282747`](https://lefttosolve.com/p/mse-282747) | Characterization of Sequences with Integral Binomial Coefficients | open | Combinatorics |  |  |
+| 147 | [`mse-283960`](https://lefttosolve.com/p/mse-283960) | Question regarding the status of Erdős' conjectures | open | Real Functions |  |  |
+| 148 | [`mse-2861089`](https://lefttosolve.com/p/mse-2861089) | Is there any function whose limit at x₀ is unknown? | open | Number Theory |  |  |
+| 149 | [`mse-2886597`](https://lefttosolve.com/p/mse-2886597) | Question about a result on odd perfect numbers | open | Number Theory |  |  |
+| 150 | [`mse-2903100`](https://lefttosolve.com/p/mse-2903100) | A conjecture on the closeness of twin primes | open | Number Theory |  |  |
+| 151 | [`mse-2908755`](https://lefttosolve.com/p/mse-2908755) | Probability of a coin of 1 cm diameter landing completely on a square cloth of side 2 cm? | open | Number Theory |  |  |
+| 152 | [`mse-2922967`](https://lefttosolve.com/p/mse-2922967) | A conjecture on the Lyapunov equation | open | Linear Algebra |  | yes |
+| 153 | [`mse-2931716`](https://lefttosolve.com/p/mse-2931716) | Is there are similar conjecture like this?? | open | Number Theory |  |  |
+| 154 | [`mse-2937341`](https://lefttosolve.com/p/mse-2937341) | Is there a well-behaved finitely additive “measure” on ℚ ? | known | Measure & Integration |  | yes |
+| 155 | [`mse-2944333`](https://lefttosolve.com/p/mse-2944333) | Dividing a polynomial by a polynomial of higher degree | open | General Algebra |  |  |
+| 156 | [`mse-2960850`](https://lefttosolve.com/p/mse-2960850) | Could a Fermat prime divide an odd perfect number? | open | Number Theory |  |  |
+| 157 | [`mse-298217`](https://lefttosolve.com/p/mse-298217) | What turmite runs the longest before becoming predictable? | open | General Algebra |  |  |
+| 158 | [`mse-2986503`](https://lefttosolve.com/p/mse-2986503) | Does there exist a continuous path between two sets of oriented basis for a vector space out of a collection of subspaces? | open | General Topology, Linear Algebra |  | yes |
+| 159 | [`mse-2993076`](https://lefttosolve.com/p/mse-2993076) | A conjecture about the connection between a Penrose tiling and the Fibonacci word fractal | open | Geometry, Sequences & Series |  |  |
+| 160 | [`mse-2994725`](https://lefttosolve.com/p/mse-2994725) | Is there a categorification of "(virtually) solvable"? | open | Category Theory, Group Theory |  |  |
+| 161 | [`mse-3040258`](https://lefttosolve.com/p/mse-3040258) | Is there any two variable function which has no representation of the form ∑_(n=1)^(∞) fₙ(x)gₙ(y)? | known | Real Functions |  |  |
+| 162 | [`mse-3043380`](https://lefttosolve.com/p/mse-3043380) | Is there a substitution which transforms every Fermat curve into an elliptic curve? | open | Algebraic Geometry, Number Theory |  |  |
+| 163 | [`mse-3070332`](https://lefttosolve.com/p/mse-3070332) | Can Erdős-Turán 5/8 theorem be generalised that way? | open | Combinatorics, Group Theory |  |  |
+| 164 | [`mse-3089560`](https://lefttosolve.com/p/mse-3089560) | Does the Graceful tree conjecture refer to all or only some trees? | open | Combinatorics |  |  |
+| 165 | [`mse-3099983`](https://lefttosolve.com/p/mse-3099983) | 5 × 5 "square additive set" | open | Number Theory |  |  |
+| 166 | [`mse-3117996`](https://lefttosolve.com/p/mse-3117996) | Balanced weight perfect matching | known | Combinatorics |  | yes |
+| 167 | [`mse-3131506`](https://lefttosolve.com/p/mse-3131506) | Which other unsolved problems, have necessary restrictions on the prime gaps? | open | Number Theory |  |  |
+| 168 | [`mse-3134700`](https://lefttosolve.com/p/mse-3134700) | Almost a prime number recurrence relation | known | Number Theory |  | yes |
+| 169 | [`mse-3142145`](https://lefttosolve.com/p/mse-3142145) | How is this not a proof of the Jacobian conjecture in the complex case? | known | Number Theory |  | yes |
+| 170 | [`mse-3145465`](https://lefttosolve.com/p/mse-3145465) | Proof of Validity of My Polynomial Time Algorithm for co-NP Complete Problem | open | General Algebra |  |  |
+| 171 | [`mse-3163862`](https://lefttosolve.com/p/mse-3163862) | Constraint diophantine equations (open problem) | open | Number Theory |  |  |
+| 172 | [`mse-3193902`](https://lefttosolve.com/p/mse-3193902) | For every b in the power a^b, does there exist an a such that the digit sum of this power is equal to a? | open | Number Theory |  |  |
+| 173 | [`mse-3193902-c2`](https://lefttosolve.com/p/mse-3193902-c2) | For every b in the power a^b, does there exist an a such that the digit sum of this power is equal to a? | open | Number Theory |  |  |
+| 174 | [`mse-3196785`](https://lefttosolve.com/p/mse-3196785) | Are there infinitely many solutions such that the digit sum of a prime power is a smaller power of the same prime? | open | Number Theory |  |  |
+| 175 | [`mse-3197125`](https://lefttosolve.com/p/mse-3197125) | Are 2, 3 the only prime numbers that don't have the digit 1 and are palindromes whose squares are also palindromes? | known | Number Theory |  | yes |
+| 176 | [`mse-3198101`](https://lefttosolve.com/p/mse-3198101) | Pairs of palindromic primes without 1 and have a palindromic product | open | Number Theory |  |  |
+| 177 | [`mse-3200433`](https://lefttosolve.com/p/mse-3200433) | New results on Identical Binomial Coefficient? | open | Real Functions |  |  |
+| 178 | [`mse-3202090`](https://lefttosolve.com/p/mse-3202090) | Prove there is only one solution to the Diophantine equation pⁿ - p = q^m - q where p and q are odd primes p> q | open | Number Theory |  |  |
+| 179 | [`mse-3206134`](https://lefttosolve.com/p/mse-3206134) | Can the product of n positive integers, where n > 5 in A.P. be a palindrome? | open | Number Theory |  |  |
+| 180 | [`mse-3219050`](https://lefttosolve.com/p/mse-3219050) | Are 3, 9 the only natural numbers n for which both 2ⁿ-n and 2ⁿ+n are prime? | open | Number Theory |  |  |
+| 181 | [`mse-3230707`](https://lefttosolve.com/p/mse-3230707) | Is there a maximum number of consecutive sexy prime pair sums that are all divisible by 10? | open | Number Theory |  |  |
+| 182 | [`mse-3230707-c2`](https://lefttosolve.com/p/mse-3230707-c2) | Is there a maximum number of consecutive sexy prime pair sums that are all divisible by 10? | open | Number Theory |  |  |
+| 183 | [`mse-3241568`](https://lefttosolve.com/p/mse-3241568) | An asymptotic series for small ∏_(k=n)^∞ sinc(2⁻ᵏπ), n→∞ | known | Number Theory |  | yes |
+| 184 | [`mse-3257042`](https://lefttosolve.com/p/mse-3257042) | Is there an identity between the Clausen function $\\rm{Cl}_8\\left(\\frac\\pi3\\right)$ and $\\sum_{n=1}^\\infty \\frac{1}{n^9\\,\\binom {2n}n}$? | open | Measure & Integration, Special Functions |  |  |
+| 185 | [`mse-3257042-c2`](https://lefttosolve.com/p/mse-3257042-c2) | Is there an identity between the Clausen function $\\rm{Cl}_8\\left(\\frac\\pi3\\right)$ and $\\sum_{n=1}^\\infty \\frac{1}{n^9\\,\\binom {2n}n}$? | open | Measure & Integration, Special Functions |  |  |
+| 186 | [`mse-3257373`](https://lefttosolve.com/p/mse-3257373) | Is ⌊ ζ(-n) ⌋ only prime for n=23? | open | Number Theory |  |  |
+| 187 | [`mse-3261953`](https://lefttosolve.com/p/mse-3261953) | Refinement of Bertrand's Postulate | open | Number Theory |  |  |
+| 188 | [`mse-3268475`](https://lefttosolve.com/p/mse-3268475) | Collatz conjecture, Tao-Collatz remainder and mod n. | open | Number Theory |  |  |
+| 189 | [`mse-3271457`](https://lefttosolve.com/p/mse-3271457) | Conjectures on the primality of ∑_(i=1)ⁿ pᵢ^(pᵢ) and ∑_(i=1)ⁿ (-1)ⁱpᵢ^(pᵢ) | open | Number Theory |  |  |
+| 190 | [`mse-3283519`](https://lefttosolve.com/p/mse-3283519) | Conjectured formula for the Fabius function | open | Number Theory |  |  |
+| 191 | [`mse-3283519-c2`](https://lefttosolve.com/p/mse-3283519-c2) | Conjectured formula for the Fabius function | open | Number Theory |  |  |
+| 192 | [`mse-3286093`](https://lefttosolve.com/p/mse-3286093) | Conjecture: No positive integer can be written as a^b+b^a in more than one way | open | Number Theory |  |  |
+| 193 | [`mse-3290080`](https://lefttosolve.com/p/mse-3290080) | Conjecture: Is the identity 2⁵-5²=2+5 unique? | known | Number Theory |  | yes |
+| 194 | [`mse-3325995`](https://lefttosolve.com/p/mse-3325995) | Is there a integer that makes e^(π√n) closer to an integer than 163? | open | Number Theory |  |  |
+| 195 | [`mse-3336724`](https://lefttosolve.com/p/mse-3336724) | Are there any 3-Fermat-pseudoprimes of the form k⁴+1? | open | Number Theory |  |  |
+| 196 | [`mse-3358067`](https://lefttosolve.com/p/mse-3358067) | Conjecture: There is no n≠3 such that arctan (1)+arctan (2)+…+arctan (n)=(kπ)/(2), with k integer. | known | Real Functions |  | yes |
+| 197 | [`mse-3369746`](https://lefttosolve.com/p/mse-3369746) | Rare gaps between integers having the same number of co-primes | open | Number Theory |  |  |
+| 198 | [`mse-3371305`](https://lefttosolve.com/p/mse-3371305) | Given n, exist k such that 2ᵏ contains n as string. | known | General Algebra |  | yes |
+| 199 | [`mse-3385196`](https://lefttosolve.com/p/mse-3385196) | A generalization of the abc-conjecture? | open | Number Theory |  |  |
+| 200 | [`mse-3398377`](https://lefttosolve.com/p/mse-3398377) | Proof verification upper bound on the Mondrian Art Problem | open | Number Theory |  |  |
+| 201 | [`mse-3400484`](https://lefttosolve.com/p/mse-3400484) | Is it true that φ(μ)=μ F(μ)²-∫_(μ)^(v̄)F(v)[1-F(v)]dv≥ 0? | open | Probability, Real Functions |  | yes |
+| 202 | [`mse-3459480`](https://lefttosolve.com/p/mse-3459480) | Is there a notion of polynomial ring in "one half variable"? | open | Commutative Algebra |  | yes |
+| 203 | [`mse-3477463`](https://lefttosolve.com/p/mse-3477463) | 2'nd Law of thermodynamics in a relativistic gas? | unformalized | Number Theory |  |  |
+| 204 | [`mse-3506375`](https://lefttosolve.com/p/mse-3506375) | Are there any known Collatz-like results? | open | Number Theory |  |  |
+| 205 | [`mse-3531282`](https://lefttosolve.com/p/mse-3531282) | Is there a volume-preserving diffeomorphism of the disk with prescribed singular values? | open | Manifolds, Real Functions |  |  |
+| 206 | [`mse-3534503`](https://lefttosolve.com/p/mse-3534503) | Conjecture: an odd perfect square n>1 raised to the m-th power is never divisible by the sum of n's divisors | open | Number Theory |  |  |
+| 207 | [`mse-3543357`](https://lefttosolve.com/p/mse-3543357) | Is it true that Lebesgue's differentiation theorem follows from Lebesgue's density theorem? | open | Measure & Integration |  |  |
+| 208 | [`mse-3550096`](https://lefttosolve.com/p/mse-3550096) | Minimal counterexample to (p - 1)/(p²)-conjecture | open | Number Theory |  |  |
+| 209 | [`mse-3563821`](https://lefttosolve.com/p/mse-3563821) | Possible relationship between non-divisors of odd perfect numbers and coefficients of corresponding cyclotomic polynomials? | open | Number Theory |  |  |
+| 210 | [`mse-3566033`](https://lefttosolve.com/p/mse-3566033) | Is there an example of a Baer ring R for which R/J(R) is not Baer? | open | Commutative Algebra, Group Theory |  | yes |
+| 211 | [`mse-3566870`](https://lefttosolve.com/p/mse-3566870) | Improvement on the concept of separating families for the union-closed sets conjecture? | open | Combinatorics |  |  |
+| 212 | [`mse-3578846`](https://lefttosolve.com/p/mse-3578846) | Is there a well-defined ‘uniform' distribution on C([0, 1])? | known | Probability |  | yes |
+| 213 | [`mse-3587363`](https://lefttosolve.com/p/mse-3587363) | For any k > 3, if n!+k is a perfect power then does there exist any n> k? | open | Number Theory |  |  |
+| 214 | [`mse-3589121`](https://lefttosolve.com/p/mse-3589121) | Pattern in Number of Conjugacy Classes of p-groups | open | General Algebra |  |  |
+| 215 | [`mse-359158`](https://lefttosolve.com/p/mse-359158) | How to classify principal bundles over a 2 dimensional surface? | open | General Topology |  |  |
+| 216 | [`mse-3611711`](https://lefttosolve.com/p/mse-3611711) | Open problems in Functions of One Complex Variable? | open | Number Theory |  |  |
+| 217 | [`mse-3616238`](https://lefttosolve.com/p/mse-3616238) | Could be in mathematics an open problem solved by another open problem ?if yes any example? | open | Number Theory |  |  |
+| 218 | [`mse-3626640`](https://lefttosolve.com/p/mse-3626640) | How were the five large solutions to the Fermat-Catalan conjecture found? | known | Combinatorics |  |  |
+| 219 | [`mse-3626667`](https://lefttosolve.com/p/mse-3626667) | If qᵏ n² is an odd perfect number with special prime q, then k ≠ 1 (MSE version) | open | Number Theory |  |  |
+| 220 | [`mse-3630788`](https://lefttosolve.com/p/mse-3630788) | Open questions in Probability | open | Number Theory |  |  |
+| 221 | [`mse-3676029`](https://lefttosolve.com/p/mse-3676029) | Interpretation and Implications of the Abundance Conjecture | open | Number Theory |  |  |
+| 222 | [`mse-3679252`](https://lefttosolve.com/p/mse-3679252) | Closed Nowhere dense is frentier of an open set | known | Number Theory |  | yes |
+| 223 | [`mse-3683851`](https://lefttosolve.com/p/mse-3683851) | Grimm's Weak Conjecture | open | Number Theory |  |  |
+| 224 | [`mse-3692582`](https://lefttosolve.com/p/mse-3692582) | What is the current status of the snark theorem? | open | Combinatorics |  |  |
+| 225 | [`mse-3707101`](https://lefttosolve.com/p/mse-3707101) | Searching for unsolved problems in the field of stability | open | General Algebra |  |  |
+| 226 | [`mse-3707157`](https://lefttosolve.com/p/mse-3707157) | To prove the existence of solution(s) of (a)/(b+c)+(b)/(a+c)+(c)/(a+b)=4 | known | Number Theory |  | yes |
+| 227 | [`mse-3709724`](https://lefttosolve.com/p/mse-3709724) | Conjectured upper bound (Γ(x+n))/(Γ(x)) and limit at infinity | known | Number Theory |  | yes |
+| 228 | [`mse-3713941`](https://lefttosolve.com/p/mse-3713941) | Current Open Problems Similar to the Basel Problem? | open | Number Theory |  |  |
+| 229 | [`mse-3720724`](https://lefttosolve.com/p/mse-3720724) | Conjecture on the sum of prime factors | open | Number Theory |  |  |
+| 230 | [`mse-3754342`](https://lefttosolve.com/p/mse-3754342) | Conjecture about rational numbers | open | Number Theory |  |  |
+| 231 | [`mse-3767162`](https://lefttosolve.com/p/mse-3767162) | Is it an open problem? (Sums of squares) | known | Number Theory |  | yes |
+| 232 | [`mse-3775949`](https://lefttosolve.com/p/mse-3775949) | What are the currently conjectures around symmetric group? | open | General Algebra |  |  |
+| 233 | [`mse-3779447`](https://lefttosolve.com/p/mse-3779447) | Does the equation σ(σ(x²))=2xσ(x) have any odd solutions? | open | Number Theory |  |  |
+| 234 | [`mse-380216`](https://lefttosolve.com/p/mse-380216) | The classifying space of a gauge group | open | General Topology, Group Theory |  |  |
+| 235 | [`mse-380643`](https://lefttosolve.com/p/mse-380643) | Is "P vs NP" problem solved? | open | Number Theory |  |  |
+| 236 | [`mse-3821760`](https://lefttosolve.com/p/mse-3821760) | A Fundamental Theorem of Algebra type Result | known | Number Theory |  | yes |
+| 237 | [`mse-3834247`](https://lefttosolve.com/p/mse-3834247) | A Question Regarding Euler's Phi Function and Composite N | known | Number Theory |  | yes |
+| 238 | [`mse-383606`](https://lefttosolve.com/p/mse-383606) | A Problem on Time Complexity of Algorithms | open | Number Theory |  |  |
+| 239 | [`mse-3839696`](https://lefttosolve.com/p/mse-3839696) | Van der Pol's identity for the sum of divisors and a quartic polynomial equation for odd perfect numbers | open | Number Theory |  |  |
+| 240 | [`mse-384902`](https://lefttosolve.com/p/mse-384902) | Classification of local Artin (commutative) rings which are finite over an algebraically closed field | open | Algebraic Geometry, Commutative Algebra |  |  |
+| 241 | [`mse-3867716`](https://lefttosolve.com/p/mse-3867716) | Open problems that can be stated in Presburger arithmetic | open | Logic & Foundations, Number Theory |  |  |
+| 242 | [`mse-3880570`](https://lefttosolve.com/p/mse-3880570) | Open questions in algebraic geometry that need insights from computations | open | Number Theory |  |  |
+| 243 | [`mse-3897185`](https://lefttosolve.com/p/mse-3897185) | Is X = (n-1)ⁿ + n always composite for n ≥ 4 ∈ ℤ? | open | Number Theory |  |  |
+| 244 | [`mse-391917`](https://lefttosolve.com/p/mse-391917) | Is there a general algorithm to find a primitive element of a given finite extension (with a finite number of intermediate fields)?) | open | Commutative Algebra, Group Theory |  |  |
+| 245 | [`mse-3925067`](https://lefttosolve.com/p/mse-3925067) | Is there a group G for which Aut(G) ≃ (ℝ,+)? | open | Group Theory |  |  |
+| 246 | [`mse-4013811`](https://lefttosolve.com/p/mse-4013811) | A combinatorial sieve for a specific setup | open | Number Theory |  |  |
+| 247 | [`mse-4029655`](https://lefttosolve.com/p/mse-4029655) | Small question about the Lonely runner conjecture | known | Number Theory |  | yes |
+| 248 | [`mse-403786`](https://lefttosolve.com/p/mse-403786) | Are there infinitely many primes pₖ such that (pₖ-1)!+pₖ is a also prime? | open | Number Theory |  |  |
+| 249 | [`mse-4075523`](https://lefttosolve.com/p/mse-4075523) | Existence of continued fraction √n with any period k | known | Number Theory |  | yes |
+| 250 | [`mse-4084662`](https://lefttosolve.com/p/mse-4084662) | Is there a topological space of cardinality κ containing all metric spaces of cardinality κ? | open | General Topology, Logic & Foundations |  |  |
+| 251 | [`mse-4107563`](https://lefttosolve.com/p/mse-4107563) | Frankl for infinite set | known | Number Theory |  | yes |
+| 252 | [`mse-4110221`](https://lefttosolve.com/p/mse-4110221) | Continued fraction for Apéry's constant conjectured by The Ramanujan Machine | known | Number Theory |  | yes |
+| 253 | [`mse-4157573`](https://lefttosolve.com/p/mse-4157573) | On odd perfect numbers pᵏ m² with special prime p, satisfying m² - pᵏ = 2^r t | open | Number Theory |  |  |
+| 254 | [`mse-4157573-c2`](https://lefttosolve.com/p/mse-4157573-c2) | On odd perfect numbers pᵏ m² with special prime p, satisfying m² - pᵏ = 2^r t | open | Number Theory |  |  |
+| 255 | [`mse-4170595`](https://lefttosolve.com/p/mse-4170595) | On odd perfect numbers pᵏ m² with special prime p satisfying m² - pᵏ = 2^r t - Part II | open | Number Theory |  |  |
+| 256 | [`mse-4173323`](https://lefttosolve.com/p/mse-4173323) | Is there an ellipse with rational major and minor axes which has a "simple" closed form perimeter? | open | Geometry |  |  |
+| 257 | [`mse-4185558`](https://lefttosolve.com/p/mse-4185558) | Is there any "nice" representation for algebraic numbers of degree 3 (or higher)? | open | Number Theory, Sequences & Series |  |  |
+| 258 | [`mse-419004`](https://lefttosolve.com/p/mse-419004) | Are there infinitely many semi primes of the form x² + 2x for integral x? | open | Number Theory |  |  |
+| 259 | [`mse-4190405`](https://lefttosolve.com/p/mse-4190405) | Asymptotic behavior of recurrence xₙ₊₁=Stdev(x₁,…,xₙ) | open | Probability, Sequences & Series |  | yes |
+| 260 | [`mse-4191460`](https://lefttosolve.com/p/mse-4191460) | Does this "improvement" to I(m) < 2, if pᵏ m² is an odd perfect number with special prime p, work? | open | Number Theory |  |  |
+| 261 | [`mse-4191843`](https://lefttosolve.com/p/mse-4191843) | Another 6 points circle associated with a triangle? | open | Geometry |  |  |
+| 262 | [`mse-4226512`](https://lefttosolve.com/p/mse-4226512) | What's the link between de Bruijn-Newman constant and RH | known | Number Theory |  | yes |
+| 263 | [`mse-4238053`](https://lefttosolve.com/p/mse-4238053) | Trying to prove the Erdős–Straus conjecture | open | Number Theory |  |  |
+| 264 | [`mse-4248961`](https://lefttosolve.com/p/mse-4248961) | Open problems in Proof theory and Logic | unformalized | Number Theory |  |  |
+| 265 | [`mse-4250823`](https://lefttosolve.com/p/mse-4250823) | Is there any reason to consider the bounded derived category? | known | Algebraic Geometry, Logic & Foundations |  | yes |
+| 266 | [`mse-4263930`](https://lefttosolve.com/p/mse-4263930) | On odd perfect numbers pᵏ m² with special prime p satisfying m² - pᵏ = 2^r t - Part IV | open | Number Theory |  |  |
+| 267 | [`mse-4265002`](https://lefttosolve.com/p/mse-4265002) | On odd perfect numbers pᵏ m² with special prime p satisfying m² - pᵏ = 2^r t - Part V | open | Number Theory |  |  |
+| 268 | [`mse-4265952`](https://lefttosolve.com/p/mse-4265952) | Inequality conjecture for convex pentagons | known | Geometry |  | yes |
+| 269 | [`mse-4269988`](https://lefttosolve.com/p/mse-4269988) | On odd perfect numbers pᵏ m² with special prime p satisfying m² - pᵏ = 2^r t - Part VI | open | Number Theory |  |  |
+| 270 | [`mse-4269988-c2`](https://lefttosolve.com/p/mse-4269988-c2) | On odd perfect numbers pᵏ m² with special prime p satisfying m² - pᵏ = 2^r t - Part VI | open | Number Theory |  |  |
+| 271 | [`mse-4325531`](https://lefttosolve.com/p/mse-4325531) | Is there any condition that makes a measure zero set necessarily countable? | open | Measure & Integration, Real Functions |  |  |
+| 272 | [`mse-4361332`](https://lefttosolve.com/p/mse-4361332) | Is there a function that is the envelope of the sum of ceilings of reciprocal functions | open | Real Functions |  |  |
+| 273 | [`mse-437110`](https://lefttosolve.com/p/mse-437110) | Odd perfect squares whose decimal representation consist only of 1's and 0's | open | Number Theory |  |  |
+| 274 | [`mse-4373284`](https://lefttosolve.com/p/mse-4373284) | Conjecture: between any two consecutive squares, there are integers matching each of 2p, 3p, and 4p; also, more terms with higher degrees | open | Number Theory |  |  |
+| 275 | [`mse-4385468`](https://lefttosolve.com/p/mse-4385468) | Does there exist any p >0 such that (1)/(n^p sin(n)) → 0,n→+∞? | known | Real Functions, Sequences & Series |  | yes |
+| 276 | [`mse-4398439`](https://lefttosolve.com/p/mse-4398439) | (Dis)prove (4(3√2-4))/(a+b+c+d)+∑_(cyc)(1)/(√ a)≥3√2 for positive a, b, c, d with ∑_(cyc)(1)/(1+a)=2 | known | Number Theory |  | yes |
+| 277 | [`mse-4399939`](https://lefttosolve.com/p/mse-4399939) | Prove or disprove that the power of positive term polynomial will be eventually single peak | known | Commutative Algebra, Real Functions |  | yes |
+| 278 | [`mse-440720`](https://lefttosolve.com/p/mse-440720) | Throw a die three times, and get maximum number of different sums. | open | General Algebra |  |  |
+| 279 | [`mse-4439933`](https://lefttosolve.com/p/mse-4439933) | Is there a generalized solution to the "Freshman's dream" of derivatives equation? | known | Measure & Integration |  | yes |
+| 280 | [`mse-4445539`](https://lefttosolve.com/p/mse-4445539) | Is there an open subset A of [0,1]² with measure >1/100 that satisfies this property? | known | Measure & Integration, Real Functions |  | yes |
+| 281 | [`mse-4447984`](https://lefttosolve.com/p/mse-4447984) | Questions about density of { (k+ 1/2)ⁿ } in [0,1] | known | Number Theory |  | yes |
+| 282 | [`mse-4452078`](https://lefttosolve.com/p/mse-4452078) | Is there any function such that the limit of its derivative divided by its value to the nth power diverges? | known | Real Functions |  | yes |
+| 283 | [`mse-4462775`](https://lefttosolve.com/p/mse-4462775) | Show that dim(Y)<∞, application of the Hahn-Banach theorem. | known | Number Theory |  | yes |
+| 284 | [`mse-447334`](https://lefttosolve.com/p/mse-447334) | Asymptotics of the lower approximation of a pair of natural numbers by a coprime pair | open | Number Theory |  |  |
+| 285 | [`mse-4498168`](https://lefttosolve.com/p/mse-4498168) | On the eighth powers A⁸+B⁸=C⁸+D⁸. Are there non-trivial solutions to it? | open | Number Theory |  |  |
+| 286 | [`mse-4499061`](https://lefttosolve.com/p/mse-4499061) | Is there any other known relationship between even perfect numbers and odd perfect numbers, apart from their multiplicative forms? | open | Number Theory |  |  |
+| 287 | [`mse-4507749`](https://lefttosolve.com/p/mse-4507749) | Are there conjectured closed forms for factorial rational zeta series? | open | Number Theory |  |  |
+| 288 | [`mse-4520132`](https://lefttosolve.com/p/mse-4520132) | Express any positive integer as ⌊ (√)^m (4(!ⁿ))⌋? | open | Number Theory |  |  |
+| 289 | [`mse-4522800`](https://lefttosolve.com/p/mse-4522800) | Another generalization of open mapping theorem | known | Number Theory |  | yes |
+| 290 | [`mse-453261`](https://lefttosolve.com/p/mse-453261) | tan (n) > n for infinitely many positive integers | open | Number Theory |  |  |
+| 291 | [`mse-453864`](https://lefttosolve.com/p/mse-453864) | A conjecture about Lucas series | open | Number Theory |  |  |
+| 292 | [`mse-4549942`](https://lefttosolve.com/p/mse-4549942) | Are there infinitely many composite Euclid numbers of the second kind (Kummer numbers)? | open | Number Theory |  |  |
+| 293 | [`mse-4551928`](https://lefttosolve.com/p/mse-4551928) | The same order type groups | known | General Algebra |  | yes |
+| 294 | [`mse-4553718`](https://lefttosolve.com/p/mse-4553718) | How many time do we need to shuffle two decks red and blue to get back to initial colors? | known | Combinatorics |  | yes |
+| 295 | [`mse-4571438`](https://lefttosolve.com/p/mse-4571438) | Coman's Last Conjecture stating that every prime q ≥ 11 can be written as 3 · (p₁-1) + p₂, where both p₁ and p₂ are prime numbers. | open | Number Theory |  |  |
+| 296 | [`mse-4632595`](https://lefttosolve.com/p/mse-4632595) | Conjecture about difference of Fibonacci numbers and primes | open | Number Theory |  |  |
+| 297 | [`mse-4636083`](https://lefttosolve.com/p/mse-4636083) | Is there a subgroup of the general linear group isomorphic to the general linear group? | known | Group Theory, Linear Algebra |  | yes |
+| 298 | [`mse-4644698`](https://lefttosolve.com/p/mse-4644698) | Every twin prime average x > 6 is the sum of two twin prime averages (Code checked up to x ≤ 1,000,000). | open | Number Theory |  |  |
+| 299 | [`mse-4649148`](https://lefttosolve.com/p/mse-4649148) | Are there an infinity of consecutive primes that have no common digit? | open | Number Theory |  |  |
+| 300 | [`mse-4655227`](https://lefttosolve.com/p/mse-4655227) | Marjorie Senechal (2011): "The question of packing tetrahedra is still unsolved" Is it still unsolved? | open | Combinatorics |  |  |
+| 301 | [`mse-468037`](https://lefttosolve.com/p/mse-468037) | Can an odd perfect number be divisible by 101? | open | Number Theory |  |  |
+| 302 | [`mse-4690736`](https://lefttosolve.com/p/mse-4690736) | Does Han-Kobayashi attain the maximal rate-sum of a discrete memoryless very weak interference channel? | open | Number Theory |  |  |
+| 303 | [`mse-470527`](https://lefttosolve.com/p/mse-470527) | Does the sum ∑_(n=1)^(∞)(tan n)/(n²) converge? | open | Number Theory |  |  |
+| 304 | [`mse-4740065`](https://lefttosolve.com/p/mse-4740065) | Five new results on Conway's 99-graph problem | open | Combinatorics |  |  |
+| 305 | [`mse-4745174`](https://lefttosolve.com/p/mse-4745174) | Can all primes greater than 5 be decomposed into the difference of a primorial and a prime? | open | Number Theory |  |  |
+| 306 | [`mse-4750578`](https://lefttosolve.com/p/mse-4750578) | Asymptotic of specific type of recurrence using Riemann integral approximation | open | Real Functions |  |  |
+| 307 | [`mse-4756846`](https://lefttosolve.com/p/mse-4756846) | Conjecture about prime numbers and fibonacci numbers | open | Number Theory |  |  |
+| 308 | [`mse-4767550`](https://lefttosolve.com/p/mse-4767550) | A Number-theoretic Generalization of the Union-closed Sets Conjecture | open | Number Theory |  |  |
+| 309 | [`mse-4769164`](https://lefttosolve.com/p/mse-4769164) | Is there a metric on the plane for which (unit) circles are triangles? | open | Geometry |  |  |
+| 310 | [`mse-4781908`](https://lefttosolve.com/p/mse-4781908) | Is there an algorithm for this variant of the dominating set problem? | known | Combinatorics |  |  |
+| 311 | [`mse-4781942`](https://lefttosolve.com/p/mse-4781942) | Conjecture: If a₁∈ ℤ and aₙ=sec (aₙ₋₁) then the proportion of positive terms approaches (1)/(√(2π)) as n→∞. | open | Dynamical Systems, Sequences & Series |  |  |
+| 312 | [`mse-4782732`](https://lefttosolve.com/p/mse-4782732) | Is the weak Goldbach conjecture proved? | known | Number Theory |  |  |
+| 313 | [`mse-4804070`](https://lefttosolve.com/p/mse-4804070) | Does My Conjecture on Selecting 'Special Nodes' in TSP Matrices to Eliminate 97-99% of Edges Hold Potential for Polynomial Time Solutions? | known | Combinatorics |  | yes |
+| 314 | [`mse-4805933`](https://lefttosolve.com/p/mse-4805933) | Galois theory in combinatorics | open | Combinatorics |  |  |
+| 315 | [`mse-4806891`](https://lefttosolve.com/p/mse-4806891) | Does there exist a midsquare with natural sides and diagonal? | open | Geometry, Number Theory |  |  |
+| 316 | [`mse-4815847`](https://lefttosolve.com/p/mse-4815847) | Can this be done? Split Pascal's triangle (without the 1s) with a straight line into two regions of equal sums. | open | Geometry, Sequences & Series |  |  |
+| 317 | [`mse-4818235`](https://lefttosolve.com/p/mse-4818235) | Does a 3D random walk visit infinitely many primes almost surely? | known | Probability |  | yes |
+| 318 | [`mse-4848183`](https://lefttosolve.com/p/mse-4848183) | Minimum number of edges for a tree that joins the 27 nodes of a 3 × 3 × 3 regular grid | open | Combinatorics |  |  |
+| 319 | [`mse-4848183-c2`](https://lefttosolve.com/p/mse-4848183-c2) | Minimum number of edges for a tree that joins the 27 nodes of a 3 × 3 × 3 regular grid | open | Combinatorics |  |  |
+| 320 | [`mse-4857428`](https://lefttosolve.com/p/mse-4857428) | Is there a rotation formula for the gamma function: Γ(e^(iθ) z) = Γ(z)· F_z(θ), 0≤ θ <2π? | open | Complex Analysis, Special Functions |  |  |
+| 321 | [`mse-4877902`](https://lefttosolve.com/p/mse-4877902) | Are there infinitely many primes that are a highly composite number ± 1? | open | Number Theory |  |  |
+| 322 | [`mse-4887134`](https://lefttosolve.com/p/mse-4887134) | Is N=3· 2ᵏ+1 prime if and only if 2^(N-1)≡ 1 (mod N)? | open | Number Theory |  |  |
+| 323 | [`mse-4891945`](https://lefttosolve.com/p/mse-4891945) | How do you find constants in an k-Tuple conjectures? | open | Number Theory |  |  |
+| 324 | [`mse-4893052`](https://lefttosolve.com/p/mse-4893052) | Conjecture: Two different random triangles (both based on random points on a circle) have the same distribution of side length ratios. | known | Geometry |  | yes |
+| 325 | [`mse-490449`](https://lefttosolve.com/p/mse-490449) | What are some characterizations of the strong and total variation topologies on measures? | known | Functional Analysis, General Topology |  | yes |
+| 326 | [`mse-4906692`](https://lefttosolve.com/p/mse-4906692) | The convergence of the Flint Hills series vs the convergence of lim_(n→∞)(1)/(n³sin²(n)) | open | Number Theory |  |  |
+| 327 | [`mse-4912917`](https://lefttosolve.com/p/mse-4912917) | Is there a path-connected, "anti-convex" subset of ℝ² containing (ℝ∖ ℚ)²? | known | General Topology, Real Functions |  | yes |
+| 328 | [`mse-4930059`](https://lefttosolve.com/p/mse-4930059) | For each integer k, does there exist a k-tuple of primes, (pₙ)_(n=1)ᵏ, s.t. for each n, pₙ₊₁=2pₙ- 1 or pₙ₊₁ =2pₙ+1? | known | Number Theory |  | yes |
+| 329 | [`mse-4932316`](https://lefttosolve.com/p/mse-4932316) | The n-th number open problems | open | Combinatorics |  |  |
+| 330 | [`mse-4932367`](https://lefttosolve.com/p/mse-4932367) | Implications of having access to the Busy Beaver oracle | open | Number Theory |  |  |
+| 331 | [`mse-4934709`](https://lefttosolve.com/p/mse-4934709) | The 27 dots problem | open | Combinatorics |  |  |
+| 332 | [`mse-4937560`](https://lefttosolve.com/p/mse-4937560) | Does the Sequence formed by Intersecting Angle Bisector in a Pentagon converges? | open | Geometry, Sequences & Series |  |  |
+| 333 | [`mse-4941096`](https://lefttosolve.com/p/mse-4941096) | Is there a digraph with these 3 properties? | open | Combinatorics |  |  |
+| 334 | [`mse-4945262`](https://lefttosolve.com/p/mse-4945262) | Is there a "nice" description of Bousfield localisation at H ℤ? | open | General Topology |  |  |
+| 335 | [`mse-4946715`](https://lefttosolve.com/p/mse-4946715) | Collatz sequence but multiplying by a large odd number rather than 3. What is the simplest way to prove that a sequence goes off to infinity? | open | Number Theory |  |  |
+| 336 | [`mse-4948667`](https://lefttosolve.com/p/mse-4948667) | T/F: If α∈ ℝ_(>1) is not Pisot, then {⌊αⁿ⌋:n∈ ℕ} contains infinitely many odd and even integers | known | Number Theory |  | yes |
+| 337 | [`mse-4948679`](https://lefttosolve.com/p/mse-4948679) | Is there a Log-Sobolev inequality for Lebesgue measure on [0,1] on compact subsets of ℝⁿ? | known | Functional Analysis, Real Functions |  | yes |
+| 338 | [`mse-49627`](https://lefttosolve.com/p/mse-49627) | Weak version of Fortune's conjecture | open | Number Theory |  |  |
+| 339 | [`mse-4968637`](https://lefttosolve.com/p/mse-4968637) | Do there exist 4th+ order ODEs whose solutions are closed under composition? | known | Complex Analysis, PDEs |  | yes |
+| 340 | [`mse-4969667`](https://lefttosolve.com/p/mse-4969667) | Can Dickson's conjecture with bᵢ=1 be proven for one n, given that there are no obvious divisibility restrictions preventing this from happening? | open | Number Theory |  |  |
+| 341 | [`mse-4973515`](https://lefttosolve.com/p/mse-4973515) | Could the Relativity of Time Impact the P vs NP Problem? | known | Number Theory |  | yes |
+| 342 | [`mse-4977548`](https://lefttosolve.com/p/mse-4977548) | Conjecture: Every Non-Zero Integer as the Difference of a Semiprime and a Prime | open | Number Theory |  |  |
+| 343 | [`mse-4984647`](https://lefttosolve.com/p/mse-4984647) | Prove or disprove: ∀ a ≠ k², ∃ b, a³ - b² ∈ ℙ | open | Number Theory |  |  |
+| 344 | [`mse-4987006`](https://lefttosolve.com/p/mse-4987006) | Are cage graphs Hamiltonian? | open | Combinatorics |  |  |
+| 345 | [`mse-4989540`](https://lefttosolve.com/p/mse-4989540) | Conjecture: the integer cosets of ideals are Noetherian | known | Number Theory |  | yes |
+| 346 | [`mse-5008052`](https://lefttosolve.com/p/mse-5008052) | Is it known that all primes can be expressed as a square number minus a prime number? | open | Number Theory |  |  |
+| 347 | [`mse-5011086`](https://lefttosolve.com/p/mse-5011086) | Is there a formula to generate all n - step odd numbers that all reduce to 1? | open | Number Theory |  |  |
+| 348 | [`mse-5011183`](https://lefttosolve.com/p/mse-5011183) | Is there a ring whose unit group is the p-Prüfer group? | known | Commutative Algebra, Group Theory |  | yes |
+| 349 | [`mse-5025318`](https://lefttosolve.com/p/mse-5025318) | Is there a surjective polynomial function ℕ²→ ℤ²? | open | Commutative Algebra, Real Functions |  | yes |
+| 350 | [`mse-5038841`](https://lefttosolve.com/p/mse-5038841) | Is this "easier" Collatz conjecture (in particular, it is the Collatz conjecture with an additional rule) provable by elementary means? | open | Number Theory |  |  |
+| 351 | [`mse-5042058`](https://lefttosolve.com/p/mse-5042058) | Are there infinitely many primes of the form p + q + 1 where p and q are (not necessarily distinct) primes? | known | Number Theory |  | yes |
+| 352 | [`mse-5042704`](https://lefttosolve.com/p/mse-5042704) | Is there a standard algorithm to recover a representation of U(n) from its character? | open | Group Theory, Linear Algebra |  |  |
+| 353 | [`mse-5049175`](https://lefttosolve.com/p/mse-5049175) | Conjecture about gcd of Faulhaber's Polynomials. | open | General Algebra |  |  |
+| 354 | [`mse-5079681`](https://lefttosolve.com/p/mse-5079681) | Is the leading digit of the decimal expansion of the prime zeta function at n equal to the first digit of 5ⁿ, for all integers n ≥ 10? | open | Number Theory |  | yes |
+| 355 | [`mse-5091826`](https://lefttosolve.com/p/mse-5091826) | Riemann-Liouville fractional integral operator norm and related singular value problem | open | Number Theory |  |  |
+| 356 | [`mse-5094186`](https://lefttosolve.com/p/mse-5094186) | On the difference between consecutive maximal prime gaps | open | Number Theory |  |  |
+| 357 | [`mse-5095518`](https://lefttosolve.com/p/mse-5095518) | What makes one p-adic isometry be rational preserving, and another not? | open | Number Theory |  |  |
+| 358 | [`mse-5097283`](https://lefttosolve.com/p/mse-5097283) | Are 1,2,5,10 the only solutions of 3ⁿ⁺¹ (mod 2ⁿ) > 2ⁿ-1.5ⁿ? | open | Number Theory |  |  |
+| 359 | [`mse-5099016`](https://lefttosolve.com/p/mse-5099016) | Removing Vertices from Graphs by Reductions - a Continuation of an Unsolved Problem | known | Combinatorics |  | yes |
+| 360 | [`mse-5099977`](https://lefttosolve.com/p/mse-5099977) | For every whole number n ≥ 2, there is at least one k with 1 ≤ k ≤ n such that n + k and nk + 1 are prime numbers. | open | Number Theory |  |  |
+| 361 | [`mse-5100758`](https://lefttosolve.com/p/mse-5100758) | Is it true that the sequence {n sin(nⁿ/2)} is unbounded but doesn't tend to infinity? | open | Number Theory, Real Functions |  |  |
+| 362 | [`mse-5102549`](https://lefttosolve.com/p/mse-5102549) | Is there is a Jordan curve that approximates a circle, so that any “square inscribed in the curve” must be a tiny square and cannot be a large one? | open | Geometry |  |  |
+| 363 | [`mse-5109464`](https://lefttosolve.com/p/mse-5109464) | Rational points and sections on a family of genus-2 hyperelliptic curves | open | Number Theory |  |  |
+| 364 | [`mse-5112273`](https://lefttosolve.com/p/mse-5112273) | Do there exist α, β ∈ (0, π/2) that are distinct rational multiples of π such that (sin α)/(sin β) is rational? | known | Real Functions |  | yes |
+| 365 | [`mse-5113277`](https://lefttosolve.com/p/mse-5113277) | What is the physical sense of "no blowups" in Navier-Stokes? | open | Number Theory |  |  |
+| 366 | [`mse-511378`](https://lefttosolve.com/p/mse-511378) | Apery's constant | open | Number Theory |  |  |
+| 367 | [`mse-511378-c2`](https://lefttosolve.com/p/mse-511378-c2) | Apery's constant | open | Number Theory |  |  |
+| 368 | [`mse-5116875`](https://lefttosolve.com/p/mse-5116875) | Exotic Smooth/PL Structures on Projective Spaces | open | Number Theory |  |  |
+| 369 | [`mse-511808`](https://lefttosolve.com/p/mse-511808) | Using the Brun Sieve to show very weak approximation to twin prime conjecture | known | Number Theory |  | yes |
+| 370 | [`mse-5120935`](https://lefttosolve.com/p/mse-5120935) | Behavior of polynomial roots when removing a single term. | known | Commutative Algebra, Complex Analysis |  | yes |
+| 371 | [`mse-5124478`](https://lefttosolve.com/p/mse-5124478) | Is there a classification of ℵ₀-categorical varieties? | open | Logic & Foundations |  |  |
+| 372 | [`mse-5124478-c2`](https://lefttosolve.com/p/mse-5124478-c2) | Is there a classification of ℵ₀-categorical varieties? | open | Logic & Foundations |  |  |
+| 373 | [`mse-5127397`](https://lefttosolve.com/p/mse-5127397) | Characterization of complete ultrametric vector space | known | General Topology |  | yes |
+| 374 | [`mse-5129856`](https://lefttosolve.com/p/mse-5129856) | How small is Pr (TU=TV) for a random Toeplitz matrix over ℤ? | open | General Algebra |  |  |
+| 375 | [`mse-5131524`](https://lefttosolve.com/p/mse-5131524) | How did Birch and Swinnerton-Dyer arrive at their conjecture? | open | Algebraic Geometry, Number Theory |  |  |
+| 376 | [`mse-5133875`](https://lefttosolve.com/p/mse-5133875) | Signs of polynomials in e and π | open | General Algebra |  |  |
+| 377 | [`mse-5135958`](https://lefttosolve.com/p/mse-5135958) | A conjecture on twin prime indices within the interval of their squares: ((6k-1)², (6k+1)²) | open | Number Theory |  |  |
+| 378 | [`mse-5142361`](https://lefttosolve.com/p/mse-5142361) | Do there exist finitely many primes p such that there exists k ∈ [1,p] with ordₚ(k) = q such that k^(p-1) ≡ 1 (mod p²)? | open | Number Theory |  |  |
+| 379 | [`mse-5150281`](https://lefttosolve.com/p/mse-5150281) | A simple sum of powers conjecture ∑_(i=1)^p aᵢ^p = u | open | Number Theory |  |  |
+| 380 | [`mse-5150791`](https://lefttosolve.com/p/mse-5150791) | Is every prime P ≥ 5 of the form ab + c − 1 with a, b, c prime? (Marnell's prime + semiprime conjecture for n = P + 1) | open | Number Theory |  |  |
+| 381 | [`mse-5153000`](https://lefttosolve.com/p/mse-5153000) | Are twin prime middles m = pₖ+1 = pₖ₊₁-1 > 348 always midpoints of two other twin prime middles? | open | Number Theory |  |  |
+| 382 | [`mse-5153990`](https://lefttosolve.com/p/mse-5153990) | Is there a Fibonacci number that is the area of a right triangle with integer sides? (Mohanty–Mohanty Conjecture 4) | open | Number Theory |  |  |
+| 383 | [`mse-5154430`](https://lefttosolve.com/p/mse-5154430) | Are there any known counterexamples or heuristics for a prime in (n², n² + ⌊(n+1)/2⌋] for n ≠ 5? | open | Number Theory |  |  |
+| 384 | [`mse-537719`](https://lefttosolve.com/p/mse-537719) | A characterization of Henselian rings | open | Algebraic Geometry, Commutative Algebra |  | yes |
+| 385 | [`mse-548549`](https://lefttosolve.com/p/mse-548549) | When is a number like "ddd...ddd"+1 (where d is a digit) a perfect square or a prime? | open | Number Theory |  |  |
+| 386 | [`mse-550021`](https://lefttosolve.com/p/mse-550021) | Characterization of Convex Polygons | known | Geometry |  | yes |
+| 387 | [`mse-604121`](https://lefttosolve.com/p/mse-604121) | qsin q is small | open | Number Theory |  |  |
+| 388 | [`mse-608898`](https://lefttosolve.com/p/mse-608898) | A light beam enters a closed room. What is the maximal number of reflections? | open | Number Theory |  |  |
+| 389 | [`mse-622434`](https://lefttosolve.com/p/mse-622434) | Perfect cuboid cube | known | Number Theory |  | yes |
+| 390 | [`mse-69180`](https://lefttosolve.com/p/mse-69180) | Can the 57-cell be made in vZome without strut crossings? | open | Combinatorics |  |  |
+| 391 | [`mse-69325`](https://lefttosolve.com/p/mse-69325) | Social Golfer Problem - Quintets | open | Combinatorics |  |  |
+| 392 | [`mse-698138`](https://lefttosolve.com/p/mse-698138) | Can the twin prime conjecture be solved in this way? | known | Number Theory |  |  |
+| 393 | [`mse-698186`](https://lefttosolve.com/p/mse-698186) | Conjecture related to the Erdős discrepancy problem | open | Number Theory |  | yes |
+| 394 | [`mse-705193`](https://lefttosolve.com/p/mse-705193) | Does there exist a vector field s.t. all orbits are dense on ℝ² | known | General Topology, Manifolds |  | yes |
+| 395 | [`mse-74502`](https://lefttosolve.com/p/mse-74502) | Is there a ccc but not separable space X with a zeroset-diagonal, that isn't submetrizable? | open | Number Theory |  |  |
+| 396 | [`mse-788687`](https://lefttosolve.com/p/mse-788687) | Prove that there exists an m such that for any n>m there exists at least one prime between cₙ and n | known | Number Theory |  | yes |
+| 397 | [`mse-807649`](https://lefttosolve.com/p/mse-807649) | Why the proof of Catalan's conjecture is not easily generalizable? | open | Combinatorics |  |  |
+| 398 | [`mse-821275`](https://lefttosolve.com/p/mse-821275) | Coding Forcing Notions by Ordinal Numbers: A Possible Approach to Shelah-Foreman-Magidor Conjecture | unformalized | Number Theory |  |  |
+| 399 | [`mse-823134`](https://lefttosolve.com/p/mse-823134) | Zhang's theorem and Polignac's conjecture | open | Number Theory |  |  |
+| 400 | [`mse-833507`](https://lefttosolve.com/p/mse-833507) | What do we know about Sorli's Conjecture and Odd Perfect Numbers? | open | Number Theory |  |  |
+| 401 | [`mse-861865`](https://lefttosolve.com/p/mse-861865) | Research Topics Needed | unformalized | Combinatorics |  |  |
+| 402 | [`mse-870912`](https://lefttosolve.com/p/mse-870912) | Open problems in Federer's Geometric Measure Theory | known | Measure & Integration |  | yes |
+| 403 | [`mse-872918`](https://lefttosolve.com/p/mse-872918) | Mathematical conjectures believed to be false | open | Number Theory |  |  |
+| 404 | [`mse-882559`](https://lefttosolve.com/p/mse-882559) | On the indivisibility of odd perfect numbers by small numbers | open | Number Theory |  |  |
+| 405 | [`mse-886041`](https://lefttosolve.com/p/mse-886041) | Conjecture---Identity for Sieve of Eratosthenes collisions. | open | Number Theory |  | yes |
+| 406 | [`mse-8921`](https://lefttosolve.com/p/mse-8921) | A conjecture of parallelogram inside convex and central symmetric curve | known | Number Theory |  | yes |
+| 407 | [`mse-89895`](https://lefttosolve.com/p/mse-89895) | Panel structure on epi F** | open | Number Theory |  |  |
+| 408 | [`mse-903936`](https://lefttosolve.com/p/mse-903936) | Problem solving: project crashing time | open | Number Theory |  |  |
+| 409 | [`mse-922134`](https://lefttosolve.com/p/mse-922134) | Is it true that γ_(⌊logΓ(x)⌋)∼ 2π x? | open | Number Theory, Special Functions |  |  |
+| 410 | [`mse-948616`](https://lefttosolve.com/p/mse-948616) | A variation of Fermat's little theorem in the form a^(n-d)≡ a (mod p). | known | Number Theory |  | yes |
+| 411 | [`mse-95119`](https://lefttosolve.com/p/mse-95119) | Are there infinitely many primes of the form 6²ⁿ+1 or only finitely many? | open | Number Theory |  |  |
+| 412 | [`mse-956720`](https://lefttosolve.com/p/mse-956720) | Sum on digits of powers of two is not too large | known | Number Theory |  | yes |
+| 413 | [`mse-997604`](https://lefttosolve.com/p/mse-997604) | likely open number theory problem: finite sum of ζ(2) equal to a square of rationals | open | Number Theory |  | yes |

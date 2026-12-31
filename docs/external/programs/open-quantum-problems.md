@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Open%20Quantum%20Problems) · 
 
-Targets 20 · card open 14 · mirrored open 16 · solved by kind (site claim): `warmup: 4` · kinds open/known/warmup/unformalized/other = 16/0/4/0/0 · snapshot `2cac08a5a69d4d2c` (`2026-12-30T07:44:57Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
+Targets 20 · card open 13 · mirrored open 16 · solved by kind (site claim): `warmup: 4` · kinds open/known/warmup/unformalized/other = 16/0/4/0/0 · snapshot `638b5ab8aa656d6a` (`2026-12-31T07:48:48Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
 
 Back to [all programs](../PROGRAMS.md).
 

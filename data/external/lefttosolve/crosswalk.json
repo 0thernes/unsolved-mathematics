@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "snapshot_content_sha256": "2cac08a5a69d4d2c5918cc9f7ef56bf44fa3198c5fdfad6b4f329924c413831b",
+  "snapshot_content_sha256": "638b5ab8aa656d6ac6247930980831f751fa858d03efa8c85e8bfba2770a0955",
   "rule": "Across the 22 formal/curated programs (excluding raw Q&A/comment streams), an external item matches an Atlas problem when the NFKD-folded, lower-cased, punctuation-free item base title (text before ' — ') equals the Atlas title, optionally after stripping trailing generic words (conjecture/problem/hypothesis/theorem/question); data/external/crosswalk-overrides.yaml adds reviewed ids (optionally fixing their relation) or removes false positives. Default relation=primary iff the id has no '.variants.' segment and the title has no ' — ' suffix; 'related' links never raise status signals.",
   "summary": {
     "atlas_problems": 120,
@@ -1170,7 +1170,7 @@
           "program_slug": "wikipedia-list-not-formalized",
           "title": "Unique games conjecture",
           "kind": "known",
-          "site_solved_flag": false,
+          "site_solved_flag": true,
           "relation": "primary",
           "via": "normalized-title"
         }
@@ -1386,7 +1386,7 @@
           "program_slug": "wikipedia-list-not-formalized",
           "title": "Falconer's conjecture",
           "kind": "known",
-          "site_solved_flag": false,
+          "site_solved_flag": true,
           "relation": "primary",
           "via": "curated-override"
         }

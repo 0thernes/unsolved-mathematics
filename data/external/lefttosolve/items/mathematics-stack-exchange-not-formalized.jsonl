@@ -105,7 +105,9 @@
 {"fields": ["Number Theory"], "id": "mse-2347403", "kind": "open", "prize": null, "solved": false, "title": "On an inequality for a sequence involving twin primes, on assumption of the Twin Prime conjecture"}
 {"fields": ["Number Theory"], "id": "mse-2359790", "kind": "open", "prize": null, "solved": true, "title": "k-tuple Admissibility?"}
 {"fields": ["Number Theory"], "id": "mse-2360165", "kind": "open", "prize": null, "solved": false, "title": "Euler Totient of Numbers Between Twin Primes."}
+{"fields": ["Number Theory"], "id": "mse-2360165-c2", "kind": "open", "prize": null, "solved": false, "title": "Euler Totient of Numbers Between Twin Primes."}
 {"fields": ["Number Theory"], "id": "mse-2363374", "kind": "known", "prize": null, "solved": true, "title": "Number of monomials in aₙ=aₙ₋₁+(aₙ₋₂)² with a₁=a, a₂=b"}
+{"fields": ["Number Theory"], "id": "mse-2363374-c2", "kind": "known", "prize": null, "solved": true, "title": "Number of monomials in aₙ=aₙ₋₁+(aₙ₋₂)² with a₁=a, a₂=b"}
 {"fields": ["Functional Analysis", "Measure & Integration"], "id": "mse-2378141", "kind": "open", "prize": null, "solved": false, "title": "A characterization of the \"Direct Integral\" construction in terms of the properties it satisfies?"}
 {"fields": ["Number Theory"], "id": "mse-2390542", "kind": "open", "prize": null, "solved": false, "title": "A conjecture about an unlimited path"}
 {"fields": ["Number Theory"], "id": "mse-2392150", "kind": "open", "prize": null, "solved": false, "title": "Yet an other conjecture about odd numbers n=a+b such that a²+b² is prime"}
@@ -119,13 +121,14 @@
 {"fields": ["Number Theory"], "id": "mse-2493889", "kind": "open", "prize": null, "solved": false, "title": "The fractal dimension of the Kolakoski sequence is 2-1/e"}
 {"fields": ["General Algebra"], "id": "mse-2494916", "kind": "open", "prize": null, "solved": false, "title": "Consequences of the Classification of Finite Simple Groups"}
 {"fields": ["Geometry"], "id": "mse-253518", "kind": "open", "prize": null, "solved": false, "title": "Dissecting a polyomino to tile a copy rotated 45^∘ and scaled by √2"}
+{"fields": ["Geometry"], "id": "mse-253518-c2", "kind": "open", "prize": null, "solved": false, "title": "Dissecting a polyomino to tile a copy rotated 45^∘ and scaled by √2"}
 {"fields": ["Measure & Integration", "Sequences & Series"], "id": "mse-2577336", "kind": "open", "prize": null, "solved": false, "title": "Is there a closed form for ₄ F₃(1,1,1,3; 3/2,5/2,5/2;1)?"}
 {"fields": ["General Topology", "Measure & Integration"], "id": "mse-2580732", "kind": "open", "prize": null, "solved": false, "title": "Is there a concept of a 'measurable manifold'?"}
 {"fields": ["Number Theory"], "id": "mse-2581541", "kind": "open", "prize": null, "solved": false, "title": "On super-logarithmic Collatz numbers"}
 {"fields": ["Number Theory"], "id": "mse-2615963", "kind": "open", "prize": null, "solved": false, "title": "A congruence involving Chebyshev polynomials"}
 {"fields": ["Real Functions", "Sequences & Series"], "id": "mse-2621776", "kind": "open", "prize": null, "solved": false, "title": "The sequence aₙ=⌊ eⁿ⌋ contains infinitely many odd and infinitely many even terms"}
 {"fields": ["Combinatorics"], "id": "mse-263131", "kind": "open", "prize": null, "solved": false, "title": "Is there a Steiner system S(6,9,45)?"}
-{"fields": ["Algebraic Geometry", "Manifolds"], "id": "mse-2633765", "kind": "unformalized", "prize": null, "solved": false, "title": "à la Shafarevich conjecture for the moduli space of Calabi-Yau manifolds"}
+{"fields": ["Algebraic Geometry", "Manifolds"], "id": "mse-2633765", "kind": "open", "prize": null, "solved": false, "title": "à la Shafarevich conjecture for the moduli space of Calabi-Yau manifolds"}
 {"fields": ["Number Theory"], "id": "mse-2637546", "kind": "known", "prize": null, "solved": true, "title": "What is the name of the conjecture related to what Matt Parker has called \"The Square-Sum Problem\"?"}
 {"fields": ["Number Theory"], "id": "mse-2645263", "kind": "open", "prize": null, "solved": false, "title": "On the conjecture that, for every n, ⌊ e^((p_(n²)#)/(p_(n² + 1)))⌋ is a square number."}
 {"fields": ["Dynamical Systems"], "id": "mse-2668341", "kind": "open", "prize": null, "solved": false, "title": "Can I define the Julia and Fatou sets of a complex non rational function? If not, how can I characterize this fractal?"}
@@ -179,6 +182,7 @@
 {"fields": ["Number Theory"], "id": "mse-3230707-c2", "kind": "open", "prize": null, "solved": false, "title": "Is there a maximum number of consecutive sexy prime pair sums that are all divisible by 10?"}
 {"fields": ["Number Theory"], "id": "mse-3241568", "kind": "known", "prize": null, "solved": true, "title": "An asymptotic series for small ∏_(k=n)^∞ sinc(2⁻ᵏπ), n→∞"}
 {"fields": ["Measure & Integration", "Special Functions"], "id": "mse-3257042", "kind": "open", "prize": null, "solved": false, "title": "Is there an identity between the Clausen function $\\rm{Cl}_8\\left(\\frac\\pi3\\right)$ and $\\sum_{n=1}^\\infty \\frac{1}{n^9\\,\\binom {2n}n}$?"}
+{"fields": ["Measure & Integration", "Special Functions"], "id": "mse-3257042-c2", "kind": "open", "prize": null, "solved": false, "title": "Is there an identity between the Clausen function $\\rm{Cl}_8\\left(\\frac\\pi3\\right)$ and $\\sum_{n=1}^\\infty \\frac{1}{n^9\\,\\binom {2n}n}$?"}
 {"fields": ["Number Theory"], "id": "mse-3257373", "kind": "open", "prize": null, "solved": false, "title": "Is ⌊ ζ(-n) ⌋ only prime for n=23?"}
 {"fields": ["Number Theory"], "id": "mse-3261953", "kind": "open", "prize": null, "solved": false, "title": "Refinement of Bertrand's Postulate"}
 {"fields": ["Number Theory"], "id": "mse-3268475", "kind": "open", "prize": null, "solved": false, "title": "Collatz conjecture, Tao-Collatz remainder and mod n."}
@@ -258,7 +262,7 @@
 {"fields": ["Number Theory"], "id": "mse-4226512", "kind": "known", "prize": null, "solved": true, "title": "What's the link between de Bruijn-Newman constant and RH"}
 {"fields": ["Number Theory"], "id": "mse-4238053", "kind": "open", "prize": null, "solved": false, "title": "Trying to prove the Erdős–Straus conjecture"}
 {"fields": ["Number Theory"], "id": "mse-4248961", "kind": "unformalized", "prize": null, "solved": false, "title": "Open problems in Proof theory and Logic"}
-{"fields": ["Algebraic Geometry", "Logic & Foundations"], "id": "mse-4250823", "kind": "open", "prize": null, "solved": false, "title": "Is there any reason to consider the bounded derived category?"}
+{"fields": ["Algebraic Geometry", "Logic & Foundations"], "id": "mse-4250823", "kind": "known", "prize": null, "solved": true, "title": "Is there any reason to consider the bounded derived category?"}
 {"fields": ["Number Theory"], "id": "mse-4263930", "kind": "open", "prize": null, "solved": false, "title": "On odd perfect numbers pᵏ m² with special prime p satisfying m² - pᵏ = 2^r t - Part IV"}
 {"fields": ["Number Theory"], "id": "mse-4265002", "kind": "open", "prize": null, "solved": false, "title": "On odd perfect numbers pᵏ m² with special prime p satisfying m² - pᵏ = 2^r t - Part V"}
 {"fields": ["Geometry"], "id": "mse-4265952", "kind": "known", "prize": null, "solved": true, "title": "Inequality conjecture for convex pentagons"}

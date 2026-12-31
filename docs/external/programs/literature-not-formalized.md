@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Literature%20%28not%20formalized%29) · 
 
-Targets 14 · card open 12 · mirrored open 14 · solved by kind (site claim): `0` · kinds open/known/warmup/unformalized/other = 14/0/0/0/0 · snapshot `2cac08a5a69d4d2c` (`2026-12-30T07:44:57Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
+Targets 14 · card open 12 · mirrored open 14 · solved by kind (site claim): `0` · kinds open/known/warmup/unformalized/other = 14/0/0/0/0 · snapshot `638b5ab8aa656d6a` (`2026-12-31T07:48:48Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
 
 Back to [all programs](../PROGRAMS.md).
 

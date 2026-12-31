@@ -114,7 +114,7 @@
 {"fields": ["Combinatorics"], "id": "wp-every-bridgeless-graph-has-a-nowhere-zero-5-flow", "kind": "open", "prize": null, "solved": false, "title": "Every bridgeless graph has a nowhere-zero 5-flow"}
 {"fields": ["General Algebra"], "id": "wp-existence-of-perfect-cuboids-and-associated-cuboid-conjectures", "kind": "open", "prize": null, "solved": false, "title": "Existence of a perfect cuboid"}
 {"fields": ["Number Theory"], "id": "wp-exponent-pair-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Exponent pair conjecture"}
-{"fields": ["Geometry"], "id": "wp-falconer-s-conjecture", "kind": "known", "prize": null, "solved": false, "title": "Falconer's conjecture"}
+{"fields": ["Geometry"], "id": "wp-falconer-s-conjecture", "kind": "known", "prize": null, "solved": true, "title": "Falconer's conjecture"}
 {"fields": ["General Algebra"], "id": "wp-farrell-jones-conjecture-on-whether-certain-assembly-maps-are-isomorphisms", "kind": "open", "prize": null, "solved": false, "title": "Farrell–Jones conjecture on whether certain assembly maps are isomorphisms."}
 {"fields": ["Dynamical Systems"], "id": "wp-fatou-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Fatou conjecture"}
 {"fields": ["Number Theory"], "id": "wp-feit-thompson-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Feit–Thompson conjecture"}
@@ -220,6 +220,7 @@
 {"fields": ["Number Theory"], "id": "wp-new-mersenne-conjecture", "kind": "open", "prize": null, "solved": false, "title": "New Mersenne conjecture"}
 {"fields": ["Number Theory"], "id": "wp-newman-s-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Newman's conjecture"}
 {"fields": ["Combinatorics"], "id": "wp-no-three-in-line-problem", "kind": "open", "prize": null, "solved": false, "title": "No-three-in-line problem"}
+{"fields": ["Combinatorics"], "id": "wp-no-three-in-line-problem-c2", "kind": "open", "prize": null, "solved": false, "title": "No-three-in-line problem"}
 {"fields": ["General Topology"], "id": "wp-novikov-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Novikov conjecture"}
 {"fields": ["Logic & Foundations"], "id": "wp-o-minimal", "kind": "open", "prize": null, "solved": false, "title": "O-minimal structures with a trans-exponential function"}
 {"fields": ["Combinatorics"], "id": "wp-oberwolfach-problem", "kind": "open", "prize": null, "solved": false, "title": "Oberwolfach problem"}
@@ -288,7 +289,7 @@
 {"fields": ["Convex & Discrete Geometry"], "id": "wp-ulam-s-packing-conjecture-about-the-identity-of-the-worst-packing-convex-solid", "kind": "open", "prize": null, "solved": false, "title": "Ulam's packing conjecture about the identity of the worst-packing convex solid"}
 {"fields": ["Combinatorics"], "id": "wp-unfriendly-partition-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Unfriendly partition conjecture"}
 {"fields": ["General Algebra"], "id": "wp-uniform-boundedness-conjecture-for-rational-points", "kind": "open", "prize": null, "solved": false, "title": "Uniform boundedness conjecture for rational points"}
-{"fields": ["Computational Complexity"], "id": "wp-unique-games-conjecture", "kind": "known", "prize": null, "solved": false, "title": "Unique games conjecture"}
+{"fields": ["Computational Complexity"], "id": "wp-unique-games-conjecture", "kind": "known", "prize": null, "solved": true, "title": "Unique games conjecture"}
 {"fields": ["Number Theory"], "id": "wp-uniqueness-conjecture-for-markov-numbers", "kind": "open", "prize": null, "solved": false, "title": "Uniqueness conjecture for Markov numbers"}
 {"fields": ["Combinatorics"], "id": "wp-universal-point-sets-of-subquadratic-size-for-planar-graphs", "kind": "known", "prize": null, "solved": true, "title": "Universal point sets of subquadratic size for planar graphs"}
 {"fields": ["General Topology"], "id": "wp-unknotting-problem", "kind": "open", "prize": null, "solved": false, "title": "Unknotting problem"}

@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Open%20problems%20in%20information%20theory%20%28gokhanmergen%29) · 
 
-Targets 6 · card open 2 · mirrored open 4 · solved by kind (site claim): `known: 2` · kinds open/known/warmup/unformalized/other = 4/2/0/0/0 · snapshot `2cac08a5a69d4d2c` (`2026-12-30T07:44:57Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
+Targets 6 · card open 2 · mirrored open 4 · solved by kind (site claim): `known: 2` · kinds open/known/warmup/unformalized/other = 4/2/0/0/0 · snapshot `638b5ab8aa656d6a` (`2026-12-31T07:48:48Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
 
 Back to [all programs](../PROGRAMS.md).
 

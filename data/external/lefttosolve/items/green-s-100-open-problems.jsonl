@@ -279,5 +279,5 @@
 {"fields": ["Combinatorics"], "id": "Green97.green_97.variants.alpha", "kind": "open", "prize": null, "solved": false, "title": "Ben Green's Open Problem 97 — alpha"}
 {"fields": ["Combinatorics"], "id": "Green97.green_97.variants.bowtell_keevash", "kind": "known", "prize": null, "solved": true, "title": "Bowtell and Keevash."}
 {"fields": ["Combinatorics"], "id": "Green97.green_97.variants.eberhard_manners_mrazovic", "kind": "known", "prize": null, "solved": true, "title": "Eberhard, Manners and Mrazović."}
-{"fields": ["Combinatorics"], "id": "Green97.green_97.variants.simkin", "kind": "known", "prize": null, "solved": false, "title": "Simkin's theorem."}
+{"fields": ["Combinatorics"], "id": "Green97.green_97.variants.simkin", "kind": "known", "prize": null, "solved": true, "title": "Simkin's theorem."}
 {"fields": ["Combinatorics"], "id": "Green97.green_97.variants.toroidal", "kind": "open", "prize": null, "solved": false, "title": "Ben Green's Open Problem 97 — toroidal"}

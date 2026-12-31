@@ -3,6 +3,7 @@
 {"fields": ["Number Theory"], "id": "all-functions-f-from-the-natural-numbers-to-the-integers-wit-p-0064", "kind": "open", "prize": null, "solved": false, "title": "All functions f from the natural numbers to the integers with f(x+f(y))² = f(x²) + 2f(x|f(y)|) + f(y²)"}
 {"fields": ["Combinatorics", "Group Theory"], "id": "amarra-devillers-praeger-conjecture-5-6", "kind": "open", "prize": null, "solved": false, "title": "Amarra–Devillers–Praeger automorphism conjecture for rectangular designs"}
 {"fields": ["Combinatorics"], "id": "antichain-shadow-bounded-vc-dimension", "kind": "open", "prize": null, "solved": false, "title": "Shadows of antichains with bounded VC-dimension"}
+{"fields": ["Combinatorics"], "id": "antichain-shadow-bounded-vc-dimension-c2", "kind": "open", "prize": null, "solved": false, "title": "Shadows of antichains with bounded VC-dimension"}
 {"fields": ["Number Theory"], "id": "are-561-and-6601-the-only-carmichael-numbers-with-gcd-p-1-q-p-0118", "kind": "open", "prize": null, "solved": false, "title": "Are 561 and 6601 the only Carmichael numbers with gcd(p−1, q−1) = 2 for all pairs of prime factors?"}
 {"fields": ["Combinatorics"], "id": "are-there-exactly-two-binary-8-deck-collisions-at-length-67-p-0063", "kind": "open", "prize": null, "solved": false, "title": "Are there exactly two binary 8-deck collisions at length 67?"}
 {"fields": ["Combinatorics", "Graph Theory"], "id": "arxiv-2603-27559-sec7", "kind": "open", "prize": null, "solved": false, "title": "Mizzi's Section 7 cycle-structure conjectures for unstable and TF-cousin graphs"}
@@ -143,7 +144,7 @@
 {"fields": ["Algebraic Topology", "Manifolds"], "id": "fox-trapezoidal-conjecture-alternating-knots", "kind": "open", "prize": null, "solved": false, "title": "Fox's trapezoidal conjecture for alternating knots"}
 {"fields": ["Approximation", "Computational Complexity"], "id": "fpt-not-equal-w1-conjecture", "kind": "open", "prize": null, "solved": false, "title": "FPT ≠ W[1] Conjecture in Parameterized Complexity"}
 {"fields": ["Combinatorics", "Number Theory"], "id": "furedi-ruszinko-near-linear-six-point-avoidance", "kind": "open", "prize": null, "solved": false, "title": "Near-linear sets avoiding the Füredi–Ruszinkó six-point pattern"}
-{"fields": ["Algebraic Topology", "Combinatorics"], "id": "gal-gamma-positivity-flag-homology-spheres", "kind": "unformalized", "prize": null, "solved": false, "title": "Gal's gamma-positivity conjecture for flag rational homology spheres"}
+{"fields": ["Algebraic Topology", "Combinatorics"], "id": "gal-gamma-positivity-flag-homology-spheres", "kind": "open", "prize": null, "solved": false, "title": "Gal's gamma-positivity conjecture for flag rational homology spheres"}
 {"fields": ["Number Theory"], "id": "gallagher-s-exponential-law-for-normalized-prime-gaps-p-0116", "kind": "open", "prize": null, "solved": false, "title": "Gallagher's exponential law for normalized prime gaps"}
 {"fields": ["Logic & Foundations", "Order & Lattices"], "id": "galvin-countable-chain-cover-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Galvin’s conjecture on countable chain covers"}
 {"fields": ["Group Theory"], "id": "gauss-group-values-below-seven-halves", "kind": "open", "prize": null, "solved": false, "title": "Small values of the group-theoretical Gauss function"}

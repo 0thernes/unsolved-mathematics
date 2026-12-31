@@ -10,7 +10,7 @@
 {"fields": ["Computer Science", "Logic & Foundations"], "id": "b2-clopen-01104", "kind": "open", "prize": null, "solved": false, "title": "Rolling-die Hamiltonian cycle on a fully labelled rectangle: NP-complete?"}
 {"fields": ["Computer Science"], "id": "b2-ordos-007", "kind": "open", "prize": null, "solved": false, "title": "Tight ratio for edge-weighted online matching with free disposal"}
 {"fields": ["Computer Science"], "id": "b2-ordos-057", "kind": "open", "prize": null, "solved": false, "title": "Best Polynomial-Time Approximation for Restricted Santa Claus"}
-{"fields": ["Computer Science"], "id": "b2-tcs-0771", "kind": "unformalized", "prize": null, "solved": false, "title": "Polynomial-time computation of planar treewidth"}
+{"fields": ["Computer Science"], "id": "b2-tcs-0771", "kind": "open", "prize": null, "solved": false, "title": "Polynomial-time computation of planar treewidth"}
 {"fields": ["Computer Science"], "id": "b2-tcs-6586", "kind": "open", "prize": null, "solved": false, "title": "Deterministic linear-time static dictionaries"}
 {"fields": ["Computer Science"], "id": "b2-tcs-6588", "kind": "open", "prize": null, "solved": false, "title": "Polylogarithmic approximation for Directed Steiner Tree"}
 {"fields": ["Computational Complexity", "Computer Science"], "id": "b2-tcs-6592", "kind": "open", "prize": null, "solved": false, "title": "FPT versus W[1]"}
@@ -85,7 +85,7 @@
 {"fields": ["Computer Science", "Logic & Foundations"], "id": "bb6-two-unused-potential-cryptid", "kind": "open", "prize": null, "solved": false, "title": "A 6-state machine with only ten instructions, still undecided"}
 {"fields": ["Computer Science", "Logic & Foundations"], "id": "bb6-very-strange", "kind": "open", "prize": null, "solved": false, "title": "A 6-state machine the community calls \"very strange\""}
 {"fields": ["Computer Science", "Logic & Foundations"], "id": "bb6-walk-four-thirds", "kind": "open", "prize": null, "solved": false, "title": "A 4/3-Collatz walk that must hit zero in the wrong residue"}
-{"fields": ["Computer Science", "Logic & Foundations"], "id": "bb7-antihydra-like", "kind": "unformalized", "prize": null, "solved": false, "title": "The first undecided 7-state machine found to behave like Antihydra"}
+{"fields": ["Computer Science", "Logic & Foundations"], "id": "bb7-antihydra-like", "kind": "open", "prize": null, "solved": false, "title": "The first undecided 7-state machine found to behave like Antihydra"}
 {"fields": ["Computer Science", "Logic & Foundations"], "id": "bdd-fc-conjecture", "kind": "open", "prize": null, "solved": false, "title": "BDD/FC conjecture: are rule sets with bounded derivation depth finitely controllable?"}
 {"fields": ["Computer Science", "Information & Communication"], "id": "beat-gilbert-varshamov-binary", "kind": "open", "prize": null, "solved": false, "title": "Can binary codes beat the asymptotic Gilbert–Varshamov bound?"}
 {"fields": ["Computer Science"], "id": "best-fit-random-order", "kind": "open", "prize": null, "solved": false, "title": "Best Fit packing in random order: below 1.49, or above 1.16?"}
@@ -122,7 +122,7 @@
 {"fields": ["Computer Science", "Convex & Discrete Geometry"], "id": "e-3mfd-homeo-np", "kind": "open", "prize": null, "solved": false, "title": "Is homeomorphism of 3-manifolds in NP?"}
 {"fields": ["Computer Science", "Convex & Discrete Geometry"], "id": "e-bip-euclid-subq", "kind": "open", "prize": null, "solved": false, "title": "Truly subquadratic exact Euclidean bipartite matching in the plane"}
 {"fields": ["Computer Science"], "id": "e-byz-line-search", "kind": "open", "prize": null, "solved": false, "title": "Linear search with 3 robots, 1 Byzantine: optimal competitive ratio"}
-{"fields": ["Computer Science"], "id": "e-ccv-nc", "kind": "unformalized", "prize": null, "solved": false, "title": "Comparator circuit value (and stable marriage) in NC?"}
+{"fields": ["Computer Science"], "id": "e-ccv-nc", "kind": "open", "prize": null, "solved": false, "title": "Comparator circuit value (and stable marriage) in NC?"}
 {"fields": ["Computer Science"], "id": "e-clique-lb", "kind": "open", "prize": null, "solved": false, "title": "Explicit superconstant lower bound in the congested clique"}
 {"fields": ["Computer Science"], "id": "e-coloring-sqrt-delta", "kind": "open", "prize": null, "solved": false, "title": "(Δ+1)-colouring in the LOCAL model below √Δ dependence"}
 {"fields": ["Computer Science"], "id": "e-congest-sssp", "kind": "unformalized", "prize": null, "solved": false, "title": "Exact SSSP in Õ(√n + D) CONGEST rounds"}
@@ -262,9 +262,9 @@
 {"fields": ["Computer Science", "Logic & Foundations"], "id": "intensional-extensional-conjecture", "kind": "unformalized", "prize": null, "solved": false, "title": "Do all safe UCQs have polynomial-size d-DNNF lineages? (intensional vs extensional)"}
 {"fields": ["Computational Complexity", "Computer Science"], "id": "intermediate-vpl-l12-ac0", "kind": "open", "prize": null, "solved": false, "title": "One small grammar: can constant-depth circuits read it?"}
 {"fields": ["Computer Science", "Logic & Foundations"], "id": "k-degrees-forall-exists", "kind": "open", "prize": null, "solved": false, "title": "Two quantifiers on the K-degrees"}
-{"fields": ["Combinatorics", "Computer Science"], "id": "k6-minor-free-hom-distinguishing-closed", "kind": "unformalized", "prize": null, "solved": false, "title": "Is the class of K6-minor-free graphs homomorphism-distinguishing closed?"}
+{"fields": ["Combinatorics", "Computer Science"], "id": "k6-minor-free-hom-distinguishing-closed", "kind": "open", "prize": null, "solved": false, "title": "Is the class of K6-minor-free graphs homomorphism-distinguishing closed?"}
 {"fields": ["Computational Complexity", "Computer Science"], "id": "knuth-mod3-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Knuth's conjecture: circuit size of MOD3 is exactly 3n−5−[(n+r)≡0 mod 3]"}
-{"fields": ["Computer Science"], "id": "kolakoski-complement", "kind": "unformalized", "prize": null, "solved": false, "title": "Can ones and twos be swapped in the Kolakoski sequence?"}
+{"fields": ["Computer Science"], "id": "kolakoski-complement", "kind": "open", "prize": null, "solved": false, "title": "Can ones and twos be swapped in the Kolakoski sequence?"}
 {"fields": ["Computer Science"], "id": "kolakoski-recurrent", "kind": "open", "prize": null, "solved": false, "title": "Does every block of the Kolakoski sequence come back?"}
 {"fields": ["Computational Complexity", "Computer Science"], "id": "krw-constant-loss", "kind": "open", "prize": null, "solved": false, "title": "KRW conjecture for formula size (constant loss)"}
 {"fields": ["Computational Complexity", "Computer Science"], "id": "l-vs-nl", "kind": "open", "prize": null, "solved": false, "title": "L versus NL"}
@@ -297,7 +297,7 @@
 {"fields": ["Computational Complexity", "Computer Science"], "id": "nexp-vs-conexp", "kind": "open", "prize": null, "solved": false, "title": "NEXP versus coNEXP"}
 {"fields": ["Computer Science"], "id": "nonchalant-words-three-letters", "kind": "open", "prize": null, "solved": false, "title": "The nonchalant word: does this greedy program ever get stuck?"}
 {"fields": ["Computer Science"], "id": "nondeterministic-tree-index", "kind": "open", "prize": null, "solved": false, "title": "Is the nondeterministic index of a tree automaton computable?"}
-{"fields": ["Computational Complexity", "Computer Science"], "id": "np-not-in-ppoly", "kind": "unformalized", "prize": null, "solved": false, "title": "Does NP have polynomial-size circuits?"}
+{"fields": ["Computational Complexity", "Computer Science"], "id": "np-not-in-ppoly", "kind": "open", "prize": null, "solved": false, "title": "Does NP have polynomial-size circuits?"}
 {"fields": ["Computer Science", "Logic & Foundations"], "id": "omega-relative-double-jump", "kind": "open", "prize": null, "solved": false, "title": "Can a relativized Chaitin number compute the double jump?"}
 {"fields": ["Computer Science", "Convex & Discrete Geometry"], "id": "one-connected-polyomino-decidable", "kind": "open", "prize": null, "solved": false, "title": "Can a computer decide whether one connected polyomino tiles the plane?"}
 {"fields": ["Computer Science"], "id": "one-relation-monoid-word-problem", "kind": "open", "prize": null, "solved": false, "title": "Word problem for one-relation monoids"}
@@ -392,7 +392,7 @@
 {"fields": ["Computer Science", "Logic & Foundations"], "id": "tag-system-11111-20-1", "kind": "open", "prize": null, "solved": false, "title": "A three-letter tag system that nobody can decide"}
 {"fields": ["Computer Science", "Logic & Foundations"], "id": "target-discounted-sum-decidable", "kind": "open", "prize": null, "solved": false, "title": "Target discounted-sum problem: given rationals 0<λ<1, a, b, t, is there an infinite sequence over {a,b} whose λ-discounted sum equals t exactly? Is this decidable?"}
 {"fields": ["Computational Complexity", "Computer Science"], "id": "tau-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Shub–Smale τ-conjecture"}
-{"fields": ["Computational Complexity", "Computer Science"], "id": "tc0-vs-nc1", "kind": "unformalized", "prize": null, "solved": false, "title": "Is TC0 strictly weaker than NC1?"}
+{"fields": ["Computational Complexity", "Computer Science"], "id": "tc0-vs-nc1", "kind": "open", "prize": null, "solved": false, "title": "Is TC0 strictly weaker than NC1?"}
 {"fields": ["Computer Science", "Information & Communication"], "id": "tcs500-0022-one-way-functions-from-p-ne-np", "kind": "open", "prize": null, "solved": false, "title": "One-way functions from P ≠ NP"}
 {"fields": ["Computer Science", "Quantum Theory"], "id": "tcs500-0036-bpp-versus-bqp", "kind": "open", "prize": null, "solved": false, "title": "BPP versus BQP"}
 {"fields": ["Computer Science", "Quantum Theory"], "id": "tcs500-0037-np-outside-bqp", "kind": "open", "prize": null, "solved": false, "title": "NP outside BQP"}

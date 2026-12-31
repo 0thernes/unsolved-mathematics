@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Wikipedia%20%28not%20formalized%29) · 
 
-Targets 60 · card open 42 · mirrored open 49 · solved by kind (site claim): `known: 8` · kinds open/known/warmup/unformalized/other = 49/10/0/1/0 · snapshot `2cac08a5a69d4d2c` (`2026-12-30T07:44:57Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
+Targets 60 · card open 39 · mirrored open 49 · solved by kind (site claim): `known: 9` · kinds open/known/warmup/unformalized/other = 49/10/0/1/0 · snapshot `638b5ab8aa656d6a` (`2026-12-31T07:48:48Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
 
 Back to [all programs](../PROGRAMS.md).
 
@@ -75,7 +75,7 @@ Back to [all programs](../PROGRAMS.md).
 | 53 | [`wpc-strong-cosmic-censorship`](https://lefttosolve.com/p/wpc-strong-cosmic-censorship) | Strong cosmic censorship conjecture (Christodoulou's formulation) | open | Differential Geometry |  |  |
 | 54 | [`wpc-syz-conjecture`](https://lefttosolve.com/p/wpc-syz-conjecture) | Strominger–Yau–Zaslow (SYZ) conjecture | open | Differential Geometry |  |  |
 | 55 | [`wpc-thomas-yau-conjecture`](https://lefttosolve.com/p/wpc-thomas-yau-conjecture) | Thomas–Yau conjecture | unformalized | Differential Geometry |  |  |
-| 56 | [`wpc-vp-vs-vnp`](https://lefttosolve.com/p/wpc-vp-vs-vnp) | VP versus VNP (Valiant's conjecture) | known | Computational Complexity |  |  |
+| 56 | [`wpc-vp-vs-vnp`](https://lefttosolve.com/p/wpc-vp-vs-vnp) | VP versus VNP (Valiant's conjecture) | known | Computational Complexity |  | yes |
 | 57 | [`wpc-weak-cosmic-censorship`](https://lefttosolve.com/p/wpc-weak-cosmic-censorship) | Weak cosmic censorship conjecture | open | Differential Geometry |  |  |
 | 58 | [`wpc-x-plus-y-sorting`](https://lefttosolve.com/p/wpc-x-plus-y-sorting) | X + Y sorting | open | Computer Science |  |  |
 | 59 | [`wpc-yang-mills-existence-and-mass-gap`](https://lefttosolve.com/p/wpc-yang-mills-existence-and-mass-gap) | Yang–Mills existence and mass gap | open | Quantum Theory | $1,000,000 |  |

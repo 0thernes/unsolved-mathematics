@@ -114,7 +114,7 @@
 {"fields": ["Number Theory"], "id": "PartitionParity.bellaiche_green_soundararajan.odd", "kind": "known", "prize": null, "solved": true, "title": "Parities of partition numbers — odd"}
 {"fields": ["Number Theory"], "id": "PartitionParity.bellaiche_nicolas.even", "kind": "known", "prize": null, "solved": true, "title": "Parities of partition numbers — even"}
 {"fields": ["Number Theory"], "id": "PartitionParity.bellaiche_nicolas.even_explicit", "kind": "known", "prize": null, "solved": true, "title": "Parities of partition numbers — even explicit"}
-{"fields": ["Number Theory"], "id": "PartitionParity.bellaiche_nicolas.odd_explicit", "kind": "known", "prize": null, "solved": false, "title": "Parities of partition numbers — odd explicit"}
+{"fields": ["Number Theory"], "id": "PartitionParity.bellaiche_nicolas.odd_explicit", "kind": "known", "prize": null, "solved": true, "title": "Parities of partition numbers — odd explicit"}
 {"fields": ["Number Theory"], "id": "PartitionParity.classNumber_eq_ncard_reducedForms", "kind": "known", "prize": null, "solved": true, "title": "Parities of partition numbers — classNumber eq ncard reducedForms"}
 {"fields": ["Number Theory"], "id": "PartitionParity.kolberg", "kind": "known", "prize": null, "solved": true, "title": "Parities of partition numbers — kolberg"}
 {"fields": ["Number Theory"], "id": "PartitionParity.ono.polynomial", "kind": "open", "prize": null, "solved": false, "title": "Parities of partition numbers — polynomial"}

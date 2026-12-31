@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Wikipedia) · Problems from Wikipedia's list of unsolved problems in mathematics.
 
-Targets 614 · card open 298 · mirrored open 315 · solved by kind (site claim): `open: 2, known: 254, warmup: 5` · kinds open/known/warmup/unformalized/other = 315/294/5/0/0 · snapshot `2cac08a5a69d4d2c` (`2026-12-30T07:44:57Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
+Targets 614 · card open 292 · mirrored open 315 · solved by kind (site claim): `open: 2, known: 258, warmup: 5` · kinds open/known/warmup/unformalized/other = 315/294/5/0/0 · snapshot `638b5ab8aa656d6a` (`2026-12-31T07:48:48Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
 
 Back to [all programs](../PROGRAMS.md).
 
@@ -89,7 +89,7 @@ Back to [all programs](../PROGRAMS.md).
 | 67 | [`Borsuk.borsuk_conjecture.four.eight_parts`](https://lefttosolve.com/p/Borsuk.borsuk_conjecture.four.eight_parts) | Partial result in dimension 4 — eight parts | known | Convex & Discrete Geometry |  | yes |
 | 68 | [`Borsuk.borsuk_conjecture.four.nine_parts`](https://lefttosolve.com/p/Borsuk.borsuk_conjecture.four.nine_parts) | Partial result in dimension 4 — nine parts | known | Convex & Discrete Geometry |  | yes |
 | 69 | [`Borsuk.borsuk_conjecture.not_of_nine_le`](https://lefttosolve.com/p/Borsuk.borsuk_conjecture.not_of_nine_le) | Borsuk's conjecture — not of nine le | known | Convex & Discrete Geometry |  | yes |
-| 70 | [`BoundedBurnsideProblem.bounded_burnside_problem`](https://lefttosolve.com/p/BoundedBurnsideProblem.bounded_burnside_problem) | Bounded Burnside problem | known | Group Theory |  |  |
+| 70 | [`BoundedBurnsideProblem.bounded_burnside_problem`](https://lefttosolve.com/p/BoundedBurnsideProblem.bounded_burnside_problem) | Bounded Burnside problem | known | Group Theory |  | yes |
 | 71 | [`BrennanConjecture.brennan_universalSpectrumBounded`](https://lefttosolve.com/p/BrennanConjecture.brennan_universalSpectrumBounded) | Brennan's Conjecture | known | Complex Analysis |  | yes |
 | 72 | [`Brocard.brocard_conjecture`](https://lefttosolve.com/p/Brocard.brocard_conjecture) | Brocard's Conjecture | open | Number Theory |  |  |
 | 73 | [`Brocard.brocard_conjecture.ferreira_large_n`](https://lefttosolve.com/p/Brocard.brocard_conjecture.ferreira_large_n) | Brocard's Conjecture — ferreira large n | known | Number Theory |  |  |
@@ -116,8 +116,8 @@ Back to [all programs](../PROGRAMS.md).
 | 94 | [`ChebyshevBias.rubinstein_sarnak_unconditional_chebyshev_bias`](https://lefttosolve.com/p/ChebyshevBias.rubinstein_sarnak_unconditional_chebyshev_bias) | Chebyshev's bias — rubinstein sarnak unconditional chebyshev bias | open | Number Theory |  |  |
 | 95 | [`ChebyshevBias.rubinstein_sarnak_unconditional_chebyshev_bias.variants.general_modulus`](https://lefttosolve.com/p/ChebyshevBias.rubinstein_sarnak_unconditional_chebyshev_bias.variants.general_modulus) | Chebyshev's bias — general modulus | open | Number Theory |  |  |
 | 96 | [`ChowlaLiouvilleConjecture.chowla_liouville_conjecture`](https://lefttosolve.com/p/ChowlaLiouvilleConjecture.chowla_liouville_conjecture) | Chowla's Conjecture | known | Number Theory |  |  |
-| 97 | [`ChowlaLiouvilleConjecture.chowla_liouville_conjecture.variants.averaged_two_point`](https://lefttosolve.com/p/ChowlaLiouvilleConjecture.chowla_liouville_conjecture.variants.averaged_two_point) | Shift-Averaged Two-Point Chowla Theorem | known | Number Theory |  |  |
-| 98 | [`ChowlaLiouvilleConjecture.chowla_liouville_conjecture.variants.averaged_two_point_uniform`](https://lefttosolve.com/p/ChowlaLiouvilleConjecture.chowla_liouville_conjecture.variants.averaged_two_point_uniform) | Uniform Shift-Averaged Two-Point Chowla Theorem | known | Number Theory |  |  |
+| 97 | [`ChowlaLiouvilleConjecture.chowla_liouville_conjecture.variants.averaged_two_point`](https://lefttosolve.com/p/ChowlaLiouvilleConjecture.chowla_liouville_conjecture.variants.averaged_two_point) | Shift-Averaged Two-Point Chowla Theorem | known | Number Theory |  | yes |
+| 98 | [`ChowlaLiouvilleConjecture.chowla_liouville_conjecture.variants.averaged_two_point_uniform`](https://lefttosolve.com/p/ChowlaLiouvilleConjecture.chowla_liouville_conjecture.variants.averaged_two_point_uniform) | Uniform Shift-Averaged Two-Point Chowla Theorem | known | Number Theory |  | yes |
 | 99 | [`ChowlaLiouvilleConjecture.chowla_liouville_conjecture.variants.logarithmic_two_point`](https://lefttosolve.com/p/ChowlaLiouvilleConjecture.chowla_liouville_conjecture.variants.logarithmic_two_point) | Logarithmically Averaged Two-Point Chowla Theorem | known | Number Theory |  |  |
 | 100 | [`ChowlaLiouvilleConjecture.chowla_liouville_conjecture.variants.one_point`](https://lefttosolve.com/p/ChowlaLiouvilleConjecture.chowla_liouville_conjecture.variants.one_point) | One-Point Liouville Average | known | Number Theory |  | yes |
 | 101 | [`ClassNumberProblem.class_number_problem`](https://lefttosolve.com/p/ClassNumberProblem.class_number_problem) | Class number problem for real quadratic fields | open | Number Theory |  |  |
@@ -338,7 +338,7 @@ Back to [all programs](../PROGRAMS.md).
 | 316 | [`LittlewoodConjecture.padic_littlewood_conjecture`](https://lefttosolve.com/p/LittlewoodConjecture.padic_littlewood_conjecture) | Littlewood conjectures — padic littlewood conjecture | open | Number Theory |  |  |
 | 317 | [`LocalUniformization.local_uniformization`](https://lefttosolve.com/p/LocalUniformization.local_uniformization) | Local uniformization in positive characteristic. | open | Algebraic Geometry, Commutative Algebra, Field Theory |  |  |
 | 318 | [`LocalUniformization.local_uniformization_after_finite_extension`](https://lefttosolve.com/p/LocalUniformization.local_uniformization_after_finite_extension) | Local uniformization after a finite extension. | known | Algebraic Geometry, Commutative Algebra, Field Theory |  | yes |
-| 319 | [`LocalUniformization.local_uniformization_of_charZero`](https://lefttosolve.com/p/LocalUniformization.local_uniformization_of_charZero) | Zariski's local uniformization theorem. | known | Algebraic Geometry, Commutative Algebra, Field Theory |  |  |
+| 319 | [`LocalUniformization.local_uniformization_of_charZero`](https://lefttosolve.com/p/LocalUniformization.local_uniformization_of_charZero) | Zariski's local uniformization theorem. | known | Algebraic Geometry, Commutative Algebra, Field Theory |  | yes |
 | 320 | [`LocalUniformization.local_uniformization_of_trdeg_le_three`](https://lefttosolve.com/p/LocalUniformization.local_uniformization_of_trdeg_le_three) | Local uniformization | known | Algebraic Geometry, Commutative Algebra, Field Theory |  |  |
 | 321 | [`LonelyRunnerConjecture.lonely_runner_conjecture`](https://lefttosolve.com/p/LonelyRunnerConjecture.lonely_runner_conjecture) | Lonely runner conjecture | open | Number Theory |  |  |
 | 322 | [`LonelyRunnerConjecture.lonely_runner_conjecture.variants.tao_2017`](https://lefttosolve.com/p/LonelyRunnerConjecture.lonely_runner_conjecture.variants.tao_2017) | Theorem 1.3 (Tao, 2017; arXiv:1701.02048). | known | Number Theory |  | yes |

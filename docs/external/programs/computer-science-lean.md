@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Computer%20science%20%28Lean%29) · Computer science problems answered by a Lean proof.
 
-Targets 455 · card open 301 · mirrored open 436 · solved by kind (site claim): `0` · kinds open/known/warmup/unformalized/other = 436/0/0/19/0 · snapshot `2cac08a5a69d4d2c` (`2026-12-30T07:44:57Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
+Targets 455 · card open 297 · mirrored open 443 · solved by kind (site claim): `0` · kinds open/known/warmup/unformalized/other = 443/0/0/12/0 · snapshot `638b5ab8aa656d6a` (`2026-12-31T07:48:48Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
 
 Back to [all programs](../PROGRAMS.md).
 
@@ -32,7 +32,7 @@ Back to [all programs](../PROGRAMS.md).
 | 10 | [`b2-clopen-01104`](https://lefttosolve.com/p/b2-clopen-01104) | Rolling-die Hamiltonian cycle on a fully labelled rectangle: NP-complete? | open | Computer Science, Logic & Foundations |  |  |
 | 11 | [`b2-ordos-007`](https://lefttosolve.com/p/b2-ordos-007) | Tight ratio for edge-weighted online matching with free disposal | open | Computer Science |  |  |
 | 12 | [`b2-ordos-057`](https://lefttosolve.com/p/b2-ordos-057) | Best Polynomial-Time Approximation for Restricted Santa Claus | open | Computer Science |  |  |
-| 13 | [`b2-tcs-0771`](https://lefttosolve.com/p/b2-tcs-0771) | Polynomial-time computation of planar treewidth | unformalized | Computer Science |  |  |
+| 13 | [`b2-tcs-0771`](https://lefttosolve.com/p/b2-tcs-0771) | Polynomial-time computation of planar treewidth | open | Computer Science |  |  |
 | 14 | [`b2-tcs-6586`](https://lefttosolve.com/p/b2-tcs-6586) | Deterministic linear-time static dictionaries | open | Computer Science |  |  |
 | 15 | [`b2-tcs-6588`](https://lefttosolve.com/p/b2-tcs-6588) | Polylogarithmic approximation for Directed Steiner Tree | open | Computer Science |  |  |
 | 16 | [`b2-tcs-6592`](https://lefttosolve.com/p/b2-tcs-6592) | FPT versus W[1] | open | Computational Complexity, Computer Science |  |  |
@@ -107,7 +107,7 @@ Back to [all programs](../PROGRAMS.md).
 | 85 | [`bb6-two-unused-potential-cryptid`](https://lefttosolve.com/p/bb6-two-unused-potential-cryptid) | A 6-state machine with only ten instructions, still undecided | open | Computer Science, Logic & Foundations |  |  |
 | 86 | [`bb6-very-strange`](https://lefttosolve.com/p/bb6-very-strange) | A 6-state machine the community calls "very strange" | open | Computer Science, Logic & Foundations |  |  |
 | 87 | [`bb6-walk-four-thirds`](https://lefttosolve.com/p/bb6-walk-four-thirds) | A 4/3-Collatz walk that must hit zero in the wrong residue | open | Computer Science, Logic & Foundations |  |  |
-| 88 | [`bb7-antihydra-like`](https://lefttosolve.com/p/bb7-antihydra-like) | The first undecided 7-state machine found to behave like Antihydra | unformalized | Computer Science, Logic & Foundations |  |  |
+| 88 | [`bb7-antihydra-like`](https://lefttosolve.com/p/bb7-antihydra-like) | The first undecided 7-state machine found to behave like Antihydra | open | Computer Science, Logic & Foundations |  |  |
 | 89 | [`bdd-fc-conjecture`](https://lefttosolve.com/p/bdd-fc-conjecture) | BDD/FC conjecture: are rule sets with bounded derivation depth finitely controllable? | open | Computer Science, Logic & Foundations |  |  |
 | 90 | [`beat-gilbert-varshamov-binary`](https://lefttosolve.com/p/beat-gilbert-varshamov-binary) | Can binary codes beat the asymptotic Gilbert–Varshamov bound? | open | Computer Science, Information & Communication |  |  |
 | 91 | [`best-fit-random-order`](https://lefttosolve.com/p/best-fit-random-order) | Best Fit packing in random order: below 1.49, or above 1.16? | open | Computer Science |  |  |
@@ -144,7 +144,7 @@ Back to [all programs](../PROGRAMS.md).
 | 122 | [`e-3mfd-homeo-np`](https://lefttosolve.com/p/e-3mfd-homeo-np) | Is homeomorphism of 3-manifolds in NP? | open | Computer Science, Convex & Discrete Geometry |  |  |
 | 123 | [`e-bip-euclid-subq`](https://lefttosolve.com/p/e-bip-euclid-subq) | Truly subquadratic exact Euclidean bipartite matching in the plane | open | Computer Science, Convex & Discrete Geometry |  |  |
 | 124 | [`e-byz-line-search`](https://lefttosolve.com/p/e-byz-line-search) | Linear search with 3 robots, 1 Byzantine: optimal competitive ratio | open | Computer Science |  |  |
-| 125 | [`e-ccv-nc`](https://lefttosolve.com/p/e-ccv-nc) | Comparator circuit value (and stable marriage) in NC? | unformalized | Computer Science |  |  |
+| 125 | [`e-ccv-nc`](https://lefttosolve.com/p/e-ccv-nc) | Comparator circuit value (and stable marriage) in NC? | open | Computer Science |  |  |
 | 126 | [`e-clique-lb`](https://lefttosolve.com/p/e-clique-lb) | Explicit superconstant lower bound in the congested clique | open | Computer Science |  |  |
 | 127 | [`e-coloring-sqrt-delta`](https://lefttosolve.com/p/e-coloring-sqrt-delta) | (Δ+1)-colouring in the LOCAL model below √Δ dependence | open | Computer Science |  |  |
 | 128 | [`e-congest-sssp`](https://lefttosolve.com/p/e-congest-sssp) | Exact SSSP in Õ(√n + D) CONGEST rounds | unformalized | Computer Science |  |  |
@@ -284,9 +284,9 @@ Back to [all programs](../PROGRAMS.md).
 | 262 | [`intensional-extensional-conjecture`](https://lefttosolve.com/p/intensional-extensional-conjecture) | Do all safe UCQs have polynomial-size d-DNNF lineages? (intensional vs extensional) | unformalized | Computer Science, Logic & Foundations |  |  |
 | 263 | [`intermediate-vpl-l12-ac0`](https://lefttosolve.com/p/intermediate-vpl-l12-ac0) | One small grammar: can constant-depth circuits read it? | open | Computational Complexity, Computer Science |  |  |
 | 264 | [`k-degrees-forall-exists`](https://lefttosolve.com/p/k-degrees-forall-exists) | Two quantifiers on the K-degrees | open | Computer Science, Logic & Foundations |  |  |
-| 265 | [`k6-minor-free-hom-distinguishing-closed`](https://lefttosolve.com/p/k6-minor-free-hom-distinguishing-closed) | Is the class of K6-minor-free graphs homomorphism-distinguishing closed? | unformalized | Combinatorics, Computer Science |  |  |
+| 265 | [`k6-minor-free-hom-distinguishing-closed`](https://lefttosolve.com/p/k6-minor-free-hom-distinguishing-closed) | Is the class of K6-minor-free graphs homomorphism-distinguishing closed? | open | Combinatorics, Computer Science |  |  |
 | 266 | [`knuth-mod3-conjecture`](https://lefttosolve.com/p/knuth-mod3-conjecture) | Knuth's conjecture: circuit size of MOD3 is exactly 3n−5−[(n+r)≡0 mod 3] | open | Computational Complexity, Computer Science |  |  |
-| 267 | [`kolakoski-complement`](https://lefttosolve.com/p/kolakoski-complement) | Can ones and twos be swapped in the Kolakoski sequence? | unformalized | Computer Science |  |  |
+| 267 | [`kolakoski-complement`](https://lefttosolve.com/p/kolakoski-complement) | Can ones and twos be swapped in the Kolakoski sequence? | open | Computer Science |  |  |
 | 268 | [`kolakoski-recurrent`](https://lefttosolve.com/p/kolakoski-recurrent) | Does every block of the Kolakoski sequence come back? | open | Computer Science |  |  |
 | 269 | [`krw-constant-loss`](https://lefttosolve.com/p/krw-constant-loss) | KRW conjecture for formula size (constant loss) | open | Computational Complexity, Computer Science |  |  |
 | 270 | [`l-vs-nl`](https://lefttosolve.com/p/l-vs-nl) | L versus NL | open | Computational Complexity, Computer Science |  |  |
@@ -319,7 +319,7 @@ Back to [all programs](../PROGRAMS.md).
 | 297 | [`nexp-vs-conexp`](https://lefttosolve.com/p/nexp-vs-conexp) | NEXP versus coNEXP | open | Computational Complexity, Computer Science |  |  |
 | 298 | [`nonchalant-words-three-letters`](https://lefttosolve.com/p/nonchalant-words-three-letters) | The nonchalant word: does this greedy program ever get stuck? | open | Computer Science |  |  |
 | 299 | [`nondeterministic-tree-index`](https://lefttosolve.com/p/nondeterministic-tree-index) | Is the nondeterministic index of a tree automaton computable? | open | Computer Science |  |  |
-| 300 | [`np-not-in-ppoly`](https://lefttosolve.com/p/np-not-in-ppoly) | Does NP have polynomial-size circuits? | unformalized | Computational Complexity, Computer Science |  |  |
+| 300 | [`np-not-in-ppoly`](https://lefttosolve.com/p/np-not-in-ppoly) | Does NP have polynomial-size circuits? | open | Computational Complexity, Computer Science |  |  |
 | 301 | [`omega-relative-double-jump`](https://lefttosolve.com/p/omega-relative-double-jump) | Can a relativized Chaitin number compute the double jump? | open | Computer Science, Logic & Foundations |  |  |
 | 302 | [`one-connected-polyomino-decidable`](https://lefttosolve.com/p/one-connected-polyomino-decidable) | Can a computer decide whether one connected polyomino tiles the plane? | open | Computer Science, Convex & Discrete Geometry |  |  |
 | 303 | [`one-relation-monoid-word-problem`](https://lefttosolve.com/p/one-relation-monoid-word-problem) | Word problem for one-relation monoids | open | Computer Science |  |  |
@@ -414,7 +414,7 @@ Back to [all programs](../PROGRAMS.md).
 | 392 | [`tag-system-11111-20-1`](https://lefttosolve.com/p/tag-system-11111-20-1) | A three-letter tag system that nobody can decide | open | Computer Science, Logic & Foundations |  |  |
 | 393 | [`target-discounted-sum-decidable`](https://lefttosolve.com/p/target-discounted-sum-decidable) | Target discounted-sum problem: given rationals 0<λ<1, a, b, t, is there an infinite sequence over {a,b} whose λ-discounted sum equals t exactly? Is this decidable? | open | Computer Science, Logic & Foundations |  |  |
 | 394 | [`tau-conjecture`](https://lefttosolve.com/p/tau-conjecture) | Shub–Smale τ-conjecture | open | Computational Complexity, Computer Science |  |  |
-| 395 | [`tc0-vs-nc1`](https://lefttosolve.com/p/tc0-vs-nc1) | Is TC0 strictly weaker than NC1? | unformalized | Computational Complexity, Computer Science |  |  |
+| 395 | [`tc0-vs-nc1`](https://lefttosolve.com/p/tc0-vs-nc1) | Is TC0 strictly weaker than NC1? | open | Computational Complexity, Computer Science |  |  |
 | 396 | [`tcs500-0022-one-way-functions-from-p-ne-np`](https://lefttosolve.com/p/tcs500-0022-one-way-functions-from-p-ne-np) | One-way functions from P ≠ NP | open | Computer Science, Information & Communication |  |  |
 | 397 | [`tcs500-0036-bpp-versus-bqp`](https://lefttosolve.com/p/tcs500-0036-bpp-versus-bqp) | BPP versus BQP | open | Computer Science, Quantum Theory |  |  |
 | 398 | [`tcs500-0037-np-outside-bqp`](https://lefttosolve.com/p/tcs500-0037-np-outside-bqp) | NP outside BQP | open | Computer Science, Quantum Theory |  |  |
