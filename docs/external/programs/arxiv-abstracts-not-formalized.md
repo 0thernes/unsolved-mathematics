@@ -14,11 +14,11 @@
 
 [Program page](https://lefttosolve.com/programs/arXiv%20abstracts%20%28not%20formalized%29) · 
 
-Targets 3,484 · card open 1,947 · mirrored open 2,920 · solved by kind (site claim): `open: 290, known: 552` · kinds open/known/warmup/unformalized/other = 2920/554/0/10/0 · snapshot `638b5ab8aa656d6a` (`2026-12-31T07:48:48Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
+Targets 3,511 · card open 1,945 · mirrored open 2,966 · solved by kind (site claim): `open: 290, known: 567` · kinds open/known/warmup/unformalized/other = 2966/574/0/8/0 · snapshot `78c258d9ae581c7c` (`2027-01-01T07:45:34Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
 
 Back to [all programs](../PROGRAMS.md).
 
-This program contains **3,484** mirrored items stored across **1** JSONL shard(s) under `data/external/lefttosolve/items/` (each strictly < 5 MB). Search all items locally with `python scripts/search_all_problems.py --program "arXiv abstracts (not formalized)" --query "<term>"`.
+This program contains **3,548** mirrored items stored across **1** JSONL shard(s) under `data/external/lefttosolve/items/` (each strictly < 5 MB). Search all items locally with `python scripts/search_all_problems.py --program "arXiv abstracts (not formalized)" --query "<term>"`.
 
 ## JSONL Shards
 
@@ -28,22 +28,22 @@ This program contains **3,484** mirrored items stored across **1** JSONL shard(s
 
 | Field | Items |
 |---|---:|
-| Combinatorics | 856 |
-| Number Theory | 397 |
-| Probability | 319 |
-| Algebraic Geometry | 311 |
-| Approximation | 245 |
-| Group Theory | 229 |
-| PDEs | 201 |
-| General Topology | 190 |
-| Manifolds | 122 |
+| Combinatorics | 875 |
+| Number Theory | 404 |
+| Probability | 323 |
+| Algebraic Geometry | 312 |
+| Approximation | 263 |
+| Group Theory | 230 |
+| PDEs | 204 |
+| General Topology | 191 |
+| Manifolds | 123 |
 | Dynamical Systems | 94 |
-| Real Functions | 70 |
+| Real Functions | 72 |
 | Commutative Algebra | 70 |
-| Quantum Theory | 65 |
-| Functional Analysis | 62 |
-| Logic & Foundations | 52 |
-| Convex & Discrete Geometry | 52 |
+| Functional Analysis | 66 |
+| Quantum Theory | 66 |
+| Logic & Foundations | 53 |
+| Convex & Discrete Geometry | 53 |
 | Associative Rings | 51 |
 | Operator Theory | 45 |
 | Complex Analysis | 30 |

@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Community%20proposals) · Open problems proposed by visitors and contributors.
 
-Targets 504 · card open 281 · mirrored open 482 · solved by kind (site claim): `open: 1` · kinds open/known/warmup/unformalized/other = 482/0/0/22/0 · snapshot `638b5ab8aa656d6a` (`2026-12-31T07:48:48Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
+Targets 504 · card open 281 · mirrored open 484 · solved by kind (site claim): `open: 1` · kinds open/known/warmup/unformalized/other = 484/0/0/20/0 · snapshot `78c258d9ae581c7c` (`2027-01-01T07:45:34Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
 
 Back to [all programs](../PROGRAMS.md).
 
@@ -113,7 +113,7 @@ Back to [all programs](../PROGRAMS.md).
 | 91 | [`efx-pareto-optimal-allocation-three-types-of-goods`](https://lefttosolve.com/p/efx-pareto-optimal-allocation-three-types-of-goods) | Existence of EFX and Pareto-optimal allocations for three types of indivisible goods under positive additive valuations | open | Combinatorics, Computer Science, Game Theory & Economics |  |  |
 | 92 | [`egres-102-exact-square-free-2-matching`](https://lefttosolve.com/p/egres-102-exact-square-free-2-matching) | Polynomial-time maximum square-free 2-matching in general graphs | open | Combinatorics, Computational Complexity, Graph Theory |  |  |
 | 93 | [`eisenbud-goto-smooth-projective-varieties`](https://lefttosolve.com/p/eisenbud-goto-smooth-projective-varieties) | Eisenbud–Goto regularity bound for smooth complex projective varieties | open | Algebraic Geometry, Commutative Algebra |  |  |
-| 94 | [`elliptic-q-system-xyz-bethe-ansatz-completeness`](https://lefttosolve.com/p/elliptic-q-system-xyz-bethe-ansatz-completeness) | Completeness of the Elliptic Q-system for XYZ Spin Chains | unformalized | Quantum Theory, Representation Theory, Special Functions |  |  |
+| 94 | [`elliptic-q-system-xyz-bethe-ansatz-completeness`](https://lefttosolve.com/p/elliptic-q-system-xyz-bethe-ansatz-completeness) | Completeness of the Elliptic Q-system for XYZ Spin Chains | open | Quantum Theory, Representation Theory, Special Functions |  |  |
 | 95 | [`erasure-minimal-synchronizing-dfa-alphabet-size`](https://lefttosolve.com/p/erasure-minimal-synchronizing-dfa-alphabet-size) | Maximum size of an erasure-minimal synchronizing family of functions | open | Combinatorics, Computer Science |  |  |
 | 96 | [`erdos-simonovits-girth-conjecture`](https://lefttosolve.com/p/erdos-simonovits-girth-conjecture) | Erdős–Simonovits girth conjecture | open | Combinatorics, Graph Theory |  |  |
 | 97 | [`evans-lanoue-tree-from-random-subtree-lengths`](https://lefttosolve.com/p/evans-lanoue-tree-from-random-subtree-lengths) | Does the law of random spanning-subtree lengths determine a tree with edge lengths? | open | Combinatorics, Graph Theory, Probability |  |  |
@@ -222,7 +222,7 @@ Back to [all programs](../PROGRAMS.md).
 | 200 | [`is-the-animated-pd-envelope-of-a-quasiregular-pair-static-ma-p-0003`](https://lefttosolve.com/p/is-the-animated-pd-envelope-of-a-quasiregular-pair-static-ma-p-0003) | Is the animated PD-envelope of a quasiregular pair static? (Mao, Question 1) | open | Algebraic Geometry, Commutative Algebra |  |  |
 | 201 | [`is-the-list-total-chromatic-number-at-most-the-total-chromat-p-0030`](https://lefttosolve.com/p/is-the-list-total-chromatic-number-at-most-the-total-chromat-p-0030) | Is the list total chromatic number at most the total chromatic number plus one? | open | Combinatorics, Graph Theory |  |  |
 | 202 | [`is-the-natural-logarithm-of-2-normal-in-base-two-p-0060`](https://lefttosolve.com/p/is-the-natural-logarithm-of-2-normal-in-base-two-p-0060) | Is the natural logarithm of 2 normal in base two? | open | Number Theory |  |  |
-| 203 | [`is-the-optimal-randomized-canadian-traveller-ratio-k-o-k-p-0109`](https://lefttosolve.com/p/is-the-optimal-randomized-canadian-traveller-ratio-k-o-k-p-0109) | Is the optimal randomized Canadian Traveller ratio k + o(k)? | unformalized | Computer Science, Graph Theory |  |  |
+| 203 | [`is-the-optimal-randomized-canadian-traveller-ratio-k-o-k-p-0109`](https://lefttosolve.com/p/is-the-optimal-randomized-canadian-traveller-ratio-k-o-k-p-0109) | Is the optimal randomized Canadian Traveller ratio k + o(k)? | open | Computer Science, Graph Theory |  |  |
 | 204 | [`is-the-strict-simplicial-complexity-of-every-odd-dimensional-p-0106`](https://lefttosolve.com/p/is-the-strict-simplicial-complexity-of-every-odd-dimensional-p-0106) | Is the strict simplicial complexity of every odd-dimensional simplex boundary equal to 2? | open | Algebraic Topology |  |  |
 | 205 | [`is-there-a-number-that-is-a-palindrome-in-four-consecutive-n-p-0119`](https://lefttosolve.com/p/is-there-a-number-that-is-a-palindrome-in-four-consecutive-n-p-0119) | Is there a number that is a palindrome in four consecutive number bases? | open | Number Theory |  |  |
 | 206 | [`is-there-a-run-of-eight-terms-with-the-same-digit-product-un-p-0128`](https://lefttosolve.com/p/is-there-a-run-of-eight-terms-with-the-same-digit-product-un-p-0128) | Is there a run of eight terms with the same digit product under n → n + P(n)? | open | Number Theory |  |  |

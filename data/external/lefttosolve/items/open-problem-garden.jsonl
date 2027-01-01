@@ -1,4 +1,4 @@
-{"fields": ["Combinatorics"], "id": "opg-2-accessibility-of-primes", "kind": "open", "prize": null, "solved": false, "title": "2-accessibility of primes"}
+{"fields": ["Combinatorics"], "id": "opg-2-accessibility-of-primes", "kind": "known", "prize": null, "solved": true, "title": "2-accessibility of primes"}
 {"fields": ["Combinatorics"], "id": "opg-3-accessibility-of-fibonacci-numbers", "kind": "known", "prize": null, "solved": true, "title": "3-accessibility of Fibonacci numbers"}
 {"fields": ["Combinatorics"], "id": "opg-3-colourability-of-arrangements-of-great-circles", "kind": "open", "prize": null, "solved": false, "title": "3-Colourability of Arrangements of Great Circles"}
 {"fields": ["Combinatorics"], "id": "opg-3-decomposition-conjecture", "kind": "known", "prize": null, "solved": true, "title": "3-Decomposition Conjecture"}
@@ -30,7 +30,7 @@
 {"fields": ["General Topology"], "id": "opg-another-conjecture-about-reloids-and-funcoids", "kind": "known", "prize": null, "solved": true, "title": "Another conjecture about reloids and funcoids"}
 {"fields": ["Combinatorics"], "id": "opg-antichains-in-the-cycle-continuous-order", "kind": "known", "prize": null, "solved": true, "title": "Antichains in the cycle continuous order"}
 {"fields": ["Combinatorics"], "id": "opg-antidirected-trees-in-digraphs", "kind": "known", "prize": null, "solved": true, "title": "Antidirected trees in digraphs"}
-{"fields": ["Combinatorics"], "id": "opg-approximation-ratio-for-k-outerplanar-graphs", "kind": "open", "prize": null, "solved": false, "title": "Approximation ratio for k-outerplanar graphs"}
+{"fields": ["Combinatorics"], "id": "opg-approximation-ratio-for-k-outerplanar-graphs", "kind": "known", "prize": null, "solved": true, "title": "Approximation ratio for k-outerplanar graphs"}
 {"fields": ["Combinatorics"], "id": "opg-approximation-ratio-for-maximum-edge-disjoint-paths-problem", "kind": "known", "prize": null, "solved": false, "title": "Approximation Ratio for Maximum Edge Disjoint Paths problem"}
 {"fields": ["Combinatorics"], "id": "opg-arc-disjoint-directed-cycles-in-regular-directed-graphs", "kind": "open", "prize": null, "solved": false, "title": "Arc-disjoint directed cycles in regular directed graphs"}
 {"fields": ["Combinatorics"], "id": "opg-arc-disjoint-out-branching-and-in-branching", "kind": "open", "prize": null, "solved": false, "title": "Arc-disjoint out-branching and in-branching"}
@@ -38,7 +38,7 @@
 {"fields": ["Combinatorics"], "id": "opg-are-critical-k-forests-tight", "kind": "known", "prize": null, "solved": true, "title": "¿Are critical k-forests tight?"}
 {"fields": ["Combinatorics"], "id": "opg-are-different-notions-of-the-crossing-number-the-same", "kind": "open", "prize": null, "solved": false, "title": "Are different notions of the crossing number the same?"}
 {"fields": ["Number Theory"], "id": "opg-are-there-an-infinite-number-of-lucky-primes", "kind": "open", "prize": null, "solved": false, "title": "Are there an infinite number of lucky primes?"}
-{"fields": ["Combinatorics"], "id": "opg-asymptotic-distribution-of-form-of-polyhedra", "kind": "open", "prize": null, "solved": false, "title": "Asymptotic Distribution of Form of Polyhedra"}
+{"fields": ["Combinatorics"], "id": "opg-asymptotic-distribution-of-form-of-polyhedra", "kind": "known", "prize": null, "solved": false, "title": "Asymptotic Distribution of Form of Polyhedra"}
 {"fields": ["General Topology"], "id": "opg-atomicity-of-the-poset-of-multifuncoids", "kind": "open", "prize": null, "solved": true, "title": "Atomicity of the poset of completary multifuncoids"}
 {"fields": ["General Topology"], "id": "opg-atomicity-of-the-poset-of-multifuncoids-0", "kind": "open", "prize": null, "solved": true, "title": "Atomicity of the poset of multifuncoids"}
 {"fields": ["Geometry"], "id": "opg-average-diameter-of-a-bounded-cell-of-a-simple-arrangement", "kind": "open", "prize": null, "solved": false, "title": "Average diameter of a bounded cell of a simple arrangement"}
@@ -81,6 +81,7 @@
 {"fields": ["Combinatorics"], "id": "opg-covering-designs", "kind": "known", "prize": null, "solved": true, "title": "Combinatorial covering designs"}
 {"fields": ["Number Theory"], "id": "opg-covering-systems-with-big-moduli", "kind": "known", "prize": null, "solved": true, "title": "Covering systems with big moduli"}
 {"fields": ["Real Functions"], "id": "opg-criterion-for-boundedness-of-power-series", "kind": "open", "prize": null, "solved": false, "title": "Criterion for boundedness of power series"}
+{"fields": ["Real Functions"], "id": "opg-criterion-for-boundedness-of-power-series-c2", "kind": "open", "prize": null, "solved": false, "title": "Criterion for boundedness of power series"}
 {"fields": ["Combinatorics"], "id": "opg-crossing-numbers-and-coloring", "kind": "open", "prize": null, "solved": false, "title": "Crossing numbers and coloring"}
 {"fields": ["Combinatorics"], "id": "opg-crossing-sequences", "kind": "open", "prize": null, "solved": false, "title": "Crossing sequences"}
 {"fields": ["Geometry"], "id": "opg-cube-simplex-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Cube-Simplex conjecture"}
@@ -100,7 +101,8 @@
 {"fields": ["Combinatorics"], "id": "opg-dings-tau-r-vs-tau-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Ding's tauᵣ vs. tau conjecture"}
 {"fields": ["Geometry"], "id": "opg-diracs-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Dirac's Conjecture"}
 {"fields": ["General Topology"], "id": "opg-direct-proof-of-a-theorem-about-compact-funcoids", "kind": "open", "prize": null, "solved": false, "title": "Direct proof of a theorem about compact funcoids"}
-{"fields": ["Combinatorics"], "id": "opg-directed-cycle-of-length-twice-the-minimum-outdegree", "kind": "open", "prize": null, "solved": false, "title": "Directed path of length twice the minimum outdegree"}
+{"fields": ["General Topology"], "id": "opg-direct-proof-of-a-theorem-about-compact-funcoids-c2", "kind": "open", "prize": null, "solved": false, "title": "Direct proof of a theorem about compact funcoids"}
+{"fields": ["Combinatorics"], "id": "opg-directed-cycle-of-length-twice-the-minimum-outdegree", "kind": "known", "prize": null, "solved": true, "title": "Directed path of length twice the minimum outdegree"}
 {"fields": ["Number Theory"], "id": "opg-distribution-and-upper-bound-of-mimic-numbers", "kind": "open", "prize": null, "solved": false, "title": "Distribution and upper bound of mimic numbers"}
 {"fields": ["Combinatorics"], "id": "opg-dividing-up-the-unrestricted-partitions", "kind": "open", "prize": null, "solved": false, "title": "Dividing up the unrestricted partitions"}
 {"fields": ["Number Theory"], "id": "opg-divisibility-of-central-binomial-coefficients", "kind": "open", "prize": null, "solved": false, "title": "Divisibility of central binomial coefficients"}
@@ -307,7 +309,7 @@
 {"fields": ["Combinatorics"], "id": "opg-weak-pentagon-problem", "kind": "open", "prize": null, "solved": false, "title": "Weak pentagon problem"}
 {"fields": ["Combinatorics"], "id": "opg-weak-saturation-of-the-cube-in-the-clique", "kind": "open", "prize": null, "solved": false, "title": "Weak saturation of the cube in the clique"}
 {"fields": ["General Topology"], "id": "opg-what-are-hyperfuncoids-isomorphic-to", "kind": "open", "prize": null, "solved": false, "title": "What are hyperfuncoids isomorphic to?"}
-{"fields": ["General Topology"], "id": "opg-what-is-the-homotopy-type-of-the-group-of-diffeomorphisms-of-the-4-sphere", "kind": "open", "prize": null, "solved": false, "title": "What is the homotopy type of the group of diffeomorphisms of the 4-sphere?"}
+{"fields": ["General Topology"], "id": "opg-what-is-the-homotopy-type-of-the-group-of-diffeomorphisms-of-the-4-sphere", "kind": "known", "prize": null, "solved": false, "title": "What is the homotopy type of the group of diffeomorphisms of the 4-sphere?"}
 {"fields": ["Combinatorics"], "id": "opg-what-is-the-largest-graph-of-positive-curvature", "kind": "known", "prize": null, "solved": true, "title": "What is the largest graph of positive curvature?"}
 {"fields": ["Combinatorics"], "id": "opg-what-is-the-smallest-number-of-disjoint-spanning-trees-made-a-graph-hamiltonian", "kind": "known", "prize": null, "solved": true, "title": "What is the smallest number of disjoint spanning trees made a graph Hamiltonian"}
 {"fields": ["General Topology"], "id": "opg-what-outer-reloids-are-equal-to-inner-ones", "kind": "open", "prize": null, "solved": false, "title": "Which outer reloids are equal to inner ones"}

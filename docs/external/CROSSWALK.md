@@ -12,7 +12,7 @@
 > never misread as solved open conjectures. This Atlas has **not** verified external claims, and nothing in this mirror
 > modifies `data/problems.yaml`. Not affiliated with Left to Solve.
 
-Snapshot `638b5ab8aa656d6a` (last content change `2026-12-31T07:48:48Z`). 110/120 Atlas problems matched (102 with a primary statement, 186 item links); 14 carry review signals.
+Snapshot `78c258d9ae581c7c` (last content change `2027-01-01T07:45:34Z`). 110/120 Atlas problems matched (102 with a primary statement, 186 item links); 15 carry review signals.
 
 **Matching rule.** Across the 22 formal/curated programs (excluding raw Q&A/comment streams), an external item matches an Atlas problem when the NFKD-folded, lower-cased, punctuation-free item base title (text before ' — ') equals the Atlas title, optionally after stripping trailing generic words (conjecture/problem/hypothesis/theorem/question); data/external/crosswalk-overrides.yaml adds reviewed ids (optionally fixing their relation) or removes false positives. Default relation=primary iff the id has no '.variants.' segment and the title has no ' — ' suffix; 'related' links never raise status signals.
 
@@ -32,6 +32,8 @@ Snapshot `638b5ab8aa656d6a` (last content change `2026-12-31T07:48:48Z`). 110/12
   - wp-falconer-s-conjecture: Left to Solve lists the primary statement as `known` while the Atlas status is `active-progress`
 - **The Chowla Conjecture** (`chowla-conjecture`, Atlas status `active-progress`)
   - ChowlaLiouvilleConjecture.chowla_liouville_conjecture: Left to Solve lists the primary statement as `known` while the Atlas status is `active-progress`
+- **The Volume Conjecture** (`volume-conjecture`, Atlas status `active-progress`)
+  - wp-volume-conjecture: Left to Solve lists the primary statement as `known` while the Atlas status is `active-progress`
 - **The Eilenberg–Ganea Conjecture** (`eilenberg-ganea-conjecture`, Atlas status `open`)
   - wp-eilenberg-ganea-conjecture: Left to Solve lists the primary statement as `known` while the Atlas status is `open`
 - **Seymour's Second Neighborhood Conjecture** (`seymour-second-neighborhood-conjecture`, Atlas status `open`)
@@ -123,7 +125,7 @@ Snapshot `638b5ab8aa656d6a` (last content change `2026-12-31T07:48:48Z`). 110/12
 | [The Weinstein Conjecture](../../problems/weinstein-conjecture/README.md) | `active-progress` | `wp-weinstein-conjecture` · primary · open · [Wikipedia list (not formalized)](programs/wikipedia-list-not-formalized.md) |
 | [The Smooth 4-Dimensional Poincaré Conjecture](../../problems/smooth-4d-poincare-conjecture/README.md) | `open` | `opg-smooth-4-dimensional-poincare-conjecture` · primary · open · [Open Problem Garden](programs/open-problem-garden.md) |
 | [The Borel Conjecture](../../problems/borel-conjecture/README.md) | `active-progress` | `wp-borel-conjecture` · primary · open · [Wikipedia list (not formalized)](programs/wikipedia-list-not-formalized.md) |
-| [The Volume Conjecture](../../problems/volume-conjecture/README.md) | `active-progress` | `wp-volume-conjecture` · primary · open · [Wikipedia list (not formalized)](programs/wikipedia-list-not-formalized.md) |
+| [The Volume Conjecture](../../problems/volume-conjecture/README.md) | `active-progress` | `wp-volume-conjecture` · primary · known · site-solved flag · [Wikipedia list (not formalized)](programs/wikipedia-list-not-formalized.md) |
 | [The Slice–Ribbon Conjecture](../../problems/slice-ribbon-conjecture/README.md) | `open` | `opg-slice-ribbon-problem-0` · primary · open · [Open Problem Garden](programs/open-problem-garden.md) |
 | [The Zeeman Conjecture](../../problems/zeeman-conjecture/README.md) | `open` | `wp-zeeman-conjecture` · primary · open · [Wikipedia list (not formalized)](programs/wikipedia-list-not-formalized.md) |
 | [The Eilenberg–Ganea Conjecture](../../problems/eilenberg-ganea-conjecture/README.md) | `open` | `wp-eilenberg-ganea-conjecture` · primary · known · site-solved flag · [Wikipedia list (not formalized)](programs/wikipedia-list-not-formalized.md) |

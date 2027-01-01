@@ -80,6 +80,7 @@
 {"fields": ["Number Theory", "Real Functions"], "id": "mse-2069657", "kind": "open", "prize": null, "solved": false, "title": "Complete this table of formulas for ₂F₁(a,b;c;u) =v with algebraic numbers u,v and a+b=c?"}
 {"fields": ["Combinatorics"], "id": "mse-2076778", "kind": "open", "prize": null, "solved": false, "title": "Sequential square plane-tiling patches"}
 {"fields": ["Number Theory"], "id": "mse-2077302", "kind": "open", "prize": null, "solved": false, "title": "Property of Solutions to Two Correlated Optimization Problems"}
+{"fields": ["Number Theory"], "id": "mse-2077302-c2", "kind": "open", "prize": null, "solved": false, "title": "Property of Solutions to Two Correlated Optimization Problems"}
 {"fields": ["Combinatorics"], "id": "mse-2084716", "kind": "open", "prize": null, "solved": false, "title": "Connecting ∑_(n=0)^∞ (n! (2n)!)/((3n+2)!) and ∑_(n=1)^∞ (1)/(n C(3n, n))"}
 {"fields": ["Number Theory"], "id": "mse-209470", "kind": "open", "prize": null, "solved": false, "title": "Asymptotic FLT ⇒FLT using ABC Conjecture"}
 {"fields": ["Algebraic Geometry", "Number Theory"], "id": "mse-2136608", "kind": "known", "prize": null, "solved": true, "title": "Is there an analogue of Galois Theory for multivariate polynomials?"}
@@ -93,7 +94,7 @@
 {"fields": ["Number Theory"], "id": "mse-2259412", "kind": "known", "prize": null, "solved": true, "title": "Infinitely many primes divide some ∑_(k=1)ⁿ k!"}
 {"fields": ["Number Theory"], "id": "mse-2269073", "kind": "known", "prize": null, "solved": true, "title": "Analog of Cramer's conjecture for primes in a residue class"}
 {"fields": ["Number Theory"], "id": "mse-2270159", "kind": "known", "prize": null, "solved": true, "title": "Set conjectures concerning the asymptotic behaviour of erratic arithmetic functions, related to the Möbius function and the Liouville function"}
-{"fields": ["Number Theory"], "id": "mse-2271294", "kind": "known", "prize": null, "solved": false, "title": "Is the Traveling Salesman Problem with Precedence Constraints NP-hard?"}
+{"fields": ["Number Theory"], "id": "mse-2271294", "kind": "known", "prize": null, "solved": true, "title": "Is the Traveling Salesman Problem with Precedence Constraints NP-hard?"}
 {"fields": ["Number Theory"], "id": "mse-2279379", "kind": "open", "prize": null, "solved": false, "title": "What is the latest verified research on the 3x+1 Problem?"}
 {"fields": ["Game Theory & Economics"], "id": "mse-2280024", "kind": "open", "prize": null, "solved": false, "title": "Is there a known optimal strategy for Go Fish?"}
 {"fields": ["Logic & Foundations", "Number Theory"], "id": "mse-2285471", "kind": "open", "prize": null, "solved": false, "title": "Does Chaitin's constant have infinitely many prime prefixes?"}
@@ -159,7 +160,7 @@
 {"fields": ["Geometry", "Sequences & Series"], "id": "mse-2993076", "kind": "open", "prize": null, "solved": false, "title": "A conjecture about the connection between a Penrose tiling and the Fibonacci word fractal"}
 {"fields": ["Category Theory", "Group Theory"], "id": "mse-2994725", "kind": "open", "prize": null, "solved": false, "title": "Is there a categorification of \"(virtually) solvable\"?"}
 {"fields": ["Real Functions"], "id": "mse-3040258", "kind": "known", "prize": null, "solved": false, "title": "Is there any two variable function which has no representation of the form ∑_(n=1)^(∞) fₙ(x)gₙ(y)?"}
-{"fields": ["Algebraic Geometry", "Number Theory"], "id": "mse-3043380", "kind": "open", "prize": null, "solved": false, "title": "Is there a substitution which transforms every Fermat curve into an elliptic curve?"}
+{"fields": ["Algebraic Geometry", "Number Theory"], "id": "mse-3043380", "kind": "known", "prize": null, "solved": true, "title": "Is there a substitution which transforms every Fermat curve into an elliptic curve?"}
 {"fields": ["Combinatorics", "Group Theory"], "id": "mse-3070332", "kind": "open", "prize": null, "solved": false, "title": "Can Erdős-Turán 5/8 theorem be generalised that way?"}
 {"fields": ["Combinatorics"], "id": "mse-3089560", "kind": "open", "prize": null, "solved": false, "title": "Does the Graceful tree conjecture refer to all or only some trees?"}
 {"fields": ["Number Theory"], "id": "mse-3099983", "kind": "open", "prize": null, "solved": false, "title": "5 × 5 \"square additive set\""}
@@ -239,6 +240,7 @@
 {"fields": ["Number Theory"], "id": "mse-3839696", "kind": "open", "prize": null, "solved": false, "title": "Van der Pol's identity for the sum of divisors and a quartic polynomial equation for odd perfect numbers"}
 {"fields": ["Algebraic Geometry", "Commutative Algebra"], "id": "mse-384902", "kind": "open", "prize": null, "solved": false, "title": "Classification of local Artin (commutative) rings which are finite over an algebraically closed field"}
 {"fields": ["Logic & Foundations", "Number Theory"], "id": "mse-3867716", "kind": "open", "prize": null, "solved": false, "title": "Open problems that can be stated in Presburger arithmetic"}
+{"fields": ["Logic & Foundations", "Number Theory"], "id": "mse-3867716-c2", "kind": "open", "prize": null, "solved": false, "title": "Open problems that can be stated in Presburger arithmetic"}
 {"fields": ["Number Theory"], "id": "mse-3880570", "kind": "open", "prize": null, "solved": false, "title": "Open questions in algebraic geometry that need insights from computations"}
 {"fields": ["Number Theory"], "id": "mse-3897185", "kind": "open", "prize": null, "solved": false, "title": "Is X = (n-1)ⁿ + n always composite for n ≥ 4 ∈ ℤ?"}
 {"fields": ["Commutative Algebra", "Group Theory"], "id": "mse-391917", "kind": "open", "prize": null, "solved": false, "title": "Is there a general algorithm to find a primitive element of a given finite extension (with a finite number of intermediate fields)?)"}
@@ -282,6 +284,7 @@
 {"fields": ["Real Functions"], "id": "mse-4452078", "kind": "known", "prize": null, "solved": true, "title": "Is there any function such that the limit of its derivative divided by its value to the nth power diverges?"}
 {"fields": ["Number Theory"], "id": "mse-4462775", "kind": "known", "prize": null, "solved": true, "title": "Show that dim(Y)<∞, application of the Hahn-Banach theorem."}
 {"fields": ["Number Theory"], "id": "mse-447334", "kind": "open", "prize": null, "solved": false, "title": "Asymptotics of the lower approximation of a pair of natural numbers by a coprime pair"}
+{"fields": ["Number Theory"], "id": "mse-447334-c2", "kind": "open", "prize": null, "solved": false, "title": "Asymptotics of the lower approximation of a pair of natural numbers by a coprime pair"}
 {"fields": ["Number Theory"], "id": "mse-4498168", "kind": "open", "prize": null, "solved": false, "title": "On the eighth powers A⁸+B⁸=C⁸+D⁸. Are there non-trivial solutions to it?"}
 {"fields": ["Number Theory"], "id": "mse-4499061", "kind": "open", "prize": null, "solved": false, "title": "Is there any other known relationship between even perfect numbers and odd perfect numbers, apart from their multiplicative forms?"}
 {"fields": ["Number Theory"], "id": "mse-4507749", "kind": "open", "prize": null, "solved": false, "title": "Are there conjectured closed forms for factorial rational zeta series?"}
@@ -328,6 +331,7 @@
 {"fields": ["Number Theory"], "id": "mse-4930059", "kind": "known", "prize": null, "solved": true, "title": "For each integer k, does there exist a k-tuple of primes, (pₙ)_(n=1)ᵏ, s.t. for each n, pₙ₊₁=2pₙ- 1 or pₙ₊₁ =2pₙ+1?"}
 {"fields": ["Combinatorics"], "id": "mse-4932316", "kind": "open", "prize": null, "solved": false, "title": "The n-th number open problems"}
 {"fields": ["Number Theory"], "id": "mse-4932367", "kind": "open", "prize": null, "solved": false, "title": "Implications of having access to the Busy Beaver oracle"}
+{"fields": ["Number Theory"], "id": "mse-4932367-c2", "kind": "open", "prize": null, "solved": false, "title": "Implications of having access to the Busy Beaver oracle"}
 {"fields": ["Combinatorics"], "id": "mse-4934709", "kind": "open", "prize": null, "solved": false, "title": "The 27 dots problem"}
 {"fields": ["Geometry", "Sequences & Series"], "id": "mse-4937560", "kind": "open", "prize": null, "solved": false, "title": "Does the Sequence formed by Intersecting Angle Bisector in a Pentagon converges?"}
 {"fields": ["Combinatorics"], "id": "mse-4941096", "kind": "open", "prize": null, "solved": false, "title": "Is there a digraph with these 3 properties?"}

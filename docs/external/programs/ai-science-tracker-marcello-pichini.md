@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/AI%20Science%20Tracker%20%28Marcello%20Pichini%29) · 
 
-Targets 23 · card open 16 · mirrored open 20 · solved by kind (site claim): `open: 2, known: 3` · kinds open/known/warmup/unformalized/other = 20/3/0/0/0 · snapshot `638b5ab8aa656d6a` (`2026-12-31T07:48:48Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
+Targets 23 · card open 16 · mirrored open 19 · solved by kind (site claim): `open: 2, known: 3` · kinds open/known/warmup/unformalized/other = 19/4/0/0/0 · snapshot `78c258d9ae581c7c` (`2027-01-01T07:45:34Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
 
 Back to [all programs](../PROGRAMS.md).
 
@@ -26,7 +26,7 @@ Back to [all programs](../PROGRAMS.md).
 | 4 | [`aist-border-rank-3x3-matrix-multiplication`](https://lefttosolve.com/p/aist-border-rank-3x3-matrix-multiplication) | Border rank of 3×3 matrix multiplication | open | Algebraic Geometry, Linear Algebra |  |  |
 | 5 | [`aist-cap-set-dimension-8`](https://lefttosolve.com/p/aist-cap-set-dimension-8) | Largest cap set in 𝔽₃⁸ | open | Combinatorics |  |  |
 | 6 | [`aist-compact-4d-shrinking-ricci-solitons`](https://lefttosolve.com/p/aist-compact-4d-shrinking-ricci-solitons) | Compact four-dimensional shrinking Ricci solitons: Einstein or Kähler? | open | Differential Geometry, Manifolds |  |  |
-| 7 | [`aist-complex-grothendieck-constant`](https://lefttosolve.com/p/aist-complex-grothendieck-constant) | Value of the complex Grothendieck constant | open | Functional Analysis |  |  |
+| 7 | [`aist-complex-grothendieck-constant`](https://lefttosolve.com/p/aist-complex-grothendieck-constant) | Value of the complex Grothendieck constant | known | Functional Analysis |  |  |
 | 8 | [`aist-depolarizing-qubit-quantum-capacity-threshold`](https://lefttosolve.com/p/aist-depolarizing-qubit-quantum-capacity-threshold) | Quantum-capacity threshold of the qubit depolarizing channel | open | Information & Communication, Quantum Theory |  |  |
 | 9 | [`aist-difference-bases-constant`](https://lefttosolve.com/p/aist-difference-bases-constant) | Asymptotic constant for difference bases of an interval | open | Combinatorics, Number Theory |  |  |
 | 10 | [`aist-erdos-squares-in-a-square`](https://lefttosolve.com/p/aist-erdos-squares-in-a-square) | Erdős's squares-in-a-square problem: is f(k²+1) = k? | known | Convex & Discrete Geometry, Geometry |  | yes |

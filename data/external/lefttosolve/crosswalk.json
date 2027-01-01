@@ -1,13 +1,13 @@
 {
   "schema_version": 2,
-  "snapshot_content_sha256": "638b5ab8aa656d6ac6247930980831f751fa858d03efa8c85e8bfba2770a0955",
+  "snapshot_content_sha256": "78c258d9ae581c7c3a4db8ee47589cc933589af2a4ab7cdbfb49b9b1972a7950",
   "rule": "Across the 22 formal/curated programs (excluding raw Q&A/comment streams), an external item matches an Atlas problem when the NFKD-folded, lower-cased, punctuation-free item base title (text before ' — ') equals the Atlas title, optionally after stripping trailing generic words (conjecture/problem/hypothesis/theorem/question); data/external/crosswalk-overrides.yaml adds reviewed ids (optionally fixing their relation) or removes false positives. Default relation=primary iff the id has no '.variants.' segment and the title has no ' — ' suffix; 'related' links never raise status signals.",
   "summary": {
     "atlas_problems": 120,
     "problems_with_matches": 110,
     "problems_with_primary_match": 102,
     "total_matches": 186,
-    "problems_with_signals": 14
+    "problems_with_signals": 15
   },
   "problems": [
     {
@@ -1738,13 +1738,15 @@
           "program": "Wikipedia list (not formalized)",
           "program_slug": "wikipedia-list-not-formalized",
           "title": "Volume conjecture",
-          "kind": "open",
-          "site_solved_flag": false,
+          "kind": "known",
+          "site_solved_flag": true,
           "relation": "primary",
           "via": "normalized-title"
         }
       ],
-      "signals": []
+      "signals": [
+        "wp-volume-conjecture: Left to Solve lists the primary statement as `known` while the Atlas status is `active-progress`"
+      ]
     },
     {
       "slug": "slice-ribbon-conjecture",

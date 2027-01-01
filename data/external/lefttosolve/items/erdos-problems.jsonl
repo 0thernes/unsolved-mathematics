@@ -327,7 +327,7 @@
 {"fields": ["Combinatorics", "Logic & Foundations"], "id": "Erdos1174.erdos_1174.parts.i", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 1174, part (i)"}
 {"fields": ["Combinatorics", "Logic & Foundations"], "id": "Erdos1174.erdos_1174.parts.ii", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 1174, part (ii)"}
 {"fields": ["Combinatorics"], "id": "Erdos1175.erdos_1175", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 1175"}
-{"fields": ["Combinatorics"], "id": "Erdos1175.erdos_1175.variants.aleph_one", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 1175 — aleph one"}
+{"fields": ["Combinatorics"], "id": "Erdos1175.erdos_1175.variants.aleph_one", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 1175 — aleph one"}
 {"fields": ["Combinatorics"], "id": "Erdos1175.erdos_1175.variants.threshold_formulation", "kind": "open", "prize": null, "solved": false, "title": "Threshold reformulation variant."}
 {"fields": ["Combinatorics", "Logic & Foundations"], "id": "Erdos1176.erdos_1176", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 1176"}
 {"fields": ["Combinatorics", "Logic & Foundations"], "id": "Erdos1177.erdos_1177.parts.i", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 1177 — i"}
@@ -598,7 +598,7 @@
 {"fields": ["Combinatorics"], "id": "Erdos23.blowupC5_tight", "kind": "warmup", "prize": null, "solved": true, "title": "Erdős Problem 23 — blowupC5 tight"}
 {"fields": ["Combinatorics"], "id": "Erdos23.erdos_23", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 23 — erdos 23"}
 {"fields": ["Combinatorics"], "id": "Erdos23.erdos_23.variants.n1", "kind": "warmup", "prize": null, "solved": true, "title": "Erdős Problem 23 — n1"}
-{"fields": ["Combinatorics"], "id": "Erdos23.erdos_23.variants.n5", "kind": "known", "prize": null, "solved": false, "title": "Erdős Problem 23 — n5"}
+{"fields": ["Combinatorics"], "id": "Erdos23.erdos_23.variants.n5", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 23 — n5"}
 {"fields": ["Combinatorics"], "id": "Erdos23.erdos_23.variants.n5_tight", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 23 — n5 tight"}
 {"fields": ["Complex Analysis", "Harmonic Analysis"], "id": "Erdos230.erdos_230.variants.ultraflat", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 230 — ultraflat"}
 {"fields": ["Convex & Discrete Geometry", "Measure & Integration"], "id": "Erdos232.erdos_232.variants.croft_lower_bound", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 232 — croft lower bound"}
@@ -1813,7 +1813,7 @@
 {"fields": ["Combinatorics", "Number Theory"], "id": "Erdos881.erdos_881", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 881"}
 {"fields": ["Combinatorics", "Number Theory"], "id": "Erdos882.erdos_882", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 882"}
 {"fields": ["Combinatorics", "Number Theory"], "id": "Erdos882.erdos_882.variants.greedy", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 882 — greedy"}
-{"fields": ["Combinatorics", "Number Theory"], "id": "Erdos883.erdos_883.parts.i", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 883 — i"}
+{"fields": ["Combinatorics", "Number Theory"], "id": "Erdos883.erdos_883.parts.i", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 883 — i"}
 {"fields": ["Combinatorics", "Number Theory"], "id": "Erdos883.erdos_883.parts.ii", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 883 — ii"}
 {"fields": ["Number Theory"], "id": "Erdos884.erdos_884_false_of_hardy_littlewood", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 884"}
 {"fields": ["Number Theory"], "id": "Erdos885.erdos_885", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 885"}
@@ -1866,7 +1866,7 @@
 {"fields": ["Convex & Discrete Geometry"], "id": "Erdos91.erdos_91.variants.eight", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 91 — eight"}
 {"fields": ["Convex & Discrete Geometry"], "id": "Erdos91.erdos_91.variants.five", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 91 — five"}
 {"fields": ["Convex & Discrete Geometry"], "id": "Erdos91.erdos_91.variants.nine", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 91 — nine"}
-{"fields": ["General Topology"], "id": "Erdos910.erdos_910.parts.i", "kind": "known", "prize": null, "solved": false, "title": "Erdős Problem 910 — i"}
+{"fields": ["General Topology"], "id": "Erdos910.erdos_910.parts.i", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 910 — i"}
 {"fields": ["General Topology"], "id": "Erdos910.erdos_910.parts.ii", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 910 — ii"}
 {"fields": ["General Topology"], "id": "Erdos910.erdos_910.variants.rudin_CH", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 910 — rudin CH"}
 {"fields": ["Combinatorics"], "id": "Erdos911.erdos_911", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 911"}

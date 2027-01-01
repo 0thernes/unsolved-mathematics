@@ -115,7 +115,7 @@
 {"fields": ["Computer Science"], "id": "de-bruijn-minimum-discrepancy", "kind": "open", "prize": null, "solved": false, "title": "The most balanced de Bruijn sequences"}
 {"fields": ["Computational Complexity", "Computer Science"], "id": "decision-tree-vs-block-sensitivity", "kind": "open", "prize": null, "solved": false, "title": "Is deterministic query complexity at most quadratic in block sensitivity?"}
 {"fields": ["Computational Complexity", "Computer Science"], "id": "decision-tree-vs-degree", "kind": "open", "prize": null, "solved": false, "title": "Is deterministic query complexity at most quadratic in polynomial degree?"}
-{"fields": ["Computer Science"], "id": "deterministic-separability-timed", "kind": "unformalized", "prize": null, "solved": false, "title": "Can two timed languages be separated by a deterministic timed automaton?"}
+{"fields": ["Computer Science"], "id": "deterministic-separability-timed", "kind": "open", "prize": null, "solved": false, "title": "Can two timed languages be separated by a deterministic timed automaton?"}
 {"fields": ["Computer Science"], "id": "discounted-sum-automata-equivalence", "kind": "open", "prize": null, "solved": false, "title": "Equivalence of nondeterministic discounted-sum automata"}
 {"fields": ["Computational Complexity", "Computer Science"], "id": "dnf-deterministic-relative-counting", "kind": "open", "prize": null, "solved": false, "title": "Deterministic FPTAS for counting DNF solutions"}
 {"fields": ["Computer Science", "Information & Communication"], "id": "dobbertin-apn-power-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Dobbertin's conjecture: every APN power function is Gold, Kasami, Welch, Niho, inverse or Dobbertin"}
@@ -125,7 +125,7 @@
 {"fields": ["Computer Science"], "id": "e-ccv-nc", "kind": "open", "prize": null, "solved": false, "title": "Comparator circuit value (and stable marriage) in NC?"}
 {"fields": ["Computer Science"], "id": "e-clique-lb", "kind": "open", "prize": null, "solved": false, "title": "Explicit superconstant lower bound in the congested clique"}
 {"fields": ["Computer Science"], "id": "e-coloring-sqrt-delta", "kind": "open", "prize": null, "solved": false, "title": "(Δ+1)-colouring in the LOCAL model below √Δ dependence"}
-{"fields": ["Computer Science"], "id": "e-congest-sssp", "kind": "unformalized", "prize": null, "solved": false, "title": "Exact SSSP in Õ(√n + D) CONGEST rounds"}
+{"fields": ["Computer Science"], "id": "e-congest-sssp", "kind": "open", "prize": null, "solved": false, "title": "Exact SSSP in Õ(√n + D) CONGEST rounds"}
 {"fields": ["Computer Science", "Convex & Discrete Geometry"], "id": "e-deg3-emst-ratio", "kind": "open", "prize": null, "solved": false, "title": "Degree-3 vs unrestricted Euclidean MST in all dimensions: ratio between ≈1.447 and 1.514"}
 {"fields": ["Computer Science"], "id": "e-det-dyn-conn", "kind": "open", "prize": null, "solved": false, "title": "Deterministic fully dynamic connectivity with polylog worst-case update time"}
 {"fields": ["Computer Science"], "id": "e-det-exact-matching", "kind": "open", "prize": null, "solved": false, "title": "Deterministic polynomial-time Exact Matching"}
@@ -150,7 +150,7 @@
 {"fields": ["Computer Science", "Convex & Discrete Geometry"], "id": "e-mdt-complexity", "kind": "open", "prize": null, "solved": false, "title": "Complexity of the minimum dilation triangulation"}
 {"fields": ["Computer Science", "Convex & Discrete Geometry"], "id": "e-misr-ptas", "kind": "open", "prize": null, "solved": false, "title": "A PTAS for maximum independent set of axis-parallel rectangles"}
 {"fields": ["Computer Science", "Convex & Discrete Geometry"], "id": "e-mwt-ptas", "kind": "open", "prize": null, "solved": false, "title": "A PTAS for minimum-weight triangulation"}
-{"fields": ["Computer Science"], "id": "e-one-vs-two-cycles", "kind": "unformalized", "prize": null, "solved": false, "title": "One-cycle versus two-cycles conjecture (MPC)"}
+{"fields": ["Computer Science"], "id": "e-one-vs-two-cycles", "kind": "open", "prize": null, "solved": false, "title": "One-cycle versus two-cycles conjecture (MPC)"}
 {"fields": ["Computer Science"], "id": "e-par-maxflow", "kind": "open", "prize": null, "solved": false, "title": "Parallel exact maximum flow with almost-linear work and m^(o(1)) depth"}
 {"fields": ["Combinatorics", "Computer Science"], "id": "e-planar-3ec", "kind": "open", "prize": null, "solved": false, "title": "Complexity of 3-edge-colourability of planar graphs"}
 {"fields": ["Computer Science", "Convex & Discrete Geometry"], "id": "e-planar-euclid-matching", "kind": "open", "prize": null, "solved": false, "title": "Exact minimum-weight Euclidean perfect matching in the plane in near-linear time"}
@@ -163,7 +163,7 @@
 {"fields": ["Computer Science", "Convex & Discrete Geometry"], "id": "e-s3-recog-poly", "kind": "open", "prize": null, "solved": false, "title": "Polynomial-time recognition of the 3-sphere"}
 {"fields": ["Computer Science"], "id": "e-sandpile-2d", "kind": "open", "prize": null, "solved": false, "title": "Two-dimensional sandpile prediction in NC?"}
 {"fields": ["Computer Science"], "id": "e-set-agreement-registers", "kind": "open", "prize": null, "solved": false, "title": "Registers needed for obstruction-free k-set agreement: is n−k+1 tight?"}
-{"fields": ["Computer Science"], "id": "e-stream-reach", "kind": "unformalized", "prize": null, "solved": false, "title": "Directed reachability in semi-streaming with polylog passes"}
+{"fields": ["Computer Science"], "id": "e-stream-reach", "kind": "open", "prize": null, "solved": false, "title": "Directed reachability in semi-streaming with polylog passes"}
 {"fields": ["Computer Science"], "id": "e-telephone-broadcast-approx", "kind": "open", "prize": null, "solved": false, "title": "Constant-factor approximation for telephone broadcasting"}
 {"fields": ["Computer Science", "Convex & Discrete Geometry"], "id": "e-topp16-polygonizations", "kind": "open", "prize": null, "solved": false, "title": "Counting simple polygonizations of a point set in polynomial time"}
 {"fields": ["Computer Science", "Convex & Discrete Geometry"], "id": "e-topp22-minlink", "kind": "open", "prize": null, "solved": false, "title": "Subquadratic minimum-link paths among polygonal obstacles"}
@@ -201,15 +201,15 @@
 {"fields": ["Computer Science"], "id": "g-agnostic-mq-learning-acc0", "kind": "open", "prize": null, "solved": false, "title": "Nontrivial agnostic membership-query learning of ACC⁰"}
 {"fields": ["Computational Complexity", "Computer Science"], "id": "g-average-case-np-from-p-neq-np", "kind": "open", "prize": null, "solved": false, "title": "Average-case NP hardness from P ≠ NP"}
 {"fields": ["Computer Science", "Convex & Discrete Geometry"], "id": "g-bressan-fire", "kind": "open", "prize": null, "solved": false, "title": "Can a wall built at speed 2 stop a fire of speed 1?"}
-{"fields": ["Computer Science"], "id": "g-classify-polytestable-hereditary", "kind": "unformalized", "prize": null, "solved": false, "title": "Effective classification of polynomially testable hereditary graph properties"}
+{"fields": ["Computer Science"], "id": "g-classify-polytestable-hereditary", "kind": "open", "prize": null, "solved": false, "title": "Effective classification of polynomially testable hereditary graph properties"}
 {"fields": ["Computational Complexity", "Computer Science"], "id": "g-cls-vs-fp", "kind": "open", "prize": null, "solved": false, "title": "CLS versus FP"}
-{"fields": ["Computer Science"], "id": "g-computational-kesten-stigum", "kind": "unformalized", "prize": null, "solved": false, "title": "Computational Kesten–Stigum threshold"}
+{"fields": ["Computer Science"], "id": "g-computational-kesten-stigum", "kind": "open", "prize": null, "solved": false, "title": "Computational Kesten–Stigum threshold"}
 {"fields": ["Computer Science"], "id": "g-condorcet-dimension-4-or-5", "kind": "open", "prize": null, "solved": false, "title": "Maximum Condorcet dimension: 4 or 5?"}
 {"fields": ["Combinatorics", "Computer Science"], "id": "g-conforti-cornuejols", "kind": "open", "prize": null, "solved": false, "title": "Conforti–Cornuéjols conjecture"}
 {"fields": ["Computer Science"], "id": "g-convex-volume-quadratic-oracle", "kind": "open", "prize": null, "solved": false, "title": "Nearly quadratic oracle complexity for convex-body volume"}
 {"fields": ["Computer Science"], "id": "g-dmn-metric-regularity", "kind": "open", "prize": null, "solved": false, "title": "Does metric regularity force strong metric regularity at a local minimum?"}
 {"fields": ["Computer Science"], "id": "g-edit-distance-constant-polylog", "kind": "open", "prize": null, "solved": false, "title": "Constant-factor edit-distance approximation in O(n polylog n) time"}
-{"fields": ["Computer Science"], "id": "g-flip-maxcut-smoothed-poly", "kind": "unformalized", "prize": null, "solved": false, "title": "Polynomial smoothed complexity of FLIP for Max-Cut"}
+{"fields": ["Computer Science"], "id": "g-flip-maxcut-smoothed-poly", "kind": "open", "prize": null, "solved": false, "title": "Polynomial smoothed complexity of FLIP for Max-Cut"}
 {"fields": ["Computer Science"], "id": "g-frank-wolfe-constant", "kind": "open", "prize": null, "solved": false, "title": "Best leading constant for projection-free smooth convex optimisation"}
 {"fields": ["Combinatorics", "Computer Science"], "id": "g-gasca-maeztu-7", "kind": "open", "prize": null, "solved": false, "title": "Gasca-Maeztu conjecture for n = 7"}
 {"fields": ["Computer Science"], "id": "g-gaussian-graphical-model-sample-optimal", "kind": "open", "prize": null, "solved": false, "title": "Sample-optimal Gaussian graphical model learning in polynomial time"}
@@ -244,9 +244,9 @@
 {"fields": ["Computer Science"], "id": "g-submodular-minimization-randomized-lower-bound", "kind": "open", "prize": null, "solved": false, "title": "Superlinear randomized query lower bounds for submodular minimization"}
 {"fields": ["Computer Science"], "id": "g-suffix-tree-bwt-runs", "kind": "open", "prize": null, "solved": false, "title": "Fully functional suffix trees in BWT-run-linear total space"}
 {"fields": ["Computer Science"], "id": "g-symmetric-binary-perceptron-algorithmic-threshold", "kind": "open", "prize": null, "solved": false, "title": "Algorithmic threshold for the symmetric binary perceptron"}
-{"fields": ["Computer Science"], "id": "g-tensor-pca-threshold", "kind": "unformalized", "prize": null, "solved": false, "title": "Computational threshold for tensor PCA"}
+{"fields": ["Computer Science"], "id": "g-tensor-pca-threshold", "kind": "open", "prize": null, "solved": false, "title": "Computational threshold for tensor PCA"}
 {"fields": ["Combinatorics", "Computer Science"], "id": "g-thomasse-charbit", "kind": "open", "prize": null, "solved": false, "title": "In-degree bound for alpha-majority digraphs"}
-{"fields": ["Computer Science"], "id": "g-tree-edit-distance-quadratic", "kind": "unformalized", "prize": null, "solved": false, "title": "Almost-quadratic unweighted tree edit distance"}
+{"fields": ["Computer Science"], "id": "g-tree-edit-distance-quadratic", "kind": "open", "prize": null, "solved": false, "title": "Almost-quadratic unweighted tree edit distance"}
 {"fields": ["Combinatorics", "Computer Science"], "id": "g-triangle-removal-quasipolynomial", "kind": "open", "prize": null, "solved": false, "title": "A quasipolynomial bound for triangle removal"}
 {"fields": ["Computer Science"], "id": "g-truthful-auction-subadditive-constant", "kind": "open", "prize": null, "solved": false, "title": "Constant-factor truthful subadditive combinatorial auctions"}
 {"fields": ["Computer Science"], "id": "g-truthful-auction-submodular-constant", "kind": "open", "prize": null, "solved": false, "title": "Constant-factor universally truthful auctions for submodular bidders"}

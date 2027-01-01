@@ -57,7 +57,7 @@
 {"fields": ["Group Theory"], "id": "Arxiv.2605.12342.conjecture_1.variants.rank_3_3", "kind": "known", "prize": null, "solved": true, "title": "Fernandes' conjecture on the 2-generation of even direct product permutation groups — rank 3 3"}
 {"fields": ["Group Theory"], "id": "Arxiv.2605.12342.conjecture_1.variants.rank_4_3", "kind": "known", "prize": null, "solved": true, "title": "Fernandes' conjecture on the 2-generation of even direct product permutation groups — rank 4 3"}
 {"fields": ["Group Theory"], "id": "Arxiv.2605.12342.conjecture_1.variants.rank_4_4", "kind": "known", "prize": null, "solved": true, "title": "Fernandes' conjecture on the 2-generation of even direct product permutation groups — rank 4 4"}
-{"fields": ["Combinatorics"], "id": "Arxiv.2606.03696.bondy_conjecture", "kind": "open", "prize": null, "solved": false, "title": "Conjecture 1 (Bondy, 1980)."}
+{"fields": ["Combinatorics"], "id": "Arxiv.2606.03696.bondy_conjecture", "kind": "known", "prize": null, "solved": true, "title": "Conjecture 1 (Bondy, 1980)."}
 {"fields": ["Combinatorics"], "id": "Arxiv.2606.03696.bondy_conjecture.variants.large_explicit", "kind": "known", "prize": null, "solved": true, "title": "Theorem 1.1 (Ma-Ning-Zhao, 2026), explicit threshold."}
 {"fields": ["Combinatorics"], "id": "Arxiv.2606.03696.bondy_conjecture.variants.one", "kind": "known", "prize": null, "solved": true, "title": "Bondy's conjecture on longest cycles in highly connected graphs — one"}
 {"fields": ["Combinatorics"], "id": "Arxiv.2606.03696.bondy_conjecture.variants.three", "kind": "known", "prize": null, "solved": true, "title": "Bondy's conjecture on longest cycles in highly connected graphs — three"}

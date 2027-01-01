@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Erd%C5%91s%20Problems) · Paul Erdős's problems, many with cash prizes, as catalogued on erdosproblems.com by Thomas Bloom.
 
-Targets 2,068 · card open 589 · mirrored open 711 · solved by kind (site claim): `open: 11, known: 1298, warmup: 14` · kinds open/known/warmup/unformalized/other = 711/1343/14/0/0 · snapshot `638b5ab8aa656d6a` (`2026-12-31T07:48:48Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
+Targets 2,068 · card open 589 · mirrored open 710 · solved by kind (site claim): `open: 11, known: 1301, warmup: 14` · kinds open/known/warmup/unformalized/other = 710/1344/14/0/0 · snapshot `78c258d9ae581c7c` (`2027-01-01T07:45:34Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
 
 Back to [all programs](../PROGRAMS.md).
 
@@ -349,7 +349,7 @@ Back to [all programs](../PROGRAMS.md).
 | 327 | [`Erdos1174.erdos_1174.parts.i`](https://lefttosolve.com/p/Erdos1174.erdos_1174.parts.i) | Erdős Problem 1174, part (i) | open | Combinatorics, Logic & Foundations |  |  |
 | 328 | [`Erdos1174.erdos_1174.parts.ii`](https://lefttosolve.com/p/Erdos1174.erdos_1174.parts.ii) | Erdős Problem 1174, part (ii) | open | Combinatorics, Logic & Foundations |  |  |
 | 329 | [`Erdos1175.erdos_1175`](https://lefttosolve.com/p/Erdos1175.erdos_1175) | Erdős Problem 1175 | open | Combinatorics |  |  |
-| 330 | [`Erdos1175.erdos_1175.variants.aleph_one`](https://lefttosolve.com/p/Erdos1175.erdos_1175.variants.aleph_one) | Erdős Problem 1175 — aleph one | open | Combinatorics |  |  |
+| 330 | [`Erdos1175.erdos_1175.variants.aleph_one`](https://lefttosolve.com/p/Erdos1175.erdos_1175.variants.aleph_one) | Erdős Problem 1175 — aleph one | known | Combinatorics |  | yes |
 | 331 | [`Erdos1175.erdos_1175.variants.threshold_formulation`](https://lefttosolve.com/p/Erdos1175.erdos_1175.variants.threshold_formulation) | Threshold reformulation variant. | open | Combinatorics |  |  |
 | 332 | [`Erdos1176.erdos_1176`](https://lefttosolve.com/p/Erdos1176.erdos_1176) | Erdős Problem 1176 | open | Combinatorics, Logic & Foundations |  |  |
 | 333 | [`Erdos1177.erdos_1177.parts.i`](https://lefttosolve.com/p/Erdos1177.erdos_1177.parts.i) | Erdős Problem 1177 — i | known | Combinatorics, Logic & Foundations |  | yes |
@@ -620,7 +620,7 @@ Back to [all programs](../PROGRAMS.md).
 | 598 | [`Erdos23.blowupC5_tight`](https://lefttosolve.com/p/Erdos23.blowupC5_tight) | Erdős Problem 23 — blowupC5 tight | warmup | Combinatorics |  | yes |
 | 599 | [`Erdos23.erdos_23`](https://lefttosolve.com/p/Erdos23.erdos_23) | Erdős Problem 23 — erdos 23 | open | Combinatorics |  |  |
 | 600 | [`Erdos23.erdos_23.variants.n1`](https://lefttosolve.com/p/Erdos23.erdos_23.variants.n1) | Erdős Problem 23 — n1 | warmup | Combinatorics |  | yes |
-| 601 | [`Erdos23.erdos_23.variants.n5`](https://lefttosolve.com/p/Erdos23.erdos_23.variants.n5) | Erdős Problem 23 — n5 | known | Combinatorics |  |  |
+| 601 | [`Erdos23.erdos_23.variants.n5`](https://lefttosolve.com/p/Erdos23.erdos_23.variants.n5) | Erdős Problem 23 — n5 | known | Combinatorics |  | yes |
 | 602 | [`Erdos23.erdos_23.variants.n5_tight`](https://lefttosolve.com/p/Erdos23.erdos_23.variants.n5_tight) | Erdős Problem 23 — n5 tight | known | Combinatorics |  | yes |
 | 603 | [`Erdos230.erdos_230.variants.ultraflat`](https://lefttosolve.com/p/Erdos230.erdos_230.variants.ultraflat) | Erdős Problem 230 — ultraflat | known | Complex Analysis, Harmonic Analysis |  | yes |
 | 604 | [`Erdos232.erdos_232.variants.croft_lower_bound`](https://lefttosolve.com/p/Erdos232.erdos_232.variants.croft_lower_bound) | Erdős Problem 232 — croft lower bound | known | Convex & Discrete Geometry, Measure & Integration |  | yes |
@@ -1835,7 +1835,7 @@ Back to [all programs](../PROGRAMS.md).
 | 1813 | [`Erdos881.erdos_881`](https://lefttosolve.com/p/Erdos881.erdos_881) | Erdős Problem 881 | open | Combinatorics, Number Theory |  |  |
 | 1814 | [`Erdos882.erdos_882`](https://lefttosolve.com/p/Erdos882.erdos_882) | Erdős Problem 882 | known | Combinatorics, Number Theory |  | yes |
 | 1815 | [`Erdos882.erdos_882.variants.greedy`](https://lefttosolve.com/p/Erdos882.erdos_882.variants.greedy) | Erdős Problem 882 — greedy | known | Combinatorics, Number Theory |  | yes |
-| 1816 | [`Erdos883.erdos_883.parts.i`](https://lefttosolve.com/p/Erdos883.erdos_883.parts.i) | Erdős Problem 883 — i | open | Combinatorics, Number Theory |  |  |
+| 1816 | [`Erdos883.erdos_883.parts.i`](https://lefttosolve.com/p/Erdos883.erdos_883.parts.i) | Erdős Problem 883 — i | known | Combinatorics, Number Theory |  | yes |
 | 1817 | [`Erdos883.erdos_883.parts.ii`](https://lefttosolve.com/p/Erdos883.erdos_883.parts.ii) | Erdős Problem 883 — ii | known | Combinatorics, Number Theory |  | yes |
 | 1818 | [`Erdos884.erdos_884_false_of_hardy_littlewood`](https://lefttosolve.com/p/Erdos884.erdos_884_false_of_hardy_littlewood) | Erdős Problem 884 | known | Number Theory |  | yes |
 | 1819 | [`Erdos885.erdos_885`](https://lefttosolve.com/p/Erdos885.erdos_885) | Erdős Problem 885 | open | Number Theory |  |  |
@@ -1888,7 +1888,7 @@ Back to [all programs](../PROGRAMS.md).
 | 1866 | [`Erdos91.erdos_91.variants.eight`](https://lefttosolve.com/p/Erdos91.erdos_91.variants.eight) | Erdős Problem 91 — eight | known | Convex & Discrete Geometry |  | yes |
 | 1867 | [`Erdos91.erdos_91.variants.five`](https://lefttosolve.com/p/Erdos91.erdos_91.variants.five) | Erdős Problem 91 — five | known | Convex & Discrete Geometry |  | yes |
 | 1868 | [`Erdos91.erdos_91.variants.nine`](https://lefttosolve.com/p/Erdos91.erdos_91.variants.nine) | Erdős Problem 91 — nine | known | Convex & Discrete Geometry |  | yes |
-| 1869 | [`Erdos910.erdos_910.parts.i`](https://lefttosolve.com/p/Erdos910.erdos_910.parts.i) | Erdős Problem 910 — i | known | General Topology |  |  |
+| 1869 | [`Erdos910.erdos_910.parts.i`](https://lefttosolve.com/p/Erdos910.erdos_910.parts.i) | Erdős Problem 910 — i | open | General Topology |  |  |
 | 1870 | [`Erdos910.erdos_910.parts.ii`](https://lefttosolve.com/p/Erdos910.erdos_910.parts.ii) | Erdős Problem 910 — ii | known | General Topology |  | yes |
 | 1871 | [`Erdos910.erdos_910.variants.rudin_CH`](https://lefttosolve.com/p/Erdos910.erdos_910.variants.rudin_CH) | Erdős Problem 910 — rudin CH | known | General Topology |  | yes |
 | 1872 | [`Erdos911.erdos_911`](https://lefttosolve.com/p/Erdos911.erdos_911) | Erdős Problem 911 | known | Combinatorics |  | yes |

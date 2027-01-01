@@ -380,7 +380,7 @@
 {"fields": ["PDEs"], "id": "arxiv-1904.12086", "kind": "open", "prize": null, "solved": false, "title": "Global mild solutions of the Landau and non-cutoff Boltzmann equations"}
 {"fields": ["Real Functions"], "id": "arxiv-1904.12223", "kind": "open", "prize": null, "solved": true, "title": "On sets in ℝ^d with DC distance function"}
 {"fields": ["Manifolds"], "id": "arxiv-1904.12523", "kind": "open", "prize": null, "solved": false, "title": "Geodesic completeness of the H^(3/2) metric on Diff(S¹)"}
-{"fields": ["Quantum Theory"], "id": "arxiv-1904.12647", "kind": "unformalized", "prize": null, "solved": false, "title": "Unitary quantum groups vs quantum reflection groups"}
+{"fields": ["Quantum Theory"], "id": "arxiv-1904.12647", "kind": "open", "prize": null, "solved": false, "title": "Unitary quantum groups vs quantum reflection groups"}
 {"fields": ["Combinatorics"], "id": "arxiv-1904.12797", "kind": "open", "prize": null, "solved": true, "title": "On varieties defined by large sets of quadrics and their application to error-correcting codes"}
 {"fields": ["Group Theory"], "id": "arxiv-1904.13284", "kind": "open", "prize": null, "solved": false, "title": "Ring Constructions and Generation of the Unbounded Derived Module Category"}
 {"fields": ["Manifolds"], "id": "arxiv-1905.00085", "kind": "open", "prize": null, "solved": false, "title": "Regularity of elliptic and parabolic systems"}
@@ -410,7 +410,7 @@
 {"fields": ["Real Functions"], "id": "arxiv-1905.07032", "kind": "open", "prize": null, "solved": false, "title": "Fourier frames for surface-carried measures"}
 {"fields": ["Group Theory"], "id": "arxiv-1905.07494", "kind": "open", "prize": null, "solved": false, "title": "On groups in which Engel sinks are cyclic"}
 {"fields": ["Approximation"], "id": "arxiv-1905.07554", "kind": "open", "prize": null, "solved": false, "title": "The Lie algebra of classical mechanics"}
-{"fields": ["PDEs"], "id": "arxiv-1905.08203", "kind": "open", "prize": null, "solved": false, "title": "On the sharp stability of critical points of the Sobolev inequality"}
+{"fields": ["PDEs"], "id": "arxiv-1905.08203", "kind": "known", "prize": null, "solved": true, "title": "On the sharp stability of critical points of the Sobolev inequality"}
 {"fields": ["Combinatorics"], "id": "arxiv-1905.08210", "kind": "open", "prize": null, "solved": false, "title": "Inequalities for doubly nonnegative functions"}
 {"fields": ["Probability"], "id": "arxiv-1905.08515", "kind": "open", "prize": null, "solved": false, "title": "Total variation multiscale estimators for linear inverse problems"}
 {"fields": ["Combinatorics"], "id": "arxiv-1905.08683", "kind": "open", "prize": null, "solved": false, "title": "Computing Bounds on Product-Graph Pebbling Numbers"}
@@ -449,12 +449,14 @@
 {"fields": ["Approximation"], "id": "arxiv-1906.10655", "kind": "open", "prize": null, "solved": false, "title": "Complexity of Highly Parallel Non-Smooth Convex Optimization"}
 {"fields": ["Manifolds"], "id": "arxiv-1906.11352", "kind": "open", "prize": null, "solved": false, "title": "Stability of the Spacetime Positive Mass Theorem in Spherical Symmetry"}
 {"fields": ["Probability"], "id": "arxiv-1907.00160", "kind": "open", "prize": null, "solved": false, "title": "Decomposable Branching Processes and Viral Marketing"}
+{"fields": ["Probability"], "id": "arxiv-1907.00160-c2", "kind": "open", "prize": null, "solved": false, "title": "Decomposable Branching Processes and Viral Marketing"}
 {"fields": ["Combinatorics"], "id": "arxiv-1907.01249", "kind": "open", "prize": null, "solved": false, "title": "Elegant vertex labelings with prime numbers"}
 {"fields": ["Group Theory"], "id": "arxiv-1907.01594", "kind": "open", "prize": null, "solved": false, "title": "Quaternionic Analysis, Representation Theory and Physics II"}
 {"fields": ["General Topology"], "id": "arxiv-1907.01667", "kind": "open", "prize": null, "solved": false, "title": "Simplicial complexity of surface groups and systolic area"}
 {"fields": ["Approximation"], "id": "arxiv-1907.02782", "kind": "open", "prize": null, "solved": false, "title": "A note on optimal H¹-error estimates for Crank-Nicolson approximations to the nonlinear Schrödinger equation"}
 {"fields": ["Logic & Foundations"], "id": "arxiv-1907.03111", "kind": "open", "prize": null, "solved": false, "title": "The higher Cichon diagram in the degenerate case"}
 {"fields": ["Combinatorics"], "id": "arxiv-1907.03194", "kind": "open", "prize": null, "solved": false, "title": "Graph decompositions in projective geometries"}
+{"fields": ["Combinatorics"], "id": "arxiv-1907.03194-c2", "kind": "open", "prize": null, "solved": false, "title": "Graph decompositions in projective geometries"}
 {"fields": ["Group Theory"], "id": "arxiv-1907.03271", "kind": "open", "prize": null, "solved": false, "title": "The Principal Representations of Reductive Algebraic Groups with Frobenius Maps"}
 {"fields": ["PDEs"], "id": "arxiv-1907.04555", "kind": "open", "prize": null, "solved": false, "title": "Existence, Uniqueness and Regularity of Piezoelectric Partial Differential Equations"}
 {"fields": ["Category Theory"], "id": "arxiv-1907.04714", "kind": "open", "prize": null, "solved": false, "title": "The universal property of infinite direct sums in C*-categories and W*-categories"}
@@ -581,6 +583,7 @@
 {"fields": ["Combinatorics"], "id": "arxiv-1911.13297", "kind": "open", "prize": null, "solved": false, "title": "On the Strength of Chromatic Symmetric Homology for graphs"}
 {"fields": ["Combinatorics"], "id": "arxiv-1912.00614", "kind": "open", "prize": null, "solved": false, "title": "Idealness of k-wise intersecting families"}
 {"fields": ["Combinatorics"], "id": "arxiv-1912.01126", "kind": "open", "prize": null, "solved": false, "title": "Riordan arrays, the A-matrix, and Somos 4 sequences"}
+{"fields": ["Combinatorics"], "id": "arxiv-1912.01126-c2", "kind": "open", "prize": null, "solved": false, "title": "Riordan arrays, the A-matrix, and Somos 4 sequences"}
 {"fields": ["Combinatorics"], "id": "arxiv-1912.01829", "kind": "known", "prize": null, "solved": true, "title": "On Parity Unimodality of q-Catalan Polynomials"}
 {"fields": ["PDEs"], "id": "arxiv-1912.03534", "kind": "open", "prize": null, "solved": false, "title": "Generalized localization for spherical partial sums of the multiple Fourier series and integrals"}
 {"fields": ["Combinatorics"], "id": "arxiv-1912.03680", "kind": "open", "prize": null, "solved": false, "title": "Analytic properties of sextet polynomials of hexagonal systems"}
@@ -595,6 +598,7 @@
 {"fields": ["Probability"], "id": "arxiv-1912.06771", "kind": "open", "prize": null, "solved": false, "title": "On the spectrum of random walks on complete finite d-ary trees"}
 {"fields": ["Complex Analysis"], "id": "arxiv-1912.07129", "kind": "open", "prize": null, "solved": false, "title": "Gromov's Oka principle for equivariant maps"}
 {"fields": ["Approximation"], "id": "arxiv-1912.07481", "kind": "open", "prize": null, "solved": false, "title": "On Lower Iteration Complexity Bounds for the Saddle Point Problems"}
+{"fields": ["Approximation"], "id": "arxiv-1912.07481-c2", "kind": "open", "prize": null, "solved": false, "title": "On Lower Iteration Complexity Bounds for the Saddle Point Problems"}
 {"fields": ["Probability"], "id": "arxiv-1912.07733", "kind": "open", "prize": null, "solved": false, "title": "Optimal Exponent for Coalescence of Finite Geodesics in Exponential Last Passage Percolation"}
 {"fields": ["Approximation"], "id": "arxiv-1912.08734", "kind": "open", "prize": null, "solved": false, "title": "An analytic interpolation approach to stability margins with emphasis on time delay"}
 {"fields": ["Quantum Theory"], "id": "arxiv-1912.08783", "kind": "open", "prize": null, "solved": false, "title": "Remarks on the derived center of small quantum groups"}
@@ -603,6 +607,7 @@
 {"fields": ["Number Theory"], "id": "arxiv-1912.10365", "kind": "open", "prize": null, "solved": false, "title": "Zero Distribution of v-adic Multiple Zeta Values over 𝔽_q(t)"}
 {"fields": ["Algebraic Geometry"], "id": "arxiv-1912.10385", "kind": "open", "prize": null, "solved": false, "title": "Laurent polynomial mirrors for quiver flag zero loci"}
 {"fields": ["Approximation"], "id": "arxiv-1912.10971", "kind": "open", "prize": null, "solved": false, "title": "On the Scalability of the Parallel Schwarz Method in One-Dimension"}
+{"fields": ["Approximation"], "id": "arxiv-1912.10971-c2", "kind": "open", "prize": null, "solved": false, "title": "On the Scalability of the Parallel Schwarz Method in One-Dimension"}
 {"fields": ["Approximation"], "id": "arxiv-1912.11002", "kind": "open", "prize": null, "solved": false, "title": "Symmetry and Invariant Bases in Finite Element Exterior Calculus"}
 {"fields": ["Combinatorics"], "id": "arxiv-1912.11230", "kind": "open", "prize": null, "solved": true, "title": "Parity of transversals of Latin squares"}
 {"fields": ["General Topology"], "id": "arxiv-1912.11702", "kind": "open", "prize": null, "solved": false, "title": "Conjectural large genus asymptotics of Masur-Veech volumes and of area Siegel-Veech constants of strata of quadratic differentials"}
@@ -629,9 +634,11 @@
 {"fields": ["PDEs"], "id": "arxiv-2001.09892", "kind": "open", "prize": null, "solved": false, "title": "An asymptotic expansion for the fractional p-Laplacian and for gradient dependent nonlocal operators"}
 {"fields": ["Number Theory"], "id": "arxiv-2001.10246", "kind": "open", "prize": null, "solved": false, "title": "Criteria for apwenian sequences"}
 {"fields": ["PDEs"], "id": "arxiv-2001.10447", "kind": "open", "prize": null, "solved": false, "title": "Nonexistence of subcritical solitary waves"}
+{"fields": ["PDEs"], "id": "arxiv-2001.10447-c2", "kind": "open", "prize": null, "solved": false, "title": "Nonexistence of subcritical solitary waves"}
 {"fields": ["Dynamical Systems"], "id": "arxiv-2001.11011", "kind": "open", "prize": null, "solved": false, "title": "Subcritical Bifurcations in the Kuramoto Model with Positive Coupling"}
 {"fields": ["Group Theory"], "id": "arxiv-2001.11372", "kind": "open", "prize": null, "solved": false, "title": "Fused braids and centralisers of tensor representations of U_q(gl_N)"}
 {"fields": ["Convex & Discrete Geometry"], "id": "arxiv-2002.00062", "kind": "open", "prize": null, "solved": false, "title": "Isometric Embeddings of Finite Metric Trees into (ℝⁿ,d₁) and (ℝⁿ,d_(∞))"}
+{"fields": ["Convex & Discrete Geometry"], "id": "arxiv-2002.00062-c2", "kind": "open", "prize": null, "solved": false, "title": "Isometric Embeddings of Finite Metric Trees into (ℝⁿ,d₁) and (ℝⁿ,d_(∞))"}
 {"fields": ["Probability"], "id": "arxiv-2002.01790", "kind": "open", "prize": null, "solved": false, "title": "Moments of Gaussian chaoses in Banach spaces"}
 {"fields": ["Probability"], "id": "arxiv-2002.01884", "kind": "open", "prize": null, "solved": false, "title": "On bounds for the mode and median of the generalized hyperbolic and related distributions"}
 {"fields": ["Probability"], "id": "arxiv-2002.01884-c2", "kind": "open", "prize": null, "solved": false, "title": "On bounds for the mode and median of the generalized hyperbolic and related distributions"}
@@ -679,6 +686,7 @@
 {"fields": ["PDEs"], "id": "arxiv-2003.10731", "kind": "known", "prize": null, "solved": true, "title": "Free boundary limit of tumor growth model with nutrient"}
 {"fields": ["Operator Theory"], "id": "arxiv-2003.10911", "kind": "open", "prize": null, "solved": false, "title": "A random cover of a compact hyperbolic surface has relative spectral gap 3/16-ε"}
 {"fields": ["Approximation"], "id": "arxiv-2003.10940", "kind": "open", "prize": null, "solved": false, "title": "On the threshold condition for Dörfler marking"}
+{"fields": ["Approximation"], "id": "arxiv-2003.10940-c2", "kind": "open", "prize": null, "solved": false, "title": "On the threshold condition for Dörfler marking"}
 {"fields": ["Algebraic Geometry"], "id": "arxiv-2003.10984", "kind": "open", "prize": null, "solved": false, "title": "On the period of Lehn, Lehn, Sorger, and van Straten's symplectic eightfold"}
 {"fields": ["PDEs"], "id": "arxiv-2003.11441", "kind": "open", "prize": null, "solved": false, "title": "A small collection of open problems"}
 {"fields": ["Real Functions"], "id": "arxiv-2003.11739", "kind": "open", "prize": null, "solved": false, "title": "Characterization of multilinear multipliers in terms of Sobolev space regularity"}
@@ -692,6 +700,7 @@
 {"fields": ["Number Theory"], "id": "arxiv-2003.14154", "kind": "open", "prize": null, "solved": false, "title": "Local Langlands correspondences in ℓ-adic coefficients"}
 {"fields": ["Approximation"], "id": "arxiv-2003.14199", "kind": "open", "prize": null, "solved": false, "title": "Nonconvex Consensus ADMM for Cooperative Lane Change Maneuvers of Connected Automated Vehicles"}
 {"fields": ["Combinatorics"], "id": "arxiv-2003.14233", "kind": "open", "prize": null, "solved": false, "title": "A note concerning the Grundy and b-chromatic number of graphs"}
+{"fields": ["Combinatorics"], "id": "arxiv-2003.14233-c2", "kind": "open", "prize": null, "solved": false, "title": "A note concerning the Grundy and b-chromatic number of graphs"}
 {"fields": ["Combinatorics"], "id": "arxiv-2004.00035", "kind": "open", "prize": null, "solved": false, "title": "Dense induced subgraphs of dense bipartite graphs"}
 {"fields": ["Group Theory"], "id": "arxiv-2004.00516", "kind": "open", "prize": null, "solved": false, "title": "The core growth of strongly synchronizing transducers"}
 {"fields": ["Probability"], "id": "arxiv-2004.01679", "kind": "open", "prize": null, "solved": false, "title": "Nonconvex interactions in mean-field spin glasses"}
@@ -757,6 +766,7 @@
 {"fields": ["Approximation"], "id": "arxiv-2006.08012", "kind": "known", "prize": null, "solved": true, "title": "Wasserstein barycenters can be computed in polynomial time in fixed dimension"}
 {"fields": ["Probability"], "id": "arxiv-2006.08171", "kind": "open", "prize": null, "solved": false, "title": "On the convergence of series of dependent random variables"}
 {"fields": ["Algebraic Geometry"], "id": "arxiv-2006.09216", "kind": "open", "prize": null, "solved": false, "title": "Looking for a new member of Gordon's identities"}
+{"fields": ["Algebraic Geometry"], "id": "arxiv-2006.09216-c2", "kind": "open", "prize": null, "solved": false, "title": "Looking for a new member of Gordon's identities"}
 {"fields": ["Algebraic Geometry"], "id": "arxiv-2006.09580", "kind": "open", "prize": null, "solved": false, "title": "Severi dimensions for unicuspidal curves"}
 {"fields": ["Combinatorics"], "id": "arxiv-2006.10183", "kind": "open", "prize": null, "solved": false, "title": "Asymptotic behaviour of normalized dimensions of standard and strict Young diagrams -- growth and oscillations"}
 {"fields": ["Combinatorics"], "id": "arxiv-2006.10209", "kind": "open", "prize": null, "solved": false, "title": "A Combinatorial Formula for Kazhdan-Lusztig Polynomials of Sparse Paving Matroids"}
@@ -817,6 +827,7 @@
 {"fields": ["Probability"], "id": "arxiv-2008.04827", "kind": "known", "prize": null, "solved": true, "title": "The 4-D Gaussian Random Vector Maximum Conjecture and the 3-D Simplex Mean Width Conjecture"}
 {"fields": ["Dynamical Systems"], "id": "arxiv-2008.05389", "kind": "open", "prize": null, "solved": false, "title": "Bridge to Hyperbolic Polygonal Billiards"}
 {"fields": ["Approximation"], "id": "arxiv-2008.05784", "kind": "open", "prize": null, "solved": false, "title": "Affinely Adjustable Robust Linear Complementarity Problems"}
+{"fields": ["Approximation"], "id": "arxiv-2008.05784-c2", "kind": "open", "prize": null, "solved": false, "title": "Affinely Adjustable Robust Linear Complementarity Problems"}
 {"fields": ["Probability"], "id": "arxiv-2008.05916", "kind": "open", "prize": null, "solved": false, "title": "On *-Convergence of Schur-Hadamard Products of Independent Nonsymmetric Random Matrices"}
 {"fields": ["Operator Theory"], "id": "arxiv-2008.07289", "kind": "open", "prize": null, "solved": false, "title": "On finitely many resonances emerging under distant perturbations in multi-dimensional cylinders"}
 {"fields": ["Number Theory"], "id": "arxiv-2008.08020", "kind": "open", "prize": null, "solved": true, "title": "V Tree -- Continued Fraction Expansion, Stern-Brocot Tree, Minkowski's ?(x) Function In Binary: Exponentially Faster"}
@@ -854,7 +865,7 @@
 {"fields": ["Combinatorics"], "id": "arxiv-2009.10439", "kind": "known", "prize": null, "solved": true, "title": "Asymptotics of 3-stack-sortable permutations"}
 {"fields": ["Number Theory"], "id": "arxiv-2009.10774", "kind": "open", "prize": null, "solved": false, "title": "Alternating Multiple T-Values: Weighted Sums, Duality, and Dimension Conjecture"}
 {"fields": ["Algebraic Geometry"], "id": "arxiv-2009.10909", "kind": "open", "prize": null, "solved": false, "title": "Counting perverse coherent systems on Calabi-Yau 4-folds"}
-{"fields": ["Combinatorics"], "id": "arxiv-2009.11077", "kind": "open", "prize": null, "solved": false, "title": "On the topological Kalai-Meshulam conjecture"}
+{"fields": ["Combinatorics"], "id": "arxiv-2009.11077", "kind": "known", "prize": null, "solved": true, "title": "On the topological Kalai-Meshulam conjecture"}
 {"fields": ["Combinatorics"], "id": "arxiv-2009.12189", "kind": "known", "prize": null, "solved": true, "title": "Fractional vertex-arboricity of planar graphs"}
 {"fields": ["Algebraic Geometry"], "id": "arxiv-2009.13934", "kind": "open", "prize": null, "solved": false, "title": "Arithmetic Satake compactifications and algebraic Drinfeld modular forms"}
 {"fields": ["Number Theory"], "id": "arxiv-2009.14400", "kind": "open", "prize": null, "solved": false, "title": "Motivic action on coherent cohomology of Hilbert modular varieties"}
@@ -909,6 +920,7 @@
 {"fields": ["Number Theory"], "id": "arxiv-2011.07708", "kind": "known", "prize": null, "solved": true, "title": "An explicit computation of the Hecke operator and the ghost conjecture"}
 {"fields": ["Group Theory"], "id": "arxiv-2011.09227", "kind": "open", "prize": null, "solved": false, "title": "Rigid Indecomposable Modules in Grassmannian Cluster Categories"}
 {"fields": ["Combinatorics"], "id": "arxiv-2011.09593", "kind": "known", "prize": null, "solved": true, "title": "Generalized Catalan numbers"}
+{"fields": ["Combinatorics"], "id": "arxiv-2011.09593-c2", "kind": "known", "prize": null, "solved": true, "title": "Generalized Catalan numbers"}
 {"fields": ["Complex Analysis"], "id": "arxiv-2011.09615", "kind": "open", "prize": null, "solved": false, "title": "Closed continuations of Riemann surfaces"}
 {"fields": ["Functional Analysis"], "id": "arxiv-2011.10422", "kind": "known", "prize": null, "solved": true, "title": "An abstract approach to the Crouzeix conjecture"}
 {"fields": ["Algebraic Geometry"], "id": "arxiv-2011.11069", "kind": "open", "prize": null, "solved": false, "title": "An asymptotic Alexander-Hirschowitz theorem for surfaces"}
@@ -920,6 +932,7 @@
 {"fields": ["Probability"], "id": "arxiv-2011.14851", "kind": "open", "prize": null, "solved": false, "title": "Pathwise large deviations for white noise chaos expansions"}
 {"fields": ["General Topology"], "id": "arxiv-2012.00062", "kind": "open", "prize": null, "solved": false, "title": "Peacock patterns and resurgence in complex Chern-Simons theory"}
 {"fields": ["Number Theory"], "id": "arxiv-2012.00610", "kind": "open", "prize": null, "solved": false, "title": "Estimates of the bounds of π(x) and π((x+1)²)-π(x²)"}
+{"fields": ["Number Theory"], "id": "arxiv-2012.00610-c2", "kind": "open", "prize": null, "solved": false, "title": "Estimates of the bounds of π(x) and π((x+1)²)-π(x²)"}
 {"fields": ["Combinatorics"], "id": "arxiv-2012.00808", "kind": "known", "prize": null, "solved": true, "title": "On the Laplacian spectra of token graphs"}
 {"fields": ["Dynamical Systems"], "id": "arxiv-2012.01516", "kind": "open", "prize": null, "solved": false, "title": "Joint Realizability of Monotone Boolean functions"}
 {"fields": ["Algebraic Geometry"], "id": "arxiv-2012.01958", "kind": "open", "prize": null, "solved": false, "title": "On the arithmetic Cohen-Macaulayness of varieties parameterized by Togliatti systems"}
@@ -1071,12 +1084,14 @@
 {"fields": ["Probability"], "id": "arxiv-2105.06985", "kind": "open", "prize": null, "solved": false, "title": "Spreading speed of locally regulated population models in macroscopically heterogeneous environments"}
 {"fields": ["Group Theory"], "id": "arxiv-2105.08580", "kind": "open", "prize": null, "solved": false, "title": "Defect in cyclotomic Hecke algebras"}
 {"fields": ["Combinatorics"], "id": "arxiv-2105.09797", "kind": "known", "prize": null, "solved": true, "title": "On well-dominated direct, Cartesian and strong product graphs"}
+{"fields": ["Combinatorics"], "id": "arxiv-2105.09797-c2", "kind": "known", "prize": null, "solved": true, "title": "On well-dominated direct, Cartesian and strong product graphs"}
 {"fields": ["Combinatorics"], "id": "arxiv-2105.09806", "kind": "known", "prize": null, "solved": true, "title": "The localization capture time of a graph"}
 {"fields": ["Number Theory"], "id": "arxiv-2105.10975", "kind": "open", "prize": null, "solved": false, "title": "On p-adic families of special elements for rank-one motives"}
 {"fields": ["Probability"], "id": "arxiv-2105.11042", "kind": "open", "prize": null, "solved": false, "title": "Markovian structure in the concave majorant of Brownian motion"}
 {"fields": ["Manifolds"], "id": "arxiv-2105.11704", "kind": "open", "prize": null, "solved": false, "title": "Resolution a la Kronheimer of ℂ³/Γ singularities and the Monge-Ampere equation for Ricci-flat Kaehler metrics in view of D3-brane solutions of supergravity"}
 {"fields": ["Combinatorics"], "id": "arxiv-2105.15155", "kind": "open", "prize": null, "solved": false, "title": "Polynomial Matrices, Splitting Subspaces and Krylov Subspaces over Finite Fields"}
 {"fields": ["Logic & Foundations"], "id": "arxiv-2105.15160", "kind": "open", "prize": null, "solved": false, "title": "An Epimorphism between Fine and Ferguson's Matrices for Angell's AC"}
+{"fields": ["Logic & Foundations"], "id": "arxiv-2105.15160-c2", "kind": "open", "prize": null, "solved": false, "title": "An Epimorphism between Fine and Ferguson's Matrices for Angell's AC"}
 {"fields": ["Group Theory"], "id": "arxiv-2106.00335", "kind": "open", "prize": null, "solved": false, "title": "Chasing maximal pro-p Galois groups via 1-cyclotomicity"}
 {"fields": ["Group Theory"], "id": "arxiv-2106.00346", "kind": "open", "prize": null, "solved": false, "title": "Groups of prime degree and the Bateman-Horn Conjecture"}
 {"fields": ["PDEs"], "id": "arxiv-2106.00383", "kind": "open", "prize": null, "solved": false, "title": "The Landau and Non-cutoff Boltzmann Equation in Union of Cubes"}
@@ -1245,10 +1260,11 @@
 {"fields": ["Algebraic Geometry"], "id": "arxiv-2111.13398", "kind": "open", "prize": null, "solved": false, "title": "Zeta-values of one-dimensional arithmetic schemes at strictly negative integers"}
 {"fields": ["Combinatorics"], "id": "arxiv-2111.13688", "kind": "open", "prize": null, "solved": false, "title": "On the time for a runner to get lonely"}
 {"fields": ["Approximation"], "id": "arxiv-2111.14430", "kind": "open", "prize": null, "solved": false, "title": "The inverse problem of positive autoconvolution"}
+{"fields": ["Approximation"], "id": "arxiv-2111.14430-c2", "kind": "open", "prize": null, "solved": false, "title": "The inverse problem of positive autoconvolution"}
 {"fields": ["Number Theory"], "id": "arxiv-2111.14689", "kind": "open", "prize": null, "solved": false, "title": "Dirichlet L-series at s=0 and the scarcity of Euler systems"}
 {"fields": ["Logic & Foundations"], "id": "arxiv-2112.00357", "kind": "open", "prize": null, "solved": false, "title": "Negation-Free Definitions of Paraconsistency"}
 {"fields": ["Group Theory"], "id": "arxiv-2112.01268", "kind": "open", "prize": null, "solved": false, "title": "On Parabolic Subgroups of Symplectic Reflection Groups"}
-{"fields": ["Combinatorics"], "id": "arxiv-2112.01385", "kind": "open", "prize": null, "solved": false, "title": "Uniform Turán density of cycles"}
+{"fields": ["Combinatorics"], "id": "arxiv-2112.01385", "kind": "known", "prize": null, "solved": true, "title": "Uniform Turán density of cycles"}
 {"fields": ["Real Functions"], "id": "arxiv-2112.01976", "kind": "open", "prize": null, "solved": false, "title": "Estimating the Hardy constant of nonconcave Gini means"}
 {"fields": ["Probability"], "id": "arxiv-2112.02247", "kind": "open", "prize": null, "solved": false, "title": "Point Fields of Last Passage Percolation and Coalescing Fractional Brownian Motions"}
 {"fields": ["Operator Theory"], "id": "arxiv-2112.02445", "kind": "open", "prize": null, "solved": false, "title": "Must the Spectrum of a Random Schrödinger Operator Contain an Interval?"}
@@ -1264,6 +1280,7 @@
 {"fields": ["Dynamical Systems"], "id": "arxiv-2112.07619", "kind": "open", "prize": null, "solved": false, "title": "Topological Entropy of Surface Braids and Maximally Efficient Mixing"}
 {"fields": ["Probability"], "id": "arxiv-2112.08335", "kind": "open", "prize": null, "solved": false, "title": "Tightness of approximations to the chemical distance metric for simple conformal loop ensembles"}
 {"fields": ["Approximation"], "id": "arxiv-2112.08886", "kind": "open", "prize": null, "solved": false, "title": "Dualities for non-Euclidean smoothness and strong convexity under the light of generalized conjugacy"}
+{"fields": ["Approximation"], "id": "arxiv-2112.08886-c2", "kind": "open", "prize": null, "solved": false, "title": "Dualities for non-Euclidean smoothness and strong convexity under the light of generalized conjugacy"}
 {"fields": ["Approximation"], "id": "arxiv-2112.09888", "kind": "open", "prize": null, "solved": false, "title": "A new quality preserving polygonal mesh refinement algorithm for Virtual Element Methods"}
 {"fields": ["Number Theory"], "id": "arxiv-2112.10140", "kind": "known", "prize": null, "solved": true, "title": "On the Hodge--Tate crystals over O_K"}
 {"fields": ["Associative Rings"], "id": "arxiv-2112.10247", "kind": "open", "prize": null, "solved": false, "title": "Towards a Singular Value Decomposition and spectral theory for all rings"}
@@ -1283,6 +1300,7 @@
 {"fields": ["Logic & Foundations"], "id": "arxiv-2112.15152", "kind": "open", "prize": null, "solved": false, "title": "Complexity in the interdefinability of timelike, lightlike and spacelike relatedness of Minkowski spacetime"}
 {"fields": ["Combinatorics"], "id": "arxiv-2112.15308", "kind": "open", "prize": null, "solved": false, "title": "Gorenstein braid cones and crepant resolutions"}
 {"fields": ["Functional Analysis"], "id": "arxiv-2201.00125", "kind": "open", "prize": null, "solved": false, "title": "Feichtinger Conjectures, R_ε-Conjectures and Weaver's Conjectures for Banach spaces"}
+{"fields": ["Functional Analysis"], "id": "arxiv-2201.00125-c2", "kind": "open", "prize": null, "solved": false, "title": "Feichtinger Conjectures, R_ε-Conjectures and Weaver's Conjectures for Banach spaces"}
 {"fields": ["Operator Theory"], "id": "arxiv-2201.00410", "kind": "open", "prize": null, "solved": false, "title": "Thresholds and more bands of A.C. spectrum for the Molchanov--Vainberg Schrödinger operator with a more general long range condition"}
 {"fields": ["Complex Analysis"], "id": "arxiv-2201.00788", "kind": "known", "prize": null, "solved": true, "title": "The valence of harmonic polynomials viewed through the probabilistic lens"}
 {"fields": ["Dynamical Systems"], "id": "arxiv-2201.02019", "kind": "open", "prize": null, "solved": false, "title": "On the Hilbert number for piecewise linear vector fields with algebraic discontinuity set"}
@@ -1321,6 +1339,7 @@
 {"fields": ["Combinatorics"], "id": "arxiv-2202.10388", "kind": "open", "prize": null, "solved": false, "title": "On Ramsey size-linear graphs and related questions"}
 {"fields": ["Dynamical Systems"], "id": "arxiv-2202.10607", "kind": "open", "prize": null, "solved": false, "title": "Stability of heteroclinic cycles in rings of coupled oscillators"}
 {"fields": ["Approximation"], "id": "arxiv-2202.11288", "kind": "known", "prize": null, "solved": true, "title": "Fast algebraic multigrid for block-structured dense and Toeplitz-like-plus-Cross systems arising from nonlocal diffusion problems"}
+{"fields": ["Approximation"], "id": "arxiv-2202.11288-c2", "kind": "known", "prize": null, "solved": true, "title": "Fast algebraic multigrid for block-structured dense and Toeplitz-like-plus-Cross systems arising from nonlocal diffusion problems"}
 {"fields": ["Quantum Theory"], "id": "arxiv-2202.11520", "kind": "open", "prize": null, "solved": true, "title": "Bounding the Frobenius norm of a q-deformed commutator"}
 {"fields": ["Combinatorics"], "id": "arxiv-2202.12034", "kind": "open", "prize": null, "solved": false, "title": "Mixed subdivisions suitable for the Canny-Emiris formula"}
 {"fields": ["Approximation"], "id": "arxiv-2202.13259", "kind": "open", "prize": null, "solved": false, "title": "Dual bounds for the positive definite functions approach to mutually unbiased bases"}
@@ -1329,6 +1348,7 @@
 {"fields": ["Probability"], "id": "arxiv-2203.01487", "kind": "open", "prize": null, "solved": false, "title": "Logarithmic Voronoi Cells for Gaussian Models"}
 {"fields": ["Probability"], "id": "arxiv-2203.02443", "kind": "known", "prize": null, "solved": true, "title": "Cyclic products and optimal traps in cyclic birth and death chains"}
 {"fields": ["Number Theory"], "id": "arxiv-2203.02477", "kind": "open", "prize": null, "solved": false, "title": "Interactions of zeros of of polynomials and multiplicity matrices"}
+{"fields": ["Number Theory"], "id": "arxiv-2203.02477-c2", "kind": "open", "prize": null, "solved": false, "title": "Interactions of zeros of of polynomials and multiplicity matrices"}
 {"fields": ["Algebraic Geometry"], "id": "arxiv-2203.02843", "kind": "open", "prize": null, "solved": false, "title": "Effective divisors and Newton-Okounkov bodies of Hilbert schemes of points on toric surfaces"}
 {"fields": ["Algebraic Geometry"], "id": "arxiv-2203.03273", "kind": "open", "prize": null, "solved": false, "title": "Numerical and kodaira dimensions of cotangent bundles"}
 {"fields": ["Combinatorics"], "id": "arxiv-2203.04664", "kind": "open", "prize": null, "solved": false, "title": "Complete combinatorial characterization of greedy-drawable trees"}
@@ -1379,6 +1399,7 @@
 {"fields": ["Manifolds"], "id": "arxiv-2205.02109", "kind": "open", "prize": null, "solved": false, "title": "The van Est Map on Geometric Stacks"}
 {"fields": ["Approximation"], "id": "arxiv-2205.03760", "kind": "open", "prize": null, "solved": false, "title": "Sparse Gaussian processes for solving nonlinear PDEs"}
 {"fields": ["Group Theory"], "id": "arxiv-2205.04508", "kind": "open", "prize": null, "solved": false, "title": "Energy Games over Totally Ordered Groups"}
+{"fields": ["Group Theory"], "id": "arxiv-2205.04508-c2", "kind": "open", "prize": null, "solved": false, "title": "Energy Games over Totally Ordered Groups"}
 {"fields": ["General Topology"], "id": "arxiv-2205.04817", "kind": "unformalized", "prize": null, "solved": false, "title": "Trisections obtained by trivially regluing surface-knots"}
 {"fields": ["PDEs"], "id": "arxiv-2205.04969", "kind": "open", "prize": null, "solved": false, "title": "Normalized ground states and threshold scattering for focusing NLS on ℝ^d× T via semivirial-free geometry"}
 {"fields": ["Group Theory"], "id": "arxiv-2205.05408", "kind": "open", "prize": null, "solved": false, "title": "On the equivariant log-concavity for the cohomology of the flag varieties"}
@@ -1449,6 +1470,7 @@
 {"fields": ["Approximation"], "id": "arxiv-2207.09757", "kind": "open", "prize": null, "solved": false, "title": "Output Feedback Control of Radially-Dependent Reaction-Diffusion PDEs on Balls of Arbitrary Dimensions"}
 {"fields": ["General Topology"], "id": "arxiv-2207.10072", "kind": "open", "prize": null, "solved": false, "title": "Isolated singularities of hypersurfaces"}
 {"fields": ["Combinatorics"], "id": "arxiv-2207.11200", "kind": "open", "prize": null, "solved": false, "title": "An Infinite 2-Dimensional Array Associated With Electric Circuits"}
+{"fields": ["Combinatorics"], "id": "arxiv-2207.11200-c2", "kind": "open", "prize": null, "solved": false, "title": "An Infinite 2-Dimensional Array Associated With Electric Circuits"}
 {"fields": ["Probability"], "id": "arxiv-2207.11505", "kind": "open", "prize": null, "solved": false, "title": "Monotone Subsequences in Locally Uniform Random Permutations"}
 {"fields": ["Probability"], "id": "arxiv-2207.11625", "kind": "open", "prize": null, "solved": false, "title": "Hausdorff Dimension of the Brownian Earthworm (WXML Winter 2017 Report)"}
 {"fields": ["Number Theory"], "id": "arxiv-2207.12493", "kind": "open", "prize": null, "solved": false, "title": "Probabilistic Galois Theory -- The Square Discriminant Case"}
@@ -1496,6 +1518,7 @@
 {"fields": ["PDEs"], "id": "arxiv-2209.05389", "kind": "open", "prize": null, "solved": false, "title": "Comment on the Uniqueness of the Ground State Solutions of a Fractional NLS with a Harmonic Potential"}
 {"fields": ["Dynamical Systems"], "id": "arxiv-2209.06667", "kind": "open", "prize": null, "solved": false, "title": "The potential roles of transacylation in intracellular lipolysis and related QSSA approximations"}
 {"fields": ["Approximation"], "id": "arxiv-2209.06757", "kind": "open", "prize": null, "solved": false, "title": "MID Property for Delay Systems: Insights on Spectral Values with Intermediate Multiplicity"}
+{"fields": ["Approximation"], "id": "arxiv-2209.06757-c2", "kind": "open", "prize": null, "solved": false, "title": "MID Property for Delay Systems: Insights on Spectral Values with Intermediate Multiplicity"}
 {"fields": ["Number Theory"], "id": "arxiv-2209.07056", "kind": "open", "prize": null, "solved": false, "title": "Inequalities for the Broken k-Diamond Partition Function"}
 {"fields": ["Real Functions"], "id": "arxiv-2209.07352", "kind": "open", "prize": null, "solved": false, "title": "Estimates for maximal functions associated to hypersurfaces in ℝ³ with height h<2: Part II -- A geometric conjecture and its proof for generic 2-surfaces"}
 {"fields": ["Commutative Algebra"], "id": "arxiv-2209.07847", "kind": "known", "prize": null, "solved": true, "title": "The normalized depth function of squarefree powers"}
@@ -1507,6 +1530,7 @@
 {"fields": ["Number Theory"], "id": "arxiv-2209.11874", "kind": "open", "prize": null, "solved": false, "title": "The cubic Pell equation L-function"}
 {"fields": ["Combinatorics"], "id": "arxiv-2209.12103", "kind": "open", "prize": null, "solved": false, "title": "Turán problems in pseudorandom graphs"}
 {"fields": ["Approximation"], "id": "arxiv-2209.12142", "kind": "open", "prize": null, "solved": false, "title": "The topology in the game controllability of multiagent systems"}
+{"fields": ["Approximation"], "id": "arxiv-2209.12142-c2", "kind": "open", "prize": null, "solved": false, "title": "The topology in the game controllability of multiagent systems"}
 {"fields": ["General Topology"], "id": "arxiv-2209.12851", "kind": "open", "prize": null, "solved": false, "title": "Configurations of spheres in #ⁿ ℂ P²"}
 {"fields": ["Dynamical Systems"], "id": "arxiv-2209.13571", "kind": "open", "prize": null, "solved": false, "title": "Uniformly Expanding Coupled Maps: Self-Consistent Transfer Operators and Propagation of Chaos"}
 {"fields": ["Algebraic Geometry"], "id": "arxiv-2209.14695", "kind": "open", "prize": null, "solved": false, "title": "Non-abelian Hodge moduli spaces and homogeneous affine Springer fibers"}
@@ -1528,9 +1552,11 @@
 {"fields": ["Associative Rings"], "id": "arxiv-2210.11650", "kind": "known", "prize": null, "solved": true, "title": "Stable finiteness does not imply linear soficity"}
 {"fields": ["Dynamical Systems"], "id": "arxiv-2210.12251", "kind": "open", "prize": null, "solved": true, "title": "Markov Capacity for Factor Codes with an Unambiguous Symbol"}
 {"fields": ["Combinatorics"], "id": "arxiv-2210.12821", "kind": "open", "prize": null, "solved": false, "title": "Incidence matrices for the class O₆ of lines external to the twisted cubic in PG(3,q)"}
+{"fields": ["Combinatorics"], "id": "arxiv-2210.12821-c2", "kind": "open", "prize": null, "solved": false, "title": "Incidence matrices for the class O₆ of lines external to the twisted cubic in PG(3,q)"}
 {"fields": ["Number Theory"], "id": "arxiv-2210.13675", "kind": "open", "prize": null, "solved": false, "title": "Galois descent for motives: the K3 case"}
 {"fields": ["PDEs"], "id": "arxiv-2210.13935", "kind": "open", "prize": null, "solved": false, "title": "Pulled, pushed or failed: the demographic impact of a gene drive can change the nature of its spatial spread"}
 {"fields": ["Functional Analysis"], "id": "arxiv-2210.14023", "kind": "open", "prize": null, "solved": false, "title": "On norm inequalities related to the geometric mean"}
+{"fields": ["Functional Analysis"], "id": "arxiv-2210.14023-c2", "kind": "open", "prize": null, "solved": false, "title": "On norm inequalities related to the geometric mean"}
 {"fields": ["Combinatorics"], "id": "arxiv-2210.14042", "kind": "known", "prize": null, "solved": true, "title": "Ordered unavoidable sub-structures in matchings and random matchings"}
 {"fields": ["Functional Analysis"], "id": "arxiv-2210.14073", "kind": "open", "prize": null, "solved": false, "title": "Pointwise Multipliers for Besov Spaces B^(0,b)_(p,∞)(ℝⁿ) with Only Logarithmic Smoothness"}
 {"fields": ["Combinatorics"], "id": "arxiv-2210.14762", "kind": "known", "prize": null, "solved": true, "title": "On word-representability of simplified de Bruijn graphs"}
@@ -1561,6 +1587,7 @@
 {"fields": ["Combinatorics"], "id": "arxiv-2211.14909", "kind": "open", "prize": null, "solved": false, "title": "An asymptotic lower bound on the number of polyominoes"}
 {"fields": ["Combinatorics"], "id": "arxiv-2211.14909-c2", "kind": "open", "prize": null, "solved": false, "title": "An asymptotic lower bound on the number of polyominoes"}
 {"fields": ["PDEs"], "id": "arxiv-2211.15110", "kind": "open", "prize": null, "solved": false, "title": "On Laplacian eigenvalue equation with constant Neumann boundary data"}
+{"fields": ["PDEs"], "id": "arxiv-2211.15110-c2", "kind": "open", "prize": null, "solved": false, "title": "On Laplacian eigenvalue equation with constant Neumann boundary data"}
 {"fields": ["Algebraic Geometry"], "id": "arxiv-2211.16129", "kind": "open", "prize": null, "solved": false, "title": "Rationality of peskine varieties"}
 {"fields": ["Algebraic Geometry"], "id": "arxiv-2211.16302", "kind": "open", "prize": null, "solved": false, "title": "Open r-spin theory III: a prediction for higher genus"}
 {"fields": ["Number Theory"], "id": "arxiv-2211.17233", "kind": "open", "prize": null, "solved": false, "title": "Coherent cohomology of Shimura varieties, motivic cohomology, and archimedean L-packets"}
@@ -1656,7 +1683,7 @@
 {"fields": ["Approximation"], "id": "arxiv-2302.14043", "kind": "open", "prize": null, "solved": false, "title": "Single-Call Stochastic Extragradient Methods for Structured Non-monotone Variational Inequalities: Improved Analysis under Weaker Conditions"}
 {"fields": ["Combinatorics"], "id": "arxiv-2302.14194", "kind": "open", "prize": null, "solved": false, "title": "Rigidity, Tensegrity and Reconstruction of Polytopes under Metric Constraints"}
 {"fields": ["PDEs"], "id": "arxiv-2302.14588", "kind": "open", "prize": null, "solved": false, "title": "Fractional Korn's inequalities without boundary conditions"}
-{"fields": ["Dynamical Systems"], "id": "arxiv-2303.00201", "kind": "open", "prize": null, "solved": false, "title": "On the Uniqueness of Convex Central Configurations in the Planar 4-Body Problem"}
+{"fields": ["Dynamical Systems"], "id": "arxiv-2303.00201", "kind": "known", "prize": null, "solved": true, "title": "On the Uniqueness of Convex Central Configurations in the Planar 4-Body Problem"}
 {"fields": ["Number Theory"], "id": "arxiv-2303.02037", "kind": "open", "prize": null, "solved": false, "title": "Ranks of matrices of logarithms of algebraic numbers I: the theorems of Baker and Waldschmidt-Masser"}
 {"fields": ["Approximation"], "id": "arxiv-2303.02564", "kind": "open", "prize": null, "solved": false, "title": "Supercloseness of finite element method for a singularly perturbed convection-diffusion problem on Bakhvalov-type mesh in 2D"}
 {"fields": ["Number Theory"], "id": "arxiv-2303.02832", "kind": "open", "prize": null, "solved": false, "title": "Iterated harmonic numbers"}
@@ -1730,8 +1757,9 @@
 {"fields": ["PDEs"], "id": "arxiv-2305.07823", "kind": "open", "prize": null, "solved": false, "title": "Bistable wavefronts in the delayed Belousov-Zhabotinsky reaction"}
 {"fields": ["Group Theory"], "id": "arxiv-2305.08580", "kind": "open", "prize": null, "solved": false, "title": "Modules with finitely generated cohomology, and singularities of C^*BG"}
 {"fields": ["General Topology"], "id": "arxiv-2305.11268", "kind": "open", "prize": null, "solved": false, "title": "Concordance to boundary links and the solvable filtration"}
-{"fields": ["Combinatorics"], "id": "arxiv-2305.11749", "kind": "open", "prize": null, "solved": false, "title": "Hypergraphs with a quarter uniform Turán density"}
+{"fields": ["Combinatorics"], "id": "arxiv-2305.11749", "kind": "known", "prize": null, "solved": true, "title": "Hypergraphs with a quarter uniform Turán density"}
 {"fields": ["Combinatorics"], "id": "arxiv-2305.12007", "kind": "open", "prize": null, "solved": false, "title": "Ramanujan sums and rectangular power sums"}
+{"fields": ["Combinatorics"], "id": "arxiv-2305.12007-c2", "kind": "open", "prize": null, "solved": false, "title": "Ramanujan sums and rectangular power sums"}
 {"fields": ["Real Functions"], "id": "arxiv-2305.12269", "kind": "known", "prize": null, "solved": true, "title": "Bounds for lacunary bilinear spherical and triangle maximal functions"}
 {"fields": ["Associative Rings"], "id": "arxiv-2305.12869", "kind": "known", "prize": null, "solved": true, "title": "Some generalizations of the variety of transposed Poisson algebras"}
 {"fields": ["PDEs"], "id": "arxiv-2305.12968", "kind": "open", "prize": null, "solved": false, "title": "Rigorous asymptotic analysis for the Riemann problem of the defocusing nonlinear Schrödinger hydrodynamics"}
@@ -1778,6 +1806,7 @@
 {"fields": ["Algebraic Geometry"], "id": "arxiv-2307.00416", "kind": "open", "prize": null, "solved": false, "title": "On the stability of vanishing cycles of étale sheaves in positive characteristic"}
 {"fields": ["Combinatorics"], "id": "arxiv-2307.00440", "kind": "open", "prize": null, "solved": false, "title": "Friezes over ℤ[√2]"}
 {"fields": ["Probability"], "id": "arxiv-2307.00545", "kind": "open", "prize": null, "solved": false, "title": "Properties and conjectures regarding discrete renewal sequences"}
+{"fields": ["Probability"], "id": "arxiv-2307.00545-c2", "kind": "open", "prize": null, "solved": false, "title": "Properties and conjectures regarding discrete renewal sequences"}
 {"fields": ["Combinatorics"], "id": "arxiv-2307.01356", "kind": "open", "prize": null, "solved": false, "title": "Sharp Hypercontractivity for Global Functions"}
 {"fields": ["Manifolds"], "id": "arxiv-2307.01561", "kind": "open", "prize": null, "solved": false, "title": "Microlocal categories over Novikov rings"}
 {"fields": ["Real Functions"], "id": "arxiv-2307.01935", "kind": "open", "prize": null, "solved": false, "title": "Relative Equilibria of Dumbbells Orbiting in a Planar Newtonian Gravitational System"}
@@ -1840,6 +1869,7 @@
 {"fields": ["Manifolds"], "id": "arxiv-2309.01170", "kind": "open", "prize": null, "solved": false, "title": "The Minkowski problem in Heisenberg groups"}
 {"fields": ["Algebraic Geometry"], "id": "arxiv-2309.01388", "kind": "open", "prize": null, "solved": false, "title": "Coherently complete algebraic stacks in positive characteristic"}
 {"fields": ["Manifolds"], "id": "arxiv-2309.01594", "kind": "open", "prize": null, "solved": false, "title": "Lepage Equivalents and the Variational Bicomplex"}
+{"fields": ["Manifolds"], "id": "arxiv-2309.01594-c2", "kind": "open", "prize": null, "solved": false, "title": "Lepage Equivalents and the Variational Bicomplex"}
 {"fields": ["Associative Rings"], "id": "arxiv-2309.01785", "kind": "open", "prize": null, "solved": false, "title": "Products of involutions in symplectic groups over general fields (I)"}
 {"fields": ["Dynamical Systems"], "id": "arxiv-2309.01893", "kind": "open", "prize": null, "solved": false, "title": "Synchronization in the quaternionic Kuramoto model"}
 {"fields": ["Algebraic Geometry"], "id": "arxiv-2309.02511", "kind": "open", "prize": null, "solved": false, "title": "On proper splinters in positive characteristic"}
@@ -1850,7 +1880,9 @@
 {"fields": ["Convex & Discrete Geometry"], "id": "arxiv-2309.05808", "kind": "open", "prize": null, "solved": false, "title": "Geodesics on Regular Constant Distance Surfaces"}
 {"fields": ["Number Theory"], "id": "arxiv-2309.07280", "kind": "known", "prize": null, "solved": true, "title": "Rational numbers with odd greedy expansion of fixed length"}
 {"fields": ["Combinatorics"], "id": "arxiv-2309.07358", "kind": "open", "prize": null, "solved": false, "title": "Log-concavity with respect to the number of orbits for infinite tuples of commuting permutations"}
+{"fields": ["Combinatorics"], "id": "arxiv-2309.07358-c2", "kind": "open", "prize": null, "solved": false, "title": "Log-concavity with respect to the number of orbits for infinite tuples of commuting permutations"}
 {"fields": ["Approximation"], "id": "arxiv-2309.07879", "kind": "open", "prize": null, "solved": false, "title": "Acceleration by Stepsize Hedging I: Multi-Step Descent and the Silver Stepsize Schedule"}
+{"fields": ["Approximation"], "id": "arxiv-2309.07879-c2", "kind": "open", "prize": null, "solved": false, "title": "Acceleration by Stepsize Hedging I: Multi-Step Descent and the Silver Stepsize Schedule"}
 {"fields": ["General Topology"], "id": "arxiv-2309.09918", "kind": "open", "prize": null, "solved": false, "title": "Boundary slopes (nearly) bound exceptional slopes"}
 {"fields": ["Approximation"], "id": "arxiv-2309.09961", "kind": "open", "prize": null, "solved": false, "title": "Accelerated Gradient Descent via Long Steps"}
 {"fields": ["General Topology"], "id": "arxiv-2309.10466", "kind": "open", "prize": null, "solved": false, "title": "Homologie polygraphique des systèmes locaux"}
@@ -1954,6 +1986,7 @@
 {"fields": ["Approximation"], "id": "arxiv-2312.09310", "kind": "open", "prize": null, "solved": false, "title": "Neural Time-Reversed Generalized Riccati Equation"}
 {"fields": ["Probability"], "id": "arxiv-2312.09962", "kind": "open", "prize": null, "solved": false, "title": "Laguerre Expansion for Nodal Volumes and Applications"}
 {"fields": ["Number Theory"], "id": "arxiv-2312.10910", "kind": "open", "prize": null, "solved": false, "title": "Bounds for Greedy B_h-sets"}
+{"fields": ["Number Theory"], "id": "arxiv-2312.10910-c2", "kind": "open", "prize": null, "solved": false, "title": "Bounds for Greedy B_h-sets"}
 {"fields": ["Real Functions"], "id": "arxiv-2312.12779", "kind": "open", "prize": null, "solved": false, "title": "A distinction between the paraboloid and the sphere in weighted restriction"}
 {"fields": ["Manifolds"], "id": "arxiv-2312.13224", "kind": "open", "prize": null, "solved": false, "title": "On Symplectic Packing Problems in Higher Dimensions"}
 {"fields": ["Quantum Theory"], "id": "arxiv-2312.13256", "kind": "open", "prize": null, "solved": false, "title": "Extended Baxter relations and QQ-systems for quantum affine algebras"}
@@ -1989,6 +2022,7 @@
 {"fields": ["Combinatorics"], "id": "arxiv-2401.08838", "kind": "known", "prize": null, "solved": true, "title": "On the maximum value of the stairs2 index"}
 {"fields": ["Number Theory"], "id": "arxiv-2401.09156", "kind": "open", "prize": null, "solved": false, "title": "Symmetric varieties for endoscopic groups"}
 {"fields": ["Combinatorics"], "id": "arxiv-2401.09497", "kind": "open", "prize": null, "solved": false, "title": "Weakly Consecutive Sequences"}
+{"fields": ["Combinatorics"], "id": "arxiv-2401.09497-c2", "kind": "open", "prize": null, "solved": false, "title": "Weakly Consecutive Sequences"}
 {"fields": ["Probability"], "id": "arxiv-2401.10507", "kind": "open", "prize": null, "solved": false, "title": "A scaling limit of SU(2) lattice Yang-Mills-Higgs theory"}
 {"fields": ["Operator Theory"], "id": "arxiv-2401.10743", "kind": "open", "prize": null, "solved": true, "title": "Critical lengths of Steklov eigenvalues of hypersurfaces of revolution in Euclidean space"}
 {"fields": ["Combinatorics"], "id": "arxiv-2401.10853", "kind": "open", "prize": null, "solved": false, "title": "Kővári-Sós-Turán theorem for hereditary families"}
@@ -2002,9 +2036,10 @@
 {"fields": ["Group Theory"], "id": "arxiv-2402.00158", "kind": "open", "prize": null, "solved": false, "title": "Zero fibers of quaternionic quotient singularities"}
 {"fields": ["Algebraic Geometry"], "id": "arxiv-2402.00648", "kind": "open", "prize": null, "solved": false, "title": "Metric Multiview Geometry---a Catalogue in Low Dimensions"}
 {"fields": ["Combinatorics"], "id": "arxiv-2402.01006", "kind": "known", "prize": null, "solved": true, "title": "Edge mappings of graphs: Turán type parameters"}
-{"fields": ["Number Theory"], "id": "arxiv-2402.01471", "kind": "open", "prize": null, "solved": false, "title": "Restricted sumsets in ℤ"}
+{"fields": ["Number Theory"], "id": "arxiv-2402.01471", "kind": "known", "prize": null, "solved": true, "title": "Restricted sumsets in ℤ"}
 {"fields": ["Combinatorics"], "id": "arxiv-2402.02199", "kind": "open", "prize": null, "solved": true, "title": "Neighborly boxes and bipartite coverings; constructions and conjectures"}
 {"fields": ["Real Functions"], "id": "arxiv-2402.02638", "kind": "open", "prize": null, "solved": false, "title": "Representations of solutions of time-fractional multi-order systems of differential-operator equations"}
+{"fields": ["Real Functions"], "id": "arxiv-2402.02638-c2", "kind": "open", "prize": null, "solved": false, "title": "Representations of solutions of time-fractional multi-order systems of differential-operator equations"}
 {"fields": ["Number Theory"], "id": "arxiv-2402.02660", "kind": "open", "prize": null, "solved": false, "title": "Stirling-Ramanujan constants are exponential periods"}
 {"fields": ["General Topology"], "id": "arxiv-2402.04468", "kind": "open", "prize": null, "solved": false, "title": "Combinatorial 2d higher topological quantum field theory from a local cyclic A_∞ algebra"}
 {"fields": ["Algebraic Geometry"], "id": "arxiv-2402.05108", "kind": "open", "prize": null, "solved": false, "title": "A topological algorithm for the Fourier transform of Stokes data at infinity"}
@@ -2020,6 +2055,7 @@
 {"fields": ["Probability"], "id": "arxiv-2402.15311", "kind": "known", "prize": null, "solved": true, "title": "Scaling Limit of the Kuramoto Model on Random Geometric Graphs"}
 {"fields": ["Combinatorics"], "id": "arxiv-2402.15372", "kind": "known", "prize": null, "solved": true, "title": "The sandpile model on the complete split graph: q,t-Schröder polynomials, sawtooth polyominoes, and a cycle lemma"}
 {"fields": ["Combinatorics"], "id": "arxiv-2402.15621", "kind": "open", "prize": null, "solved": false, "title": "A Generalization of the Graham-Pollak Tree Theorem to Even-Order Steiner Distance"}
+{"fields": ["Combinatorics"], "id": "arxiv-2402.15621-c2", "kind": "open", "prize": null, "solved": false, "title": "A Generalization of the Graham-Pollak Tree Theorem to Even-Order Steiner Distance"}
 {"fields": ["Combinatorics"], "id": "arxiv-2402.15886", "kind": "open", "prize": null, "solved": false, "title": "Extension of Bressoud's generalization of Borwein's conjecture and some exact results"}
 {"fields": ["Commutative Algebra"], "id": "arxiv-2402.16214", "kind": "open", "prize": null, "solved": false, "title": "Products and powers of principal symmetric ideals"}
 {"fields": ["Commutative Algebra"], "id": "arxiv-2402.16974", "kind": "open", "prize": null, "solved": false, "title": "Finite generation of split F-regular monoid algebras"}
@@ -2105,6 +2141,7 @@
 {"fields": ["Number Theory"], "id": "arxiv-2405.03626-c2", "kind": "open", "prize": null, "solved": false, "title": "Problems and results on determinants involving Legendre symbols"}
 {"fields": ["Approximation"], "id": "arxiv-2405.04331", "kind": "open", "prize": null, "solved": false, "title": "Packings of Smoothed Polygons"}
 {"fields": ["Combinatorics"], "id": "arxiv-2405.04703", "kind": "open", "prize": null, "solved": false, "title": "A note on non-regular Bonnet-Myers Sharp Graphs"}
+{"fields": ["Combinatorics"], "id": "arxiv-2405.04703-c2", "kind": "open", "prize": null, "solved": false, "title": "A note on non-regular Bonnet-Myers Sharp Graphs"}
 {"fields": ["Probability"], "id": "arxiv-2405.05677", "kind": "open", "prize": null, "solved": false, "title": "Stable quadrangulations and stable spheres"}
 {"fields": ["Algebraic Geometry"], "id": "arxiv-2405.06612", "kind": "open", "prize": null, "solved": false, "title": "Non-finite type étale sites over fields"}
 {"fields": ["Convex & Discrete Geometry"], "id": "arxiv-2405.09134", "kind": "open", "prize": null, "solved": false, "title": "Contractibility of the Rips complexes of Integer lattices via local domination"}
@@ -2116,6 +2153,7 @@
 {"fields": ["Number Theory"], "id": "arxiv-2405.10888-c2", "kind": "open", "prize": null, "solved": false, "title": "The fourth moment of the Hurwitz zeta function"}
 {"fields": ["Group Theory"], "id": "arxiv-2405.11725", "kind": "open", "prize": null, "solved": false, "title": "Accessing non-abelian quotients of the Grothendieck-Teichmueller group via elementary tools"}
 {"fields": ["Combinatorics"], "id": "arxiv-2405.12013", "kind": "known", "prize": null, "solved": true, "title": "Fully graphic degree sequences and P-stable degree sequences"}
+{"fields": ["Combinatorics"], "id": "arxiv-2405.12013-c2", "kind": "known", "prize": null, "solved": true, "title": "Fully graphic degree sequences and P-stable degree sequences"}
 {"fields": ["Approximation"], "id": "arxiv-2405.12836", "kind": "open", "prize": null, "solved": false, "title": "Aircraft Conflict Resolution: A Benchmark Generator"}
 {"fields": ["Combinatorics"], "id": "arxiv-2405.13756", "kind": "open", "prize": null, "solved": false, "title": "Asymptotics of Weighted Reflectable Walks in A₂"}
 {"fields": ["Combinatorics"], "id": "arxiv-2405.14299", "kind": "known", "prize": null, "solved": true, "title": "Dominating Kₜ-Models"}
@@ -2182,6 +2220,7 @@
 {"fields": ["Combinatorics"], "id": "arxiv-2407.12218", "kind": "known", "prize": null, "solved": true, "title": "Exploring Werner Krandick's Binary Tree Jump Statistics"}
 {"fields": ["Number Theory"], "id": "arxiv-2407.14660", "kind": "known", "prize": null, "solved": true, "title": "More on the sum-freedom of the multiplicative inverse function"}
 {"fields": ["Number Theory"], "id": "arxiv-2407.15222", "kind": "open", "prize": null, "solved": false, "title": "Fourier coefficients and cuspidality of modular forms: a new approach"}
+{"fields": ["Number Theory"], "id": "arxiv-2407.15222-c2", "kind": "open", "prize": null, "solved": false, "title": "Fourier coefficients and cuspidality of modular forms: a new approach"}
 {"fields": ["Commutative Algebra"], "id": "arxiv-2407.16000", "kind": "open", "prize": null, "solved": false, "title": "Rings for which general linear forms are exact zero divisors"}
 {"fields": ["Combinatorics"], "id": "arxiv-2407.16093", "kind": "open", "prize": null, "solved": true, "title": "Coplanarity of rooted spanning-tree vectors"}
 {"fields": ["Manifolds"], "id": "arxiv-2407.16358", "kind": "open", "prize": null, "solved": false, "title": "Partially wrapped Fukaya categories of orbifold surfaces"}
@@ -2227,6 +2266,7 @@
 {"fields": ["Combinatorics"], "id": "arxiv-2409.05039", "kind": "known", "prize": null, "solved": true, "title": "Distant digraph domination"}
 {"fields": ["Combinatorics"], "id": "arxiv-2409.06655", "kind": "known", "prize": null, "solved": true, "title": "The structure of Hurwitz numbers with fixed ramification profile and varying genus"}
 {"fields": ["Quantum Theory"], "id": "arxiv-2409.07565", "kind": "open", "prize": null, "solved": false, "title": "Bootstrapping the critical behavior of multi-matrix models"}
+{"fields": ["Quantum Theory"], "id": "arxiv-2409.07565-c2", "kind": "open", "prize": null, "solved": false, "title": "Bootstrapping the critical behavior of multi-matrix models"}
 {"fields": ["Number Theory"], "id": "arxiv-2409.07601", "kind": "open", "prize": null, "solved": true, "title": "On the positivity and integrality of coefficients of mirror maps"}
 {"fields": ["Dynamical Systems"], "id": "arxiv-2409.08707", "kind": "open", "prize": null, "solved": false, "title": "Multivariate mean equicontinuity for finite-to-one topomorphic extensions"}
 {"fields": ["Functional Analysis"], "id": "arxiv-2409.09793", "kind": "known", "prize": null, "solved": true, "title": "On the principal minors of Fourier matrices"}
@@ -2289,6 +2329,7 @@
 {"fields": ["Operator Theory"], "id": "arxiv-2411.07564", "kind": "open", "prize": null, "solved": false, "title": "On multiplicity bounds for eigenvalues of the clamped round plate"}
 {"fields": ["Group Theory"], "id": "arxiv-2411.07689", "kind": "known", "prize": null, "solved": true, "title": "On the absence of quantitatively critical measure equivalence couplings"}
 {"fields": ["Approximation"], "id": "arxiv-2411.09113", "kind": "open", "prize": null, "solved": false, "title": "Convergence rates of Landweber-type methods for inverse problems in Banach spaces"}
+{"fields": ["Approximation"], "id": "arxiv-2411.09113-c2", "kind": "open", "prize": null, "solved": false, "title": "Convergence rates of Landweber-type methods for inverse problems in Banach spaces"}
 {"fields": ["Algebraic Geometry"], "id": "arxiv-2411.10276", "kind": "open", "prize": null, "solved": true, "title": "Chevalley Polytopes and Newton-Okounkov Bodies"}
 {"fields": ["Logic & Foundations"], "id": "arxiv-2411.10689", "kind": "open", "prize": null, "solved": false, "title": "Merges of Smooth Classes and Their Properties"}
 {"fields": ["Logic & Foundations"], "id": "arxiv-2411.10689-c2", "kind": "open", "prize": null, "solved": false, "title": "Merges of Smooth Classes and Their Properties"}
@@ -2326,7 +2367,7 @@
 {"fields": ["Real Functions"], "id": "arxiv-2412.11806", "kind": "open", "prize": null, "solved": false, "title": "Popa's \"Recurrent Sequences\" and Reciprocity"}
 {"fields": ["Number Theory"], "id": "arxiv-2412.12311", "kind": "known", "prize": null, "solved": true, "title": "Conditional Bounds for Prime Gaps with Applications"}
 {"fields": ["PDEs"], "id": "arxiv-2412.12530", "kind": "open", "prize": null, "solved": false, "title": "On the Bäcklund transform and the stability of the line soliton of the KP-II equation on ℝ²"}
-{"fields": ["Category Theory"], "id": "arxiv-2412.13310", "kind": "unformalized", "prize": null, "solved": false, "title": "A type-theoretic definition of lax (∞,∞)-limits"}
+{"fields": ["Category Theory"], "id": "arxiv-2412.13310", "kind": "open", "prize": null, "solved": false, "title": "A type-theoretic definition of lax (∞,∞)-limits"}
 {"fields": ["Probability"], "id": "arxiv-2412.13430", "kind": "open", "prize": null, "solved": false, "title": "Asymptotic limit of fully coupled multi-scale non-linear stochastic system: the non-autonomous approximation method"}
 {"fields": ["Probability"], "id": "arxiv-2412.15179", "kind": "known", "prize": null, "solved": true, "title": "Optimizing over iid distributions and the Beat the Average game"}
 {"fields": ["Dynamical Systems"], "id": "arxiv-2412.15611", "kind": "open", "prize": null, "solved": true, "title": "Mathematical and physical billiard in pyramids"}
@@ -2376,11 +2417,13 @@
 {"fields": ["Commutative Algebra"], "id": "arxiv-2501.17383", "kind": "open", "prize": null, "solved": false, "title": "Initial ideals of generic ideals and variations of Moreno-Socías conjecture"}
 {"fields": ["Commutative Algebra"], "id": "arxiv-2501.17383-c2", "kind": "open", "prize": null, "solved": false, "title": "Initial ideals of generic ideals and variations of Moreno-Socías conjecture"}
 {"fields": ["Approximation"], "id": "arxiv-2501.17488", "kind": "open", "prize": null, "solved": false, "title": "Faster Newton Methods for Convex and Nonconvex Optimization in Gradient Complexity"}
+{"fields": ["Approximation"], "id": "arxiv-2501.17488-c2", "kind": "open", "prize": null, "solved": false, "title": "Faster Newton Methods for Convex and Nonconvex Optimization in Gradient Complexity"}
 {"fields": ["General Topology"], "id": "arxiv-2502.00122", "kind": "open", "prize": null, "solved": false, "title": "Homotopy connectivity of Čech complexes of spheres"}
 {"fields": ["General Topology"], "id": "arxiv-2502.00122-c2", "kind": "open", "prize": null, "solved": false, "title": "Homotopy connectivity of Čech complexes of spheres"}
 {"fields": ["Real Functions"], "id": "arxiv-2502.00624", "kind": "open", "prize": null, "solved": false, "title": "Expressing a difference between two Hurwitz zeta functions in terms of the Gauss hypergeometric functions"}
 {"fields": ["Group Theory"], "id": "arxiv-2502.00777", "kind": "known", "prize": null, "solved": true, "title": "A note on involution prefixes in Coxeter groups"}
 {"fields": ["PDEs"], "id": "arxiv-2502.01466", "kind": "open", "prize": null, "solved": false, "title": "On the transmission eigenvalues for scattering by a clamped planar region"}
+{"fields": ["PDEs"], "id": "arxiv-2502.01466-c2", "kind": "open", "prize": null, "solved": false, "title": "On the transmission eigenvalues for scattering by a clamped planar region"}
 {"fields": ["Algebraic Geometry"], "id": "arxiv-2502.02143", "kind": "open", "prize": null, "solved": false, "title": "A twisted derived category of hyper-Kähler varieties of K3^([n])-type"}
 {"fields": ["PDEs"], "id": "arxiv-2502.02989", "kind": "open", "prize": null, "solved": false, "title": "Fractal curvatures and short-time asymptotics of heat content"}
 {"fields": ["Manifolds"], "id": "arxiv-2502.03310", "kind": "open", "prize": null, "solved": false, "title": "Pseudo-Holomorphic Hamiltonian Systems and Kähler Duality of Complex Coadjoint Orbits"}
@@ -2410,6 +2453,7 @@
 {"fields": ["Probability"], "id": "arxiv-2502.16673", "kind": "open", "prize": null, "solved": false, "title": "On the asymptotic validity of confidence sets for linear functionals of solutions to integral equations"}
 {"fields": ["Probability"], "id": "arxiv-2502.17142", "kind": "open", "prize": null, "solved": true, "title": "The feasibility of multi-graph alignment: a Bayesian approach"}
 {"fields": ["Approximation"], "id": "arxiv-2502.17274", "kind": "open", "prize": null, "solved": false, "title": "On the Conjecture of Stability Preservation in Arbitrary-Order Adams-Bashforth-Type Integrators"}
+{"fields": ["Approximation"], "id": "arxiv-2502.17274-c2", "kind": "open", "prize": null, "solved": false, "title": "On the Conjecture of Stability Preservation in Arbitrary-Order Adams-Bashforth-Type Integrators"}
 {"fields": ["Real Functions"], "id": "arxiv-2502.17616", "kind": "open", "prize": null, "solved": false, "title": "Asymptotics of L^r extremal polynomials for 0<r≤∞ on C¹⁺ Jordan regions"}
 {"fields": ["Combinatorics"], "id": "arxiv-2502.18065", "kind": "open", "prize": null, "solved": false, "title": "Merge-width and First-Order Model Checking"}
 {"fields": ["General Topology"], "id": "arxiv-2502.18575", "kind": "open", "prize": null, "solved": false, "title": "Colored Jones Polynomials and the Volume Conjecture"}
@@ -2422,13 +2466,16 @@
 {"fields": ["Probability"], "id": "arxiv-2503.01537", "kind": "open", "prize": null, "solved": false, "title": "Monge-Ampère gravitating fluids. Least action principles and particle systems"}
 {"fields": ["Combinatorics"], "id": "arxiv-2503.01665", "kind": "open", "prize": null, "solved": false, "title": "On the k-volume rigidity of a simplicial complex in ℝ^d"}
 {"fields": ["Approximation"], "id": "arxiv-2503.02225", "kind": "open", "prize": null, "solved": false, "title": "Sharpness-Aware Minimization: General Analysis and Improved Rates"}
+{"fields": ["Approximation"], "id": "arxiv-2503.02225-c2", "kind": "open", "prize": null, "solved": false, "title": "Sharpness-Aware Minimization: General Analysis and Improved Rates"}
 {"fields": ["Functional Analysis"], "id": "arxiv-2503.04255", "kind": "open", "prize": null, "solved": false, "title": "A Constructive Approach for Building Wavelet Bases in L²(ℝ^d, ℝ^m) with Optimal Properties"}
+{"fields": ["Functional Analysis"], "id": "arxiv-2503.04255-c2", "kind": "open", "prize": null, "solved": false, "title": "A Constructive Approach for Building Wavelet Bases in L²(ℝ^d, ℝ^m) with Optimal Properties"}
 {"fields": ["Probability"], "id": "arxiv-2503.05311", "kind": "open", "prize": null, "solved": true, "title": "Upper tail bounds for irregular graphs"}
 {"fields": ["Combinatorics"], "id": "arxiv-2503.06459", "kind": "open", "prize": null, "solved": false, "title": "Deterministically approximating the volume of a Kostka polytope"}
 {"fields": ["Number Theory"], "id": "arxiv-2503.07696", "kind": "open", "prize": null, "solved": false, "title": "Level curves for Zhang's Eta Function"}
 {"fields": ["Combinatorics"], "id": "arxiv-2503.08406", "kind": "open", "prize": null, "solved": false, "title": "On resilient hypergraphs"}
 {"fields": ["Number Theory"], "id": "arxiv-2503.08975", "kind": "open", "prize": null, "solved": false, "title": "Modular curves X₀(N) of density degree 5"}
 {"fields": ["Number Theory"], "id": "arxiv-2503.09909", "kind": "open", "prize": null, "solved": false, "title": "On some periodic continued fractions along the ℤ₂ extension over ℚ"}
+{"fields": ["Number Theory"], "id": "arxiv-2503.09909-c2", "kind": "open", "prize": null, "solved": false, "title": "On some periodic continued fractions along the ℤ₂ extension over ℚ"}
 {"fields": ["Combinatorics"], "id": "arxiv-2503.10504", "kind": "open", "prize": null, "solved": false, "title": "Myrvold's Results on Orthogonal Triples of 10 × 10 Latin Squares: A SAT Investigation"}
 {"fields": ["Algebraic Geometry"], "id": "arxiv-2503.11610", "kind": "open", "prize": null, "solved": false, "title": "Singular Log Structures and Log Crepant Log Resolutions I"}
 {"fields": ["Dynamical Systems"], "id": "arxiv-2503.11734", "kind": "open", "prize": null, "solved": true, "title": "On the records and zeros of a deterministic random walk"}
@@ -2510,6 +2557,7 @@
 {"fields": ["Group Theory"], "id": "arxiv-2505.03976", "kind": "open", "prize": null, "solved": true, "title": "A generalized character related to the local structure and representation theory of a finite group"}
 {"fields": ["Combinatorics"], "id": "arxiv-2505.04543", "kind": "open", "prize": null, "solved": false, "title": "New bounds for proper h-conflict-free colourings"}
 {"fields": ["Number Theory"], "id": "arxiv-2505.05329", "kind": "open", "prize": null, "solved": false, "title": "Explicit sumset sizes in additive number theory"}
+{"fields": ["Number Theory"], "id": "arxiv-2505.05329-c2", "kind": "open", "prize": null, "solved": false, "title": "Explicit sumset sizes in additive number theory"}
 {"fields": ["Group Theory"], "id": "arxiv-2505.07144", "kind": "open", "prize": null, "solved": false, "title": "A remarkable functor on G-modules"}
 {"fields": ["Probability"], "id": "arxiv-2505.07145", "kind": "open", "prize": null, "solved": false, "title": "Nonamenable Poisson zoo"}
 {"fields": ["Combinatorics"], "id": "arxiv-2505.08131", "kind": "open", "prize": null, "solved": true, "title": "On the existence of minimally tough graphs having large minimum degrees"}
@@ -2542,6 +2590,7 @@
 {"fields": ["Combinatorics"], "id": "arxiv-2506.03319", "kind": "open", "prize": null, "solved": false, "title": "A Linear Kernel for Independent Set Reconfiguration in Planar Graphs"}
 {"fields": ["Number Theory"], "id": "arxiv-2506.03620", "kind": "open", "prize": null, "solved": false, "title": "Primes of the form ax+by"}
 {"fields": ["Approximation"], "id": "arxiv-2506.03692", "kind": "open", "prize": null, "solved": false, "title": "An Efficient and Globally Optimal Algorithm for Nonconvex QCQP with One Equality Constraint"}
+{"fields": ["Approximation"], "id": "arxiv-2506.03692-c2", "kind": "open", "prize": null, "solved": false, "title": "An Efficient and Globally Optimal Algorithm for Nonconvex QCQP with One Equality Constraint"}
 {"fields": ["Operator Theory"], "id": "arxiv-2506.04270", "kind": "open", "prize": null, "solved": false, "title": "Conformal nets from minimal W-algebras"}
 {"fields": ["General Topology"], "id": "arxiv-2506.05036", "kind": "open", "prize": null, "solved": false, "title": "Characterization of Infinite Ideal Polyhedra in Hyperbolic 3-Space via Combinatorial Ricci Flow"}
 {"fields": ["Algebraic Geometry"], "id": "arxiv-2506.06457", "kind": "open", "prize": null, "solved": true, "title": "Heuristics for (ir)reducibility of p-rank strata of the moduli space of hyperelliptic curves"}
@@ -2565,6 +2614,7 @@
 {"fields": ["Convex & Discrete Geometry"], "id": "arxiv-2506.20778", "kind": "open", "prize": null, "solved": false, "title": "Asymmetric SICs over finite fields"}
 {"fields": ["Algebraic Geometry"], "id": "arxiv-2506.21166", "kind": "open", "prize": null, "solved": false, "title": "Morphisms on the modular curve X₀(p) and degree 6 points"}
 {"fields": ["Combinatorics"], "id": "arxiv-2506.21383", "kind": "open", "prize": null, "solved": false, "title": "On zero-sum subsequences in a finite abelian group of length not exceeding a given number"}
+{"fields": ["Combinatorics"], "id": "arxiv-2506.21383-c2", "kind": "open", "prize": null, "solved": false, "title": "On zero-sum subsequences in a finite abelian group of length not exceeding a given number"}
 {"fields": ["Functional Analysis"], "id": "arxiv-2506.22522", "kind": "open", "prize": null, "solved": false, "title": "A New Crossnorm That Preserves Unconditional Bases in Banach Spaces"}
 {"fields": ["Algebraic Geometry"], "id": "arxiv-2506.22564", "kind": "open", "prize": null, "solved": false, "title": "Efficient Tensor Decomposition via Moment Matrix Extension"}
 {"fields": ["Manifolds"], "id": "arxiv-2506.22672", "kind": "open", "prize": null, "solved": true, "title": "Curvature positivity for Kähler and quasi-Kähler flag manifolds"}
@@ -2584,6 +2634,7 @@
 {"fields": ["Dynamical Systems"], "id": "arxiv-2507.06705", "kind": "known", "prize": null, "solved": true, "title": "Upper bound for the number of limit cycles for symmetric piecewise linear differential equations with three zones"}
 {"fields": ["Combinatorics"], "id": "arxiv-2507.08483", "kind": "known", "prize": null, "solved": true, "title": "Word-Representability of Split Graphs with Independent Set of Size 4"}
 {"fields": ["Probability"], "id": "arxiv-2507.08811", "kind": "open", "prize": null, "solved": false, "title": "Optimal estimators for threshold-based quality measures"}
+{"fields": ["Probability"], "id": "arxiv-2507.08811-c2", "kind": "open", "prize": null, "solved": false, "title": "Optimal estimators for threshold-based quality measures"}
 {"fields": ["Number Theory"], "id": "arxiv-2507.08970", "kind": "open", "prize": null, "solved": false, "title": "The modularity of an abelian variety"}
 {"fields": ["Approximation"], "id": "arxiv-2507.10144", "kind": "open", "prize": null, "solved": false, "title": "A structural bound for cluster robustness of randomized small-block Lanczos"}
 {"fields": ["Combinatorics"], "id": "arxiv-2507.10266", "kind": "open", "prize": null, "solved": false, "title": "(Δ-1)-dicolouring of digraphs"}
@@ -2611,6 +2662,7 @@
 {"fields": ["Combinatorics"], "id": "arxiv-2508.02985", "kind": "known", "prize": null, "solved": true, "title": "Chromatic discrepancy of locally s-colourable graphs"}
 {"fields": ["Combinatorics"], "id": "arxiv-2508.04396", "kind": "open", "prize": null, "solved": false, "title": "Unimodality and Cluster Algebras from Surfaces"}
 {"fields": ["Functional Analysis"], "id": "arxiv-2508.04639", "kind": "open", "prize": null, "solved": false, "title": "The Wronski orthogonalization process in Hilbert function spaces"}
+{"fields": ["Functional Analysis"], "id": "arxiv-2508.04639-c2", "kind": "open", "prize": null, "solved": false, "title": "The Wronski orthogonalization process in Hilbert function spaces"}
 {"fields": ["Probability"], "id": "arxiv-2508.04938", "kind": "open", "prize": null, "solved": false, "title": "Perfect t-embeddings of doubly periodic Aztec diamonds"}
 {"fields": ["Number Theory"], "id": "arxiv-2508.07367", "kind": "known", "prize": null, "solved": true, "title": "Almost a Complete Proof of the Generalized Erdős-Straus Conjecture: 5/a = 1/b + 1/c + 1/d"}
 {"fields": ["Number Theory"], "id": "arxiv-2508.07383", "kind": "open", "prize": null, "solved": false, "title": "Exact Polynomial Families Solving the Erdos-Straus Equation"}
@@ -2618,6 +2670,7 @@
 {"fields": ["PDEs"], "id": "arxiv-2508.09609", "kind": "open", "prize": null, "solved": false, "title": "Global uniform regularity for the 3D incompressible MHD equations with slip boundary condition near a background magnetic field"}
 {"fields": ["Probability"], "id": "arxiv-2508.10470", "kind": "open", "prize": null, "solved": false, "title": "Existence and uniqueness of the conformally covariant geodesic metric on non-simple conformal loop ensemble gaskets"}
 {"fields": ["Combinatorics"], "id": "arxiv-2508.10969", "kind": "open", "prize": null, "solved": false, "title": "Promotion digraphs"}
+{"fields": ["Combinatorics"], "id": "arxiv-2508.10969-c2", "kind": "open", "prize": null, "solved": false, "title": "Promotion digraphs"}
 {"fields": ["Algebraic Geometry"], "id": "arxiv-2508.12062", "kind": "open", "prize": null, "solved": false, "title": "Curve semistable Higgs bundles and smooth projective varieties whose canonical bundle is ample"}
 {"fields": ["Combinatorics"], "id": "arxiv-2508.12070", "kind": "known", "prize": null, "solved": true, "title": "The spectral Turán problem: Characterizing spectral-consistent graphs"}
 {"fields": ["Combinatorics"], "id": "arxiv-2508.12855", "kind": "known", "prize": null, "solved": true, "title": "Non-bipartite graphs without theta subgraphs"}
@@ -2736,6 +2789,7 @@
 {"fields": ["Algebraic Geometry"], "id": "arxiv-2511.12584", "kind": "open", "prize": null, "solved": false, "title": "(-1)-Shifted Darboux theorem of derived schemes in characteristic p>2"}
 {"fields": ["Combinatorics"], "id": "arxiv-2511.14304", "kind": "known", "prize": null, "solved": true, "title": "Bounding signed bipartite partial t-trees and application to edge-coloring"}
 {"fields": ["Combinatorics"], "id": "arxiv-2511.14514", "kind": "open", "prize": null, "solved": false, "title": "Graph Irregularity via Edge Deletions"}
+{"fields": ["Combinatorics"], "id": "arxiv-2511.14514-c2", "kind": "open", "prize": null, "solved": false, "title": "Graph Irregularity via Edge Deletions"}
 {"fields": ["Combinatorics"], "id": "arxiv-2511.14526", "kind": "known", "prize": null, "solved": true, "title": "A note on embracing exchange sequences in oriented matroids"}
 {"fields": ["Probability"], "id": "arxiv-2511.14757", "kind": "open", "prize": null, "solved": false, "title": "A weak convergence approach to the large deviations of the dynamic Schrödinger problem"}
 {"fields": ["Number Theory"], "id": "arxiv-2511.15635", "kind": "open", "prize": null, "solved": false, "title": "New Algebraic Points on Curves"}
@@ -2751,7 +2805,7 @@
 {"fields": ["Combinatorics"], "id": "arxiv-2511.20805", "kind": "open", "prize": null, "solved": true, "title": "The d-gonal locus in the moduli space of tropical plane curves"}
 {"fields": ["Quantum Theory"], "id": "arxiv-2511.21014", "kind": "open", "prize": null, "solved": false, "title": "Stated Skeins and DAHAs"}
 {"fields": ["Commutative Algebra"], "id": "arxiv-2511.22346", "kind": "known", "prize": null, "solved": true, "title": "Switching rook polynomial of collections of cells"}
-{"fields": ["Manifolds"], "id": "arxiv-2511.23074", "kind": "open", "prize": null, "solved": false, "title": "Monotonicity of Perelman W-Entropy of Mean Curvature Flow"}
+{"fields": ["Manifolds"], "id": "arxiv-2511.23074", "kind": "known", "prize": null, "solved": true, "title": "Monotonicity of Perelman W-Entropy of Mean Curvature Flow"}
 {"fields": ["Manifolds"], "id": "arxiv-2511.23107", "kind": "open", "prize": null, "solved": false, "title": "The characteristic group of Lie LCP manifolds"}
 {"fields": ["Quantum Theory"], "id": "arxiv-2512.00819", "kind": "open", "prize": null, "solved": false, "title": "Freidel-Maillet type equations on fused K-matrices over the positive part of U_q(widehat sl₂)"}
 {"fields": ["Number Theory"], "id": "arxiv-2512.02570", "kind": "open", "prize": null, "solved": false, "title": "On Galois representations associated to mod p Hilbert modular forms"}
@@ -2773,6 +2827,7 @@
 {"fields": ["Probability"], "id": "arxiv-2512.17451", "kind": "open", "prize": null, "solved": false, "title": "Equality of the critical inverse temperatures for the one- and two-sided Dyson models"}
 {"fields": ["Probability"], "id": "arxiv-2512.17524", "kind": "open", "prize": null, "solved": false, "title": "Tightness of Stationary Nodal Measures"}
 {"fields": ["Number Theory"], "id": "arxiv-2512.18121", "kind": "open", "prize": null, "solved": false, "title": "Contour Integration and Cyclotomic Apéry-Like Series Involving Generalized Binomial Coefficients"}
+{"fields": ["Number Theory"], "id": "arxiv-2512.18121-c2", "kind": "open", "prize": null, "solved": false, "title": "Contour Integration and Cyclotomic Apéry-Like Series Involving Generalized Binomial Coefficients"}
 {"fields": ["Algebraic Geometry"], "id": "arxiv-2512.18243", "kind": "open", "prize": null, "solved": false, "title": "On the Nash Problem over 3-Fold Terminal Singularities of Type cAx/2"}
 {"fields": ["Number Theory"], "id": "arxiv-2512.18825", "kind": "open", "prize": null, "solved": false, "title": "The Minkowski dimension of the image of an arboreal Galois representation"}
 {"fields": ["PDEs"], "id": "arxiv-2512.19421", "kind": "open", "prize": null, "solved": false, "title": "Hölder regularity of doubly nonlinear nonlocal quasilinear parabolic equations in some mixed singular-degenerate regime"}
@@ -2800,6 +2855,7 @@
 {"fields": ["Convex & Discrete Geometry"], "id": "arxiv-2601.00727", "kind": "open", "prize": null, "solved": false, "title": "Avoiding Intersections of Dragon Curves"}
 {"fields": ["Combinatorics"], "id": "arxiv-2601.03293", "kind": "open", "prize": null, "solved": true, "title": "Parity-Dependent Real-Rootedness in Independence Polynomials of Generalized Petersen Graphs"}
 {"fields": ["Combinatorics"], "id": "arxiv-2601.03437", "kind": "open", "prize": null, "solved": false, "title": "The quantum k-Bruhat order"}
+{"fields": ["Combinatorics"], "id": "arxiv-2601.03437-c2", "kind": "open", "prize": null, "solved": false, "title": "The quantum k-Bruhat order"}
 {"fields": ["Combinatorics"], "id": "arxiv-2601.03778", "kind": "open", "prize": null, "solved": true, "title": "On perfect matchings, edge-colourings and eigenvalues of cubic graphs"}
 {"fields": ["Algebraic Geometry"], "id": "arxiv-2601.04353", "kind": "open", "prize": null, "solved": false, "title": "Torelli loci, product cycles, and the homomorphism conjecture for A_g"}
 {"fields": ["Operator Theory"], "id": "arxiv-2601.04431", "kind": "open", "prize": null, "solved": false, "title": "On the Quasitrace Problem and a Characterization of W*-algebras"}
@@ -2834,6 +2890,7 @@
 {"fields": ["Associative Rings"], "id": "arxiv-2602.04034", "kind": "known", "prize": null, "solved": true, "title": "Clonoids over vector spaces"}
 {"fields": ["Probability"], "id": "arxiv-2602.04383", "kind": "open", "prize": null, "solved": false, "title": "On the local nature of the de Almeida-Thouless line for mixed p-spin glasses"}
 {"fields": ["Approximation"], "id": "arxiv-2602.05622", "kind": "open", "prize": null, "solved": false, "title": "Nonsmooth Nonconvex Optimization from Noisy Comparisons: Unbiased Gap Estimation and the Price of Preference Feedback"}
+{"fields": ["Approximation"], "id": "arxiv-2602.05622-c2", "kind": "open", "prize": null, "solved": false, "title": "Nonsmooth Nonconvex Optimization from Noisy Comparisons: Unbiased Gap Estimation and the Price of Preference Feedback"}
 {"fields": ["Operator Theory"], "id": "arxiv-2602.05719", "kind": "open", "prize": null, "solved": false, "title": "Finite energy subspace for time-periodic Schrödinger operators"}
 {"fields": ["Probability"], "id": "arxiv-2602.06011", "kind": "open", "prize": null, "solved": false, "title": "Excursion decomposition of the XOR-Ising model"}
 {"fields": ["Algebraic Geometry"], "id": "arxiv-2602.06553", "kind": "open", "prize": null, "solved": true, "title": "Evolving Ranking Functions for Canonical Blow-Ups in Positive Characteristic"}
@@ -2848,6 +2905,7 @@
 {"fields": ["Number Theory"], "id": "arxiv-2602.08286", "kind": "open", "prize": null, "solved": false, "title": "Almost-primes in Sun's x²+ny² conjecture"}
 {"fields": ["Number Theory"], "id": "arxiv-2602.08721", "kind": "open", "prize": null, "solved": true, "title": "Discovering hypergeometric series with harmonic numbers via Wilf-Zeilberger seeds"}
 {"fields": ["Approximation"], "id": "arxiv-2602.09928", "kind": "open", "prize": null, "solved": false, "title": "Safe Feedback Optimization through Control Barrier Functions"}
+{"fields": ["Approximation"], "id": "arxiv-2602.09928-c2", "kind": "open", "prize": null, "solved": false, "title": "Safe Feedback Optimization through Control Barrier Functions"}
 {"fields": ["Approximation"], "id": "arxiv-2602.11999", "kind": "open", "prize": null, "solved": false, "title": "Local convergence of mean-field Langevin dynamics: from gradient flows to linearly monotone games"}
 {"fields": ["Algebraic Geometry"], "id": "arxiv-2602.12718", "kind": "open", "prize": null, "solved": false, "title": "A Uniform Construction of Cohomology Theories of Varieties via Fundamental Groupoids"}
 {"fields": ["Combinatorics"], "id": "arxiv-2602.13566", "kind": "known", "prize": null, "solved": true, "title": "Stable patterns on permutations of multisets"}
@@ -2894,6 +2952,7 @@
 {"fields": ["Number Theory"], "id": "arxiv-2603.18802", "kind": "open", "prize": null, "solved": false, "title": "Simplest cubic fields with small class number"}
 {"fields": ["General Topology"], "id": "arxiv-2603.18808", "kind": "known", "prize": null, "solved": true, "title": "Fat distributions with Reeb directions need not be complex contact"}
 {"fields": ["Real Functions"], "id": "arxiv-2603.19824", "kind": "open", "prize": null, "solved": false, "title": "A dynamical system framework yielding quantitative inverse spectral results for Sturm-Liouville operators"}
+{"fields": ["Real Functions"], "id": "arxiv-2603.19824-c2", "kind": "open", "prize": null, "solved": false, "title": "A dynamical system framework yielding quantitative inverse spectral results for Sturm-Liouville operators"}
 {"fields": ["Approximation"], "id": "arxiv-2603.21457", "kind": "open", "prize": null, "solved": false, "title": "Local linear stability of dual-pairing summation-by-parts methods for nonlinear conservation laws"}
 {"fields": ["Number Theory"], "id": "arxiv-2603.22610", "kind": "open", "prize": null, "solved": false, "title": "Admissible pairs and p-adic Hodge structures III: Variation and unlikely intersection"}
 {"fields": ["Quantum Theory"], "id": "arxiv-2603.22694", "kind": "open", "prize": null, "solved": true, "title": "Cartier integration of infinitesimal 2-braidings via 2-holonomy of the CMKZ 2-connection, II: The pentagonator"}
@@ -2903,12 +2962,13 @@
 {"fields": ["Group Theory"], "id": "arxiv-2603.26626", "kind": "open", "prize": null, "solved": false, "title": "New directions in the study of prime ideals in rational, nilpotent Iwasawa algebras"}
 {"fields": ["Dynamical Systems"], "id": "arxiv-2603.26921", "kind": "open", "prize": null, "solved": false, "title": "Comparing Physics-Informed and Neural ODE Approaches for Modeling Nonlinear Biological Systems: A Case Study Based on the Morris-Lecar Model"}
 {"fields": ["Combinatorics"], "id": "arxiv-2603.27559", "kind": "open", "prize": null, "solved": false, "title": "Lifting and Folding: A Framework for Unstable Graphs and TF-Cousins"}
+{"fields": ["Combinatorics"], "id": "arxiv-2603.27559-c2", "kind": "open", "prize": null, "solved": false, "title": "Lifting and Folding: A Framework for Unstable Graphs and TF-Cousins"}
 {"fields": ["PDEs"], "id": "arxiv-2603.29048", "kind": "open", "prize": null, "solved": false, "title": "Asymptotic stabilization of weak solutions to phase-field equations with non-degenerate mobility and singular potential"}
 {"fields": ["Number Theory"], "id": "arxiv-2603.29973", "kind": "open", "prize": null, "solved": false, "title": "Various conjectural series identities"}
 {"fields": ["Commutative Algebra"], "id": "arxiv-2603.29978", "kind": "known", "prize": null, "solved": true, "title": "The van der Waerden Simplicial Complex and its Lefschetz Properties"}
 {"fields": ["Group Theory"], "id": "arxiv-2604.00124", "kind": "open", "prize": null, "solved": false, "title": "BPS Lie algebras, perverse filtrations and shuffle algebras"}
 {"fields": ["PDEs"], "id": "arxiv-2604.00376", "kind": "open", "prize": null, "solved": false, "title": "Integral conditions for overdetermined free boundary problems: necessity, insufficiency, and range-corrected radial equivalence"}
-{"fields": ["Number Theory"], "id": "arxiv-2604.00822", "kind": "open", "prize": null, "solved": false, "title": "The Lang-Trotter conjecture on average for genus-2 curves with S₃ reduced automorphism group"}
+{"fields": ["Number Theory"], "id": "arxiv-2604.00822", "kind": "known", "prize": null, "solved": false, "title": "The Lang-Trotter conjecture on average for genus-2 curves with S₃ reduced automorphism group"}
 {"fields": ["Combinatorics"], "id": "arxiv-2604.01061", "kind": "open", "prize": null, "solved": false, "title": "Edge-Isoperimetric Inequalities in Chamber Graphs of Hyperplane Arrangements"}
 {"fields": ["Number Theory"], "id": "arxiv-2604.01245", "kind": "open", "prize": null, "solved": false, "title": "The relativistic p-adic sunscreen conjecture"}
 {"fields": ["Combinatorics"], "id": "arxiv-2604.03718", "kind": "open", "prize": null, "solved": false, "title": "Magnitude homology of real hyperplane arrangements"}
@@ -2957,6 +3017,7 @@
 {"fields": ["Functional Analysis"], "id": "arxiv-2605.02186", "kind": "open", "prize": null, "solved": false, "title": "Subnormal block Toeplitz operators"}
 {"fields": ["Combinatorics"], "id": "arxiv-2605.04105", "kind": "known", "prize": null, "solved": true, "title": "An improved double-exponential lower bound for r₄(5,n)"}
 {"fields": ["General Topology"], "id": "arxiv-2605.04214", "kind": "open", "prize": null, "solved": false, "title": "On the biggest purely non-free conformal actions on compact Riemann surfaces and their asymptotic properties"}
+{"fields": ["General Topology"], "id": "arxiv-2605.04214-c2", "kind": "open", "prize": null, "solved": false, "title": "On the biggest purely non-free conformal actions on compact Riemann surfaces and their asymptotic properties"}
 {"fields": ["Combinatorics"], "id": "arxiv-2605.04783", "kind": "open", "prize": null, "solved": false, "title": "The maximum number of triangles in graphs without vertex disjoint friendship graphs"}
 {"fields": ["Combinatorics"], "id": "arxiv-2605.04783-c2", "kind": "open", "prize": null, "solved": false, "title": "The maximum number of triangles in graphs without vertex disjoint friendship graphs"}
 {"fields": ["Number Theory"], "id": "arxiv-2605.04792", "kind": "open", "prize": null, "solved": false, "title": "Statistics of the Genus Number of S₃ × C_q and D₄-fields"}
@@ -2999,6 +3060,7 @@
 {"fields": ["Probability"], "id": "arxiv-2605.30499", "kind": "open", "prize": null, "solved": false, "title": "Exact asymptotics of the ruin probability in the Sparre Andersen model"}
 {"fields": ["PDEs"], "id": "arxiv-2605.30823", "kind": "open", "prize": null, "solved": false, "title": "Regularity for convex viscosity solutions of σ₂ Equation"}
 {"fields": ["Approximation"], "id": "arxiv-2605.30886", "kind": "open", "prize": null, "solved": false, "title": "Near-Optimal Mixed Strategy for Zero-Sum Linear-Quadratic Differential Games"}
+{"fields": ["Approximation"], "id": "arxiv-2605.30886-c2", "kind": "open", "prize": null, "solved": false, "title": "Near-Optimal Mixed Strategy for Zero-Sum Linear-Quadratic Differential Games"}
 {"fields": ["Manifolds"], "id": "arxiv-2605.31397", "kind": "open", "prize": null, "solved": false, "title": "Constant mean curvature surfaces in the sub-Lorentzian Heisenberg group"}
 {"fields": ["Approximation"], "id": "arxiv-2606.01232", "kind": "open", "prize": null, "solved": false, "title": "Residual-Weighted Randomized Jacobi: Sharpened Bounds via Residual Concentration and Asynchronous Extension"}
 {"fields": ["Approximation"], "id": "arxiv-2606.01764", "kind": "open", "prize": null, "solved": false, "title": "Accelerating Min-Max Optimization via Power-Law Stepsizes"}
@@ -3061,7 +3123,7 @@
 {"fields": ["Combinatorics"], "id": "arxiv-2607.02500", "kind": "open", "prize": null, "solved": true, "title": "The structure of FAC posets and the Aharoni--Korman conjecture"}
 {"fields": ["Real Functions"], "id": "arxiv-2607.03584", "kind": "known", "prize": null, "solved": true, "title": "The Erdős Similarity Conjecture for Two-Fold Sumsets with a Geometric Summand"}
 {"fields": ["PDEs"], "id": "arxiv-2607.04575", "kind": "open", "prize": null, "solved": false, "title": "Global existence of small data solutions to 3-D semilinear Euler-Poisson-Darboux equations"}
-{"fields": ["Number Theory"], "id": "arxiv-2607.04903", "kind": "open", "prize": null, "solved": false, "title": "Pythagorean triples in level sets of completely multiplicative functions"}
+{"fields": ["Number Theory"], "id": "arxiv-2607.04903", "kind": "known", "prize": null, "solved": true, "title": "Pythagorean triples in level sets of completely multiplicative functions"}
 {"fields": ["Category Theory"], "id": "arxiv-2607.05592", "kind": "open", "prize": null, "solved": false, "title": "Polarised noncrossing partititions and the coherent self-dual ω-equivalence"}
 {"fields": ["Complex Analysis"], "id": "arxiv-2607.05997", "kind": "open", "prize": null, "solved": false, "title": "An overview of cyclicity in Dirichlet-type spaces in the unit ball"}
 {"fields": ["Combinatorics"], "id": "arxiv-2607.06247", "kind": "open", "prize": null, "solved": false, "title": "Involution h on Catalan structures"}
@@ -3115,7 +3177,7 @@
 {"fields": ["Combinatorics"], "id": "arxiv-2608.00825", "kind": "known", "prize": null, "solved": true, "title": "Small q-kernels in digraphs"}
 {"fields": ["Operator Theory"], "id": "arxiv-2608.01446", "kind": "open", "prize": null, "solved": false, "title": "Coarse nodal counts on sub-Riemannian manifolds"}
 {"fields": ["Combinatorics"], "id": "arxiv-2608.03281", "kind": "open", "prize": null, "solved": false, "title": "On the largest Littlewood--Richardson coefficient"}
-{"fields": ["Number Theory"], "id": "arxiv-2608.04760", "kind": "open", "prize": null, "solved": false, "title": "A proof of the Freiman-Lev conjecture"}
+{"fields": ["Number Theory"], "id": "arxiv-2608.04760", "kind": "known", "prize": null, "solved": true, "title": "A proof of the Freiman-Lev conjecture"}
 {"fields": ["Combinatorics"], "id": "arxiv-2608.06044", "kind": "open", "prize": null, "solved": false, "title": "On {2}-Roman graph recognition of Partner Limited graphs"}
 {"fields": ["General Topology"], "id": "arxiv-2608.06625", "kind": "open", "prize": null, "solved": false, "title": "Ribbon concordance and cabling"}
 {"fields": ["Number Theory"], "id": "arxiv-2608.07262", "kind": "known", "prize": null, "solved": true, "title": "Primitive Polynomials of the Form g(x)+λ over Finite Fields: Non-Existence Results and Conjectures"}
@@ -3272,6 +3334,7 @@
 {"fields": ["Approximation"], "id": "arxiv-2609.32914", "kind": "open", "prize": null, "solved": false, "title": "Amortized Generative Modeling of Invariant Measures across A Family of Kuramoto-Sivashinsky PDEs"}
 {"fields": ["Probability"], "id": "arxiv-2609.33372", "kind": "open", "prize": null, "solved": false, "title": "Identifying the Predictable Drift of a Semimartingale from Marginal Laws"}
 {"fields": ["Probability"], "id": "arxiv-2609.33420", "kind": "open", "prize": null, "solved": false, "title": "Recovering Lower-Dimensional Semialgebraic Support of a Measure from its Moments"}
+{"fields": ["Probability"], "id": "arxiv-2609.33420-c2", "kind": "open", "prize": null, "solved": false, "title": "Recovering Lower-Dimensional Semialgebraic Support of a Measure from its Moments"}
 {"fields": ["Group Theory"], "id": "arxiv-2609.34307", "kind": "open", "prize": null, "solved": false, "title": "On Representations of GLₙ(D) admitting a generalized linear period"}
 {"fields": ["Algebraic Geometry"], "id": "arxiv-2609.34437", "kind": "open", "prize": null, "solved": false, "title": "Higher dimensional local class field theory"}
 {"fields": ["Manifolds"], "id": "arxiv-2609.34958", "kind": "open", "prize": null, "solved": false, "title": "Another sharp criterion for Dirac zero modes"}
@@ -3428,7 +3491,7 @@
 {"fields": ["Operator Theory"], "id": "arxiv-2611.09301", "kind": "open", "prize": null, "solved": false, "title": "The enigma of locally Toeplitz matrices. I. Discrete Schrödinger operators with complex potential"}
 {"fields": ["Number Theory"], "id": "arxiv-2611.12152", "kind": "open", "prize": null, "solved": false, "title": "Super-positivity via Dirichlet theta functions"}
 {"fields": ["Algebraic Geometry"], "id": "arxiv-2611.12751", "kind": "open", "prize": null, "solved": false, "title": "Functorial Homological Mirror Symmetry for Acyclic Cluster Varieties"}
-{"fields": ["PDEs"], "id": "arxiv-2611.12862", "kind": "open", "prize": null, "solved": false, "title": "Quantitative global regularity for Navier--Stokes equations with odd viscosity on the cubic three-torus"}
+{"fields": ["PDEs"], "id": "arxiv-2611.12862", "kind": "known", "prize": null, "solved": false, "title": "Quantitative global regularity for Navier--Stokes equations with odd viscosity on the cubic three-torus"}
 {"fields": ["Combinatorics"], "id": "arxiv-2611.12951", "kind": "known", "prize": null, "solved": true, "title": "On the average eccentricity of Eulerian and bipartite Eulerian digraphs"}
 {"fields": ["Combinatorics"], "id": "arxiv-2611.13676", "kind": "open", "prize": null, "solved": true, "title": "An automated approach to structure theorems for minimally repetitive rich words"}
 {"fields": ["Approximation"], "id": "arxiv-2611.14091", "kind": "open", "prize": null, "solved": false, "title": "Minimal Control Time of Large Generic Quantum Systems at Critical Spectral Growth"}
@@ -3437,9 +3500,9 @@
 {"fields": ["Number Theory"], "id": "arxiv-2611.14502", "kind": "open", "prize": null, "solved": false, "title": "Zeros of Katz's p-adic Eisenstein series E2"}
 {"fields": ["Probability"], "id": "arxiv-2611.14718", "kind": "known", "prize": null, "solved": true, "title": "Random Sequential Adsorption versus the Uniform Ensemble of Jammed Configurations: Stochastic Dominance on Graphs"}
 {"fields": ["Probability"], "id": "arxiv-2611.14735", "kind": "open", "prize": null, "solved": true, "title": "Discrete total variation under the multinomial, Part 5: cyclic total variation"}
-{"fields": ["PDEs"], "id": "arxiv-2611.16004", "kind": "open", "prize": null, "solved": false, "title": "Blow-up rate for 1-d semilinear wave equations without scaling invariance at characteristic points"}
-{"fields": ["General Topology"], "id": "arxiv-2611.16672", "kind": "open", "prize": null, "solved": false, "title": "Strict C^∞-triangulation of subanalytic sets in low dimensions"}
-{"fields": ["General Topology"], "id": "arxiv-2611.16672-c2", "kind": "open", "prize": null, "solved": false, "title": "Strict C^∞-triangulation of subanalytic sets in low dimensions"}
+{"fields": ["PDEs"], "id": "arxiv-2611.16004", "kind": "known", "prize": null, "solved": true, "title": "Blow-up rate for 1-d semilinear wave equations without scaling invariance at characteristic points"}
+{"fields": ["General Topology"], "id": "arxiv-2611.16672", "kind": "known", "prize": null, "solved": false, "title": "Strict C^∞-triangulation of subanalytic sets in low dimensions"}
+{"fields": ["General Topology"], "id": "arxiv-2611.16672-c2", "kind": "known", "prize": null, "solved": false, "title": "Strict C^∞-triangulation of subanalytic sets in low dimensions"}
 {"fields": ["Manifolds"], "id": "arxiv-2611.16960", "kind": "known", "prize": null, "solved": true, "title": "Non-existence of closed embedded magnetic geodesics"}
 {"fields": ["Probability"], "id": "arxiv-2611.17236", "kind": "open", "prize": null, "solved": false, "title": "On the maximum of Poissonian log-correlated fields"}
 {"fields": ["Combinatorics"], "id": "arxiv-2611.17465", "kind": "known", "prize": null, "solved": true, "title": "Dimension bounds for higher Bruhat orders"}
@@ -3454,7 +3517,8 @@
 {"fields": ["Approximation"], "id": "arxiv-2611.19679", "kind": "open", "prize": null, "solved": false, "title": "A discontinuous time to collision feedback: well posedness, regularity of the collision-time map, and residual stability of its Hamilton Jacobi approximations"}
 {"fields": ["Logic & Foundations"], "id": "arxiv-2611.20267", "kind": "known", "prize": null, "solved": true, "title": "Borel combinatorics of ℕ^(ℓ)-shift actions and hypersmooth equivalence relations"}
 {"fields": ["Combinatorics"], "id": "arxiv-2611.20784", "kind": "open", "prize": null, "solved": false, "title": "On homogeneous hypertournaments"}
-{"fields": ["PDEs"], "id": "arxiv-2611.22003", "kind": "open", "prize": null, "solved": false, "title": "Finite-Time Blow-up for the Radial Mass-Critical Fractional Nonlinear Schrödinger Equation"}
+{"fields": ["Combinatorics"], "id": "arxiv-2611.20784-c2", "kind": "open", "prize": null, "solved": false, "title": "On homogeneous hypertournaments"}
+{"fields": ["PDEs"], "id": "arxiv-2611.22003", "kind": "known", "prize": null, "solved": false, "title": "Finite-Time Blow-up for the Radial Mass-Critical Fractional Nonlinear Schrödinger Equation"}
 {"fields": ["Probability"], "id": "arxiv-2611.22414", "kind": "open", "prize": null, "solved": false, "title": "Small-ball asymptotics of Gaussian matrix products: Open Fermi shells and the Grassmannian"}
 {"fields": ["Combinatorics"], "id": "arxiv-2611.22656", "kind": "known", "prize": null, "solved": true, "title": "Golomb rulers with real marks: the real and integer optima agree up to ten marks"}
 {"fields": ["Group Theory"], "id": "arxiv-2611.22801", "kind": "open", "prize": null, "solved": false, "title": "Invariant distributions and common denominators in the Bernstein center"}
@@ -3465,7 +3529,7 @@
 {"fields": ["Combinatorics"], "id": "arxiv-2611.25447", "kind": "open", "prize": null, "solved": true, "title": "Note on the random triadic process II"}
 {"fields": ["Algebraic Geometry"], "id": "arxiv-2611.25767", "kind": "open", "prize": null, "solved": true, "title": "Plane curves attaining the Dimca-Sernesi bound and Jacobian syzygies of pencil-type curves"}
 {"fields": ["Real Functions"], "id": "arxiv-2611.25844", "kind": "open", "prize": null, "solved": false, "title": "Polynomial spaces are locally Paley-Wiener: local spectral geometry, sampling, and interpolation"}
-{"fields": ["Probability"], "id": "arxiv-2611.26544", "kind": "open", "prize": null, "solved": false, "title": "Pathwise uniqueness for the stochastic heat equation with a 3/4-Hölder diffusion coefficient"}
+{"fields": ["Probability"], "id": "arxiv-2611.26544", "kind": "known", "prize": null, "solved": true, "title": "Pathwise uniqueness for the stochastic heat equation with a 3/4-Hölder diffusion coefficient"}
 {"fields": ["Associative Rings"], "id": "arxiv-2611.26644", "kind": "open", "prize": null, "solved": false, "title": "The Construction of Directed Partial Orders on the Complex Field by Puiseux Series and Stratification"}
 {"fields": ["Functional Analysis"], "id": "arxiv-2611.27153", "kind": "open", "prize": null, "solved": false, "title": "Isomorphic nonembeddings of Lorentz spaces under tensor products"}
 {"fields": ["Group Theory"], "id": "arxiv-2611.27331", "kind": "open", "prize": null, "solved": false, "title": "The non symmetric Hikita conjecture"}

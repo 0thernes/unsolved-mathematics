@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Related%20to%20the%20Millennium%20Prize%20problems) · Problems close to the Clay Millennium Prize problems. They carry no Clay prize.
 
-Targets 15 · card open 6 · mirrored open 6 · solved by kind (site claim): `known: 1, warmup: 2` · kinds open/known/warmup/unformalized/other = 6/7/2/0/0 · snapshot `638b5ab8aa656d6a` (`2026-12-31T07:48:48Z`).
+Targets 15 · card open 6 · mirrored open 6 · solved by kind (site claim): `known: 1, warmup: 2` · kinds open/known/warmup/unformalized/other = 6/7/2/0/0 · snapshot `78c258d9ae581c7c` (`2027-01-01T07:45:34Z`).
 
 Back to [all programs](../PROGRAMS.md).
 

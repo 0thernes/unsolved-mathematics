@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/arXiv%20papers) · 
 
-Targets 105 · card open 26 · mirrored open 36 · solved by kind (site claim): `open: 2, known: 62, warmup: 3` · kinds open/known/warmup/unformalized/other = 36/66/3/0/0 · snapshot `638b5ab8aa656d6a` (`2026-12-31T07:48:48Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
+Targets 105 · card open 26 · mirrored open 35 · solved by kind (site claim): `open: 2, known: 63, warmup: 3` · kinds open/known/warmup/unformalized/other = 35/67/3/0/0 · snapshot `78c258d9ae581c7c` (`2027-01-01T07:45:34Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
 
 Back to [all programs](../PROGRAMS.md).
 
@@ -79,7 +79,7 @@ Back to [all programs](../PROGRAMS.md).
 | 57 | [`Arxiv.2605.12342.conjecture_1.variants.rank_3_3`](https://lefttosolve.com/p/Arxiv.2605.12342.conjecture_1.variants.rank_3_3) | Fernandes' conjecture on the 2-generation of even direct product permutation groups — rank 3 3 | known | Group Theory |  | yes |
 | 58 | [`Arxiv.2605.12342.conjecture_1.variants.rank_4_3`](https://lefttosolve.com/p/Arxiv.2605.12342.conjecture_1.variants.rank_4_3) | Fernandes' conjecture on the 2-generation of even direct product permutation groups — rank 4 3 | known | Group Theory |  | yes |
 | 59 | [`Arxiv.2605.12342.conjecture_1.variants.rank_4_4`](https://lefttosolve.com/p/Arxiv.2605.12342.conjecture_1.variants.rank_4_4) | Fernandes' conjecture on the 2-generation of even direct product permutation groups — rank 4 4 | known | Group Theory |  | yes |
-| 60 | [`Arxiv.2606.03696.bondy_conjecture`](https://lefttosolve.com/p/Arxiv.2606.03696.bondy_conjecture) | Conjecture 1 (Bondy, 1980). | open | Combinatorics |  |  |
+| 60 | [`Arxiv.2606.03696.bondy_conjecture`](https://lefttosolve.com/p/Arxiv.2606.03696.bondy_conjecture) | Conjecture 1 (Bondy, 1980). | known | Combinatorics |  | yes |
 | 61 | [`Arxiv.2606.03696.bondy_conjecture.variants.large_explicit`](https://lefttosolve.com/p/Arxiv.2606.03696.bondy_conjecture.variants.large_explicit) | Theorem 1.1 (Ma-Ning-Zhao, 2026), explicit threshold. | known | Combinatorics |  | yes |
 | 62 | [`Arxiv.2606.03696.bondy_conjecture.variants.one`](https://lefttosolve.com/p/Arxiv.2606.03696.bondy_conjecture.variants.one) | Bondy's conjecture on longest cycles in highly connected graphs — one | known | Combinatorics |  | yes |
 | 63 | [`Arxiv.2606.03696.bondy_conjecture.variants.three`](https://lefttosolve.com/p/Arxiv.2606.03696.bondy_conjecture.variants.three) | Bondy's conjecture on longest cycles in highly connected graphs — three | known | Combinatorics |  | yes |

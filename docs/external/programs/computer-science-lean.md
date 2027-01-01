@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Computer%20science%20%28Lean%29) · Computer science problems answered by a Lean proof.
 
-Targets 455 · card open 297 · mirrored open 443 · solved by kind (site claim): `0` · kinds open/known/warmup/unformalized/other = 443/0/0/12/0 · snapshot `638b5ab8aa656d6a` (`2026-12-31T07:48:48Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
+Targets 455 · card open 293 · mirrored open 452 · solved by kind (site claim): `0` · kinds open/known/warmup/unformalized/other = 452/0/0/3/0 · snapshot `78c258d9ae581c7c` (`2027-01-01T07:45:34Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
 
 Back to [all programs](../PROGRAMS.md).
 
@@ -137,7 +137,7 @@ Back to [all programs](../PROGRAMS.md).
 | 115 | [`de-bruijn-minimum-discrepancy`](https://lefttosolve.com/p/de-bruijn-minimum-discrepancy) | The most balanced de Bruijn sequences | open | Computer Science |  |  |
 | 116 | [`decision-tree-vs-block-sensitivity`](https://lefttosolve.com/p/decision-tree-vs-block-sensitivity) | Is deterministic query complexity at most quadratic in block sensitivity? | open | Computational Complexity, Computer Science |  |  |
 | 117 | [`decision-tree-vs-degree`](https://lefttosolve.com/p/decision-tree-vs-degree) | Is deterministic query complexity at most quadratic in polynomial degree? | open | Computational Complexity, Computer Science |  |  |
-| 118 | [`deterministic-separability-timed`](https://lefttosolve.com/p/deterministic-separability-timed) | Can two timed languages be separated by a deterministic timed automaton? | unformalized | Computer Science |  |  |
+| 118 | [`deterministic-separability-timed`](https://lefttosolve.com/p/deterministic-separability-timed) | Can two timed languages be separated by a deterministic timed automaton? | open | Computer Science |  |  |
 | 119 | [`discounted-sum-automata-equivalence`](https://lefttosolve.com/p/discounted-sum-automata-equivalence) | Equivalence of nondeterministic discounted-sum automata | open | Computer Science |  |  |
 | 120 | [`dnf-deterministic-relative-counting`](https://lefttosolve.com/p/dnf-deterministic-relative-counting) | Deterministic FPTAS for counting DNF solutions | open | Computational Complexity, Computer Science |  |  |
 | 121 | [`dobbertin-apn-power-conjecture`](https://lefttosolve.com/p/dobbertin-apn-power-conjecture) | Dobbertin's conjecture: every APN power function is Gold, Kasami, Welch, Niho, inverse or Dobbertin | open | Computer Science, Information & Communication |  |  |
@@ -147,7 +147,7 @@ Back to [all programs](../PROGRAMS.md).
 | 125 | [`e-ccv-nc`](https://lefttosolve.com/p/e-ccv-nc) | Comparator circuit value (and stable marriage) in NC? | open | Computer Science |  |  |
 | 126 | [`e-clique-lb`](https://lefttosolve.com/p/e-clique-lb) | Explicit superconstant lower bound in the congested clique | open | Computer Science |  |  |
 | 127 | [`e-coloring-sqrt-delta`](https://lefttosolve.com/p/e-coloring-sqrt-delta) | (Δ+1)-colouring in the LOCAL model below √Δ dependence | open | Computer Science |  |  |
-| 128 | [`e-congest-sssp`](https://lefttosolve.com/p/e-congest-sssp) | Exact SSSP in Õ(√n + D) CONGEST rounds | unformalized | Computer Science |  |  |
+| 128 | [`e-congest-sssp`](https://lefttosolve.com/p/e-congest-sssp) | Exact SSSP in Õ(√n + D) CONGEST rounds | open | Computer Science |  |  |
 | 129 | [`e-deg3-emst-ratio`](https://lefttosolve.com/p/e-deg3-emst-ratio) | Degree-3 vs unrestricted Euclidean MST in all dimensions: ratio between ≈1.447 and 1.514 | open | Computer Science, Convex & Discrete Geometry |  |  |
 | 130 | [`e-det-dyn-conn`](https://lefttosolve.com/p/e-det-dyn-conn) | Deterministic fully dynamic connectivity with polylog worst-case update time | open | Computer Science |  |  |
 | 131 | [`e-det-exact-matching`](https://lefttosolve.com/p/e-det-exact-matching) | Deterministic polynomial-time Exact Matching | open | Computer Science |  |  |
@@ -172,7 +172,7 @@ Back to [all programs](../PROGRAMS.md).
 | 150 | [`e-mdt-complexity`](https://lefttosolve.com/p/e-mdt-complexity) | Complexity of the minimum dilation triangulation | open | Computer Science, Convex & Discrete Geometry |  |  |
 | 151 | [`e-misr-ptas`](https://lefttosolve.com/p/e-misr-ptas) | A PTAS for maximum independent set of axis-parallel rectangles | open | Computer Science, Convex & Discrete Geometry |  |  |
 | 152 | [`e-mwt-ptas`](https://lefttosolve.com/p/e-mwt-ptas) | A PTAS for minimum-weight triangulation | open | Computer Science, Convex & Discrete Geometry |  |  |
-| 153 | [`e-one-vs-two-cycles`](https://lefttosolve.com/p/e-one-vs-two-cycles) | One-cycle versus two-cycles conjecture (MPC) | unformalized | Computer Science |  |  |
+| 153 | [`e-one-vs-two-cycles`](https://lefttosolve.com/p/e-one-vs-two-cycles) | One-cycle versus two-cycles conjecture (MPC) | open | Computer Science |  |  |
 | 154 | [`e-par-maxflow`](https://lefttosolve.com/p/e-par-maxflow) | Parallel exact maximum flow with almost-linear work and m^(o(1)) depth | open | Computer Science |  |  |
 | 155 | [`e-planar-3ec`](https://lefttosolve.com/p/e-planar-3ec) | Complexity of 3-edge-colourability of planar graphs | open | Combinatorics, Computer Science |  |  |
 | 156 | [`e-planar-euclid-matching`](https://lefttosolve.com/p/e-planar-euclid-matching) | Exact minimum-weight Euclidean perfect matching in the plane in near-linear time | open | Computer Science, Convex & Discrete Geometry |  |  |
@@ -185,7 +185,7 @@ Back to [all programs](../PROGRAMS.md).
 | 163 | [`e-s3-recog-poly`](https://lefttosolve.com/p/e-s3-recog-poly) | Polynomial-time recognition of the 3-sphere | open | Computer Science, Convex & Discrete Geometry |  |  |
 | 164 | [`e-sandpile-2d`](https://lefttosolve.com/p/e-sandpile-2d) | Two-dimensional sandpile prediction in NC? | open | Computer Science |  |  |
 | 165 | [`e-set-agreement-registers`](https://lefttosolve.com/p/e-set-agreement-registers) | Registers needed for obstruction-free k-set agreement: is n−k+1 tight? | open | Computer Science |  |  |
-| 166 | [`e-stream-reach`](https://lefttosolve.com/p/e-stream-reach) | Directed reachability in semi-streaming with polylog passes | unformalized | Computer Science |  |  |
+| 166 | [`e-stream-reach`](https://lefttosolve.com/p/e-stream-reach) | Directed reachability in semi-streaming with polylog passes | open | Computer Science |  |  |
 | 167 | [`e-telephone-broadcast-approx`](https://lefttosolve.com/p/e-telephone-broadcast-approx) | Constant-factor approximation for telephone broadcasting | open | Computer Science |  |  |
 | 168 | [`e-topp16-polygonizations`](https://lefttosolve.com/p/e-topp16-polygonizations) | Counting simple polygonizations of a point set in polynomial time | open | Computer Science, Convex & Discrete Geometry |  |  |
 | 169 | [`e-topp22-minlink`](https://lefttosolve.com/p/e-topp22-minlink) | Subquadratic minimum-link paths among polygonal obstacles | open | Computer Science, Convex & Discrete Geometry |  |  |
@@ -223,15 +223,15 @@ Back to [all programs](../PROGRAMS.md).
 | 201 | [`g-agnostic-mq-learning-acc0`](https://lefttosolve.com/p/g-agnostic-mq-learning-acc0) | Nontrivial agnostic membership-query learning of ACC⁰ | open | Computer Science |  |  |
 | 202 | [`g-average-case-np-from-p-neq-np`](https://lefttosolve.com/p/g-average-case-np-from-p-neq-np) | Average-case NP hardness from P ≠ NP | open | Computational Complexity, Computer Science |  |  |
 | 203 | [`g-bressan-fire`](https://lefttosolve.com/p/g-bressan-fire) | Can a wall built at speed 2 stop a fire of speed 1? | open | Computer Science, Convex & Discrete Geometry |  |  |
-| 204 | [`g-classify-polytestable-hereditary`](https://lefttosolve.com/p/g-classify-polytestable-hereditary) | Effective classification of polynomially testable hereditary graph properties | unformalized | Computer Science |  |  |
+| 204 | [`g-classify-polytestable-hereditary`](https://lefttosolve.com/p/g-classify-polytestable-hereditary) | Effective classification of polynomially testable hereditary graph properties | open | Computer Science |  |  |
 | 205 | [`g-cls-vs-fp`](https://lefttosolve.com/p/g-cls-vs-fp) | CLS versus FP | open | Computational Complexity, Computer Science |  |  |
-| 206 | [`g-computational-kesten-stigum`](https://lefttosolve.com/p/g-computational-kesten-stigum) | Computational Kesten–Stigum threshold | unformalized | Computer Science |  |  |
+| 206 | [`g-computational-kesten-stigum`](https://lefttosolve.com/p/g-computational-kesten-stigum) | Computational Kesten–Stigum threshold | open | Computer Science |  |  |
 | 207 | [`g-condorcet-dimension-4-or-5`](https://lefttosolve.com/p/g-condorcet-dimension-4-or-5) | Maximum Condorcet dimension: 4 or 5? | open | Computer Science |  |  |
 | 208 | [`g-conforti-cornuejols`](https://lefttosolve.com/p/g-conforti-cornuejols) | Conforti–Cornuéjols conjecture | open | Combinatorics, Computer Science |  |  |
 | 209 | [`g-convex-volume-quadratic-oracle`](https://lefttosolve.com/p/g-convex-volume-quadratic-oracle) | Nearly quadratic oracle complexity for convex-body volume | open | Computer Science |  |  |
 | 210 | [`g-dmn-metric-regularity`](https://lefttosolve.com/p/g-dmn-metric-regularity) | Does metric regularity force strong metric regularity at a local minimum? | open | Computer Science |  |  |
 | 211 | [`g-edit-distance-constant-polylog`](https://lefttosolve.com/p/g-edit-distance-constant-polylog) | Constant-factor edit-distance approximation in O(n polylog n) time | open | Computer Science |  |  |
-| 212 | [`g-flip-maxcut-smoothed-poly`](https://lefttosolve.com/p/g-flip-maxcut-smoothed-poly) | Polynomial smoothed complexity of FLIP for Max-Cut | unformalized | Computer Science |  |  |
+| 212 | [`g-flip-maxcut-smoothed-poly`](https://lefttosolve.com/p/g-flip-maxcut-smoothed-poly) | Polynomial smoothed complexity of FLIP for Max-Cut | open | Computer Science |  |  |
 | 213 | [`g-frank-wolfe-constant`](https://lefttosolve.com/p/g-frank-wolfe-constant) | Best leading constant for projection-free smooth convex optimisation | open | Computer Science |  |  |
 | 214 | [`g-gasca-maeztu-7`](https://lefttosolve.com/p/g-gasca-maeztu-7) | Gasca-Maeztu conjecture for n = 7 | open | Combinatorics, Computer Science |  |  |
 | 215 | [`g-gaussian-graphical-model-sample-optimal`](https://lefttosolve.com/p/g-gaussian-graphical-model-sample-optimal) | Sample-optimal Gaussian graphical model learning in polynomial time | open | Computer Science |  |  |
@@ -266,9 +266,9 @@ Back to [all programs](../PROGRAMS.md).
 | 244 | [`g-submodular-minimization-randomized-lower-bound`](https://lefttosolve.com/p/g-submodular-minimization-randomized-lower-bound) | Superlinear randomized query lower bounds for submodular minimization | open | Computer Science |  |  |
 | 245 | [`g-suffix-tree-bwt-runs`](https://lefttosolve.com/p/g-suffix-tree-bwt-runs) | Fully functional suffix trees in BWT-run-linear total space | open | Computer Science |  |  |
 | 246 | [`g-symmetric-binary-perceptron-algorithmic-threshold`](https://lefttosolve.com/p/g-symmetric-binary-perceptron-algorithmic-threshold) | Algorithmic threshold for the symmetric binary perceptron | open | Computer Science |  |  |
-| 247 | [`g-tensor-pca-threshold`](https://lefttosolve.com/p/g-tensor-pca-threshold) | Computational threshold for tensor PCA | unformalized | Computer Science |  |  |
+| 247 | [`g-tensor-pca-threshold`](https://lefttosolve.com/p/g-tensor-pca-threshold) | Computational threshold for tensor PCA | open | Computer Science |  |  |
 | 248 | [`g-thomasse-charbit`](https://lefttosolve.com/p/g-thomasse-charbit) | In-degree bound for alpha-majority digraphs | open | Combinatorics, Computer Science |  |  |
-| 249 | [`g-tree-edit-distance-quadratic`](https://lefttosolve.com/p/g-tree-edit-distance-quadratic) | Almost-quadratic unweighted tree edit distance | unformalized | Computer Science |  |  |
+| 249 | [`g-tree-edit-distance-quadratic`](https://lefttosolve.com/p/g-tree-edit-distance-quadratic) | Almost-quadratic unweighted tree edit distance | open | Computer Science |  |  |
 | 250 | [`g-triangle-removal-quasipolynomial`](https://lefttosolve.com/p/g-triangle-removal-quasipolynomial) | A quasipolynomial bound for triangle removal | open | Combinatorics, Computer Science |  |  |
 | 251 | [`g-truthful-auction-subadditive-constant`](https://lefttosolve.com/p/g-truthful-auction-subadditive-constant) | Constant-factor truthful subadditive combinatorial auctions | open | Computer Science |  |  |
 | 252 | [`g-truthful-auction-submodular-constant`](https://lefttosolve.com/p/g-truthful-auction-submodular-constant) | Constant-factor universally truthful auctions for submodular bidders | open | Computer Science |  |  |

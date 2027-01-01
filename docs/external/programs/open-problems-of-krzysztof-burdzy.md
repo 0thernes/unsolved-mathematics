@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Open%20problems%20of%20Krzysztof%20Burdzy) · 
 
-Targets 11 · card open 5 · mirrored open 11 · solved by kind (site claim): `open: 1` · kinds open/known/warmup/unformalized/other = 11/0/0/0/0 · snapshot `638b5ab8aa656d6a` (`2026-12-31T07:48:48Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
+Targets 11 · card open 5 · mirrored open 11 · solved by kind (site claim): `open: 1` · kinds open/known/warmup/unformalized/other = 11/0/0/0/0 · snapshot `78c258d9ae581c7c` (`2027-01-01T07:45:34Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
 
 Back to [all programs](../PROGRAMS.md).
 
