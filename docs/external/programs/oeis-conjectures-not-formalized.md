@@ -14,24 +14,25 @@
 
 [Program page](https://lefttosolve.com/programs/OEIS%20conjectures%20%28not%20formalized%29) · Conjectures from the On-Line Encyclopedia of Integer Sequences, not marked proved or refuted there.
 
-Targets 19,017 · card open 7,094 · mirrored open 13,913 · solved by kind (site claim): `open: 3166, known: 5248` · kinds open/known/warmup/unformalized/other = 13913/5282/0/0/0 · snapshot `78c258d9ae581c7c` (`2027-01-01T07:45:34Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
+Targets 19,773 · card open 7,133 · mirrored open 14,432 · solved by kind (site claim): `open: 3166, known: 5309` · kinds open/known/warmup/unformalized/other = 14432/5343/0/0/0 · snapshot `a9e6f85e962db08b` (`2027-01-02T07:44:40Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
 
 Back to [all programs](../PROGRAMS.md).
 
-This program contains **19,195** mirrored items stored across **1** JSONL shard(s) under `data/external/lefttosolve/items/` (each strictly < 5 MB). Search all items locally with `python scripts/search_all_problems.py --program "OEIS conjectures (not formalized)" --query "<term>"`.
+This program contains **19,775** mirrored items stored across **2** JSONL shard(s) under `data/external/lefttosolve/items/` (each strictly < 5 MB). Search all items locally with `python scripts/search_all_problems.py --program "OEIS conjectures (not formalized)" --query "<term>"`.
 
 ## JSONL Shards
 
-- [`data/external/lefttosolve/items/oeis-conjectures-not-formalized.jsonl`](../../../data/external/lefttosolve/items/oeis-conjectures-not-formalized.jsonl)
+- [`data/external/lefttosolve/items/oeis-conjectures-not-formalized.part-001.jsonl`](../../../data/external/lefttosolve/items/oeis-conjectures-not-formalized.part-001.jsonl)
+- [`data/external/lefttosolve/items/oeis-conjectures-not-formalized.part-002.jsonl`](../../../data/external/lefttosolve/items/oeis-conjectures-not-formalized.part-002.jsonl)
 
 ## Top Mathematical Fields
 
 | Field | Items |
 |---|---:|
-| Number Theory | 16,236 |
-| Combinatorics | 1,962 |
-| General Algebra | 560 |
-| Geometry | 437 |
+| Number Theory | 16,673 |
+| Combinatorics | 2,040 |
+| General Algebra | 597 |
+| Geometry | 465 |
 
 ## First 50 Items (Sample)
 
@@ -71,19 +72,19 @@ This program contains **19,195** mirrored items stored across **1** JSONL shard(
 | 32 | [`oeis-a000265`](https://lefttosolve.com/p/oeis-a000265) | A000265: Remove all factors of 2 from n; or largest odd divisor of n; or odd part of n. | known | Number Theory |
 | 33 | [`oeis-a000267`](https://lefttosolve.com/p/oeis-a000267) | A000267: Integer part of square root of 4n+1. | open | Number Theory |
 | 34 | [`oeis-a000274`](https://lefttosolve.com/p/oeis-a000274) | A000274: Number of permutations of length n with 2 consecutive ascending pairs. | known | Combinatorics |
-| 35 | [`oeis-a000276`](https://lefttosolve.com/p/oeis-a000276) | A000276: Associated Stirling numbers. | known | Number Theory |
-| 36 | [`oeis-a000330`](https://lefttosolve.com/p/oeis-a000330) | A000330: Square pyramidal numbers: a(n) = 0² + 1² + 2² + ... + n² = n*(n+1)*(2*n+1)/6. | open | Number Theory |
-| 37 | [`oeis-a000330-c2`](https://lefttosolve.com/p/oeis-a000330-c2) | A000330: Square pyramidal numbers: a(n) = 0² + 1² + 2² + ... + n² = n*(n+1)*(2*n+1)/6. | open | Number Theory |
-| 38 | [`oeis-a000332`](https://lefttosolve.com/p/oeis-a000332) | A000332: Binomial coefficient binomial(n,4) = n*(n-1)*(n-2)*(n-3)/24. | known | Combinatorics |
-| 39 | [`oeis-a000350`](https://lefttosolve.com/p/oeis-a000350) | A000350: Numbers m such that Fibonacci(m) ends with m. | known | Number Theory |
-| 40 | [`oeis-a000364`](https://lefttosolve.com/p/oeis-a000364) | A000364: Euler (or secant or "Zig") numbers: e.g.f. (even powers only) sec(x) = 1/cos(x). | known | Number Theory |
-| 41 | [`oeis-a000373`](https://lefttosolve.com/p/oeis-a000373) | A000373: Conjectured dimension of a module associated with the free commutative Moufang loop with n generators. | known | Number Theory |
-| 42 | [`oeis-a000382`](https://lefttosolve.com/p/oeis-a000382) | A000382: Restricted permutations. | open | Combinatorics |
-| 43 | [`oeis-a000392`](https://lefttosolve.com/p/oeis-a000392) | A000392: Stirling numbers of second kind S(n,3). | known | Number Theory |
-| 44 | [`oeis-a000425`](https://lefttosolve.com/p/oeis-a000425) | A000425: Coefficients of ménage hit polynomials. | open | General Algebra |
-| 45 | [`oeis-a000436`](https://lefttosolve.com/p/oeis-a000436) | A000436: Generalized Euler numbers c(3,n). | known | Number Theory |
-| 46 | [`oeis-a000464`](https://lefttosolve.com/p/oeis-a000464) | A000464: Expansion of e.g.f. sin(x)/cos(2*x). | known | Number Theory |
-| 47 | [`oeis-a000483`](https://lefttosolve.com/p/oeis-a000483) | A000483: Associated Stirling numbers: second-order reciprocal Stirling numbers (Fekete) a(n) = [[n, 3]]. The number of 3-orbit permutations | known | Combinatorics |
-| 48 | [`oeis-a000521`](https://lefttosolve.com/p/oeis-a000521) | A000521: Coefficients of modular function j as power series in q = e^(2 Pi i t). Another name is the elliptic modular invariant J(tau). | open | Number Theory |
-| 49 | [`oeis-a000522`](https://lefttosolve.com/p/oeis-a000522) | A000522: Total number of ordered k-tuples (k=0..n) of distinct elements from an n-element set: a(n) = Sum_(k=0..n) n!/k!. | open | Number Theory |
-| 50 | [`oeis-a000531`](https://lefttosolve.com/p/oeis-a000531) | A000531: Maximum number of (2n + 1)-sided cyclic polygons with specified side lengths. | open | Geometry |
+| 35 | [`oeis-a000274-c2`](https://lefttosolve.com/p/oeis-a000274-c2) | A000274: Number of permutations of length n with 2 consecutive ascending pairs. | known | Combinatorics |
+| 36 | [`oeis-a000276`](https://lefttosolve.com/p/oeis-a000276) | A000276: Associated Stirling numbers. | known | Number Theory |
+| 37 | [`oeis-a000330`](https://lefttosolve.com/p/oeis-a000330) | A000330: Square pyramidal numbers: a(n) = 0² + 1² + 2² + ... + n² = n*(n+1)*(2*n+1)/6. | open | Number Theory |
+| 38 | [`oeis-a000330-c2`](https://lefttosolve.com/p/oeis-a000330-c2) | A000330: Square pyramidal numbers: a(n) = 0² + 1² + 2² + ... + n² = n*(n+1)*(2*n+1)/6. | open | Number Theory |
+| 39 | [`oeis-a000332`](https://lefttosolve.com/p/oeis-a000332) | A000332: Binomial coefficient binomial(n,4) = n*(n-1)*(n-2)*(n-3)/24. | known | Combinatorics |
+| 40 | [`oeis-a000350`](https://lefttosolve.com/p/oeis-a000350) | A000350: Numbers m such that Fibonacci(m) ends with m. | known | Number Theory |
+| 41 | [`oeis-a000364`](https://lefttosolve.com/p/oeis-a000364) | A000364: Euler (or secant or "Zig") numbers: e.g.f. (even powers only) sec(x) = 1/cos(x). | known | Number Theory |
+| 42 | [`oeis-a000373`](https://lefttosolve.com/p/oeis-a000373) | A000373: Conjectured dimension of a module associated with the free commutative Moufang loop with n generators. | known | Number Theory |
+| 43 | [`oeis-a000382`](https://lefttosolve.com/p/oeis-a000382) | A000382: Restricted permutations. | open | Combinatorics |
+| 44 | [`oeis-a000382-c2`](https://lefttosolve.com/p/oeis-a000382-c2) | A000382: Restricted permutations. | open | Combinatorics |
+| 45 | [`oeis-a000392`](https://lefttosolve.com/p/oeis-a000392) | A000392: Stirling numbers of second kind S(n,3). | known | Number Theory |
+| 46 | [`oeis-a000425`](https://lefttosolve.com/p/oeis-a000425) | A000425: Coefficients of ménage hit polynomials. | open | General Algebra |
+| 47 | [`oeis-a000436`](https://lefttosolve.com/p/oeis-a000436) | A000436: Generalized Euler numbers c(3,n). | known | Number Theory |
+| 48 | [`oeis-a000464`](https://lefttosolve.com/p/oeis-a000464) | A000464: Expansion of e.g.f. sin(x)/cos(2*x). | known | Number Theory |
+| 49 | [`oeis-a000483`](https://lefttosolve.com/p/oeis-a000483) | A000483: Associated Stirling numbers: second-order reciprocal Stirling numbers (Fekete) a(n) = [[n, 3]]. The number of 3-orbit permutations | known | Combinatorics |
+| 50 | [`oeis-a000521`](https://lefttosolve.com/p/oeis-a000521) | A000521: Coefficients of modular function j as power series in q = e^(2 Pi i t). Another name is the elliptic modular invariant J(tau). | open | Number Theory |

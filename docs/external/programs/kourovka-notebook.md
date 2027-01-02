@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Kourovka%20Notebook) · Unsolved problems in group theory from the Kourovka Notebook.
 
-Targets 9 · card open 4 · mirrored open 4 · solved by kind (site claim): `known: 4` · kinds open/known/warmup/unformalized/other = 4/5/0/0/0 · snapshot `78c258d9ae581c7c` (`2027-01-01T07:45:34Z`).
+Targets 9 · card open 4 · mirrored open 4 · solved by kind (site claim): `known: 4` · kinds open/known/warmup/unformalized/other = 4/5/0/0/0 · snapshot `a9e6f85e962db08b` (`2027-01-02T07:44:40Z`).
 
 Back to [all programs](../PROGRAMS.md).
 

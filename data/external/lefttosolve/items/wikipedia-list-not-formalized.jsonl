@@ -101,6 +101,7 @@
 {"fields": ["Geometry"], "id": "wp-does-every-convex-polyhedron-have-rupert-s-property", "kind": "known", "prize": null, "solved": true, "title": "Does every convex polyhedron have Rupert's property?"}
 {"fields": ["Number Theory"], "id": "wp-does-every-rational-number-with-an-odd-denominator-have-an-odd-greedy-expansion", "kind": "open", "prize": null, "solved": false, "title": "Does every rational number with an odd denominator have an odd greedy expansion?"}
 {"fields": ["Number Theory"], "id": "wp-does-the-converse-of-wolstenholme-s-theorem-hold-for-all-natural-numbers", "kind": "open", "prize": null, "solved": false, "title": "Does the converse of Wolstenholme's theorem hold for all natural numbers?"}
+{"fields": ["Number Theory"], "id": "wp-does-the-converse-of-wolstenholme-s-theorem-hold-for-all-natural-numbers-c2", "kind": "open", "prize": null, "solved": false, "title": "Does the converse of Wolstenholme's theorem hold for all natural numbers?"}
 {"fields": ["Logic & Foundations"], "id": "wp-does-the-partition-principle-pp-imply-the-axiom-of-choice-ac", "kind": "open", "prize": null, "solved": false, "title": "Does the partition principle (PP) imply the axiom of choice (AC)?"}
 {"fields": ["Logic & Foundations"], "id": "wp-does-there-exist-a-jonsson-algebra-on", "kind": "open", "prize": null, "solved": false, "title": "Does there exist a Jónsson algebra on ℵω?"}
 {"fields": ["Combinatorics"], "id": "wp-earth-moon-problem", "kind": "open", "prize": null, "solved": false, "title": "Earth–Moon problem"}
@@ -199,6 +200,7 @@
 {"fields": ["Number Theory"], "id": "wp-lindelof-hypothesis-that-for-all-varepsilon-0-zeta-1-2-it-o-t-varepsilon", "kind": "open", "prize": null, "solved": false, "title": "Lindelöf hypothesis that for all ε > 0, ζ(1/2 + it) = o(t^ε)"}
 {"fields": ["Combinatorics"], "id": "wp-lovasz-conjecture-on-hamiltonian-paths-in-symmetric-graphs", "kind": "open", "prize": null, "solved": false, "title": "Lovász conjecture on Hamiltonian paths in symmetric graphs"}
 {"fields": ["Number Theory"], "id": "wp-lucas-wieferich-prime", "kind": "open", "prize": null, "solved": false, "title": "Infinitely many Lucas–Wieferich primes for the pair (a, −1)?"}
+{"fields": ["Number Theory"], "id": "wp-lucas-wieferich-prime-c2", "kind": "open", "prize": null, "solved": false, "title": "Infinitely many Lucas–Wieferich primes for the pair (a, −1)?"}
 {"fields": ["Dynamical Systems"], "id": "wp-lyapunov-function-lyapunov-s-second-method-for-stability", "kind": "open", "prize": null, "solved": false, "title": "Lyapunov function: Lyapunov's second method for stability"}
 {"fields": ["Geometry"], "id": "wp-mahler-s-conjecture", "kind": "known", "prize": null, "solved": true, "title": "Mahler's conjecture"}
 {"fields": ["Number Theory"], "id": "wp-manin-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Manin conjecture"}
@@ -247,6 +249,7 @@
 {"fields": ["Convex & Discrete Geometry"], "id": "wp-reinhardt-s-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Reinhardt's conjecture"}
 {"fields": ["Game Theory & Economics"], "id": "wp-rendezvous-problem", "kind": "known", "prize": null, "solved": true, "title": "Rendezvous problem"}
 {"fields": ["Combinatorics"], "id": "wp-representation", "kind": "open", "prize": null, "solved": false, "title": "Graphs needing more than ⌊n/2⌋ copies of each letter in a word-representant"}
+{"fields": ["Combinatorics"], "id": "wp-representation-c2", "kind": "open", "prize": null, "solved": false, "title": "Graphs needing more than ⌊n/2⌋ copies of each letter in a word-representant"}
 {"fields": ["Dynamical Systems"], "id": "wp-rokhlin-s", "kind": "open", "prize": null, "solved": false, "title": "Rokhlin's multiple mixing problem"}
 {"fields": ["General Algebra"], "id": "wp-rota-s-basis-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Rota's basis conjecture"}
 {"fields": ["Combinatorics"], "id": "wp-ryser-s-conjecture", "kind": "known", "prize": null, "solved": true, "title": "Ryser's conjecture"}

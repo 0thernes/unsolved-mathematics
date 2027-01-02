@@ -23,6 +23,7 @@
 {"fields": ["Combinatorics", "Logic & Foundations"], "id": "erdos-1172", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 1172"}
 {"fields": ["Number Theory"], "id": "erdos-1181", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 1181"}
 {"fields": ["Number Theory"], "id": "erdos-1188", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 1188"}
+{"fields": ["Number Theory"], "id": "erdos-1188-c2", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 1188"}
 {"fields": ["Number Theory"], "id": "erdos-1200", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 1200"}
 {"fields": ["Geometry"], "id": "erdos-1208", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 1208"}
 {"fields": ["Number Theory"], "id": "erdos-1212", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 1212"}
@@ -76,10 +77,12 @@
 {"fields": ["Number Theory"], "id": "erdos-530", "kind": "open", "prize": null, "solved": true, "title": "Erdős Problem 530"}
 {"fields": ["Combinatorics", "Number Theory"], "id": "erdos-531", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 531"}
 {"fields": ["Combinatorics"], "id": "erdos-550", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 550"}
+{"fields": ["Combinatorics"], "id": "erdos-550-c2", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 550"}
 {"fields": ["Combinatorics"], "id": "erdos-558", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 558"}
 {"fields": ["Combinatorics"], "id": "erdos-576", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 576"}
 {"fields": ["Combinatorics"], "id": "erdos-580", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 580"}
 {"fields": ["Combinatorics"], "id": "erdos-584", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 584"}
+{"fields": ["Combinatorics"], "id": "erdos-584-c2", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 584"}
 {"fields": ["Combinatorics"], "id": "erdos-585", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 585"}
 {"fields": ["Geometry"], "id": "erdos-589", "kind": "open", "prize": null, "solved": false, "title": "Erdős Problem 589"}
 {"fields": ["Combinatorics"], "id": "erdos-612", "kind": "known", "prize": null, "solved": true, "title": "Erdős Problem 612"}

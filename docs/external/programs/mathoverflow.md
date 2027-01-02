@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/MathOverflow) · Questions from MathOverflow that are still open.
 
-Targets 21 · card open 8 · mirrored open 8 · solved by kind (site claim): `known: 13` · kinds open/known/warmup/unformalized/other = 8/13/0/0/0 · snapshot `78c258d9ae581c7c` (`2027-01-01T07:45:34Z`).
+Targets 21 · card open 7 · mirrored open 7 · solved by kind (site claim): `known: 13` · kinds open/known/warmup/unformalized/other = 7/14/0/0/0 · snapshot `a9e6f85e962db08b` (`2027-01-02T07:44:40Z`).
 
 Back to [all programs](../PROGRAMS.md).
 
@@ -27,7 +27,7 @@ Back to [all programs](../PROGRAMS.md).
 | 5 | [`Mathoverflow17560.mathoverflow_17560`](https://lefttosolve.com/p/Mathoverflow17560.mathoverflow_17560) | Mathoverflow17560 | open | Commutative Algebra, Number Theory |  |  |
 | 6 | [`Mathoverflow17560.mathoverflow_17560.variants.all_nats`](https://lefttosolve.com/p/Mathoverflow17560.mathoverflow_17560.variants.all_nats) | Mathoverflow17560 — all nats | known | Commutative Algebra, Number Theory |  | yes |
 | 7 | [`Mathoverflow17560.mathoverflow_17560.variants.with_5`](https://lefttosolve.com/p/Mathoverflow17560.mathoverflow_17560.variants.with_5) | Mathoverflow17560 — with 5 | known | Commutative Algebra, Number Theory |  | yes |
-| 8 | [`Mathoverflow21003.mathoverflow_21003`](https://lefttosolve.com/p/Mathoverflow21003.mathoverflow_21003) | Mathoverflow 21003 | open | Field Theory |  |  |
+| 8 | [`Mathoverflow21003.mathoverflow_21003`](https://lefttosolve.com/p/Mathoverflow21003.mathoverflow_21003) | Mathoverflow 21003 | known | Field Theory |  |  |
 | 9 | [`Mathoverflow235893.mathoverflow_235893`](https://lefttosolve.com/p/Mathoverflow235893.mathoverflow_235893) | Mathoverflow 235893 | known | General Topology, Real Functions |  | yes |
 | 10 | [`Mathoverflow235893.mathoverflow_260589`](https://lefttosolve.com/p/Mathoverflow235893.mathoverflow_260589) | Mathoverflow 235893 — mathoverflow 260589 | known | General Topology, Real Functions |  | yes |
 | 11 | [`Mathoverflow31809.mathoverflow_31809`](https://lefttosolve.com/p/Mathoverflow31809.mathoverflow_31809) | Mathoverflow 31809 | known | Category Theory |  | yes |

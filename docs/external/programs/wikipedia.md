@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Wikipedia) · Problems from Wikipedia's list of unsolved problems in mathematics.
 
-Targets 614 · card open 292 · mirrored open 315 · solved by kind (site claim): `open: 2, known: 258, warmup: 5` · kinds open/known/warmup/unformalized/other = 315/294/5/0/0 · snapshot `78c258d9ae581c7c` (`2027-01-01T07:45:34Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
+Targets 614 · card open 292 · mirrored open 315 · solved by kind (site claim): `open: 2, known: 259, warmup: 5` · kinds open/known/warmup/unformalized/other = 315/294/5/0/0 · snapshot `a9e6f85e962db08b` (`2027-01-02T07:44:40Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
 
 Back to [all programs](../PROGRAMS.md).
 
@@ -118,7 +118,7 @@ Back to [all programs](../PROGRAMS.md).
 | 96 | [`ChowlaLiouvilleConjecture.chowla_liouville_conjecture`](https://lefttosolve.com/p/ChowlaLiouvilleConjecture.chowla_liouville_conjecture) | Chowla's Conjecture | known | Number Theory |  |  |
 | 97 | [`ChowlaLiouvilleConjecture.chowla_liouville_conjecture.variants.averaged_two_point`](https://lefttosolve.com/p/ChowlaLiouvilleConjecture.chowla_liouville_conjecture.variants.averaged_two_point) | Shift-Averaged Two-Point Chowla Theorem | known | Number Theory |  | yes |
 | 98 | [`ChowlaLiouvilleConjecture.chowla_liouville_conjecture.variants.averaged_two_point_uniform`](https://lefttosolve.com/p/ChowlaLiouvilleConjecture.chowla_liouville_conjecture.variants.averaged_two_point_uniform) | Uniform Shift-Averaged Two-Point Chowla Theorem | known | Number Theory |  | yes |
-| 99 | [`ChowlaLiouvilleConjecture.chowla_liouville_conjecture.variants.logarithmic_two_point`](https://lefttosolve.com/p/ChowlaLiouvilleConjecture.chowla_liouville_conjecture.variants.logarithmic_two_point) | Logarithmically Averaged Two-Point Chowla Theorem | known | Number Theory |  |  |
+| 99 | [`ChowlaLiouvilleConjecture.chowla_liouville_conjecture.variants.logarithmic_two_point`](https://lefttosolve.com/p/ChowlaLiouvilleConjecture.chowla_liouville_conjecture.variants.logarithmic_two_point) | Logarithmically Averaged Two-Point Chowla Theorem | known | Number Theory |  | yes |
 | 100 | [`ChowlaLiouvilleConjecture.chowla_liouville_conjecture.variants.one_point`](https://lefttosolve.com/p/ChowlaLiouvilleConjecture.chowla_liouville_conjecture.variants.one_point) | One-Point Liouville Average | known | Number Theory |  | yes |
 | 101 | [`ClassNumberProblem.class_number_problem`](https://lefttosolve.com/p/ClassNumberProblem.class_number_problem) | Class number problem for real quadratic fields | open | Number Theory |  |  |
 | 102 | [`ClassNumberProblem.class_number_problem.variants.imaginary`](https://lefttosolve.com/p/ClassNumberProblem.class_number_problem.variants.imaginary) | Stark–Heegner theorem | known | Number Theory |  | yes |

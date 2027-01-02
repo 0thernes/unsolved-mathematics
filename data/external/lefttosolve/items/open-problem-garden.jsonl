@@ -60,6 +60,7 @@
 {"fields": ["Combinatorics"], "id": "opg-chromatic-number-of-common-graphs", "kind": "known", "prize": null, "solved": true, "title": "Chromatic Number of Common Graphs"}
 {"fields": ["Combinatorics"], "id": "opg-chromatic-number-of-random-lifts-of-complete-graphs", "kind": "open", "prize": null, "solved": false, "title": "Chromatic number of random lifts of complete graphs"}
 {"fields": ["Combinatorics"], "id": "opg-circular-choosability-of-planar-graphs", "kind": "open", "prize": null, "solved": false, "title": "Circular choosability of planar graphs"}
+{"fields": ["Combinatorics"], "id": "opg-circular-choosability-of-planar-graphs-c2", "kind": "open", "prize": null, "solved": false, "title": "Circular choosability of planar graphs"}
 {"fields": ["Combinatorics"], "id": "opg-circular-chromatic-number-of-triangle-free-planar-graphs", "kind": "open", "prize": null, "solved": false, "title": "Circular coloring triangle-free subcubic planar graphs"}
 {"fields": ["Combinatorics"], "id": "opg-circular-colouring-the-orthogonality-graph", "kind": "known", "prize": null, "solved": true, "title": "Circular colouring the orthogonality graph"}
 {"fields": ["Combinatorics"], "id": "opg-circular-flow-number-of-regular-class-1-graphs", "kind": "known", "prize": null, "solved": true, "title": "Circular flow number of regular class 1 graphs"}
@@ -87,6 +88,7 @@
 {"fields": ["Geometry"], "id": "opg-cube-simplex-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Cube-Simplex conjecture"}
 {"fields": ["Combinatorics"], "id": "opg-cycle-double-covers-containing-predefined-2-regular-subgraphs", "kind": "open", "prize": null, "solved": false, "title": "Cycle Double Covers Containing Predefined 2-Regular Subgraphs"}
 {"fields": ["Combinatorics"], "id": "opg-cyclic-spanning-subdigraph-with-small-cyclomatic-number", "kind": "open", "prize": null, "solved": false, "title": "Cyclic spanning subdigraph with small cyclomatic number"}
+{"fields": ["Combinatorics"], "id": "opg-cyclic-spanning-subdigraph-with-small-cyclomatic-number-c2", "kind": "open", "prize": null, "solved": false, "title": "Cyclic spanning subdigraph with small cyclomatic number"}
 {"fields": ["Geometry"], "id": "opg-d-urers-conjecture", "kind": "known", "prize": null, "solved": true, "title": "Durer's Conjecture"}
 {"fields": ["Combinatorics"], "id": "opg-decomposing-a-connected-graph-into-paths", "kind": "open", "prize": null, "solved": false, "title": "Decomposing a connected graph into paths."}
 {"fields": ["Combinatorics"], "id": "opg-decomposing-an-eulerian-graph-into-cycles", "kind": "open", "prize": null, "solved": false, "title": "Decomposing an eulerian graph into cycles."}
@@ -104,6 +106,7 @@
 {"fields": ["General Topology"], "id": "opg-direct-proof-of-a-theorem-about-compact-funcoids-c2", "kind": "open", "prize": null, "solved": false, "title": "Direct proof of a theorem about compact funcoids"}
 {"fields": ["Combinatorics"], "id": "opg-directed-cycle-of-length-twice-the-minimum-outdegree", "kind": "known", "prize": null, "solved": true, "title": "Directed path of length twice the minimum outdegree"}
 {"fields": ["Number Theory"], "id": "opg-distribution-and-upper-bound-of-mimic-numbers", "kind": "open", "prize": null, "solved": false, "title": "Distribution and upper bound of mimic numbers"}
+{"fields": ["Number Theory"], "id": "opg-distribution-and-upper-bound-of-mimic-numbers-c2", "kind": "open", "prize": null, "solved": false, "title": "Distribution and upper bound of mimic numbers"}
 {"fields": ["Combinatorics"], "id": "opg-dividing-up-the-unrestricted-partitions", "kind": "open", "prize": null, "solved": false, "title": "Dividing up the unrestricted partitions"}
 {"fields": ["Number Theory"], "id": "opg-divisibility-of-central-binomial-coefficients", "kind": "open", "prize": null, "solved": false, "title": "Divisibility of central binomial coefficients"}
 {"fields": ["Combinatorics"], "id": "opg-do-any-three-longest-paths-in-a-connected-graph-have-a-vertex-in-common", "kind": "open", "prize": null, "solved": false, "title": "Do any three longest paths in a connected graph have a vertex in common?"}
@@ -145,6 +148,7 @@
 {"fields": ["Geometry"], "id": "opg-general-position-subsets", "kind": "known", "prize": null, "solved": true, "title": "General position subsets"}
 {"fields": ["Geometry"], "id": "opg-generalised-empty-hexagon-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Generalised Empty Hexagon Conjecture"}
 {"fields": ["General Topology"], "id": "opg-generalized-path-connectedness-in-proximity-spaces", "kind": "open", "prize": null, "solved": false, "title": "Generalized path-connectedness in proximity spaces"}
+{"fields": ["General Topology"], "id": "opg-generalized-path-connectedness-in-proximity-spaces-c2", "kind": "open", "prize": null, "solved": false, "title": "Generalized path-connectedness in proximity spaces"}
 {"fields": ["Combinatorics"], "id": "opg-geodesic-cycles-and-tuttes-theorem", "kind": "known", "prize": null, "solved": true, "title": "Geodesic cycles and Tutte's Theorem"}
 {"fields": ["Number Theory"], "id": "opg-giugas-conjecture-on-primality", "kind": "open", "prize": null, "solved": false, "title": "Giuga's Conjecture on Primality"}
 {"fields": ["Combinatorics"], "id": "opg-goldbergs-conjecture", "kind": "known", "prize": null, "solved": true, "title": "Goldberg's conjecture"}
@@ -256,7 +260,9 @@
 {"fields": ["General Topology"], "id": "opg-smooth-4-dimensional-schoenflies-problem", "kind": "open", "prize": null, "solved": false, "title": "Smooth 4-dimensional Schoenflies problem"}
 {"fields": ["Number Theory"], "id": "opg-snevilys-conjecture", "kind": "known", "prize": null, "solved": true, "title": "Snevily's conjecture"}
 {"fields": ["Real Functions"], "id": "opg-something-like-picard-for-1-forms", "kind": "open", "prize": null, "solved": false, "title": "Something like Picard for 1-forms"}
+{"fields": ["Real Functions"], "id": "opg-something-like-picard-for-1-forms-c2", "kind": "open", "prize": null, "solved": false, "title": "Something like Picard for 1-forms"}
 {"fields": ["Number Theory"], "id": "opg-special-primes", "kind": "open", "prize": null, "solved": false, "title": "Special Primes"}
+{"fields": ["Number Theory"], "id": "opg-special-primes-c2", "kind": "open", "prize": null, "solved": false, "title": "Special Primes"}
 {"fields": ["Combinatorics"], "id": "opg-splitting-a-digraph-with-minimum-outdegree-constraints", "kind": "open", "prize": null, "solved": false, "title": "Splitting a digraph with minimum outdegree constraints"}
 {"fields": ["Combinatorics"], "id": "opg-stable-set-meeting-all-longest-directed-paths", "kind": "known", "prize": null, "solved": true, "title": "Stable set meeting all longest directed paths."}
 {"fields": ["Combinatorics"], "id": "opg-star-chromatic-index-of-complete-graphs", "kind": "open", "prize": null, "solved": false, "title": "Star chromatic index of complete graphs"}
@@ -268,6 +274,7 @@
 {"fields": ["Combinatorics"], "id": "opg-strong-edge-colouring-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Strong edge colouring conjecture"}
 {"fields": ["Combinatorics"], "id": "opg-strong-matchings-and-covers", "kind": "known", "prize": null, "solved": true, "title": "Strong matchings and covers"}
 {"fields": ["Combinatorics"], "id": "opg-subdivision-of-a-transitive-tournament-in-digraphs-with-large-outdegree", "kind": "open", "prize": null, "solved": false, "title": "Subdivision of a transitive tournament in digraphs with large outdegree."}
+{"fields": ["Combinatorics"], "id": "opg-subdivision-of-a-transitive-tournament-in-digraphs-with-large-outdegree-c2", "kind": "open", "prize": null, "solved": false, "title": "Subdivision of a transitive tournament in digraphs with large outdegree."}
 {"fields": ["Combinatorics"], "id": "opg-subgraph-of-large-average-degree-and-large-average-degree", "kind": "open", "prize": null, "solved": false, "title": "Subgraph of large average degree and large girth."}
 {"fields": ["Group Theory"], "id": "opg-subgroup-formed-by-elements-of-order-dividing-n", "kind": "known", "prize": null, "solved": false, "title": "Subgroup formed by elements of order dividing n"}
 {"fields": ["Number Theory"], "id": "opg-sum-of-prime-and-semiprime-conjecture", "kind": "open", "prize": null, "solved": false, "title": "Sum of prime and semiprime conjecture"}
@@ -279,6 +286,7 @@
 {"fields": ["General Topology"], "id": "opg-the-4x5-chessboard-complex-is-the-complement-of-a-link-which-link", "kind": "open", "prize": null, "solved": false, "title": "The 4x5 chessboard complex is the complement of a link, which link?"}
 {"fields": ["Combinatorics"], "id": "opg-the-additive-basis-conjecture", "kind": "open", "prize": null, "solved": false, "title": "The additive basis conjecture"}
 {"fields": ["Combinatorics"], "id": "opg-the-bermond-thomassen-conjecture", "kind": "open", "prize": null, "solved": false, "title": "The Bermond-Thomassen Conjecture"}
+{"fields": ["Combinatorics"], "id": "opg-the-bermond-thomassen-conjecture-c2", "kind": "open", "prize": null, "solved": false, "title": "The Bermond-Thomassen Conjecture"}
 {"fields": ["Combinatorics"], "id": "opg-the-borodin-kostochka-conjecture", "kind": "open", "prize": null, "solved": false, "title": "The Borodin-Kostochka Conjecture"}
 {"fields": ["Combinatorics"], "id": "opg-the-circular-embedding-conjecture", "kind": "open", "prize": null, "solved": false, "title": "The circular embedding conjecture"}
 {"fields": ["Combinatorics"], "id": "opg-the-crossing-number-of-the-complete-bipartite-graph", "kind": "known", "prize": null, "solved": true, "title": "The Crossing Number of the Complete Bipartite Graph"}

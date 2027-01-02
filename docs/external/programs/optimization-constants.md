@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Optimization%20Constants) · 
 
-Targets 31 · card open 5 · mirrored open 7 · solved by kind (site claim): `known: 22` · kinds open/known/warmup/unformalized/other = 7/24/0/0/0 · snapshot `78c258d9ae581c7c` (`2027-01-01T07:45:34Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
+Targets 31 · card open 5 · mirrored open 7 · solved by kind (site claim): `known: 23` · kinds open/known/warmup/unformalized/other = 7/24/0/0/0 · snapshot `a9e6f85e962db08b` (`2027-01-02T07:44:40Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
 
 Back to [all programs](../PROGRAMS.md).
 
@@ -29,7 +29,7 @@ Back to [all programs](../PROGRAMS.md).
 | 7 | [`Constant14.c14_lower_bound`](https://lefttosolve.com/p/Constant14.c14_lower_bound) | Tao's Optimization Constant 14 / Smallest n for which the value of BB(n) is undecidable — c14 lower bound | known | Computer Science, Logic & Foundations |  |  |
 | 8 | [`Constant14.c14_lower_bound_improved`](https://lefttosolve.com/p/Constant14.c14_lower_bound_improved) | Tao's Optimization Constant 14 / Smallest n for which the value of BB(n) is undecidable — c14 lower bound improved | open | Computer Science, Logic & Foundations |  |  |
 | 9 | [`Constant14.c14_upper_bound`](https://lefttosolve.com/p/Constant14.c14_upper_bound) | Tao's Optimization Constant 14 / Smallest n for which the value of BB(n) is undecidable — c14 upper bound | known | Computer Science, Logic & Foundations |  | yes |
-| 10 | [`Constant14.c14_upper_bound_improved`](https://lefttosolve.com/p/Constant14.c14_upper_bound_improved) | Tao's Optimization Constant 14 / Smallest n for which the value of BB(n) is undecidable — c14 upper bound improved | known | Computer Science, Logic & Foundations |  |  |
+| 10 | [`Constant14.c14_upper_bound_improved`](https://lefttosolve.com/p/Constant14.c14_upper_bound_improved) | Tao's Optimization Constant 14 / Smallest n for which the value of BB(n) is undecidable — c14 upper bound improved | known | Computer Science, Logic & Foundations |  | yes |
 | 11 | [`Constant1a.c1a_eq`](https://lefttosolve.com/p/Constant1a.c1a_eq) | Tao's Optimization constant 1a / An autocorrelation constant related to Sidon sets — c1a eq | open | Combinatorics, Number Theory, Real Functions |  |  |
 | 12 | [`Constant1a.c1a_lower_bound`](https://lefttosolve.com/p/Constant1a.c1a_lower_bound) | Tao's Optimization constant 1a / An autocorrelation constant related to Sidon sets — c1a lower bound | known | Combinatorics, Number Theory, Real Functions |  | yes |
 | 13 | [`Constant1a.c1a_upper_bound`](https://lefttosolve.com/p/Constant1a.c1a_upper_bound) | Tao's Optimization constant 1a / An autocorrelation constant related to Sidon sets — c1a upper bound | known | Combinatorics, Number Theory, Real Functions |  | yes |

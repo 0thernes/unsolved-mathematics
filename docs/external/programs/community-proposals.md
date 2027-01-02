@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Community%20proposals) · Open problems proposed by visitors and contributors.
 
-Targets 504 · card open 281 · mirrored open 484 · solved by kind (site claim): `open: 1` · kinds open/known/warmup/unformalized/other = 484/0/0/20/0 · snapshot `78c258d9ae581c7c` (`2027-01-01T07:45:34Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
+Targets 504 · card open 279 · mirrored open 485 · solved by kind (site claim): `open: 1` · kinds open/known/warmup/unformalized/other = 485/0/0/19/0 · snapshot `a9e6f85e962db08b` (`2027-01-02T07:44:40Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
 
 Back to [all programs](../PROGRAMS.md).
 
@@ -424,7 +424,7 @@ Back to [all programs](../PROGRAMS.md).
 | 402 | [`renault-hidden-two-state-markov-game-value`](https://lefttosolve.com/p/renault-hidden-two-state-markov-game-value) | The value of Renault's two-state hidden Markov chain game at p = 3/4 | unformalized | Dynamical Systems, Game Theory & Economics, Probability |  |  |
 | 403 | [`restricted-perfect-numbers-exponent-threshold`](https://lefttosolve.com/p/restricted-perfect-numbers-exponent-threshold) | Are there perfect numbers for divisor sums restricted to high prime exponents? | open | Number Theory |  |  |
 | 404 | [`reverse-brunn-minkowski-constant`](https://lefttosolve.com/p/reverse-brunn-minkowski-constant) | Exact value of Milman's reverse Brunn–Minkowski constant | open | Convex & Discrete Geometry, Functional Analysis |  |  |
-| 405 | [`rich-neighbour-five-edge-colouring-subcubic`](https://lefttosolve.com/p/rich-neighbour-five-edge-colouring-subcubic) | Rich-neighbour edge-colourings of subcubic multigraphs with five colours | unformalized | Combinatorics, Graph Theory |  |  |
+| 405 | [`rich-neighbour-five-edge-colouring-subcubic`](https://lefttosolve.com/p/rich-neighbour-five-edge-colouring-subcubic) | Rich-neighbour edge-colourings of subcubic multigraphs with five colours | open | Combinatorics, Graph Theory |  |  |
 | 406 | [`ripley-statistic-for-lattice-points-on-the-sphere-p-0094`](https://lefttosolve.com/p/ripley-statistic-for-lattice-points-on-the-sphere-p-0094) | Ripley statistic for lattice points on the sphere | open | Convex & Discrete Geometry, Number Theory |  |  |
 | 407 | [`rossi-problem-complete-intersection-numerical-semigroups`](https://lefttosolve.com/p/rossi-problem-complete-intersection-numerical-semigroups) | Rossi's problem for complete-intersection numerical semigroups: is the Hilbert function of the tangent cone non-decreasing? | open | Combinatorics, Commutative Algebra |  |  |
 | 408 | [`saari-s-conjecture-constant-moment-of-inertia-forces-a-relat-p-0016`](https://lefttosolve.com/p/saari-s-conjecture-constant-moment-of-inertia-forces-a-relat-p-0016) | Saari's conjecture: constant moment of inertia forces a relative equilibrium (n≥ 4 bodies) | open | Dynamical Systems |  |  |

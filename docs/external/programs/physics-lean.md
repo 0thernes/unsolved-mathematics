@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Physics%20%28Lean%29) · Physics problems answered by a Lean proof.
 
-Targets 25 · card open 15 · mirrored open 24 · solved by kind (site claim): `0` · kinds open/known/warmup/unformalized/other = 24/0/0/1/0 · snapshot `78c258d9ae581c7c` (`2027-01-01T07:45:34Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
+Targets 25 · card open 14 · mirrored open 24 · solved by kind (site claim): `0` · kinds open/known/warmup/unformalized/other = 24/0/0/1/0 · snapshot `a9e6f85e962db08b` (`2027-01-02T07:44:40Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
 
 Back to [all programs](../PROGRAMS.md).
 

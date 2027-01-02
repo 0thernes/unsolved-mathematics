@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Wikipedia%20%28not%20formalized%29) · 
 
-Targets 60 · card open 38 · mirrored open 49 · solved by kind (site claim): `known: 10` · kinds open/known/warmup/unformalized/other = 49/11/0/0/0 · snapshot `78c258d9ae581c7c` (`2027-01-01T07:45:34Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
+Targets 60 · card open 38 · mirrored open 49 · solved by kind (site claim): `known: 10` · kinds open/known/warmup/unformalized/other = 49/11/0/0/0 · snapshot `a9e6f85e962db08b` (`2027-01-02T07:44:40Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
 
 Back to [all programs](../PROGRAMS.md).
 

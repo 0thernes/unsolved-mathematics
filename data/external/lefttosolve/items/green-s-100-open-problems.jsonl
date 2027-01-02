@@ -153,7 +153,7 @@
 {"fields": ["Combinatorics", "Number Theory"], "id": "Green38.green_38.variants.best_lower", "kind": "known", "prize": null, "solved": true, "title": "Green's Open Problem 38 — best lower"}
 {"fields": ["Combinatorics", "Number Theory"], "id": "Green38.green_38.variants.best_upper", "kind": "known", "prize": null, "solved": true, "title": "Green's Open Problem 38 — best upper"}
 {"fields": ["Combinatorics", "Number Theory"], "id": "Green38.green_38.variants.lower_itty_rosin_carstensen_reichman", "kind": "known", "prize": null, "solved": true, "title": "Green's Open Problem 38 — lower itty rosin carstensen reichman"}
-{"fields": ["Combinatorics", "Probability"], "id": "Green39.green_39", "kind": "open", "prize": null, "solved": false, "title": "Green's Open Problem 39"}
+{"fields": ["Combinatorics", "Probability"], "id": "Green39.green_39", "kind": "known", "prize": null, "solved": true, "title": "Green's Open Problem 39"}
 {"fields": ["Combinatorics", "Probability"], "id": "Green39.green_39.variant_101", "kind": "known", "prize": null, "solved": true, "title": "Green's Open Problem 39 — variant 101"}
 {"fields": ["Combinatorics", "Probability"], "id": "Green39.green_39.variant_theta", "kind": "open", "prize": null, "solved": false, "title": "Green's Open Problem 39 — variant theta"}
 {"fields": ["Group Theory"], "id": "Green4.green_4", "kind": "open", "prize": null, "solved": false, "title": "Ben Green's Open Problem 4 — green 4"}

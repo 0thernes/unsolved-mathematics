@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Green%27s%20100%20Open%20Problems) · Ben Green's list of 100 open problems in additive combinatorics and related areas.
 
-Targets 283 · card open 72 · mirrored open 109 · solved by kind (site claim): `known: 167` · kinds open/known/warmup/unformalized/other = 109/174/0/0/0 · snapshot `78c258d9ae581c7c` (`2027-01-01T07:45:34Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
+Targets 283 · card open 70 · mirrored open 108 · solved by kind (site claim): `known: 168` · kinds open/known/warmup/unformalized/other = 108/175/0/0/0 · snapshot `a9e6f85e962db08b` (`2027-01-02T07:44:40Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
 
 Back to [all programs](../PROGRAMS.md).
 
@@ -175,7 +175,7 @@ Back to [all programs](../PROGRAMS.md).
 | 153 | [`Green38.green_38.variants.best_lower`](https://lefttosolve.com/p/Green38.green_38.variants.best_lower) | Green's Open Problem 38 — best lower | known | Combinatorics, Number Theory |  | yes |
 | 154 | [`Green38.green_38.variants.best_upper`](https://lefttosolve.com/p/Green38.green_38.variants.best_upper) | Green's Open Problem 38 — best upper | known | Combinatorics, Number Theory |  | yes |
 | 155 | [`Green38.green_38.variants.lower_itty_rosin_carstensen_reichman`](https://lefttosolve.com/p/Green38.green_38.variants.lower_itty_rosin_carstensen_reichman) | Green's Open Problem 38 — lower itty rosin carstensen reichman | known | Combinatorics, Number Theory |  | yes |
-| 156 | [`Green39.green_39`](https://lefttosolve.com/p/Green39.green_39) | Green's Open Problem 39 | open | Combinatorics, Probability |  |  |
+| 156 | [`Green39.green_39`](https://lefttosolve.com/p/Green39.green_39) | Green's Open Problem 39 | known | Combinatorics, Probability |  | yes |
 | 157 | [`Green39.green_39.variant_101`](https://lefttosolve.com/p/Green39.green_39.variant_101) | Green's Open Problem 39 — variant 101 | known | Combinatorics, Probability |  | yes |
 | 158 | [`Green39.green_39.variant_theta`](https://lefttosolve.com/p/Green39.green_39.variant_theta) | Green's Open Problem 39 — variant theta | open | Combinatorics, Probability |  |  |
 | 159 | [`Green4.green_4`](https://lefttosolve.com/p/Green4.green_4) | Ben Green's Open Problem 4 — green 4 | open | Group Theory |  |  |

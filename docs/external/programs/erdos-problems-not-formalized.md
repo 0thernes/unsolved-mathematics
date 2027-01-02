@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Erd%C5%91s%20Problems%20%28not%20formalized%29) · Open Erdős problems that nobody has stated in Lean yet.
 
-Targets 115 · card open 46 · mirrored open 68 · solved by kind (site claim): `open: 1, known: 49` · kinds open/known/warmup/unformalized/other = 68/49/0/0/0 · snapshot `78c258d9ae581c7c` (`2027-01-01T07:45:34Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
+Targets 120 · card open 47 · mirrored open 71 · solved by kind (site claim): `open: 1, known: 49` · kinds open/known/warmup/unformalized/other = 71/49/0/0/0 · snapshot `a9e6f85e962db08b` (`2027-01-02T07:44:40Z`). Card `open` and mirrored `kind=open` counts differ; both figures are kept as published.
 
 Back to [all programs](../PROGRAMS.md).
 
@@ -45,95 +45,98 @@ Back to [all programs](../PROGRAMS.md).
 | 23 | [`erdos-1172`](https://lefttosolve.com/p/erdos-1172) | Erdős Problem 1172 | known | Combinatorics, Logic & Foundations |  | yes |
 | 24 | [`erdos-1181`](https://lefttosolve.com/p/erdos-1181) | Erdős Problem 1181 | open | Number Theory |  |  |
 | 25 | [`erdos-1188`](https://lefttosolve.com/p/erdos-1188) | Erdős Problem 1188 | open | Number Theory |  |  |
-| 26 | [`erdos-1200`](https://lefttosolve.com/p/erdos-1200) | Erdős Problem 1200 | open | Number Theory |  |  |
-| 27 | [`erdos-1208`](https://lefttosolve.com/p/erdos-1208) | Erdős Problem 1208 | open | Geometry |  |  |
-| 28 | [`erdos-1212`](https://lefttosolve.com/p/erdos-1212) | Erdős Problem 1212 | known | Number Theory |  | yes |
-| 29 | [`erdos-1218`](https://lefttosolve.com/p/erdos-1218) | Erdős Problem 1218 | open | Combinatorics, Logic & Foundations |  |  |
-| 30 | [`erdos-122`](https://lefttosolve.com/p/erdos-122) | Erdős Problem 122 | open | Number Theory |  |  |
-| 31 | [`erdos-122-c2`](https://lefttosolve.com/p/erdos-122-c2) | Erdős Problem 122 | open | Number Theory |  |  |
-| 32 | [`erdos-1220`](https://lefttosolve.com/p/erdos-1220) | Erdős Problem 1220 | open | Combinatorics, Logic & Foundations |  |  |
-| 33 | [`erdos-129`](https://lefttosolve.com/p/erdos-129) | Erdős Problem 129 | known | Combinatorics |  | yes |
-| 34 | [`erdos-130`](https://lefttosolve.com/p/erdos-130) | Erdős Problem 130 | known | Combinatorics |  | yes |
-| 35 | [`erdos-132`](https://lefttosolve.com/p/erdos-132) | Erdős Problem 132 | open | Combinatorics | $100 |  |
-| 36 | [`erdos-149`](https://lefttosolve.com/p/erdos-149) | Erdős Problem 149 | open | Combinatorics |  |  |
-| 37 | [`erdos-167`](https://lefttosolve.com/p/erdos-167) | Erdős Problem 167 | open | Combinatorics |  |  |
-| 38 | [`erdos-169`](https://lefttosolve.com/p/erdos-169) | Erdős Problem 169 | open | Combinatorics |  |  |
-| 39 | [`erdos-172`](https://lefttosolve.com/p/erdos-172) | Erdős Problem 172 | known | Combinatorics |  | yes |
-| 40 | [`erdos-176`](https://lefttosolve.com/p/erdos-176) | Erdős Problem 176 | open | Combinatorics |  |  |
-| 41 | [`erdos-177`](https://lefttosolve.com/p/erdos-177) | Erdős Problem 177 | known | Combinatorics |  | yes |
-| 42 | [`erdos-181`](https://lefttosolve.com/p/erdos-181) | Erdős Problem 181 | open | Combinatorics |  |  |
-| 43 | [`erdos-187`](https://lefttosolve.com/p/erdos-187) | Erdős Problem 187 | open | Combinatorics |  |  |
-| 44 | [`erdos-201`](https://lefttosolve.com/p/erdos-201) | Erdős Problem 201 | open | Combinatorics |  |  |
-| 45 | [`erdos-222`](https://lefttosolve.com/p/erdos-222) | Erdős Problem 222 | open | Number Theory |  |  |
-| 46 | [`erdos-256`](https://lefttosolve.com/p/erdos-256) | Erdős Problem 256 | known | Real Functions |  | yes |
-| 47 | [`erdos-260`](https://lefttosolve.com/p/erdos-260) | Erdős Problem 260 | known | Combinatorics |  | yes |
-| 48 | [`erdos-265`](https://lefttosolve.com/p/erdos-265) | Erdős Problem 265 | known | Combinatorics |  | yes |
-| 49 | [`erdos-271`](https://lefttosolve.com/p/erdos-271) | Erdős Problem 271 | open | Combinatorics |  |  |
-| 50 | [`erdos-278`](https://lefttosolve.com/p/erdos-278) | Erdős Problem 278 | known | Number Theory |  | yes |
-| 51 | [`erdos-289`](https://lefttosolve.com/p/erdos-289) | Erdős Problem 289 | known | Number Theory |  | yes |
-| 52 | [`erdos-301`](https://lefttosolve.com/p/erdos-301) | Erdős Problem 301 | open | Number Theory |  |  |
-| 53 | [`erdos-306`](https://lefttosolve.com/p/erdos-306) | Erdős Problem 306 | known | Number Theory |  | yes |
-| 54 | [`erdos-327`](https://lefttosolve.com/p/erdos-327) | Erdős Problem 327 | open | Number Theory |  |  |
-| 55 | [`erdos-335`](https://lefttosolve.com/p/erdos-335) | Erdős Problem 335 | open | Combinatorics, Number Theory |  |  |
-| 56 | [`erdos-336`](https://lefttosolve.com/p/erdos-336) | Erdős Problem 336 | known | Number Theory |  | yes |
-| 57 | [`erdos-341`](https://lefttosolve.com/p/erdos-341) | Erdős Problem 341 | known | Number Theory |  | yes |
-| 58 | [`erdos-371`](https://lefttosolve.com/p/erdos-371) | Erdős Problem 371 | open | Number Theory |  |  |
-| 59 | [`erdos-374`](https://lefttosolve.com/p/erdos-374) | Erdős Problem 374 | open | Number Theory |  |  |
-| 60 | [`erdos-404`](https://lefttosolve.com/p/erdos-404) | Erdős Problem 404 | open | Number Theory |  |  |
-| 61 | [`erdos-411`](https://lefttosolve.com/p/erdos-411) | Erdős Problem 411 | open | Number Theory |  |  |
-| 62 | [`erdos-415`](https://lefttosolve.com/p/erdos-415) | Erdős Problem 415 | known | Number Theory |  | yes |
-| 63 | [`erdos-431`](https://lefttosolve.com/p/erdos-431) | Erdős Problem 431 | open | Number Theory |  |  |
-| 64 | [`erdos-432`](https://lefttosolve.com/p/erdos-432) | Erdős Problem 432 | open | Number Theory |  |  |
-| 65 | [`erdos-451`](https://lefttosolve.com/p/erdos-451) | Erdős Problem 451 | open | Number Theory |  |  |
-| 66 | [`erdos-460`](https://lefttosolve.com/p/erdos-460) | Erdős Problem 460 | open | Number Theory |  |  |
-| 67 | [`erdos-468`](https://lefttosolve.com/p/erdos-468) | Erdős Problem 468 | known | Number Theory |  | yes |
-| 68 | [`erdos-475`](https://lefttosolve.com/p/erdos-475) | Erdős Problem 475 | open | Combinatorics, Number Theory |  |  |
-| 69 | [`erdos-486`](https://lefttosolve.com/p/erdos-486) | Erdős Problem 486 | known | Number Theory |  | yes |
-| 70 | [`erdos-514`](https://lefttosolve.com/p/erdos-514) | Erdős Problem 514 | known | Real Functions |  | yes |
-| 71 | [`erdos-520`](https://lefttosolve.com/p/erdos-520) | Erdős Problem 520 | open | Number Theory, Probability |  |  |
-| 72 | [`erdos-521`](https://lefttosolve.com/p/erdos-521) | Erdős Problem 521 | known | Probability, Real Functions |  | yes |
-| 73 | [`erdos-524`](https://lefttosolve.com/p/erdos-524) | Erdős Problem 524 | open | Probability, Real Functions |  |  |
-| 74 | [`erdos-528`](https://lefttosolve.com/p/erdos-528) | Erdős Problem 528 | open | Geometry |  |  |
-| 75 | [`erdos-529`](https://lefttosolve.com/p/erdos-529) | Erdős Problem 529 | open | Geometry, Probability |  |  |
-| 76 | [`erdos-530`](https://lefttosolve.com/p/erdos-530) | Erdős Problem 530 | open | Number Theory |  | yes |
-| 77 | [`erdos-531`](https://lefttosolve.com/p/erdos-531) | Erdős Problem 531 | open | Combinatorics, Number Theory |  |  |
-| 78 | [`erdos-550`](https://lefttosolve.com/p/erdos-550) | Erdős Problem 550 | open | Combinatorics |  |  |
-| 79 | [`erdos-558`](https://lefttosolve.com/p/erdos-558) | Erdős Problem 558 | open | Combinatorics |  |  |
-| 80 | [`erdos-576`](https://lefttosolve.com/p/erdos-576) | Erdős Problem 576 | open | Combinatorics |  |  |
-| 81 | [`erdos-580`](https://lefttosolve.com/p/erdos-580) | Erdős Problem 580 | open | Combinatorics |  |  |
-| 82 | [`erdos-584`](https://lefttosolve.com/p/erdos-584) | Erdős Problem 584 | open | Combinatorics |  |  |
-| 83 | [`erdos-585`](https://lefttosolve.com/p/erdos-585) | Erdős Problem 585 | known | Combinatorics |  | yes |
-| 84 | [`erdos-589`](https://lefttosolve.com/p/erdos-589) | Erdős Problem 589 | open | Geometry |  |  |
-| 85 | [`erdos-612`](https://lefttosolve.com/p/erdos-612) | Erdős Problem 612 | known | Combinatorics |  | yes |
-| 86 | [`erdos-62`](https://lefttosolve.com/p/erdos-62) | Erdős Problem 62 | open | Combinatorics |  |  |
-| 87 | [`erdos-620`](https://lefttosolve.com/p/erdos-620) | Erdős Problem 620 | known | Combinatorics |  | yes |
-| 88 | [`erdos-634`](https://lefttosolve.com/p/erdos-634) | Erdős Problem 634 | known | Geometry | $25 | yes |
-| 89 | [`erdos-635`](https://lefttosolve.com/p/erdos-635) | Erdős Problem 635 | known | Number Theory |  | yes |
-| 90 | [`erdos-638`](https://lefttosolve.com/p/erdos-638) | Erdős Problem 638 | known | Combinatorics |  | yes |
-| 91 | [`erdos-662`](https://lefttosolve.com/p/erdos-662) | Erdős Problem 662 | open | Geometry |  |  |
-| 92 | [`erdos-662-c2`](https://lefttosolve.com/p/erdos-662-c2) | Erdős Problem 662 | open | Geometry |  |  |
-| 93 | [`erdos-671`](https://lefttosolve.com/p/erdos-671) | Erdős Problem 671 | known | Real Functions | $250 | yes |
-| 94 | [`erdos-684`](https://lefttosolve.com/p/erdos-684) | Erdős Problem 684 | known | Number Theory |  | yes |
-| 95 | [`erdos-689`](https://lefttosolve.com/p/erdos-689) | Erdős Problem 689 | open | Number Theory |  |  |
-| 96 | [`erdos-708`](https://lefttosolve.com/p/erdos-708) | Erdős Problem 708 | open | Number Theory | $100 |  |
-| 97 | [`erdos-738`](https://lefttosolve.com/p/erdos-738) | Erdős Problem 738 | open | Combinatorics |  |  |
-| 98 | [`erdos-776`](https://lefttosolve.com/p/erdos-776) | Erdős Problem 776 | known | Combinatorics |  | yes |
-| 99 | [`erdos-778`](https://lefttosolve.com/p/erdos-778) | Erdős Problem 778 | open | Combinatorics |  |  |
-| 100 | [`erdos-788`](https://lefttosolve.com/p/erdos-788) | Erdős Problem 788 | known | Combinatorics |  | yes |
-| 101 | [`erdos-791`](https://lefttosolve.com/p/erdos-791) | Erdős Problem 791 | known | Combinatorics |  | yes |
-| 102 | [`erdos-796`](https://lefttosolve.com/p/erdos-796) | Erdős Problem 796 | open | Number Theory |  |  |
-| 103 | [`erdos-809`](https://lefttosolve.com/p/erdos-809) | Erdős Problem 809 | known | Combinatorics |  | yes |
-| 104 | [`erdos-811`](https://lefttosolve.com/p/erdos-811) | Erdős Problem 811 | open | Combinatorics |  |  |
-| 105 | [`erdos-836`](https://lefttosolve.com/p/erdos-836) | Erdős Problem 836 | known | Combinatorics |  | yes |
-| 106 | [`erdos-84`](https://lefttosolve.com/p/erdos-84) | Erdős Problem 84 | open | Combinatorics |  |  |
-| 107 | [`erdos-866`](https://lefttosolve.com/p/erdos-866) | Erdős Problem 866 | known | Combinatorics, Number Theory |  | yes |
-| 108 | [`erdos-870`](https://lefttosolve.com/p/erdos-870) | Erdős Problem 870 | known | Number Theory |  | yes |
-| 109 | [`erdos-879`](https://lefttosolve.com/p/erdos-879) | Erdős Problem 879 | open | Number Theory |  |  |
-| 110 | [`erdos-892`](https://lefttosolve.com/p/erdos-892) | Erdős Problem 892 | open | Number Theory |  |  |
-| 111 | [`erdos-919`](https://lefttosolve.com/p/erdos-919) | Erdős Problem 919 | open | Combinatorics |  |  |
-| 112 | [`erdos-928`](https://lefttosolve.com/p/erdos-928) | Erdős Problem 928 | open | Number Theory |  |  |
-| 113 | [`erdos-952`](https://lefttosolve.com/p/erdos-952) | Erdős Problem 952 | known | Number Theory |  | yes |
-| 114 | [`erdos-953`](https://lefttosolve.com/p/erdos-953) | Erdős Problem 953 | known | Geometry |  | yes |
-| 115 | [`erdos-956`](https://lefttosolve.com/p/erdos-956) | Erdős Problem 956 | known | Geometry |  | yes |
-| 116 | [`erdos-970`](https://lefttosolve.com/p/erdos-970) | Erdős Problem 970 | open | Number Theory |  |  |
-| 117 | [`erdos-993`](https://lefttosolve.com/p/erdos-993) | Erdős Problem 993 | open | Combinatorics |  |  |
+| 26 | [`erdos-1188-c2`](https://lefttosolve.com/p/erdos-1188-c2) | Erdős Problem 1188 | open | Number Theory |  |  |
+| 27 | [`erdos-1200`](https://lefttosolve.com/p/erdos-1200) | Erdős Problem 1200 | open | Number Theory |  |  |
+| 28 | [`erdos-1208`](https://lefttosolve.com/p/erdos-1208) | Erdős Problem 1208 | open | Geometry |  |  |
+| 29 | [`erdos-1212`](https://lefttosolve.com/p/erdos-1212) | Erdős Problem 1212 | known | Number Theory |  | yes |
+| 30 | [`erdos-1218`](https://lefttosolve.com/p/erdos-1218) | Erdős Problem 1218 | open | Combinatorics, Logic & Foundations |  |  |
+| 31 | [`erdos-122`](https://lefttosolve.com/p/erdos-122) | Erdős Problem 122 | open | Number Theory |  |  |
+| 32 | [`erdos-122-c2`](https://lefttosolve.com/p/erdos-122-c2) | Erdős Problem 122 | open | Number Theory |  |  |
+| 33 | [`erdos-1220`](https://lefttosolve.com/p/erdos-1220) | Erdős Problem 1220 | open | Combinatorics, Logic & Foundations |  |  |
+| 34 | [`erdos-129`](https://lefttosolve.com/p/erdos-129) | Erdős Problem 129 | known | Combinatorics |  | yes |
+| 35 | [`erdos-130`](https://lefttosolve.com/p/erdos-130) | Erdős Problem 130 | known | Combinatorics |  | yes |
+| 36 | [`erdos-132`](https://lefttosolve.com/p/erdos-132) | Erdős Problem 132 | open | Combinatorics | $100 |  |
+| 37 | [`erdos-149`](https://lefttosolve.com/p/erdos-149) | Erdős Problem 149 | open | Combinatorics |  |  |
+| 38 | [`erdos-167`](https://lefttosolve.com/p/erdos-167) | Erdős Problem 167 | open | Combinatorics |  |  |
+| 39 | [`erdos-169`](https://lefttosolve.com/p/erdos-169) | Erdős Problem 169 | open | Combinatorics |  |  |
+| 40 | [`erdos-172`](https://lefttosolve.com/p/erdos-172) | Erdős Problem 172 | known | Combinatorics |  | yes |
+| 41 | [`erdos-176`](https://lefttosolve.com/p/erdos-176) | Erdős Problem 176 | open | Combinatorics |  |  |
+| 42 | [`erdos-177`](https://lefttosolve.com/p/erdos-177) | Erdős Problem 177 | known | Combinatorics |  | yes |
+| 43 | [`erdos-181`](https://lefttosolve.com/p/erdos-181) | Erdős Problem 181 | open | Combinatorics |  |  |
+| 44 | [`erdos-187`](https://lefttosolve.com/p/erdos-187) | Erdős Problem 187 | open | Combinatorics |  |  |
+| 45 | [`erdos-201`](https://lefttosolve.com/p/erdos-201) | Erdős Problem 201 | open | Combinatorics |  |  |
+| 46 | [`erdos-222`](https://lefttosolve.com/p/erdos-222) | Erdős Problem 222 | open | Number Theory |  |  |
+| 47 | [`erdos-256`](https://lefttosolve.com/p/erdos-256) | Erdős Problem 256 | known | Real Functions |  | yes |
+| 48 | [`erdos-260`](https://lefttosolve.com/p/erdos-260) | Erdős Problem 260 | known | Combinatorics |  | yes |
+| 49 | [`erdos-265`](https://lefttosolve.com/p/erdos-265) | Erdős Problem 265 | known | Combinatorics |  | yes |
+| 50 | [`erdos-271`](https://lefttosolve.com/p/erdos-271) | Erdős Problem 271 | open | Combinatorics |  |  |
+| 51 | [`erdos-278`](https://lefttosolve.com/p/erdos-278) | Erdős Problem 278 | known | Number Theory |  | yes |
+| 52 | [`erdos-289`](https://lefttosolve.com/p/erdos-289) | Erdős Problem 289 | known | Number Theory |  | yes |
+| 53 | [`erdos-301`](https://lefttosolve.com/p/erdos-301) | Erdős Problem 301 | open | Number Theory |  |  |
+| 54 | [`erdos-306`](https://lefttosolve.com/p/erdos-306) | Erdős Problem 306 | known | Number Theory |  | yes |
+| 55 | [`erdos-327`](https://lefttosolve.com/p/erdos-327) | Erdős Problem 327 | open | Number Theory |  |  |
+| 56 | [`erdos-335`](https://lefttosolve.com/p/erdos-335) | Erdős Problem 335 | open | Combinatorics, Number Theory |  |  |
+| 57 | [`erdos-336`](https://lefttosolve.com/p/erdos-336) | Erdős Problem 336 | known | Number Theory |  | yes |
+| 58 | [`erdos-341`](https://lefttosolve.com/p/erdos-341) | Erdős Problem 341 | known | Number Theory |  | yes |
+| 59 | [`erdos-371`](https://lefttosolve.com/p/erdos-371) | Erdős Problem 371 | open | Number Theory |  |  |
+| 60 | [`erdos-374`](https://lefttosolve.com/p/erdos-374) | Erdős Problem 374 | open | Number Theory |  |  |
+| 61 | [`erdos-404`](https://lefttosolve.com/p/erdos-404) | Erdős Problem 404 | open | Number Theory |  |  |
+| 62 | [`erdos-411`](https://lefttosolve.com/p/erdos-411) | Erdős Problem 411 | open | Number Theory |  |  |
+| 63 | [`erdos-415`](https://lefttosolve.com/p/erdos-415) | Erdős Problem 415 | known | Number Theory |  | yes |
+| 64 | [`erdos-431`](https://lefttosolve.com/p/erdos-431) | Erdős Problem 431 | open | Number Theory |  |  |
+| 65 | [`erdos-432`](https://lefttosolve.com/p/erdos-432) | Erdős Problem 432 | open | Number Theory |  |  |
+| 66 | [`erdos-451`](https://lefttosolve.com/p/erdos-451) | Erdős Problem 451 | open | Number Theory |  |  |
+| 67 | [`erdos-460`](https://lefttosolve.com/p/erdos-460) | Erdős Problem 460 | open | Number Theory |  |  |
+| 68 | [`erdos-468`](https://lefttosolve.com/p/erdos-468) | Erdős Problem 468 | known | Number Theory |  | yes |
+| 69 | [`erdos-475`](https://lefttosolve.com/p/erdos-475) | Erdős Problem 475 | open | Combinatorics, Number Theory |  |  |
+| 70 | [`erdos-486`](https://lefttosolve.com/p/erdos-486) | Erdős Problem 486 | known | Number Theory |  | yes |
+| 71 | [`erdos-514`](https://lefttosolve.com/p/erdos-514) | Erdős Problem 514 | known | Real Functions |  | yes |
+| 72 | [`erdos-520`](https://lefttosolve.com/p/erdos-520) | Erdős Problem 520 | open | Number Theory, Probability |  |  |
+| 73 | [`erdos-521`](https://lefttosolve.com/p/erdos-521) | Erdős Problem 521 | known | Probability, Real Functions |  | yes |
+| 74 | [`erdos-524`](https://lefttosolve.com/p/erdos-524) | Erdős Problem 524 | open | Probability, Real Functions |  |  |
+| 75 | [`erdos-528`](https://lefttosolve.com/p/erdos-528) | Erdős Problem 528 | open | Geometry |  |  |
+| 76 | [`erdos-529`](https://lefttosolve.com/p/erdos-529) | Erdős Problem 529 | open | Geometry, Probability |  |  |
+| 77 | [`erdos-530`](https://lefttosolve.com/p/erdos-530) | Erdős Problem 530 | open | Number Theory |  | yes |
+| 78 | [`erdos-531`](https://lefttosolve.com/p/erdos-531) | Erdős Problem 531 | open | Combinatorics, Number Theory |  |  |
+| 79 | [`erdos-550`](https://lefttosolve.com/p/erdos-550) | Erdős Problem 550 | open | Combinatorics |  |  |
+| 80 | [`erdos-550-c2`](https://lefttosolve.com/p/erdos-550-c2) | Erdős Problem 550 | open | Combinatorics |  |  |
+| 81 | [`erdos-558`](https://lefttosolve.com/p/erdos-558) | Erdős Problem 558 | open | Combinatorics |  |  |
+| 82 | [`erdos-576`](https://lefttosolve.com/p/erdos-576) | Erdős Problem 576 | open | Combinatorics |  |  |
+| 83 | [`erdos-580`](https://lefttosolve.com/p/erdos-580) | Erdős Problem 580 | open | Combinatorics |  |  |
+| 84 | [`erdos-584`](https://lefttosolve.com/p/erdos-584) | Erdős Problem 584 | open | Combinatorics |  |  |
+| 85 | [`erdos-584-c2`](https://lefttosolve.com/p/erdos-584-c2) | Erdős Problem 584 | open | Combinatorics |  |  |
+| 86 | [`erdos-585`](https://lefttosolve.com/p/erdos-585) | Erdős Problem 585 | known | Combinatorics |  | yes |
+| 87 | [`erdos-589`](https://lefttosolve.com/p/erdos-589) | Erdős Problem 589 | open | Geometry |  |  |
+| 88 | [`erdos-612`](https://lefttosolve.com/p/erdos-612) | Erdős Problem 612 | known | Combinatorics |  | yes |
+| 89 | [`erdos-62`](https://lefttosolve.com/p/erdos-62) | Erdős Problem 62 | open | Combinatorics |  |  |
+| 90 | [`erdos-620`](https://lefttosolve.com/p/erdos-620) | Erdős Problem 620 | known | Combinatorics |  | yes |
+| 91 | [`erdos-634`](https://lefttosolve.com/p/erdos-634) | Erdős Problem 634 | known | Geometry | $25 | yes |
+| 92 | [`erdos-635`](https://lefttosolve.com/p/erdos-635) | Erdős Problem 635 | known | Number Theory |  | yes |
+| 93 | [`erdos-638`](https://lefttosolve.com/p/erdos-638) | Erdős Problem 638 | known | Combinatorics |  | yes |
+| 94 | [`erdos-662`](https://lefttosolve.com/p/erdos-662) | Erdős Problem 662 | open | Geometry |  |  |
+| 95 | [`erdos-662-c2`](https://lefttosolve.com/p/erdos-662-c2) | Erdős Problem 662 | open | Geometry |  |  |
+| 96 | [`erdos-671`](https://lefttosolve.com/p/erdos-671) | Erdős Problem 671 | known | Real Functions | $250 | yes |
+| 97 | [`erdos-684`](https://lefttosolve.com/p/erdos-684) | Erdős Problem 684 | known | Number Theory |  | yes |
+| 98 | [`erdos-689`](https://lefttosolve.com/p/erdos-689) | Erdős Problem 689 | open | Number Theory |  |  |
+| 99 | [`erdos-708`](https://lefttosolve.com/p/erdos-708) | Erdős Problem 708 | open | Number Theory | $100 |  |
+| 100 | [`erdos-738`](https://lefttosolve.com/p/erdos-738) | Erdős Problem 738 | open | Combinatorics |  |  |
+| 101 | [`erdos-776`](https://lefttosolve.com/p/erdos-776) | Erdős Problem 776 | known | Combinatorics |  | yes |
+| 102 | [`erdos-778`](https://lefttosolve.com/p/erdos-778) | Erdős Problem 778 | open | Combinatorics |  |  |
+| 103 | [`erdos-788`](https://lefttosolve.com/p/erdos-788) | Erdős Problem 788 | known | Combinatorics |  | yes |
+| 104 | [`erdos-791`](https://lefttosolve.com/p/erdos-791) | Erdős Problem 791 | known | Combinatorics |  | yes |
+| 105 | [`erdos-796`](https://lefttosolve.com/p/erdos-796) | Erdős Problem 796 | open | Number Theory |  |  |
+| 106 | [`erdos-809`](https://lefttosolve.com/p/erdos-809) | Erdős Problem 809 | known | Combinatorics |  | yes |
+| 107 | [`erdos-811`](https://lefttosolve.com/p/erdos-811) | Erdős Problem 811 | open | Combinatorics |  |  |
+| 108 | [`erdos-836`](https://lefttosolve.com/p/erdos-836) | Erdős Problem 836 | known | Combinatorics |  | yes |
+| 109 | [`erdos-84`](https://lefttosolve.com/p/erdos-84) | Erdős Problem 84 | open | Combinatorics |  |  |
+| 110 | [`erdos-866`](https://lefttosolve.com/p/erdos-866) | Erdős Problem 866 | known | Combinatorics, Number Theory |  | yes |
+| 111 | [`erdos-870`](https://lefttosolve.com/p/erdos-870) | Erdős Problem 870 | known | Number Theory |  | yes |
+| 112 | [`erdos-879`](https://lefttosolve.com/p/erdos-879) | Erdős Problem 879 | open | Number Theory |  |  |
+| 113 | [`erdos-892`](https://lefttosolve.com/p/erdos-892) | Erdős Problem 892 | open | Number Theory |  |  |
+| 114 | [`erdos-919`](https://lefttosolve.com/p/erdos-919) | Erdős Problem 919 | open | Combinatorics |  |  |
+| 115 | [`erdos-928`](https://lefttosolve.com/p/erdos-928) | Erdős Problem 928 | open | Number Theory |  |  |
+| 116 | [`erdos-952`](https://lefttosolve.com/p/erdos-952) | Erdős Problem 952 | known | Number Theory |  | yes |
+| 117 | [`erdos-953`](https://lefttosolve.com/p/erdos-953) | Erdős Problem 953 | known | Geometry |  | yes |
+| 118 | [`erdos-956`](https://lefttosolve.com/p/erdos-956) | Erdős Problem 956 | known | Geometry |  | yes |
+| 119 | [`erdos-970`](https://lefttosolve.com/p/erdos-970) | Erdős Problem 970 | open | Number Theory |  |  |
+| 120 | [`erdos-993`](https://lefttosolve.com/p/erdos-993) | Erdős Problem 993 | open | Combinatorics |  |  |

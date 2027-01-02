@@ -96,7 +96,7 @@
 {"fields": ["Number Theory"], "id": "ChowlaLiouvilleConjecture.chowla_liouville_conjecture", "kind": "known", "prize": null, "solved": false, "title": "Chowla's Conjecture"}
 {"fields": ["Number Theory"], "id": "ChowlaLiouvilleConjecture.chowla_liouville_conjecture.variants.averaged_two_point", "kind": "known", "prize": null, "solved": true, "title": "Shift-Averaged Two-Point Chowla Theorem"}
 {"fields": ["Number Theory"], "id": "ChowlaLiouvilleConjecture.chowla_liouville_conjecture.variants.averaged_two_point_uniform", "kind": "known", "prize": null, "solved": true, "title": "Uniform Shift-Averaged Two-Point Chowla Theorem"}
-{"fields": ["Number Theory"], "id": "ChowlaLiouvilleConjecture.chowla_liouville_conjecture.variants.logarithmic_two_point", "kind": "known", "prize": null, "solved": false, "title": "Logarithmically Averaged Two-Point Chowla Theorem"}
+{"fields": ["Number Theory"], "id": "ChowlaLiouvilleConjecture.chowla_liouville_conjecture.variants.logarithmic_two_point", "kind": "known", "prize": null, "solved": true, "title": "Logarithmically Averaged Two-Point Chowla Theorem"}
 {"fields": ["Number Theory"], "id": "ChowlaLiouvilleConjecture.chowla_liouville_conjecture.variants.one_point", "kind": "known", "prize": null, "solved": true, "title": "One-Point Liouville Average"}
 {"fields": ["Number Theory"], "id": "ClassNumberProblem.class_number_problem", "kind": "open", "prize": null, "solved": false, "title": "Class number problem for real quadratic fields"}
 {"fields": ["Number Theory"], "id": "ClassNumberProblem.class_number_problem.variants.imaginary", "kind": "known", "prize": null, "solved": true, "title": "Stark–Heegner theorem"}

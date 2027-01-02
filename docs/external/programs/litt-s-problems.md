@@ -14,7 +14,7 @@
 
 [Program page](https://lefttosolve.com/programs/Litt%27s%20Problems) · 
 
-Targets 3 · card open 2 · mirrored open 2 · solved by kind (site claim): `known: 1` · kinds open/known/warmup/unformalized/other = 2/1/0/0/0 · snapshot `78c258d9ae581c7c` (`2027-01-01T07:45:34Z`).
+Targets 3 · card open 2 · mirrored open 2 · solved by kind (site claim): `known: 1` · kinds open/known/warmup/unformalized/other = 2/1/0/0/0 · snapshot `a9e6f85e962db08b` (`2027-01-02T07:44:40Z`).
 
 Back to [all programs](../PROGRAMS.md).
 
